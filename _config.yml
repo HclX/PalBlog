@@ -1,0 +1,14 @@
+# 键客行
+
+title: 键客行
+description: 一个只会打字的玩家，用文字模式摸黑通关《仙剑奇侠传》（RePal 重制版）。键是键盘的键。
+lang: zh-CN
+theme: minima
+plugins:
+  - jekyll-feed
+
+# project site: https://hclx.github.io/PalBlog/
+baseurl: "/PalBlog"
+
+author:
+  name: 键客
