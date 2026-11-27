@@ -10,5 +10,8 @@ plugins:
 # project site: https://hclx.github.io/PalBlog/
 baseurl: "/PalBlog"
 
+# post URLs without the category segment: /2026/11/23/<slug>.html
+permalink: /:year/:month/:day/:title.html
+
 author:
   name: 键客
