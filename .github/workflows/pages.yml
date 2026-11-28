@@ -41,7 +41,11 @@ jobs:
 
       - name: Point baseurl at the target directory
         if: github.event.action != 'closed'
-        run: sed -i 's#^baseurl:.*#baseurl: "${{ steps.target.outputs.baseurl }}"#' _config.yml
+        env:
+          BASEURL: ${{ steps.target.outputs.baseurl }}
+        run: |
+          sed -i "s#^baseurl:.*#baseurl: \"$BASEURL\"#" _config.yml
+          grep '^baseurl' _config.yml
 
       - name: Build with Jekyll
         if: github.event.action != 'closed'
