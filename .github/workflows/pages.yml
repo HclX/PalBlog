@@ -21,8 +21,10 @@ permissions:
   contents: write
   pull-requests: write
 
+# one queue per target (site root or pr-<N>), so builds for different PRs
+# never cancel each other; pushes to gh-pages retry on conflict instead
 concurrency:
-  group: gh-pages-publish
+  group: gh-pages-${{ github.event.number || inputs.pr || 'root' }}
   cancel-in-progress: false
 
 jobs:
@@ -91,7 +93,11 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -q -m "Publish ${DIR} (${{ github.event_name }} ${ACTION:-} ${{ github.sha }})"
-          git push -q origin gh-pages
+          for i in 1 2 3 4 5; do
+            git push -q origin gh-pages && break
+            echo "push conflict, rebasing (attempt $i)"
+            git pull -q --rebase origin gh-pages
+          done
 
       - name: Comment preview links on the PR
         if: steps.target.outputs.dir != '.' && github.event.action != 'closed'
