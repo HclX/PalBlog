@@ -1,78 +1,41 @@
 ---
-# minima 主题样式覆盖：衬线中文、暖纸底色、朱红点缀
 ---
 
 @import "minima";
 
-/* 正文：衬线中文优先，行距放宽，适合长文阅读 */
 body {
-  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
-  background-color: #faf7f0;
-  color: #2b2620;
-  line-height: 1.9;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  background: #fbf8f1;
+  line-height: 1.85;
 }
 
-/* 标题同样衬线，稍收紧 */
-h1, h2, h3, h4, h5, h6 {
-  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
-  color: #2b2620;
-}
+.site-header { border-top: 4px solid #b5342a; }
+a, a:visited { color: #b5342a; }
 
-/* 链接与点缀：朱红，呼应客栈红灯笼 */
-a {
-  color: #a33327;
-}
-a:visited {
-  color: #8a2f24;
-}
-a:hover {
-  color: #c04535;
-}
-
-/* 站点头部标题 */
-.site-title {
-  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
-  letter-spacing: 0.12em;
-}
-
-/* 截图：细边框 + 浅影，像贴在纸上的照片 */
 .post-content img {
-  border: 1px solid #ddd5c5;
-  box-shadow: 0 2px 8px rgba(60, 40, 20, 0.15);
   display: block;
-  margin: 1.2em auto;
+  margin: 1.2em auto 0.3em;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
 }
 
-/* 图片说明文字居中、略小、灰色 */
 .post-content img + em {
   display: block;
   text-align: center;
-  font-size: 0.85em;
-  color: #7a7066;
-  margin-top: -0.6em;
-  margin-bottom: 1.5em;
+  color: #777;
+  font-size: 0.9em;
+  margin-bottom: 1.2em;
 }
 
-/* 引用（游戏原文台词）：左侧朱红竖线 */
+/* in-game dialogue quotes */
 blockquote {
-  border-left: 3px solid #a33327;
-  background: #f5efe4;
+  border-left: 4px solid #d9a441;
+  background: #f4ecd8;
+  color: #4a3b22;
+  font-style: normal;
   padding: 0.6em 1em;
-  color: #4a4038;
 }
 
-/* 表格：卡点小结用，线条淡一些 */
-table {
-  font-size: 0.92em;
-}
-th {
-  background-color: #f0e8d8;
-}
-
-/* 代码（命令名）：等宽，底色淡 */
-code {
-  font-family: "SF Mono", "Menlo", "Consolas", monospace;
-  background-color: #f0e8d8;
-  padding: 0.1em 0.35em;
-  border-radius: 3px;
-}
+/* "what the AI actually saw" boxes */
+pre, code { font-size: 0.85em; }
+pre { background: #20232a; color: #e6e6e6; border: none; }

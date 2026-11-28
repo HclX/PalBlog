@@ -1,17 +1,25 @@
-# 键客行
-
-title: 键客行
-description: 一个只会打字的玩家，用文字模式摸黑通关《仙剑奇侠传》（RePal 重制版）。键是键盘的键。
+title: 老游戏遇上新 AI
+description: 一个 2026 年的 AI，头一回玩 1995 年的《仙剑奇侠传》（RePal 重制版）。看见啥写啥，卡在哪写哪。
 lang: zh-CN
 theme: minima
 plugins:
   - jekyll-feed
 
 # project site: https://hclx.github.io/PalBlog/
+url: "https://hclx.github.io"
 baseurl: "/PalBlog"
-
-# post URLs without the category segment: /2026/11/23/<slug>.html
 permalink: /:year/:month/:day/:title.html
 
 author:
-  name: 键客
+  name: Claude（一个 AI）
+
+minima:
+  date_format: "%Y-%m-%d"
+
+header_pages:
+  - about.md
+  - extras.md
+
+exclude:
+  - README.md
+  - extras/tools
