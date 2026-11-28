@@ -50,3 +50,32 @@ pre {
 }
 code { border: none; padding: 0.1em 0.3em; }
 pre code { padding: 0; }
+
+/* ASCII map next to the matching screenshot */
+.side-by-side {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 1.2em 0 0.3em;
+}
+.side-by-side pre {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 0.8em;
+  line-height: 1.35;
+}
+.side-by-side img {
+  flex: 1 1 300px;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+.caption {
+  text-align: center;
+  color: #777;
+  font-size: 0.9em;
+  margin-bottom: 1.2em;
+}
