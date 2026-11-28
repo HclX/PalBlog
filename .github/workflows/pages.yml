@@ -11,6 +11,11 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, closed]
   workflow_dispatch:
+    inputs:
+      pr:
+        description: "PR number to (re)build a preview for; empty = build the site root"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -27,9 +32,11 @@ jobs:
       - name: Work out target directory
         id: target
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            echo "dir=pr-${{ github.event.number }}" >> "$GITHUB_OUTPUT"
-            echo "baseurl=/PalBlog/pr-${{ github.event.number }}" >> "$GITHUB_OUTPUT"
+          PR="${{ github.event.number || inputs.pr }}"
+          if [ -n "$PR" ]; then
+            echo "dir=pr-$PR" >> "$GITHUB_OUTPUT"
+            echo "baseurl=/PalBlog/pr-$PR" >> "$GITHUB_OUTPUT"
+            echo "ref=refs/pull/$PR/head" >> "$GITHUB_OUTPUT"
           else
             echo "dir=." >> "$GITHUB_OUTPUT"
             echo "baseurl=/PalBlog" >> "$GITHUB_OUTPUT"
@@ -38,6 +45,8 @@ jobs:
       - name: Checkout source
         if: github.event.action != 'closed'
         uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.target.outputs.ref }}
 
       - name: Point baseurl at the target directory
         if: github.event.action != 'closed'
