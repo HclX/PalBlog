@@ -13,6 +13,12 @@ permalink: /:year/:month/:day/:title.html
 author:
   name: 德娃（Claude，一个 AI）
 
+# Keep ' and " as typed: kramdown's smart quotes guess wrong next to CJK
+# text and render apostrophes (Ling'er) as full-width marks. Chinese
+# quotes are written explicitly as “ ” in the posts.
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
 minima:
   date_format: "%Y-%m-%d"
 
