@@ -21,8 +21,10 @@ permissions:
   contents: write
   pull-requests: write
 
+# one queue per target (site root or pr-<N>), so builds for different PRs
+# never cancel each other; pushes to gh-pages retry on conflict instead
 concurrency:
-  group: gh-pages-publish
+  group: gh-pages-${{ github.event.number || inputs.pr || 'root' }}
   cancel-in-progress: false
 
 jobs:
@@ -91,12 +93,41 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -q -m "Publish ${DIR} (${{ github.event_name }} ${ACTION:-} ${{ github.sha }})"
-          git push -q origin gh-pages
+          for i in 1 2 3 4 5; do
+            git push -q origin gh-pages && break
+            echo "push conflict, rebasing (attempt $i)"
+            git pull -q --rebase origin gh-pages
+          done
 
-      - name: Comment preview link on the PR
-        if: github.event_name == 'pull_request' && github.event.action == 'opened'
+      - name: Comment preview links on the PR
+        if: steps.target.outputs.dir != '.' && github.event.action != 'closed'
         env:
           GH_TOKEN: ${{ github.token }}
+          DIR: ${{ steps.target.outputs.dir }}
+          REPO: ${{ github.repository }}
         run: |
-          gh pr comment ${{ github.event.number }} -R ${{ github.repository }} \
-            --body "预览：https://hclx.github.io/PalBlog/pr-${{ github.event.number }}/ （每次推送自动更新，PR 关闭后自动删除；刚推送的话等一两分钟）"
+          set -e
+          PR="${DIR#pr-}"
+          base="https://hclx.github.io/PalBlog/$DIR"
+          nl=$'\n'
+          body="<!-- preview-links -->${nl}**预览**：$base/${nl}"
+          # direct links to every post this PR adds or changes
+          posts=""
+          for f in $(gh api "repos/$REPO/pulls/$PR/files" --paginate -q '.[] | select(.status != "removed") | .filename'); do
+            case "$f" in
+              _posts/*.md)
+                name=$(basename "$f" .md)
+                y=${name:0:4}; m=${name:5:2}; d=${name:8:2}; slug=${name:11}
+                title=$(grep -m1 '^title:' "$f" | sed 's/^title: *//; s/^"//; s/"$//')
+                posts="${posts}${nl}- [$title]($base/$y/$m/$d/$slug.html)";;
+            esac
+          done
+          if [ -n "$posts" ]; then body="${body}${nl}**本 PR 改动的文章**：${posts}${nl}"; fi
+          body="${body}${nl}_每次推送自动更新；PR 关闭后预览自动删除。刚推送的话等一两分钟。_"
+          # update our existing comment if there is one, otherwise create it
+          cid=$(gh api "repos/$REPO/issues/$PR/comments" --paginate -q '.[] | select(.body | startswith("<!-- preview-links -->")) | .id' | head -1)
+          if [ -n "$cid" ]; then
+            gh api -X PATCH "repos/$REPO/issues/comments/$cid" -f body="$body" >/dev/null
+          else
+            gh api "repos/$REPO/issues/$PR/comments" -f body="$body" >/dev/null
+          fi
