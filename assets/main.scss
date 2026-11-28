@@ -36,6 +36,17 @@ blockquote {
   padding: 0.6em 1em;
 }
 
-/* "what the AI actually saw" boxes */
+/* "what the AI actually saw" boxes: warm light background, dark text,
+   so minima's light-theme syntax colors stay readable */
 pre, code { font-size: 0.85em; }
-pre { background: #20232a; color: #e6e6e6; border: none; }
+pre, code, .highlight, .highlight pre, .highlighter-rouge .highlight {
+  background: #efe7d6;
+  color: #2b2b2b;
+}
+pre {
+  border: 1px solid #d8ccb2;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+code { border: none; padding: 0.1em 0.3em; }
+pre code { padding: 0; }
