@@ -1,38 +1,89 @@
-# Build the Jekyll site and deploy it to GitHub Pages on every push to main.
-name: Deploy to GitHub Pages
+# Build the Jekyll site and publish it to the gh-pages branch.
+#   push to main        -> site root            https://hclx.github.io/PalBlog/
+#   pull request        -> preview subdirectory https://hclx.github.io/PalBlog/pr-<N>/
+#   pull request closed -> preview removed
+# GitHub Pages must be set to "Deploy from a branch: gh-pages / (root)".
+name: Build and publish site
 
 on:
   push:
     branches: ["main"]
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
+  pull-requests: write
 
 concurrency:
-  group: "pages"
+  group: gh-pages-publish
   cancel-in-progress: false
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/jekyll-build-pages@v1
+      - name: Work out target directory
+        id: target
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "dir=pr-${{ github.event.number }}" >> "$GITHUB_OUTPUT"
+            echo "baseurl=/PalBlog/pr-${{ github.event.number }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "dir=." >> "$GITHUB_OUTPUT"
+            echo "baseurl=/PalBlog" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout source
+        if: github.event.action != 'closed'
+        uses: actions/checkout@v4
+
+      - name: Point baseurl at the target directory
+        if: github.event.action != 'closed'
+        run: sed -i 's#^baseurl:.*#baseurl: "${{ steps.target.outputs.baseurl }}"#' _config.yml
+
+      - name: Build with Jekyll
+        if: github.event.action != 'closed'
+        uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
-      - uses: actions/upload-pages-artifact@v3
 
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish to gh-pages
+        env:
+          DIR: ${{ steps.target.outputs.dir }}
+          ACTION: ${{ github.event.action }}
+        run: |
+          set -e
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" gh-pages >/dev/null; then
+            git clone --quiet --depth 1 --branch gh-pages "$url" pub
+          else
+            mkdir pub && cd pub && git init -q -b gh-pages && git remote add origin "$url" && cd ..
+          fi
+          touch pub/.nojekyll
+          if [ "$ACTION" = "closed" ]; then
+            rm -rf "pub/$DIR"
+          elif [ "$DIR" = "." ]; then
+            # replace the site root but keep live PR previews
+            find pub -mindepth 1 -maxdepth 1 ! -name '.git' ! -name 'pr-*' ! -name '.nojekyll' -exec rm -rf {} +
+            cp -r _site/. pub/
+          else
+            rm -rf "pub/$DIR" && mkdir -p "pub/$DIR" && cp -r _site/. "pub/$DIR/"
+          fi
+          cd pub
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit -q -m "Publish ${DIR} (${{ github.event_name }} ${ACTION:-} ${{ github.sha }})"
+          git push -q origin gh-pages
+
+      - name: Comment preview link on the PR
+        if: github.event_name == 'pull_request' && github.event.action == 'opened'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr comment ${{ github.event.number }} -R ${{ github.repository }} \
+            --body "预览：https://hclx.github.io/PalBlog/pr-${{ github.event.number }}/ （每次推送自动更新，PR 关闭后自动删除；刚推送的话等一两分钟）"
