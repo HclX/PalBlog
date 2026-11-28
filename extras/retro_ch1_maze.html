@@ -63,8 +63,8 @@ any automation.</p>
   <li>
     <p><strong>Over-trusting high-level navigation.</strong> <code class="language-plaintext highlighter-rouge">goto</code>/<code class="language-plaintext highlighter-rouge">talk</code> pathfinding silently
 uses movement triggers along the route. In a puzzle where those triggers <em>are</em>
-the puzzle state, every “harmless” probe changed the state, undid progress, and
-made results look random (the “bounce” between two spots). In a puzzle, use
+the puzzle state, every "harmless" probe changed the state, undid progress, and
+made results look random (the "bounce" between two spots). In a puzzle, use
 low-level moves (direction steps and one deliberate trigger at a time) and
 treat high-level helpers as state-changing actions.</p>
   </li>
@@ -72,7 +72,7 @@ treat high-level helpers as state-changing actions.</p>
     <p><strong>Throwing search at it instead of looking.</strong> I wrote three successively more
 elaborate scripted searches (greedy, graph-learning, random walk) before
 spending ~400 tokens on one screenshot. One picture of the goal area answered
-the key question (“which movable piece touches the goal?”) straight away.</p>
+the key question ("which movable piece touches the goal?") straight away.</p>
   </li>
   <li>
     <p><strong>Goal checks too sparse.</strong> The random explorer only checked the goal every N
@@ -82,7 +82,7 @@ moves, so it reached the goal and then walked away again. Check the goal after
   <li>
     <p><strong>No time box.</strong> Scripts could loop for minutes. (The user had to point this
 out.) Every automated loop needs a wall-clock timeout and must report what it
-learned, not just “failed”.</p>
+learned, not just "failed".</p>
   </li>
   <li>
     <p><strong>Sunk-cost drift.</strong> I kept tuning automation long after it was clear the
@@ -95,8 +95,8 @@ attempts, stop and build understanding (observe, write down the model).</p>
 
 <ol>
   <li><strong>Classify the puzzle first.</strong> Static maze, or stateful (movable/toggleable
-pieces)? If any object’s position or state changes after you interact with it,
-it’s stateful: plan over <em>states</em>, not just positions.</li>
+pieces)? If any object's position or state changes after you interact with it,
+it's stateful: plan over <em>states</em>, not just positions.</li>
   <li><strong>Use the reachability view.</strong> The text <code class="language-plaintext highlighter-rouge">map</code> marks cells reachable on foot
 from where you stand versus visible but unreachable. That splits the area into
 regions without moving.</li>
@@ -108,17 +108,17 @@ is ambiguous about which pieces touch which landmass.</li>
   <li><strong>Move with primitives inside the puzzle.</strong> Direction steps plus explicitly
 riding a connector, then re-observe. Avoid auto-pathing calls that may use
 connectors on their own.</li>
-  <li><strong>Log every transition</strong> (which connector → where you landed → what’s now
+  <li><strong>Log every transition</strong> (which connector → where you landed → what's now
 reachable). It doubles as the state map and stops loops.</li>
   <li><strong>Exit-and-re-enter is a legitimate reset of your position</strong> (not of puzzle
-state). It’s useful for getting back to a known starting region without a save
+state). It's useful for getting back to a known starting region without a save
 load.</li>
   <li><strong>Time-box automation</strong> (≤60–120 s), check the goal after every action, and
 print a compact summary of what was learned.</li>
 </ol>
 
 <h2 id="cost-note">Cost note</h2>
-<p>Roughly 40% of Chapter 1’s tool calls went to this maze. Following the method
+<p>Roughly 40% of Chapter 1's tool calls went to this maze. Following the method
 above it should take about 10–15 calls.</p>
 
   </div>

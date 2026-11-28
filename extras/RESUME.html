@@ -49,7 +49,7 @@
 <h2 id="state-2026-11-27">State (2026-11-27)</h2>
 <ul>
   <li>Save: <code class="language-plaintext highlighter-rouge">blog/agent_play_ch2_cave.json</code>. Ch2, Hidden Dragon Cave, East Passage, before the snake-demon boss (蛇妖男).</li>
-  <li>Party: Li Xiaoyao Lv8, Lin Yueru Lv7 (Ling’er has left: she was revealed as the “serpent demon”). Cash about 1,700.</li>
+  <li>Party: Li Xiaoyao Lv8, Lin Yueru Lv7 (Ling'er has left: she was revealed as the "serpent demon"). Cash about 1,700.</li>
   <li>Replay: <code class="language-plaintext highlighter-rouge">blog/ch2_cave_resume.repal</code> (a short stub that starts from the save). Everything before it was lost when the game was terminated.</li>
   <li>Language: English (<code class="language-plaintext highlighter-rouge">lang en</code>). The save may not keep this, so run <code class="language-plaintext highlighter-rouge">lang en</code> after loading.</li>
 </ul>
@@ -65,7 +65,7 @@
 <ul>
   <li>Compact output by default. <code class="language-plaintext highlighter-rouge">-e</code> lists events, <code class="language-plaintext highlighter-rouge">-m</code> shows the minimap, <code class="language-plaintext highlighter-rouge">-f</code> prints raw JSON.</li>
   <li><code class="language-plaintext highlighter-rouge">continue</code> is paced: it advances line by line with <code class="language-plaintext highlighter-rouge">next</code> and sleeps by text length, because the user asked for readable pacing.</li>
-  <li>Battles run automatically through <code class="language-plaintext highlighter-rouge">choose()</code>: Ling’er (role 1) uses 炎咒 327 / 观音咒 297; Li (role 0) uses 气疗术 296 / 御剑术 345; everyone falls back to healing items when no one can cast. After a fight, Li heals the party in the field (<code class="language-plaintext highlighter-rouge">magic 296 &lt;target&gt; &lt;caster&gt;</code>).</li>
+  <li>Battles run automatically through <code class="language-plaintext highlighter-rouge">choose()</code>: Ling'er (role 1) uses 炎咒 327 / 观音咒 297; Li (role 0) uses 气疗术 296 / 御剑术 345; everyone falls back to healing items when no one can cast. After a fight, Li heals the party in the field (<code class="language-plaintext highlighter-rouge">magic 296 &lt;target&gt; &lt;caster&gt;</code>).</li>
   <li><code class="language-plaintext highlighter-rouge">talk</code>/<code class="language-plaintext highlighter-rouge">goto</code> retry automatically after a battle interrupts them.</li>
   <li><code class="language-plaintext highlighter-rouge">@sweep [skip ids]</code> talks to every unvisited interactable in the scene. It pauses on shops and choices and keeps state in <code class="language-plaintext highlighter-rouge">visited.json</code>.</li>
   <li><code class="language-plaintext highlighter-rouge">@reach &lt;id&gt;</code>: random pad walk with a 60 s timeout. Useful mostly as a last resort.</li>
@@ -75,7 +75,7 @@
 <h2 id="rules-the-user-gave">Rules the user gave</h2>
 <ol>
   <li>Keep the main story moving; 2. finish as many side stories as possible; 3. minimize tokens;</li>
-  <li>keep it watchable: NO manual loads (in-game “retry battle” is fine), use <code class="language-plaintext highlighter-rouge">think</code> often (English),
+  <li>keep it watchable: NO manual loads (in-game "retry battle" is fine), use <code class="language-plaintext highlighter-rouge">think</code> often (English),
 read dialogue slowly; 5. every automated loop needs a timeout; 6. take HD <code class="language-plaintext highlighter-rouge">shot name.png</code>
 at key beats (saved to <code class="language-plaintext highlighter-rouge">~/.local/share/RePal/agent_out/</code>, then copied to <code class="language-plaintext highlighter-rouge">blog/shots/</code>).</li>
   <li>Run <code class="language-plaintext highlighter-rouge">replay-export &lt;path&gt;.repal</code> regularly (every chapter or so). Blog is openly written as an AI (see memory repal-blog-direction); site repo: github.com/HclX/PalBlog (local clone <本仓库>).</本仓库></li>
@@ -83,12 +83,12 @@ at key beats (saved to <code class="language-plaintext highlighter-rouge">~/.loc
 
 <h2 id="next-steps">Next steps</h2>
 <ul>
-  <li>Hidden Dragon Cave: still need to reach the boss’s ledge. Hall portal pairs mapped so far:
+  <li>Hidden Dragon Cave: still need to reach the boss's ledge. Hall portal pairs mapped so far:
 756↔tunnel(705 ledge), 760↔704, 706↔758, 757↔731, 761↔733, 759↔732 (isolated W ledge),
 762↔636, 763↔637, 764↔675 (chamber region with only 675). Unknown: hall 765/766 ↔ chamber 676/677,
 boss trigger 674 and Back Chamber 673. Try the chamber region from 764 on foot with <code class="language-plaintext highlighter-rouge">map</code> and a screenshot,
-and check its unopened chests 689/690 and battle triggers. Don’t trust the engine’s “reachable exits” hint.</li>
-  <li>Side quests: rescue 小玉 (the rich man’s daughter, Suzhou south gate) and 小慧 (Old Man Zhang’s granddaughter, hunter hut).</li>
+and check its unopened chests 689/690 and battle triggers. Don't trust the engine's "reachable exits" hint.</li>
+  <li>Side quests: rescue 小玉 (the rich man's daughter, Suzhou south gate) and 小慧 (Old Man Zhang's granddaughter, hunter hut).</li>
   <li>Later: write a dungeon-navigation retrospective (generic, no spoilers) and add it to <code class="language-plaintext highlighter-rouge">retro_ch1_maze.md</code>.</li>
 </ul>
 
