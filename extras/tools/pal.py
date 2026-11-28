@@ -16,9 +16,15 @@ def main():
         sys.exit("cannot connect")
     f = sock.makefile("r", encoding="utf-8")
     last = json.loads(f.readline())
+    import os
+    logf = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "play_log.jsonl"), "a")
     def raw(cmd):
         sock.sendall((cmd + "\n").encode())
         r = json.loads(f.readline())
+        sc = r.get("scene") or {}
+        logf.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "cmd": cmd,
+                               "scene": sc.get("id"), "scene_name": sc.get("name"), "mode": r.get("mode")},
+                              ensure_ascii=False) + "\n"); logf.flush()
         assert r.get("cmd") == cmd, f"out-of-sync: {cmd!r} vs {r.get('cmd')!r}"
         return r
     def send(cmd):
