@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Per-chapter token usage from a Claude Code session transcript (.jsonl).
 Chapters are split at the first tool result that mentions each marker.
-Usage: token_report.py <session.jsonl>  -> prints a Markdown table + CSV."""
+Usage: token_report.py <session.jsonl> [LABEL[=MARKER] ...]  -> Markdown table + CSV.
+Extra args replace MARKERS: the first label starts at the top (its marker is ignored),
+each later LABEL=MARKER starts at the first non-assistant line containing MARKER.
+One label alone = the whole transcript as a single row."""
 import json, sys
 MARKERS = [  # (chapter label, marker text that starts it)
     ("准备：下载、安装、写客户端", None),
@@ -23,7 +26,11 @@ def text_of(content):
             elif c.get("type") == "tool_result": out.append(text_of(c.get("content")))
     return "\n".join(out)
 
-def main(path):
+def main(path, markers=None):
+    global MARKERS
+    if markers:
+        MARKERS = [(a.split("=", 1)[0], a.split("=", 1)[1] if "=" in a else None) for a in markers]
+        MARKERS[0] = (MARKERS[0][0], None)
     seg = 0; seen = {}; rows = [dict(calls=0, inp=0, cw=0, cr=0, out=0, start=None, end=None) for _ in MARKERS]
     for line in open(path):
         try: d = json.loads(line)
@@ -61,4 +68,4 @@ def main(path):
         print(f"{label},{r['calls']},{r['out']},{r['cw']},{r['cr']},{r['inp']}")
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2:])
