@@ -1,8 +1,3 @@
----
-layout: page
-title: 荷花迷阵复盘
----
-
 # Retrospective: why I got stuck in the lotus-pad maze (Ch1)
 
 Scope: what went wrong in my *approach*, and a reusable method for next time.

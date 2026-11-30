@@ -1,0 +1,359 @@
+{
+"edges": {
+"41:676": {
+"to": 46,
+"to_name": "Hidden Dragon Cave - Central Hall",
+"x": 640,
+"y": 1024
+},
+"46:766": {
+"to": 41,
+"to_name": "Hidden Dragon Cave - Snake Demon Chamber",
+"x": 1152,
+"y": 944
+},
+"41:673": {
+"to": 47,
+"to_name": "Hidden Dragon Cave - Back Chamber",
+"x": 1280,
+"y": 1328
+},
+"47:769": {
+"to": 48,
+"to_name": "White River Village - Forest Path",
+"x": 448,
+"y": 1664
+},
+"48:790": {
+"to": 49,
+"to_name": "White River Village",
+"x": 576,
+"y": 1632
+},
+"49:808": {
+"to": 51,
+"to_name": "White River Village - Fisherman Homes",
+"x": 1632,
+"y": 448
+},
+"51:875": {
+"to": 49,
+"to_name": "White River Village",
+"x": 1312,
+"y": 1424
+},
+"49:@1120,1280": {
+"to": 51,
+"to_name": "White River Village - Fisherman Homes",
+"x": 832,
+"y": 1664
+},
+"51:873": {
+"to": 49,
+"to_name": "White River Village",
+"x": 1088,
+"y": 1264
+},
+"49:807": {
+"to": 51,
+"to_name": "White River Village - Fisherman Homes",
+"x": 1600,
+"y": 992
+},
+"51:874": {
+"to": 49,
+"to_name": "White River Village",
+"x": 832,
+"y": 1408
+},
+"49:830": {
+"to": 50,
+"to_name": "White River Village - Rice Shop & Homes",
+"x": 800,
+"y": 912
+},
+"50:844": {
+"to": 49,
+"to_name": "White River Village",
+"x": 896,
+"y": 848
+},
+"49:804": {
+"to": 51,
+"to_name": "White River Village - Fisherman Homes",
+"x": 736,
+"y": 448
+},
+"51:871": {
+"to": 49,
+"to_name": "White River Village",
+"x": 928,
+"y": 1184
+},
+"49:809": {
+"to": 51,
+"to_name": "White River Village - Fisherman Homes",
+"x": 1536,
+"y": 1696
+},
+"51:876": {
+"to": 49,
+"to_name": "White River Village",
+"x": 1056,
+"y": 1552
+},
+"49:803": {
+"to": 52,
+"to_name": "White River Village - Doctor Han's Courtyard",
+"x": 416,
+"y": 1264
+},
+"52:886": {
+"to": 53,
+"to_name": "White River Village - Doctor Han's Clinic",
+"x": 1280,
+"y": 880
+},
+"53:904": {
+"to": 52,
+"to_name": "White River Village - Doctor Han's Courtyard",
+"x": 896,
+"y": 832
+},
+"53:@1440,576": {
+"to": 52,
+"to_name": "White River Village - Doctor Han's Courtyard",
+"x": 896,
+"y": 896
+},
+"52:885": {
+"to": 49,
+"to_name": "White River Village",
+"x": 1600,
+"y": 720
+},
+"49:801": {
+"to": 48,
+"to_name": "White River Village - Forest Path",
+"x": 1760,
+"y": 1520
+},
+"49:@832,560": {
+"to": 54,
+"to_name": "East White River - Crossroads",
+"x": 1056,
+"y": 1792
+},
+"54:927": {
+"to": 56,
+"to_name": "Jade Buddha Temple - Courtyard",
+"x": 1472,
+"y": 1824
+},
+"56:@1120,592": {
+"to": 58,
+"to_name": "Jade Buddha Temple - Main Hall",
+"x": 1376,
+"y": 1392
+},
+"57:945": {
+"to": 54,
+"to_name": "East White River - Crossroads",
+"x": 416,
+"y": 544
+},
+"54:925": {
+"to": 61,
+"to_name": "Blackwater Town",
+"x": 1312,
+"y": 1376
+},
+"61:1202": {
+"to": 62,
+"to_name": "Blackwater Town - Abandoned Homes",
+"x": 960,
+"y": 768
+},
+"62:1216": {
+"to": 61,
+"to_name": "Blackwater Town",
+"x": 1248,
+"y": 816
+},
+"61:1201": {
+"to": 63,
+"to_name": "Blackwater Town - Graveyard Path",
+"x": 1824,
+"y": 1888
+},
+"63:1231": {
+"to": 64,
+"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+"x": 416,
+"y": 1840
+},
+"64:1251": {
+"to": 60,
+"to_name": "General's Tomb - 1F",
+"x": 1344,
+"y": 1520
+},
+"60:@1376,1496": {
+"to": 64,
+"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+"x": 608,
+"y": 240
+}
+},
+"exits": {
+"41": {
+"676": [
+1376,
+864
+],
+"677": [
+1200,
+968
+],
+"673": [
+768,
+672
+]
+},
+"46": {
+"765": [
+704,
+1056
+],
+"766": [
+176,
+1112
+]
+},
+"47": {
+"769": [
+448,
+976
+],
+"770": [
+1344,
+1360
+]
+},
+"48": {
+"790": [
+1824,
+1504
+]
+},
+"49": {
+"801": [
+528,
+1656
+],
+"807": [
+800,
+1392
+],
+"809": [
+1024,
+1536
+],
+"806": [
+1072,
+1256
+],
+"808": [
+1280,
+1408
+],
+"804": [
+896,
+1168
+],
+"830": [
+928,
+832
+],
+"803": [
+1632,
+704
+]
+},
+"51": {
+"875": [
+1680,
+472
+],
+"873": [
+864,
+1680
+],
+"874": [
+1648,
+1016
+],
+"871": [
+800,
+480
+],
+"876": [
+1568,
+1712
+]
+},
+"50": {
+"844": [
+768,
+944
+]
+},
+"52": {
+"885": [
+384,
+1280
+],
+"886": [
+864,
+816
+]
+},
+"53": {
+"904": [
+1312,
+896
+]
+}
+},
+"names": {
+"41": "Hidden Dragon Cave - Snake Demon Chamber",
+"46": "Hidden Dragon Cave - Central Hall",
+"47": "Hidden Dragon Cave - Back Chamber",
+"48": "White River Village - Forest Path",
+"49": "White River Village",
+"51": "White River Village - Fisherman Homes",
+"50": "White River Village - Rice Shop & Homes",
+"52": "White River Village - Doctor Han's Courtyard",
+"53": "White River Village - Doctor Han's Clinic",
+"54": "East White River - Crossroads",
+"56": "Jade Buddha Temple - Courtyard",
+"58": "Jade Buddha Temple - Main Hall",
+"61": "Blackwater Town",
+"62": "Blackwater Town - Abandoned Homes",
+"63": "Blackwater Town - Graveyard Path",
+"64": "Blackwater Town - Graveyard & Tomb Exterior",
+"60": "General's Tomb - 1F",
+"57": "Jade Buddha Temple - Forest Clearing"
+},
+"notes": {
+"41": [
+"676 side and 677/boss/673 side are NOT joined inside; go via hall 765..766"
+],
+"47": [
+"769 behind door 768: use Stone Key #289 from (480,992)"
+],
+"48": [
+"map bug RePal#47: void/bamboo walkable"
+]
+}
+}

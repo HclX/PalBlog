@@ -2,7 +2,8 @@
 """RePal socket client. Usage: pal.py [-e] [-f] [-m] cmd1 cmd2 ...
  -e  print events of final state   -f full json   -m minimap
 Compact by default: dialog lines, errors, and final status line."""
-import json, socket, sys, time
+import json, socket, sys, time, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; track.py lives here
 
 def main():
     flags = {a for a in sys.argv[1:] if a in ("-e", "-f", "-m")}
@@ -26,7 +27,13 @@ def main():
                                "scene": sc.get("id"), "scene_name": sc.get("name"), "mode": r.get("mode")},
                               ensure_ascii=False) + "\n"); logf.flush()
         assert r.get("cmd") == cmd, f"out-of-sync: {cmd!r} vs {r.get('cmd')!r}"
+        try:
+            import track; track.observe(PREV[0], r, cmd)
+            if cmd.split()[0] in ("bag", "items"): track.bag_diff(r)
+        except Exception as ex: print("  [track error]", ex)
+        PREV[0] = r
         return r
+    PREV = [last]
     def send(cmd):
         return paced(raw, cmd)
     expanded = []
@@ -112,9 +119,11 @@ def main():
             if r.get("mode") == "explore":
                 cmds.insert(i, cmd + " #retry")
         if cmd.endswith(" #retry"): pass
-        if r.get("mode") in ("battle", "battle_victory") or (r.get("battle") and r.get("mode") == "dialog"):
+        if r.get("mode") in ("battle", "battle_victory") or ((r.get("battle") or {}).get("active") and r.get("mode") == "dialog"):
             r = fight(send, r)
-        if r.get("mode") == "dialog" and not (i < len(cmds) and cmds[i].split()[0] in ("continue", "next", "n", "c")):
+        if r.get("mode") == "dialog" and not (r.get("battle") or {}).get("active") and ((r.get("prompt") or {}).get("speaker") or not ((r.get("prompt") or {}).get("text") or "").startswith("[")) and not (i < len(cmds) and cmds[i].split()[0] in ("continue", "next", "n", "c")):
+            print(f"STORY: {r['prompt']['speaker']}: {r['prompt'].get('text')}  (use tk.py / next)"); del cmds[i:]
+        elif r.get("mode") == "dialog" and not (i < len(cmds) and cmds[i].split()[0] in ("continue", "next", "n", "c")):
             cmds.insert(i, "continue")
         if "-f" in flags:
             print(json.dumps(r, ensure_ascii=False)); continue
@@ -129,7 +138,7 @@ def main():
         for n in r.get("notices") or []:
             if n.get("kind") not in ("toast",):
                 out.append(f"*{n.get('text')}")
-            elif any(k in n.get("text", "") for k in ("獲得", "获得", "得到", "升級", "升级")):
+            elif any(k in n.get("text", "") for k in ("獲得", "获得", "得到", "升級", "升级", "Obtained", "obtained", "Got ")):
                 out.append(f"*{n['text']}")
         p = r.get("prompt")
         if p and p.get("choices"):
@@ -181,35 +190,62 @@ def paced(raw, cmd):
         r = dict(r); r["log"] = logs; r["cmd"] = cmd
     return r
 
+LOOT = ("經驗", "经验", "升", "得到", "獲得", "获得", "學會", "学会", "金錢", "金钱", "文錢", "EXP", "Exp", "exp", "Obtain", "obtain", "Got ", "got ", "Learn", "learn", "Level", "level up", "Wen", "item", "Item")
+SEENUI = []; LV0 = {}; SHOT = set()
+BOSS = ("Half-Serpent", "Demon", "Hydra", "Ling'er", "King", "Queen", "Zhixiu", "Master")
+BEE = [12]
 def choose(b):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
     h = next((x for x in heroes if x.get("idx") == idx), None)
     ens = [e for e in b.get("enemies") or [] if e.get("alive")]
-    tgt = min(ens, key=lambda e: e.get("hp", 0))["slot"] if ens else 0
+    tgt = min(ens, key=lambda e: ((e.get("hp") or 0), e["slot"]))["slot"] if ens else 0  # fair mode: hp None -> focus lowest slot
     low = sorted([x for x in heroes if not x.get("ko") and x["hp"] < x["max_hp"] * 0.45], key=lambda x: x["hp"] / x["max_hp"])
     if not h: return f"attack {tgt}"
-    tough = any(e.get("max_hp", 0) >= 250 for e in ens)
+    tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or any(k in (e.get("name") or "") for e in ens for k in BOSS)
     if h.get("role_id") == 1:
-        if low and h["mp"] >= 10: return "magic 297"
-        if h["mp"] >= 8 and (tough or len(ens) > 1): return f"magic 327 {tgt}"
+        if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
+        isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
+        if h["mp"] >= 8 and (isboss or (len(ens) >= 4 and h["mp"] >= 120)): return f"magic 327 {tgt}"  # MP-thrifty (session 8)
         return f"attack {tgt}"
-    if low and h["mp"] >= 6 and (low[0]["hp"] < low[0]["max_hp"] * 0.35 or not any(x.get("role_id") == 1 for x in heroes)): return "magic 296"
+    if h.get("role_id") == 2:
+        if low and h["mp"] >= 18 and low[0]["hp"] < low[0]["max_hp"] * 0.4: return f"magic 298 {low[0]['idx']}"
+        if h["mp"] >= 18 and any(k in (e.get("name") or "") for e in ens for k in BOSS): return f"magic 340 {tgt}"
+        if h["mp"] >= 100 and len(ens) >= 4: return "magic 337"
+        return f"attack {tgt}"
+    boss = any(k in (e.get("name") or "") for e in ens for k in BOSS) or any((e.get("max_hp") or 0) >= 250 for e in ens)
+    if boss and h["mp"] >= 28 and not low: return f"magic 349 {tgt}"
+    if len(ens) >= 4 and not low and BEE[0] > 0: BEE[0] -= 1; return "item 115"
+    if low and h["mp"] >= 40 and low[0]["hp"] < low[0]["max_hp"] * 0.35: return f"magic 296 {low[0]['idx']}"
     if low and not any(x.get("role_id") == 1 and x["mp"] >= 10 and not x.get("ko") for x in heroes):
         return "ITEMHEAL"
-    if tough and h["mp"] >= 10: return f"magic 345 {tgt}"
+    if boss and h["mp"] >= 10: return f"magic 345 {tgt}"
     return f"attack {tgt}"
 def fight(send, r):
     import os
     names = [e.get("name") for e in (r.get("battle") or {}).get("enemies", [])]
+    import track; track.enemies(names)
+    LV0.clear(); LV0.update({p["name"]: p.get("level") for p in r.get("party") or []})
     msgs = []
     t0 = time.time()
     for _ in range(120):
         if time.time() - t0 > 90: print("[fight] TIMEOUT"); break
         m = r.get("mode")
+        if m == "dialog" and not (r.get("battle") or {}).get("active") and ((r.get("prompt") or {}).get("speaker") or not ((r.get("prompt") or {}).get("text") or "").startswith("[")):
+            msgs.append("STOP at story dialog: " + (r["prompt"]["speaker"] + ": " + (r["prompt"].get("text") or ""))[:120]); break
         if m in ("dialog", "victory", "battle_victory"):
-            r = send("continue"); 
+            # level-up UI hunt (老邢 wants a screenshot): note every victory-phase view, shoot once per new level
+            uv = (m, r.get("ui_view"), ((r.get("prompt") or {}).get("text") or "")[:40].replace("\n", " "))
+            if uv not in SEENUI: SEENUI.append(uv); msgs.append(f"[ui {uv}]")
+            lv = {p["name"]: p.get("level") for p in r.get("party") or []}
+            up = [n for n, l in lv.items() if l and LV0.get(n) and l > LV0[n] and (n, l) not in SHOT]
+            txt = json.dumps(r.get("log") or [], ensure_ascii=False) + json.dumps(r.get("prompt") or {}, ensure_ascii=False)
+            if up or any(k in txt for k in ("升級", "升级", "Level up", "level up", "Level Up", "LEVEL")):
+                for n in up or ["?"]: SHOT.add((n, lv.get(n)))
+                fn = f"levelup_{'_'.join(x.split()[0] for x in up) or 'x'}_{time.strftime('%H%M%S')}.png"
+                send(f"shot {fn}"); msgs.append(f"★ LEVEL UP {up} shot {fn} (copy to blog/shots/)")
+            r = send("next")
             for l in r.get("log") or []:
-                if isinstance(l, str) and any(k in l for k in ("經驗", "升", "得到", "獲得", "學會", "金錢", "文錢")): msgs.append(l.replace("\n", ""))
+                if isinstance(l, str) and any(k in l for k in LOOT): msgs.append(l.replace("\n", ""))
             continue
         if m != "battle":
             break
@@ -230,13 +266,16 @@ def fight(send, r):
             if r2.get("error"): r2 = send("wait 10")
         r = r2
         for l in r.get("log") or []:
-            if isinstance(l, str) and any(k in l for k in ("經驗", "升", "得到", "獲得", "學會", "金錢", "文錢")): msgs.append(l.replace("\n", ""))
+            if isinstance(l, str) and any(k in l for k in LOOT): msgs.append(l.replace("\n", ""))
     for _ in range(4):
         if r.get("mode") != "explore": break
         low = [p for p in r.get("party") or [] if p["hp"] < p["max_hp"] * 0.55]
         li = next((p for p in r.get("party") or [] if p.get("role_id") == 0), None)
-        if not low or not li or li.get("mp", 0) < 6: break
-        r = send(f"magic 296 {low[0]['idx']} {li['idx']}")
+        if not low or not li: break
+        if li.get("mp", 0) >= 60: r = send(f"magic 296 {low[0]['idx']} {li['idx']}")
+        else: r = send(f"use 99 {low[0]['idx']}")
+    if r.get("mode") == "explore":
+        import track; r0 = r; track.bag_diff(send("bag")); r = r0
     hp = " ".join(f"{p['name']}:{p['hp']}/{p['max_hp']}" for p in r.get("party") or [])
     print(f"  [FIGHT vs {names}] -> {r.get('mode')} {hp} {' | '.join(dict.fromkeys(msgs))[:400]}")
     return r
