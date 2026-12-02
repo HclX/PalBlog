@@ -8,7 +8,7 @@ sys.argv, args = sys.argv[:1] + ["look"], sys.argv[1:]
 import importlib.util
 spec = importlib.util.spec_from_file_location("mmp", os.path.join(HERE, "mmpath.py"))
 src = open(os.path.join(HERE, "mmpath.py")).read().replace("\nmain()\n", "\n")
-mmp = {}; exec(compile(src, "mmpath.py", "exec"), mmp)
+mmp = {"__file__": os.path.join(HERE, "mmpath.py"), "__name__": "mmp"}; exec(compile(src, "mmpath.py", "exec"), mmp)
 D = mmp["D"]
 
 def req(f, c): f.write(c + "\n"); f.flush(); return json.loads(f.readline())
