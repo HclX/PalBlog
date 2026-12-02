@@ -53,6 +53,8 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - BIG OPEN QUESTION: plate 1339 did NOT close door 1307 when stepped (twice). So my plate→door table and door-state counts may be wrong.
   First thing next session: verify the plate rule cleanly. Stand where both plate and door are on screen, step on with ONE single step, `shot` at once and 2 s later.
   If plates aren't simple toggles, re-test all 8 visible plates (maybe order or combos matter, or a plate needs stepping while another door is open).
+- 老邢 (after s13): the flat "plank" = top of a lowered lift door (1307 is down/open); the "skull" = a monster head behind a wall, in a room on the SAME level. There are NO two height levels on 2F: drop that theory.
+  So the open question stays: why did stepping 1339 not raise 1307 again? (one-way lowering? trigger needs a fresh entry?)
 - Still untested: touch triggers that "move the party" across `~` (manual hint): blue flames 1354/1359 (1359 (1552,1704) is in a reachable room: walk onto it);
   the skull on the ledge NW of the stairs (s13_stairs.png, s13_k.png); a walking entrance into pocket 1399 (if the minimap respects doors, one exists).
 - watch.py is generic now: `watch.py SECS [ids] [-v]`.
