@@ -84,7 +84,7 @@ def main():
     if sys.argv[1] == "explore":  # walk to the nearest frontier cell, repeat; never onto objects/exits
         t0 = time.time(); lim = float(sys.argv[2]) if len(sys.argv) > 2 else 60; tried = set()
         while time.time() - t0 < lim:
-            avoid = {(x, y) for x, y, kind, h in M.E.values() if kind in ("object", "exit")}
+            avoid = {(x, y) for x, y, kind, h in M.E.values() if kind == "exit" or "plate" in (h or "")}
             fr = {c for c, v in M.G.items() if v == "." and c not in avoid and c not in tried and
                   any((c[0] + dx, c[1] + dy) not in M.G for dx, dy in D.values())}
             prev = bfs(M, start, lambda c: M.G.get(c) == "." and c not in avoid, lambda c: c in fr and c != start)
@@ -104,7 +104,7 @@ def main():
         new = [k for k in M.E if k not in seen0]
         print("at", start, "new events:", [(k,) + tuple(M.E[k]) for k in new]); return
     tx, ty = int(sys.argv[1]), int(sys.argv[2]); go = "--go" in sys.argv
-    avoid = {(x, y) for x, y, kind, h in M.E.values() if kind in ("object", "exit")}  # plates are toggles
+    avoid = {(x, y) for x, y, kind, h in M.E.values() if kind == "exit" or "plate" in (h or "")}  # plates are toggles
     prev = bfs(M, start, lambda c: (M.G.get(c) == "." and c not in avoid) or c == (tx, ty), lambda c: c == (tx, ty))
     if (tx, ty) not in prev: print("no path on the stitched map", start, "->", (tx, ty)); return
     path = trace(prev, (tx, ty))
