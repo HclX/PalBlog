@@ -3,6 +3,8 @@
 #                          (collision-safe, stops on battle/dialogue, absorbs the minimap after every step).
 # mmpath.py show [@x,y ...] : draw the stitched map in iso-axis form (ne = right, se = down) with the party (P),
 #                          events seen (E), marks (*), and frontier '.' cells next to unknown space (o).
+# mmpath.py explore [secs] : walk to the nearest frontier again and again (6 steps per hop), never onto
+#                          objects (plates are toggles!) or exits; prints new events.
 # mmpath.py look         : just absorb the current minimap window.
 # Why: in the tomb the minimap DOES draw walls; reading the staggered ASCII by eye cost ~10 calls, and one
 # window (320x200) is too small to plan across. Stitching every window lets me plan across the whole floor.
@@ -20,6 +22,7 @@ class Map:
         self.fn = os.path.join(HERE, "maps", f"mm_{sc}.json")
         self.efn = os.path.join(HERE, "maps", f"ev_{sc}.json")
         self.G = {tuple(map(int, k.split(","))): v for k, v in json.load(open(self.fn)).items()} if os.path.exists(self.fn) else {}
+        for k in [k for k, v in self.G.items() if v == "b"]: self.G[k] = "."  # re-test blocked marks each run
         self.E = json.load(open(self.efn)) if os.path.exists(self.efn) else {}
     def absorb(self, r):
         m = r.get("minimap") or {}; o = m.get("origin")
@@ -56,26 +59,54 @@ def show(M, party, marks):
             row += {"~": ",", "?": ","}.get(c, c)
         print(row.rstrip())
 
-def main():
-    s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
-    r = req(f, "look"); p = r["party"][0]; start = (p["x"], p["y"])
-    M = Map(r["scene"]["id"]); M.absorb(r); M.save()
-    if sys.argv[1] == "look": return
-    if sys.argv[1] == "show":
-        show(M, start, [tuple(map(int, a[1:].split(","))) for a in sys.argv[2:] if a.startswith("@")]); return
-    tx, ty = int(sys.argv[1]), int(sys.argv[2]); go = "--go" in sys.argv
-    ok = lambda c: M.G.get(c) == "." or c == (tx, ty)
+def bfs(M, start, ok, done):
     prev = {start: None}; q = deque([start])
     while q:
         c = q.popleft()
-        if c == (tx, ty): break
+        if done(c): break
         for d, (dx, dy) in D.items():
             n = (c[0] + dx, c[1] + dy)
             if n not in prev and ok(n): prev[n] = (c, d); q.append(n)
-    if (tx, ty) not in prev: print("no path on the stitched map", start, "->", (tx, ty)); return
-    path, c = [], (tx, ty)
+    return prev
+
+def trace(prev, c):
+    path = []
     while prev[c]: c, d = prev[c]; path.append(d)
-    path.reverse()
+    return path[::-1]
+
+def main():
+    s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
+    r = req(f, "look"); p = r["party"][0]; start = (p["x"], p["y"])
+    M = Map(r["scene"]["id"]); seen0 = set(M.E); M.absorb(r); M.save()
+    if sys.argv[1] == "look": return
+    if sys.argv[1] == "show":
+        show(M, start, [tuple(map(int, a[1:].split(","))) for a in sys.argv[2:] if a.startswith("@")]); return
+    if sys.argv[1] == "explore":  # walk to the nearest frontier cell, repeat; never onto objects/exits
+        t0 = time.time(); lim = float(sys.argv[2]) if len(sys.argv) > 2 else 60; tried = set()
+        while time.time() - t0 < lim:
+            avoid = {(x, y) for x, y, kind, h in M.E.values() if kind in ("object", "exit")}
+            fr = {c for c, v in M.G.items() if v == "." and c not in avoid and c not in tried and
+                  any((c[0] + dx, c[1] + dy) not in M.G for dx, dy in D.values())}
+            prev = bfs(M, start, lambda c: M.G.get(c) == "." and c not in avoid, lambda c: c in fr and c != start)
+            goal = next((c for c in prev if c in fr and c != start), None)
+            if not goal: print("no frontier left"); break
+            path = trace(prev, goal); stop = False; tried.add(goal) if len(path) <= 6 else None
+            cur = start
+            for d in path[:6]:
+                req(f, d); r = req(f, "look"); M.absorb(r)  # a step's reply still shows the OLD position
+                if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode")); stop = True; break
+                q0 = r["party"][0]; now = (q0["x"], q0["y"])
+                if now == cur:  # minimap says '.', engine says no (NPC, flame, ledge): remember it as blocked
+                    nb = (cur[0] + D[d][0], cur[1] + D[d][1]); M.G[nb] = "b"; print("  blocked", d, "at", cur); break
+                cur = now
+            M.save(); p = req(f, "look")["party"][0]; start = (p["x"], p["y"])
+            if stop: break
+        new = [k for k in M.E if k not in seen0]
+        print("at", start, "new events:", [(k,) + tuple(M.E[k]) for k in new]); return
+    tx, ty = int(sys.argv[1]), int(sys.argv[2]); go = "--go" in sys.argv
+    prev = bfs(M, start, lambda c: M.G.get(c) == "." or c == (tx, ty), lambda c: c == (tx, ty))
+    if (tx, ty) not in prev: print("no path on the stitched map", start, "->", (tx, ty)); return
+    path = trace(prev, (tx, ty))
     runs = []
     for d in path:
         if runs and runs[-1][0] == d: runs[-1][1] += 1
@@ -85,7 +116,7 @@ def main():
     t0 = time.time()
     for d in path:
         if time.time() - t0 > 80: print("timeout"); break
-        r = req(f, d); M.absorb(r)
+        req(f, d); r = req(f, "look"); M.absorb(r)
         if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode"), "prompt", bool(r.get("prompt"))); break
     M.save()
     p = req(f, "look")["party"][0]; print("at", (p["x"], p["y"]))
