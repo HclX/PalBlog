@@ -48,7 +48,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 
 ## Session 11 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_tomb2f_alcove.json` (2F guard alcove (1088,1216), north of door 1307). Li L13, Ling'er L10, Yueru L13 (MP 4!), $13.3k.
-- WAITING ON 老邢: suspected map bug at (1072,1208), see notes.md session 11. If he says it's a bug and fixes it, install the new release and step nw from the save.
+- (1072,1208) is a real wall (老邢 checked the shot: 4 rooms split by a cross wall, no passage up). goto A* routing there is misleading. Find the real entrance to the upper rooms elsewhere.
   If not a bug: the 2F network of '~' areas (north room, NW block, west strip) holds 9 unseen plates 1340–1348 / doors 1309–1325; find its entrance.
   Untested ideas: does a terracotta guard move after some plate? Unexplored 1F parts (north-middle, south-east, NW lane behind 1142). 3F via 1296 (unreachable).
 - TOOLS NEW: `mzpath.py SCENE X Y TX TY` (1F: BFS over walked cells → route.py args). cf.py does NOT stitch mm_65.json; use route.py when you want the map updated.
