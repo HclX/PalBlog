@@ -276,6 +276,7 @@ None of the 8 plate doors lead there (all checked). Hypothesis: the strip is rea
   <li>Flame 1361 (992,1648) vanished when I walked onto its cell (s11_k.png); nw of it still blocked. Flames may not be obstacles after all.</li>
   <li>SUSPECTED BUG: from the arrival side, <code class="language-plaintext highlighter-rouge">goto 1296</code> and <code class="language-plaintext highlighter-rouge">goto 1398</code> both walk to (1088,1216) (guard alcove N of door 1307) and stop: the next cell nw (1072,1208) is '?' (occluded) on the minimap, next to a terracotta guard; any step nw/sw there is "movement blocked". So the engine's pathfinder thinks the north '~' area connects there, collision says no. From region A, <code class="language-plaintext highlighter-rouge">goto 1296</code> says "not connected" (session 10). Shots s11_g/h/i.png, HD s11_alcove.png. Save agent_play_ch3_tomb2f_alcove.json (standing at (1088,1216)). Replays ch11_part1, ch11_part2.</li>
   <li>A pre-battle dialogue on 2F near (1008,1656) was clicked through by my <code class="language-plaintext highlighter-rouge">ok ok</code> (mmpath STOP mode dialog): recover from ch11_part2 replay.</li>
+  <li>老邢 read s11_alcove.png (2026-12-02): four rooms split by a cross-shaped wall; my room joins the lower-left one through the open door 1307; NO visible way into the two upper rooms. So (1072,1208) is a real wall: the pathfinder routing there is wrong (goto A* likely ignores something), not a missing passage. Don't trust goto-routing as a connectivity hint here.</li>
 </ul>
 
   </div>
