@@ -117,8 +117,12 @@ def main():
     t0 = time.time()
     for d in path:
         if time.time() - t0 > 80: print("timeout"); break
+        b4 = req(f, "look")["party"][0]; b4 = (b4["x"], b4["y"])
         req(f, d); r = req(f, "look"); M.absorb(r)
         if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode"), "prompt", bool(r.get("prompt"))); break
+        q0 = r["party"][0]
+        if (q0["x"], q0["y"]) == b4:
+            M.G[(b4[0] + D[d][0], b4[1] + D[d][1])] = "b"; print("  blocked", d, "at", b4, "(marked; rerun to replan)"); break
     M.save()
     p = req(f, "look")["party"][0]; print("at", (p["x"], p["y"]))
 

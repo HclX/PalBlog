@@ -37,7 +37,7 @@
 ],
 "97": [
 "Meng Po's Soup",
-8
+9
 ],
 "99": [
 "Hemostatic Herb",
@@ -91,6 +91,10 @@
 "Scented Sachet",
 2
 ],
+"250": [
+"Iron Bracers",
+1
+],
 "252": [
 "Pearl",
 1
@@ -105,6 +109,6 @@
 ],
 "256": [
 "Bronze Mirror",
-1
+2
 ]
 }
