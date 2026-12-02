@@ -203,6 +203,18 @@
 "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
 "x": 608,
 "y": 240
+},
+"65:1288": {
+"to": 60,
+"to_name": "General's Tomb - 1F",
+"x": 1408,
+"y": 992
+},
+"60:1127": {
+"to": 65,
+"to_name": "General's Tomb - 2F",
+"x": 1216,
+"y": 1152
 }
 },
 "exits": {
@@ -323,6 +335,36 @@
 1312,
 896
 ]
+},
+"60": {
+"1135": [
+928,
+1488
+],
+"1127": [
+1376,
+1008
+]
+},
+"64": {
+"1251": [
+560,
+264
+]
+},
+"65": {
+"1288": [
+1264,
+1144
+],
+"1297": [
+672,
+1376
+],
+"1296": [
+816,
+1624
+]
 }
 },
 "names": {
@@ -343,7 +385,8 @@
 "63": "Blackwater Town - Graveyard Path",
 "64": "Blackwater Town - Graveyard & Tomb Exterior",
 "60": "General's Tomb - 1F",
-"57": "Jade Buddha Temple - Forest Clearing"
+"57": "Jade Buddha Temple - Forest Clearing",
+"65": "General's Tomb - 2F"
 },
 "notes": {
 "41": [

@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb1f.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_alcove.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,43 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 12 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s12c.json` (2F guard alcove (1408,1152), just NE of arrival 1288). Li L14, Ling'er L11, Yueru L13 (MP 4!), $13.8k.
+- 老邢: NOT a bug, another agent got through. The way exists; stop suspecting the map.
+- Ruled out this session (notes.md s12): 2F stairs-room "gap" (976,1640) = niche; 1F yard door 1140 (door slab fills the gap; flames are wall decor);
+  1F unwalked stretches (→ chests 1195, 1193, dead ends); 1F hall far east (loop to 1127); staircase 1288 is all exit; searching guards does nothing.
+- Untried ideas: re-step plates in other combinations and re-look (door slabs might open/close passages, e.g. 1331 is CLOSED now: what is behind it from each side?);
+  look at every 2F side room with an HD shot for stairs/ramps (2F has two height levels: the zombie rooms sit higher, like the stairs top);
+  the 2F south rooms (v146–168) and the narrow corridor u-61..-59; wandering zombies 1387–1392: watch where they walk (ww.py) — they live in the hidden area and may show its door.
+- The 7 missing exit ids (1F 1128–1134, 2F 1289–1295) may be stairs between hidden parts.
+- Token rows for sessions 9–12 due at the chapter end (session 12 = 6804db2e-bad9-47ae-92bb-bd9b6f012e3d.jsonl).
+
+## Session 11 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_tomb2f_alcove.json` (2F guard alcove (1088,1216), north of door 1307). Li L13, Ling'er L10, Yueru L13 (MP 4!), $13.3k.
+- (1072,1208) is a real wall (老邢 checked the shot: 4 rooms split by a cross wall, no passage up). goto A* routing there is misleading. Find the real entrance to the upper rooms elsewhere.
+  If not a bug: the 2F network of '~' areas (north room, NW block, west strip) holds 9 unseen plates 1340–1348 / doors 1309–1325; find its entrance.
+  Untested ideas: does a terracotta guard move after some plate? Unexplored 1F parts (north-middle, south-east, NW lane behind 1142). 3F via 1296 (unreachable).
+- TOOLS NEW: `mzpath.py SCENE X Y TX TY` (1F: BFS over walked cells → route.py args). cf.py does NOT stitch mm_65.json; use route.py when you want the map updated.
+- Token rows for sessions 9, 10, 11 due at the chapter end (session 11 = fce48480-029f-4480-8525-ae08fc471879.jsonl).
+
+## Session 10 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_tomb2f_c.json` (2F east wing (1632,1264)). Li L13, Ling'er L10, Yueru L13 (MP fine now), $12.9k. Encounter rate on 2F is very high.
+- 2F plate→door rule and loot: notes.md session 10. 8 doors are side rooms; stairs 1296/1297 sit in a west strip the engine calls unreachable.
+- NEXT: test the 1F walled-yard theory: from 2F go back up 1288 (arrival (1216,1152), plate 1339 se4 of it: DON'T step it, door 1307 must stay open), on 1F look for a way into the yard behind door 1140 (896,1440) / plates 1151 (1072,1480), 1152 (1040,1496) / stairs 1135 (928,1488); also door 1142 NW lane. If 1F has no way in, re-check the 2F north side (arrival area, around stairs 1297) with `mmpath.py explore 60 672 1376`.
+- Way west from the save: door 1331 is CLOSED now; mmpath/explore found a route round through the south rooms; else step plate 1351 from its west side.
+- TOOLS NEW: `mmpath.py X Y [--go] | show [@x,y] | explore [secs X Y] | look` (stitched minimap in maps/mm_<scene>.json + ev_<scene>.json; plates/exits avoided). `route.py "sw 7" "nw 2" ...` (known route, fights via fw.py, stitches). Step replies show the OLD position: always `look` after a step.
+- cf.py `--plate` means ALLOW stepping on plates (I misread it once). Token rows for sessions 9+10 due at the chapter end (session 10 = 5a3b7118-62e4-4873-ab78-6b606d170259.jsonl).
+
+## Session 9 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_tomb2f_b.json` (General's Tomb 2F s65, alcove (1408,1152)). Li L13, Ling'er L9, Yueru L12 (MP 6 — consider buying/using MP items), $12.2k. All PSN.
+- 1F SOLVED (route in notes.md, session 9). Doors 1140/1142 on 1F were never needed.
+- 2F: plate 1339 stepped ONCE → door 1307 open. Next: find the way to stairs 1297 (672,1376) behind the main corridor's N wall; try the corridor's S side (v115–123) and SW end (576,1536) se; chest 1400 + plate 1350 (1504,1216) behind the alcove's SE wall.
+- NEW TOOLS: `cf.py DIR [N] [--plate]` = corridor follower (single steps, prints walkable_dist changes, stops on battle/scene change/no-move/plate ahead). `cfmap.py [scene] [@x,y ...]` draws maps/maze_<scene>.json (ne=right, se=down). Raw event coords: `look` JSON (pal.py -e only gives dir/dist).
+  walkable_dist ignores doors/objects. Screen centre = party feet; screen px/2 = world offset → locate things from screenshots.
+  `| tail -1` hides cf.py's STOP line: use tail -2. pal.py `look` auto-resolves battles (fw.py for long ones).
+- 1F arrival `ne` = stairs OUT (I walked out once). Plates are two-way toggles (agent-skill/SKILL.md): count every step.
+- Token rows for session 9 due at the chapter end (transcript 127a6c03-0465-4b3d-bcf2-ab3fec41fc69.jsonl). Next blog = 第十一回 (将军冢).
 
 ## Session 8 state (2026-11-30, read this FIRST)
 - Launch save: `blog/agent_play_ch3_tomb1f.json` (General's Tomb 1F, just past dragon door 1138, ~(1680,1640)). Li L13, Ling'er L9 (wears Jade Buddha Pearl), Yueru L12 (MP ~6!), $11.6k.
