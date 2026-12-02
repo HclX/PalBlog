@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_c.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_alcove.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,14 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 11 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_tomb2f_alcove.json` (2F guard alcove (1088,1216), north of door 1307). Li L13, Ling'er L10, Yueru L13 (MP 4!), $13.3k.
+- WAITING ON 老邢: suspected map bug at (1072,1208), see notes.md session 11. If he says it's a bug and fixes it, install the new release and step nw from the save.
+  If not a bug: the 2F network of '~' areas (north room, NW block, west strip) holds 9 unseen plates 1340–1348 / doors 1309–1325; find its entrance.
+  Untested ideas: does a terracotta guard move after some plate? Unexplored 1F parts (north-middle, south-east, NW lane behind 1142). 3F via 1296 (unreachable).
+- TOOLS NEW: `mzpath.py SCENE X Y TX TY` (1F: BFS over walked cells → route.py args). cf.py does NOT stitch mm_65.json; use route.py when you want the map updated.
+- Token rows for sessions 9, 10, 11 due at the chapter end (session 11 = fce48480-029f-4480-8525-ae08fc471879.jsonl).
 
 ## Session 10 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_tomb2f_c.json` (2F east wing (1632,1264)). Li L13, Ling'er L10, Yueru L13 (MP fine now), $12.9k. Encounter rate on 2F is very high.
