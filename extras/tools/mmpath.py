@@ -104,7 +104,8 @@ def main():
         new = [k for k in M.E if k not in seen0]
         print("at", start, "new events:", [(k,) + tuple(M.E[k]) for k in new]); return
     tx, ty = int(sys.argv[1]), int(sys.argv[2]); go = "--go" in sys.argv
-    prev = bfs(M, start, lambda c: M.G.get(c) == "." or c == (tx, ty), lambda c: c == (tx, ty))
+    avoid = {(x, y) for x, y, kind, h in M.E.values() if kind in ("object", "exit")}  # plates are toggles
+    prev = bfs(M, start, lambda c: (M.G.get(c) == "." and c not in avoid) or c == (tx, ty), lambda c: c == (tx, ty))
     if (tx, ty) not in prev: print("no path on the stitched map", start, "->", (tx, ty)); return
     path = trace(prev, (tx, ty))
     runs = []
