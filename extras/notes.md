@@ -166,3 +166,54 @@
 - General's Tomb 1F (s60): arrive (1344,1520); `ne` from there = stairs back out (no exit event!). Diamond floor plate 1150 (1440,1520) is a TOGGLE (manual warns); stepping on it once opened dragon wall door 1138 (1520,1576). Route avoiding the plate: from arrival `se 8`, `ne 3`, `se 6`. Chest 1195 (1616,1432) unopened. Past the door is a wall maze; minimap ignores the walls.
 - Tool lessons (blog them): the engine's `continue` = skip ALL lines (they land in `log`); one line = `next`. That's why cont.py/pal.py lost lines for sessions. tk.py now uses `next`; pal.py/nav.py stop at any story dialogue; fight() stops after victory instead of rolling into the next scripted fight. Also: Read caches a re-used screenshot filename: use a fresh name each shot. I overwrote the durable graph.json with a stale scratch copy and rebuilt it by hand.
 - Saves: ch3_bridge, ch3_temple, ch3_graveyard, ch3_tombext, ch3_tombdoor, ch3_tomb1f. Replays ch9_part8..10, ch10_part1.
+
+## Session 9 (2026-12-02) — General's Tomb 1F solved
+- New tools: cf.py (corridor follower: single steps, prints walkable_dist after each, stops on battle/scene change/no-move) + cfmap.py (draws maps/maze_<scene>.json as a square grid, ne=right, se=down). Minimap here ignores walls, so I drew my own.
+- walkable_dist ignores doors and objects: cf walked into door 1140 twelve times "successfully" until I added a no-move check.
+- Camera trick: the screen centre is the party's feet, so screen offset /2 = world offset (320-unit space). Used it to place plates 1151 (1072,1480) / 1152 (1040,1496) and stairs 1135 (928,1488) before the engine listed them.
+- 1F layout: entrance room (arrival (1344,1520), `ne` = stairs OUT — I walked out once by accident) → door 1138 (open) → big maze. Plate 1150 toggles 1138 only (stepped it 2x today; manual: two-way toggle). Doors 1140 (896,1440) and 1142 (~(768,1392)) stayed shut all session: 1140 guards a walled yard with plates 1151/1152 + stairs 1135; 1142 guards a NW lane. NOT needed.
+- REAL ROUTE: long W corridor (u=-78) halfway down at (880,1688) → ne along the row to (1232,1512) → nw to (1008,1400) (ghost-flame corridor, north of the yard) → ne along a long row to (1568,1136) → se to (1712,1208) → ne/nw past a stone-lantern room → row (1536,1072) ne to (1792,944) → nw to (1632,864) → sw along that row → exit 1127 (1376,1008) → s65 General's Tomb 2F (1216,1152).
+- I found the gap only after drawing the map: rays ≥9 east from the W corridor at v≈132–135 that I'd walked past three times.
+- Chest 1194 (864,1376): 100 Wen. Chest 1195 (1616,1432) still unopened (unreached).
+- Save ch3_tomb2f. Replay ch10_part2. Shots s09_*.png (s09_h = yard behind door 1140, s09_tomb2f = 2F arrival).
+- 2F (s65): arrival (1216,1152); exit 1288 (1264,1144) = stairs back up. Plate 1339 (1280,1184) = se 4 from arrival: stepped ONCE (session 9) → door 1307 (1136,1256) opened (walked through it sw). Don't step 1339 again.
+  Main corridor runs sw from the plate through 1307 to (576,1536). Stairs 1297 (672,1376) sit behind its north wall: not reached yet (tried: row v112 nw = wall; corner (816,1352) → ne strip to dead end (1040,1240)).
+  NE of the plate: alcove with terracotta guards (1408,1152), dead end. Behind its SE wall: chest 1400 (1488,1224) + plate 1350 (1504,1216) + zombie 1364. Chest 1398 somewhere N of (1008,1256). Unexplored: south of the main corridor (v115–123) and its SW end (576,1536) se 9.
+- Poison watch: whole party PSN for several fights on 2F, HP didn't visibly drain between fights (same as session 8).
+- Saves ch3_tomb2f (2F arrival), ch3_tomb2f_b (alcove (1408,1152)). Replays ch10_part2, ch10_part3.
+
+## Session 10 (2026-12-02) — 2F: eight plates, eight dragon doors, stairs out of reach
+- Reused the running repal (save ch3_tomb2f_b). Branch agent-s10.
+- The 2F minimap DOES draw walls ('#'), unlike 1F. New tool mmpath.py: stitches every minimap window into maps/mm_65.json (+ ev_65.json events), BFS paths (avoids plates/exits), `show` draws the floor, `explore [secs X Y]` walks to frontiers. route.py replays a known route with fights handled.
+- Engine gotcha: a step command's reply still shows the OLD party position; only the next `look` has the new one. My first explorer marked a row of fake "blocked" cells because of it (cf.py's odd "blocked" after a loop of calls was probably the same).
+- PLATE/DOOR RULE (2F): door = 1299 + 2*(plate − 1335) for 1335–1339 → 1299,1301,1303,1305,1307; and 1349→1327, 1350→1329, 1351→1331. All toggles. 1350 stepped twice this session (→ back to the start state). 1351 stepped twice (1331 closed again).
+- Loot: chest 1400 Marching Pill, 1401 Iron Bracers, 1402 Bronze Mirror, 1403 Plum-Blossom Dart; battle drops incl. Meng Po's Soup. Unopened: 1394 (1264,1896, by a blue flame, no path), 1399 (1760,1232, pocket behind door 1327 with its own plate 1349 inside: needs the pocket's other entrance).
+- Level-ups: Yueru L13, Ling'er L10 (learned Flying Boulders).
+- STAIRS: exit 1296 (816,1624) = a big staircase seen from the room behind door 1305 (shot s10_stairs_down.png, s10_s.png); its top is walled off from that room, its foot sits in a corridor with terracotta guards (s10_u.png) that the minimap marks '~' all along the west side (u≈−91..−73). `goto 1296`: 「target not connected to your area (different floor/region)」. Stairs 1297 (672,1376) is probably in the same strip.
+  None of the 8 plate doors lead there (all checked). Hypothesis: the strip is reached by stairs from 1F's walled yard (door 1140, plates 1151/1152, stairs 1135), which I dismissed in session 9 as "not needed".
+- Saves ch3_tomb2f_stairs (room by the stairs top), ch3_tomb2f_c (east wing, (1632,1264); door 1331 now CLOSED, so the way west is around via the south rooms). Replays ch10_part4, ch10_part5. Shots s10_*.png.
+
+## Session 11 (2026-12-02) — back to 1F and down again; the pathfinder points at a wall
+- Reused the running repal (save ch3_tomb2f_c). Branch agent-s11. Context at start ~39k.
+- 2F "no path" back to the arrival was my stitched map's fault: cf.py doesn't stitch, so the middle of the main corridor was a hole. Walked it ne by hand.
+- New tool mzpath.py (BFS over cells I walked on 1F, maze_60.json) → route.py strings. Used it 5× on 1F, ~150 steps each way.
+- 1F yard (door 1140): sealed. Plates 1151/1152 are INSIDE (shot s11_e.png from the east corridor: both plates right behind a wall). `goto 1151` = "walked 0 steps"; `goto 1135` stops at (848,1448). The gap beside the door (912,1432) is blocked by blue flames 1168/1169; talk/search on door and flames: nothing.
+- 1F stitched minimap DOES mark '~' pockets (rows v123–128 east of the yard, v137, v144–151). Yard itself shows '.'.
+- KEY INSIGHT (numbering): door = 1299 + 2·(plate − 1335) holds for ALL 2F plates 1335–1351 → 17 plates / 17 doors. Seen only 8 pairs: plates 1340–1348 and doors 1309–1325 are somewhere unseen. Same on 1F: 1150→1138, 1151→1140, 1152→1142 (both yard plates open doors from inside). Pattern: pockets with the plate INSIDE (1F yard, 2F pocket 1327/1349) are entered from elsewhere; the plate is the way back out.
+- 2F minimap legend: '~' = "unreachable_on_foot". The 2F '~' areas: north room (chest 1398 (960,1184), wandering zombies 1387/1389/1391/1392), NW block, west strip (stairs 1296, flame 1355 in a lower parallel corridor, shot s11_j.png).
+- Flame 1361 (992,1648) vanished when I walked onto its cell (s11_k.png); nw of it still blocked. Flames may not be obstacles after all.
+- SUSPECTED BUG: from the arrival side, `goto 1296` and `goto 1398` both walk to (1088,1216) (guard alcove N of door 1307) and stop: the next cell nw (1072,1208) is '?' (occluded) on the minimap, next to a terracotta guard; any step nw/sw there is "movement blocked". So the engine's pathfinder thinks the north '~' area connects there, collision says no. From region A, `goto 1296` says "not connected" (session 10). Shots s11_g/h/i.png, HD s11_alcove.png. Save agent_play_ch3_tomb2f_alcove.json (standing at (1088,1216)). Replays ch11_part1, ch11_part2.
+- A pre-battle dialogue on 2F near (1008,1656) was clicked through by my `ok ok` (mmpath STOP mode dialog): recover from ch11_part2 replay.
+- 老邢 read s11_alcove.png (2026-12-02): four rooms split by a cross-shaped wall; my room joins the lower-left one through the open door 1307; NO visible way into the two upper rooms. So (1072,1208) is a real wall: the pathfinder routing there is wrong (goto A* likely ignores something), not a missing passage. Don't trust goto-routing as a connectivity hint here.
+
+## Session 12 (2026-12-02) — every lead on 1F and 2F comes back closed
+- Reused the running repal (save ch3_tomb2f_alcove). Branch agent-s12. Li → L14, Ling'er → L11 on the way.
+- 2F west: the stitched map shows a '.' gap (976,1640) in the stairs room's south wall, right nw of flame 1361. Walked there: it's a wall NICHE (shot s12_b.png), the stairs 1296 visible behind several walls. Dead end.
+- Zombie pre-battle line on 2F near (1184,1648), s65 t576436: "Heh... heh... heh... more sweet, tasty human flesh, delivered right to my door!"
+- 1F yard door 1140: se from (896,1424) is "movement blocked" though walkable_dist se=9 (walkable_dist ignores objects): the door slab fills the "gap". Flames 1168/1169 are on the wall face beyond (s12_c.png). Yard sealed for real.
+- New helper idea (inline script): list long walkable_dist rays from walked cells that end in unwalked space → found 1F stretches never walked. Walked two: (1408,1216) se → corner (1776,1400) → sw to chest 1195 (Wound Salve); south of the entrance (1696,1664) se → (1824,1728) → sw to a dead-end room, chest 1193 (Plum-Blossom Dart). Both dead ends.
+- Pattern noticed: the engine's goto pathfinder routes INTO the hidden area through a wall at two places: 2F (1072,1208) by the terracotta guard (老邢: real wall), and 1F `goto 1135` stops at (848,1448), west of door 1140 (s11). Both are next to sealed pockets.
+- Saves agent_play_ch3_s12a.json (2F flame cell), s12b.json (1F dead-end chest room (1616,1864)). Replays ch12_part1, ch12_part2.
+- 老邢 (2026-12-02): "没有bug，我另外一个agent走过去了". So the way exists; I missed it.
+- After that: 1F arrival hall far east (1696,896) → ne/nw/sw corridor = just a loop back onto stairs 1127 (walked into 2F by accident). The 2F staircase 1288 is ALL exit (a ne step beside it sent me to 1F). `search` facing the terracotta guards in alcove (1408,1152): nothing. Shots s12_arrival.png, s12_east.png (HD).
+- Save agent_play_ch3_s12c.json (2F guard alcove (1408,1152), NE of the arrival). Replay ch12_part3.
