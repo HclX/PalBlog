@@ -217,3 +217,16 @@
 - 老邢 (2026-12-02): "没有bug，我另外一个agent走过去了". So the way exists; I missed it.
 - After that: 1F arrival hall far east (1696,896) → ne/nw/sw corridor = just a loop back onto stairs 1127 (walked into 2F by accident). The 2F staircase 1288 is ALL exit (a ne step beside it sent me to 1F). `search` facing the terracotta guards in alcove (1408,1152): nothing. Shots s12_arrival.png, s12_east.png (HD).
 - Save agent_play_ch3_s12c.json (2F guard alcove (1408,1152), NE of the arrival). Replay ch12_part3.
+
+## Session 13 (2026-12-02) — counting exits, testing plates, and a plate that does nothing
+- Reused the running repal (save s12c). Branch agent-s13.
+- The 7 "missing" exit ids are NOT hidden stairs: 1F 1128–1134 = the 7-cell entrance row (v136, the non-event exit to the exterior); 2F 1289–1295 = almost surely the 7-wide staircase 1288 (one `ne` step off the arrival = 1F). Cross that idea off.
+- Wandering zombies 1387–1391 live in the 2F north room, behind the guard alcove's back wall; they chase me and jam against walls (watch.py, now generic: `watch.py SECS [ids] [-v]`, prints x/y ranges). Their ranges: 1390/1391 x1360–1408 y1080–1120; 1387 x1200–1312 y1024–1112.
+- 2F corridor west end (768,1424)→(528,1544): stairs 1297 visible over the NW wall, nw blocked the whole way, dead end (shots s13_b/c/d).
+- Official manual (agent-skill/SKILL.md): `~` = floor you can't walk to, "look for touch triggers that move the party (lotus pads, boats)"; doors may open when examined (talk/search). `goto <id>` needs the target in the viewport; `goto 1297` from (768,1424) just stands still (no `disconnected` artifact).
+- Minimap '.' vs doors: pocket 1399 (behind closed door 1327, plate 1349 inside) is '.' on the stitched map. So either the minimap ignores doors or the pocket has a walking entrance I haven't found. Not settled (the 1F minimap draws almost no walls, so it can't be tested there; the 2F 1307 test failed, see below).
+- Cross-floor plate test: 1F doors 1140/1142 were shut in s9 and still are, so plates stepped an odd number of times since (2F 1335–1339) can't control them. Stepped 1350 and 1351 once each (1331 opened, plank visible, s13_h), walked to 1F (784,1400): 1140 and 1142 still shut (s13_j). talk/search/step on 1142: nothing. 1150 can't help either (it gates the entrance door, so it always gets stepped in pairs).
+- The void bands inside 2F rooms (unknown cells on the stitched map) are thick walls, not pits (s13_g).
+- SURPRISE: stepping plate 1339 (once with `se 4`, once with a single `ne 1`) did NOT close door 1307: the plank stays flat in s13_k and s13_l. Either 1339 isn't 1307's plate or plates don't fire the way I think. My door-state bookkeeping from s9–s12 may be wrong. Next: re-check which plate really moves which door (stand where the door is on screen, step, shoot right away and again 2 s later).
+- Door states now: 1331 OPEN, 1329 probably open (1350 stepped), 1307 open.
+- Saves agent_play_ch3_s13a.json (2F corridor west end), s13b.json (2F beside plate 1339 (1264,1192)). Replays ch13_part1, ch13_part2. Shots s13_*.png (HD: s13_stairs.png).

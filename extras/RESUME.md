@@ -46,7 +46,19 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
-## Session 12 state (2026-12-02, read this FIRST)
+## Session 13 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s13b.json` (2F, beside plate 1339, (1264,1192), near the arrival). Li L14, Ling'er L11, Yueru L13 (MP 4!), $14.1k, HP ~55%: heal first.
+- Crossed off this session (notes.md s13): the "missing" exit ids (= entrance row / staircase width, no hidden stairs); 2F corridor west end by stairs 1297;
+  void bands inside rooms (thick walls); cross-floor plates: 1350/1351/1335–1339 don't open 1F doors 1140/1142; talk/search 1142.
+- BIG OPEN QUESTION: plate 1339 did NOT close door 1307 when stepped (twice). So my plate→door table and door-state counts may be wrong.
+  First thing next session: verify the plate rule cleanly. Stand where both plate and door are on screen, step on with ONE single step, `shot` at once and 2 s later.
+  If plates aren't simple toggles, re-test all 8 visible plates (maybe order or combos matter, or a plate needs stepping while another door is open).
+- Still untested: touch triggers that "move the party" across `~` (manual hint): blue flames 1354/1359 (1359 (1552,1704) is in a reachable room: walk onto it);
+  the skull on the ledge NW of the stairs (s13_stairs.png, s13_k.png); a walking entrance into pocket 1399 (if the minimap respects doors, one exists).
+- watch.py is generic now: `watch.py SECS [ids] [-v]`.
+- Token rows for sessions 9–13 due at the chapter end (session 13 = 3c606a11-71ba-44fa-aa99-ed4a583b49cb.jsonl).
+
+## Session 12 state (2026-12-02)
 - Launch save: `blog/agent_play_ch3_s12c.json` (2F guard alcove (1408,1152), just NE of arrival 1288). Li L14, Ling'er L11, Yueru L13 (MP 4!), $13.8k.
 - 老邢: NOT a bug, another agent got through. The way exists; stop suspecting the map.
 - Ruled out this session (notes.md s12): 2F stairs-room "gap" (976,1640) = niche; 1F yard door 1140 (door slab fills the gap; flames are wall decor);
