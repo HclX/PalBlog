@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb1f.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_b.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,16 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 9 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_tomb2f_b.json` (General's Tomb 2F s65, alcove (1408,1152)). Li L13, Ling'er L9, Yueru L12 (MP 6 — consider buying/using MP items), $12.2k. All PSN.
+- 1F SOLVED (route in notes.md, session 9). Doors 1140/1142 on 1F were never needed.
+- 2F: plate 1339 stepped ONCE → door 1307 open. Next: find the way to stairs 1297 (672,1376) behind the main corridor's N wall; try the corridor's S side (v115–123) and SW end (576,1536) se; chest 1400 + plate 1350 (1504,1216) behind the alcove's SE wall.
+- NEW TOOLS: `cf.py DIR [N] [--plate]` = corridor follower (single steps, prints walkable_dist changes, stops on battle/scene change/no-move/plate ahead). `cfmap.py [scene] [@x,y ...]` draws maps/maze_<scene>.json (ne=right, se=down). Raw event coords: `look` JSON (pal.py -e only gives dir/dist).
+  walkable_dist ignores doors/objects. Screen centre = party feet; screen px/2 = world offset → locate things from screenshots.
+  `| tail -1` hides cf.py's STOP line: use tail -2. pal.py `look` auto-resolves battles (fw.py for long ones).
+- 1F arrival `ne` = stairs OUT (I walked out once). Plates are two-way toggles (agent-skill/SKILL.md): count every step.
+- Token rows for session 9 due at the chapter end (transcript 127a6c03-0465-4b3d-bcf2-ab3fec41fc69.jsonl). Next blog = 第十一回 (将军冢).
 
 ## Session 8 state (2026-11-30, read this FIRST)
 - Launch save: `blog/agent_play_ch3_tomb1f.json` (General's Tomb 1F, just past dragon door 1138, ~(1680,1640)). Li L13, Ling'er L9 (wears Jade Buddha Pearl), Yueru L12 (MP ~6!), $11.6k.

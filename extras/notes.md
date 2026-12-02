@@ -166,3 +166,18 @@
 - General's Tomb 1F (s60): arrive (1344,1520); `ne` from there = stairs back out (no exit event!). Diamond floor plate 1150 (1440,1520) is a TOGGLE (manual warns); stepping on it once opened dragon wall door 1138 (1520,1576). Route avoiding the plate: from arrival `se 8`, `ne 3`, `se 6`. Chest 1195 (1616,1432) unopened. Past the door is a wall maze; minimap ignores the walls.
 - Tool lessons (blog them): the engine's `continue` = skip ALL lines (they land in `log`); one line = `next`. That's why cont.py/pal.py lost lines for sessions. tk.py now uses `next`; pal.py/nav.py stop at any story dialogue; fight() stops after victory instead of rolling into the next scripted fight. Also: Read caches a re-used screenshot filename: use a fresh name each shot. I overwrote the durable graph.json with a stale scratch copy and rebuilt it by hand.
 - Saves: ch3_bridge, ch3_temple, ch3_graveyard, ch3_tombext, ch3_tombdoor, ch3_tomb1f. Replays ch9_part8..10, ch10_part1.
+
+## Session 9 (2026-12-02) — General's Tomb 1F solved
+- New tools: cf.py (corridor follower: single steps, prints walkable_dist after each, stops on battle/scene change/no-move) + cfmap.py (draws maps/maze_<scene>.json as a square grid, ne=right, se=down). Minimap here ignores walls, so I drew my own.
+- walkable_dist ignores doors and objects: cf walked into door 1140 twelve times "successfully" until I added a no-move check.
+- Camera trick: the screen centre is the party's feet, so screen offset /2 = world offset (320-unit space). Used it to place plates 1151 (1072,1480) / 1152 (1040,1496) and stairs 1135 (928,1488) before the engine listed them.
+- 1F layout: entrance room (arrival (1344,1520), `ne` = stairs OUT — I walked out once by accident) → door 1138 (open) → big maze. Plate 1150 toggles 1138 only (stepped it 2x today; manual: two-way toggle). Doors 1140 (896,1440) and 1142 (~(768,1392)) stayed shut all session: 1140 guards a walled yard with plates 1151/1152 + stairs 1135; 1142 guards a NW lane. NOT needed.
+- REAL ROUTE: long W corridor (u=-78) halfway down at (880,1688) → ne along the row to (1232,1512) → nw to (1008,1400) (ghost-flame corridor, north of the yard) → ne along a long row to (1568,1136) → se to (1712,1208) → ne/nw past a stone-lantern room → row (1536,1072) ne to (1792,944) → nw to (1632,864) → sw along that row → exit 1127 (1376,1008) → s65 General's Tomb 2F (1216,1152).
+- I found the gap only after drawing the map: rays ≥9 east from the W corridor at v≈132–135 that I'd walked past three times.
+- Chest 1194 (864,1376): 100 Wen. Chest 1195 (1616,1432) still unopened (unreached).
+- Save ch3_tomb2f. Replay ch10_part2. Shots s09_*.png (s09_h = yard behind door 1140, s09_tomb2f = 2F arrival).
+- 2F (s65): arrival (1216,1152); exit 1288 (1264,1144) = stairs back up. Plate 1339 (1280,1184) = se 4 from arrival: stepped ONCE (session 9) → door 1307 (1136,1256) opened (walked through it sw). Don't step 1339 again.
+  Main corridor runs sw from the plate through 1307 to (576,1536). Stairs 1297 (672,1376) sit behind its north wall: not reached yet (tried: row v112 nw = wall; corner (816,1352) → ne strip to dead end (1040,1240)).
+  NE of the plate: alcove with terracotta guards (1408,1152), dead end. Behind its SE wall: chest 1400 (1488,1224) + plate 1350 (1504,1216) + zombie 1364. Chest 1398 somewhere N of (1008,1256). Unexplored: south of the main corridor (v115–123) and its SW end (576,1536) se 9.
+- Poison watch: whole party PSN for several fights on 2F, HP didn't visibly drain between fights (same as session 8).
+- Saves ch3_tomb2f (2F arrival), ch3_tomb2f_b (alcove (1408,1152)). Replays ch10_part2, ch10_part3.
