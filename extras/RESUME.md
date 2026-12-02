@@ -46,6 +46,17 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 12 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s12c.json` (2F guard alcove (1408,1152), just NE of arrival 1288). Li L14, Ling'er L11, Yueru L13 (MP 4!), $13.8k.
+- 老邢: NOT a bug, another agent got through. The way exists; stop suspecting the map.
+- Ruled out this session (notes.md s12): 2F stairs-room "gap" (976,1640) = niche; 1F yard door 1140 (door slab fills the gap; flames are wall decor);
+  1F unwalked stretches (→ chests 1195, 1193, dead ends); 1F hall far east (loop to 1127); staircase 1288 is all exit; searching guards does nothing.
+- Untried ideas: re-step plates in other combinations and re-look (door slabs might open/close passages, e.g. 1331 is CLOSED now: what is behind it from each side?);
+  look at every 2F side room with an HD shot for stairs/ramps (2F has two height levels: the zombie rooms sit higher, like the stairs top);
+  the 2F south rooms (v146–168) and the narrow corridor u-61..-59; wandering zombies 1387–1392: watch where they walk (ww.py) — they live in the hidden area and may show its door.
+- The 7 missing exit ids (1F 1128–1134, 2F 1289–1295) may be stairs between hidden parts.
+- Token rows for sessions 9–12 due at the chapter end (session 12 = 6804db2e-bad9-47ae-92bb-bd9b6f012e3d.jsonl).
+
 ## Session 11 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_tomb2f_alcove.json` (2F guard alcove (1088,1216), north of door 1307). Li L13, Ling'er L10, Yueru L13 (MP 4!), $13.3k.
 - (1072,1208) is a real wall (老邢 checked the shot: 4 rooms split by a cross wall, no passage up). goto A* routing there is misleading. Find the real entrance to the upper rooms elsewhere.

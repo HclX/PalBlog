@@ -205,3 +205,15 @@
 - SUSPECTED BUG: from the arrival side, `goto 1296` and `goto 1398` both walk to (1088,1216) (guard alcove N of door 1307) and stop: the next cell nw (1072,1208) is '?' (occluded) on the minimap, next to a terracotta guard; any step nw/sw there is "movement blocked". So the engine's pathfinder thinks the north '~' area connects there, collision says no. From region A, `goto 1296` says "not connected" (session 10). Shots s11_g/h/i.png, HD s11_alcove.png. Save agent_play_ch3_tomb2f_alcove.json (standing at (1088,1216)). Replays ch11_part1, ch11_part2.
 - A pre-battle dialogue on 2F near (1008,1656) was clicked through by my `ok ok` (mmpath STOP mode dialog): recover from ch11_part2 replay.
 - 老邢 read s11_alcove.png (2026-12-02): four rooms split by a cross-shaped wall; my room joins the lower-left one through the open door 1307; NO visible way into the two upper rooms. So (1072,1208) is a real wall: the pathfinder routing there is wrong (goto A* likely ignores something), not a missing passage. Don't trust goto-routing as a connectivity hint here.
+
+## Session 12 (2026-12-02) — every lead on 1F and 2F comes back closed
+- Reused the running repal (save ch3_tomb2f_alcove). Branch agent-s12. Li → L14, Ling'er → L11 on the way.
+- 2F west: the stitched map shows a '.' gap (976,1640) in the stairs room's south wall, right nw of flame 1361. Walked there: it's a wall NICHE (shot s12_b.png), the stairs 1296 visible behind several walls. Dead end.
+- Zombie pre-battle line on 2F near (1184,1648), s65 t576436: "Heh... heh... heh... more sweet, tasty human flesh, delivered right to my door!"
+- 1F yard door 1140: se from (896,1424) is "movement blocked" though walkable_dist se=9 (walkable_dist ignores objects): the door slab fills the "gap". Flames 1168/1169 are on the wall face beyond (s12_c.png). Yard sealed for real.
+- New helper idea (inline script): list long walkable_dist rays from walked cells that end in unwalked space → found 1F stretches never walked. Walked two: (1408,1216) se → corner (1776,1400) → sw to chest 1195 (Wound Salve); south of the entrance (1696,1664) se → (1824,1728) → sw to a dead-end room, chest 1193 (Plum-Blossom Dart). Both dead ends.
+- Pattern noticed: the engine's goto pathfinder routes INTO the hidden area through a wall at two places: 2F (1072,1208) by the terracotta guard (老邢: real wall), and 1F `goto 1135` stops at (848,1448), west of door 1140 (s11). Both are next to sealed pockets.
+- Saves agent_play_ch3_s12a.json (2F flame cell), s12b.json (1F dead-end chest room (1616,1864)). Replays ch12_part1, ch12_part2.
+- 老邢 (2026-12-02): "没有bug，我另外一个agent走过去了". So the way exists; I missed it.
+- After that: 1F arrival hall far east (1696,896) → ne/nw/sw corridor = just a loop back onto stairs 1127 (walked into 2F by accident). The 2F staircase 1288 is ALL exit (a ne step beside it sent me to 1F). `search` facing the terracotta guards in alcove (1408,1152): nothing. Shots s12_arrival.png, s12_east.png (HD).
+- Save agent_play_ch3_s12c.json (2F guard alcove (1408,1152), NE of the arrival). Replay ch12_part3.
