@@ -21,11 +21,11 @@ for i in range(N):
     if time.time() - t0 > 60: print("timeout"); break
     if (r.get("walkable_dist") or {}).get(D, 0) == 0: print("blocked", pos(r)); break
     before = pos(r); r = raw(f"{D} 1"); r = raw("look")
+    if r.get("mode") != "explore" or r["scene"]["id"] != sc:
+        print("STOP mode", r.get("mode"), "scene", r["scene"]["id"], pos(r)); break
     if pos(r) == before:
         near = [(e["id"], e.get("hint")) for e in r.get("events") or [] if abs(e["x"] - before[0]) <= 48 and abs(e["y"] - before[1]) <= 32]
         print("no move at", before, "(walkable_dist ignores doors/objects) near:", near); break
-    if r.get("mode") != "explore" or r["scene"]["id"] != sc:
-        print("STOP mode", r.get("mode"), "scene", r["scene"]["id"], pos(r)); break
     rec(r); w = r.get("walkable_dist") or {}
     side = {k: v for k, v in w.items() if k != D and v != prev.get(k)}
     if side: print(i + 1, pos(r), w)
