@@ -328,6 +328,22 @@
 "1135": [
 928,
 1488
+],
+"1127": [
+1376,
+1008
+]
+},
+"64": {
+"1251": [
+560,
+264
+]
+},
+"65": {
+"1288": [
+1264,
+1144
 ]
 }
 },
@@ -349,7 +365,8 @@
 "63": "Blackwater Town - Graveyard Path",
 "64": "Blackwater Town - Graveyard & Tomb Exterior",
 "60": "General's Tomb - 1F",
-"57": "Jade Buddha Temple - Forest Clearing"
+"57": "Jade Buddha Temple - Forest Clearing",
+"65": "General's Tomb - 2F"
 },
 "notes": {
 "41": [

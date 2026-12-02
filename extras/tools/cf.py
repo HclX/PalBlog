@@ -5,7 +5,7 @@
 # dialogue or scene change and says so. Records every cell + its open directions
 # to maps/maze_<scene>.json so I can draw the maze afterwards (cfmap.py).
 import json, os, socket, sys, time
-D = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 40
+D = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 40
 HERE = os.path.dirname(os.path.realpath(__file__))
 s = socket.create_connection(("127.0.0.1", 9999), timeout=30); f = s.makefile("r", encoding="utf-8")
 def raw(c): s.sendall((c + "\n").encode()); return json.loads(f.readline())
@@ -20,6 +20,10 @@ print("start", pos(r), prev)
 for i in range(N):
     if time.time() - t0 > 60: print("timeout"); break
     if (r.get("walkable_dist") or {}).get(D, 0) == 0: print("blocked", pos(r)); break
+    STEP = {"ne": (16, -8), "nw": (-16, -8), "se": (16, 8), "sw": (-16, 8)}[D]
+    nxt = (pos(r)[0] + STEP[0], pos(r)[1] + STEP[1])
+    plate = [e["id"] for e in r.get("events") or [] if "plate" in (e.get("hint") or "") and abs(e["x"] - nxt[0]) <= 8 and abs(e["y"] - nxt[1]) <= 8]
+    if plate and "--plate" not in sys.argv: print("PLATE ahead", plate, "at", nxt, "(toggle! add --plate to step on it)"); break
     before = pos(r); r = raw(f"{D} 1"); r = raw("look")
     if r.get("mode") != "explore" or r["scene"]["id"] != sc:
         print("STOP mode", r.get("mode"), "scene", r["scene"]["id"], pos(r)); break
