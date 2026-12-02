@@ -3,7 +3,7 @@
 #                          (collision-safe, stops on battle/dialogue, absorbs the minimap after every step).
 # mmpath.py show [@x,y ...] : draw the stitched map in iso-axis form (ne = right, se = down) with the party (P),
 #                          events seen (E), marks (*), and frontier '.' cells next to unknown space (o).
-# mmpath.py explore [secs] : walk to the nearest frontier again and again (6 steps per hop), never onto
+# mmpath.py explore [secs [X Y]] : (with X Y: the frontier nearest that goal first) walk to the nearest frontier again and again (6 steps per hop), never onto
 #                          objects (plates are toggles!) or exits; prints new events.
 # mmpath.py look         : just absorb the current minimap window.
 # Why: in the tomb the minimap DOES draw walls; reading the staggered ASCII by eye cost ~10 calls, and one
@@ -88,7 +88,12 @@ def main():
             fr = {c for c, v in M.G.items() if v == "." and c not in avoid and c not in tried and
                   any((c[0] + dx, c[1] + dy) not in M.G for dx, dy in D.values())}
             prev = bfs(M, start, lambda c: M.G.get(c) == "." and c not in avoid, lambda c: c in fr and c != start)
-            goal = next((c for c in prev if c in fr and c != start), None)
+            cand = [c for c in prev if c in fr and c != start]
+            if len(sys.argv) > 4:  # explore SECS X Y: frontier closest to a goal (straight-line), not to me
+                gx, gy = int(sys.argv[3]), int(sys.argv[4])
+                prev = bfs(M, start, lambda c: M.G.get(c) == "." and c not in avoid, lambda c: False)
+                cand = sorted([c for c in prev if c in fr and c != start], key=lambda c: abs(c[0] - gx) / 16 + abs(c[1] - gy) / 8)
+            goal = cand[0] if cand else None
             if not goal: print("no frontier left"); break
             path = trace(prev, goal); stop = False; tried.add(goal) if len(path) <= 6 else None
             cur = start
