@@ -181,3 +181,14 @@
   NE of the plate: alcove with terracotta guards (1408,1152), dead end. Behind its SE wall: chest 1400 (1488,1224) + plate 1350 (1504,1216) + zombie 1364. Chest 1398 somewhere N of (1008,1256). Unexplored: south of the main corridor (v115–123) and its SW end (576,1536) se 9.
 - Poison watch: whole party PSN for several fights on 2F, HP didn't visibly drain between fights (same as session 8).
 - Saves ch3_tomb2f (2F arrival), ch3_tomb2f_b (alcove (1408,1152)). Replays ch10_part2, ch10_part3.
+
+## Session 10 (2026-12-02) — 2F: eight plates, eight dragon doors, stairs out of reach
+- Reused the running repal (save ch3_tomb2f_b). Branch agent-s10.
+- The 2F minimap DOES draw walls ('#'), unlike 1F. New tool mmpath.py: stitches every minimap window into maps/mm_65.json (+ ev_65.json events), BFS paths (avoids plates/exits), `show` draws the floor, `explore [secs X Y]` walks to frontiers. route.py replays a known route with fights handled.
+- Engine gotcha: a step command's reply still shows the OLD party position; only the next `look` has the new one. My first explorer marked a row of fake "blocked" cells because of it (cf.py's odd "blocked" after a loop of calls was probably the same).
+- PLATE/DOOR RULE (2F): door = 1299 + 2*(plate − 1335) for 1335–1339 → 1299,1301,1303,1305,1307; and 1349→1327, 1350→1329, 1351→1331. All toggles. 1350 stepped twice this session (→ back to the start state). 1351 stepped twice (1331 closed again).
+- Loot: chest 1400 Marching Pill, 1401 Iron Bracers, 1402 Bronze Mirror, 1403 Plum-Blossom Dart; battle drops incl. Meng Po's Soup. Unopened: 1394 (1264,1896, by a blue flame, no path), 1399 (1760,1232, pocket behind door 1327 with its own plate 1349 inside: needs the pocket's other entrance).
+- Level-ups: Yueru L13, Ling'er L10 (learned Flying Boulders).
+- STAIRS: exit 1296 (816,1624) = a big staircase seen from the room behind door 1305 (shot s10_stairs_down.png, s10_s.png); its top is walled off from that room, its foot sits in a corridor with terracotta guards (s10_u.png) that the minimap marks '~' all along the west side (u≈−91..−73). `goto 1296`: 「target not connected to your area (different floor/region)」. Stairs 1297 (672,1376) is probably in the same strip.
+  None of the 8 plate doors lead there (all checked). Hypothesis: the strip is reached by stairs from 1F's walled yard (door 1140, plates 1151/1152, stairs 1135), which I dismissed in session 9 as "not needed".
+- Saves ch3_tomb2f_stairs (room by the stairs top), ch3_tomb2f_c (east wing, (1632,1264); door 1331 now CLOSED, so the way west is around via the south rooms). Replays ch10_part4, ch10_part5. Shots s10_*.png.

@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_b.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_c.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,14 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 10 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_tomb2f_c.json` (2F east wing (1632,1264)). Li L13, Ling'er L10, Yueru L13 (MP fine now), $12.9k. Encounter rate on 2F is very high.
+- 2F plate→door rule and loot: notes.md session 10. 8 doors are side rooms; stairs 1296/1297 sit in a west strip the engine calls unreachable.
+- NEXT: test the 1F walled-yard theory: from 2F go back up 1288 (arrival (1216,1152), plate 1339 se4 of it: DON'T step it, door 1307 must stay open), on 1F look for a way into the yard behind door 1140 (896,1440) / plates 1151 (1072,1480), 1152 (1040,1496) / stairs 1135 (928,1488); also door 1142 NW lane. If 1F has no way in, re-check the 2F north side (arrival area, around stairs 1297) with `mmpath.py explore 60 672 1376`.
+- Way west from the save: door 1331 is CLOSED now; mmpath/explore found a route round through the south rooms; else step plate 1351 from its west side.
+- TOOLS NEW: `mmpath.py X Y [--go] | show [@x,y] | explore [secs X Y] | look` (stitched minimap in maps/mm_<scene>.json + ev_<scene>.json; plates/exits avoided). `route.py "sw 7" "nw 2" ...` (known route, fights via fw.py, stitches). Step replies show the OLD position: always `look` after a step.
+- cf.py `--plate` means ALLOW stepping on plates (I misread it once). Token rows for sessions 9+10 due at the chapter end (session 10 = 5a3b7118-62e4-4873-ab78-6b606d170259.jsonl).
 
 ## Session 9 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_tomb2f_b.json` (General's Tomb 2F s65, alcove (1408,1152)). Li L13, Ling'er L9, Yueru L12 (MP 6 — consider buying/using MP items), $12.2k. All PSN.
