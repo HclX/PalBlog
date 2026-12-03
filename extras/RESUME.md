@@ -54,6 +54,9 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - The 2F hidden region ('~') = west strip (stairs 1296/1297, flame 1355) + north room (zombies, chest 1398) + south stone-lantern corridor (flame 1354, chest 1394).
   `goto 1354/1394/1296` → disconnected, reachable_exits []. The minimap '~' seems to ignore doors (1F yard / 2F pocket 1399 are '.' behind shut doors), so it's walled off from my side.
   Only unexplored exits in the whole tomb: 1F 1135 (yard stairs) and 2F 1296/1297. The 1F yard (door 1140, plates 1151/1152 inside) and pocket 1399 (door 1327, plate 1349 inside) look like EXITS from the hidden network, not entrances.
+- 老邢 (after s14, he played it through himself to the final boss, no bug): the route goes BACK AND FORTH between floors, e.g. 1F stairs A → 2F → stairs B → a 1F region you can't walk to on 1F. Plates are one-shot (a good thing).
+  So the missing piece is a staircase I haven't used. Suspects, test FIRST: the "same staircase" assumption. 2F exit ids 1288–1295 (8 ids, I only ever used 1288 at one cell) and the 1F arrival-side stairs (3 'X' cells near (1344,1520), I called them all "stairs out").
+  Step onto EACH cell of every staircase (single steps along its width) and note where each one lands (graph.py records it). Also any stair cell inside a side room behind one of the 8 opened doors.
 - Ideas not tried yet: touch a wandering blue flame on purpose (s12: stepping onto flame 1361's cell gave a dialog + battle; what was said? recover from ch12 replay, ~16:42Z); unexplored 2F frontier cells (1296,1448), (1328,1432), (512,1648), (1200,1880);
   terracotta guards (does one move/talk after all doors are open?); re-talk party members / use items at walls; check that 1F really has no unexplored stairs (event ids 1136/1137, 1144–1149 never seen).
 - New tool: `mmdiff.py "cmd" ...` (minimap diff around commands).
