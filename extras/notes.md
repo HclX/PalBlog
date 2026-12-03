@@ -255,3 +255,17 @@
 - Why I missed it for 5 sessions: my 1F maps were built from cells I walked (cf.py) and the stitched minimap; the ledge cells sat next to the stairs exit, nw of the landing,
   and I treated the landing as a dead-end island. `walkable_dist` said nw 3–4 there every time. 老邢's hint ("back and forth between floors") was right.
 - Saves: agent_play_ch3_s15a.json (1F stair-pit foot), agent_play_ch3_s15b.json (2F west strip). Replay ch11_s15_part1.repal.gz.
+
+## Session 16 (2026-12-03) — into the yard, and the "entrance row" that wasn't
+- Reused the running repal (save s15c). Branch agent-s16.
+- Staircase 1297 columns: (624,1384) and (640,1392) → 1F (800,1216); (656,1400) blocked; (672,1408)/(688,1416) climb to a dead-end top. Nothing new.
+- Coordinate trick paid off: 2F stairs 1296 (816,1624) projects to 1F (976,1480), right beside the yard's stairs 1135. Walked the 2F west strip south: arrival → `sw 18` → `se 18` → flame corner (640,1680) → ne/se to the loop (752,1688)…(880,1624); the stair cell is reached from the nook (784,1640) with ONE `ne` → 1F (960,1472) = INSIDE THE YARD (s16_yard*.png). This is 老邢's "1F stairs A → 2F → stairs B → a 1F area you can't walk to on 1F".
+- Yard: stepped plates 1151 + 1152 → door 1140 sank (s16_k.png). Chest 1194 (vestibule between the doors) was empty. Yard = small pocket + south corridor, joined to the vestibule through 1140.
+- West strip on 2F is closed: `goto 1352` → "not connected; reachable exits #1296". Plate 1352 (640,1744) + door 1333 + flame 1355 are in a separate room next to a staircase going down (s16_flame.png HD, stairs at bottom).
+- The 1F dirt pit: reachable from the SOUTH (path 1136 landing → se → (960,1248) `ne` → (1136,1160)). I'm on a stone walkway; the dirt floor itself is lower and '~' (zombies 1163/1164 roam it) (s16_pit.png).
+- 1F minimap '~' ignores doors, and the engine's goto regions don't match the minimap: from (784,1352) `goto 1142/1194` = "not connected" while the minimap shows all '.'.
+- Through door 1142 (from the vestibule side, `goto 1142` then `nw`): corridor (560,1304) under the west ledge → `sw`/`nw` → room with NEW chest 1196 (304,1320): Royal Jelly. Room → `se` → (496,1416): NEW door 1144 (416,1536). Corridor south of it (448,1584) → `se 8` → (576,1648).
+- BIG: exit 1134 (640,1712) is a STAIRCASE DOWN (s16_x.png, s16_y.png). I had filed 1128–1134 as the 7-cell entrance row in s13. Wrong for 1134 at least. It projects to 2F (480,1856): likely the stairs beside plate 1352 / the south lantern corridor.
+  `goto 1134` → "not connected". Also NEW chest 1197 (768,1840): "not connected". Both sit in a walled pocket SW of the corridor (720,1672)…(880,1752)…(800,1792).
+- Door 1144: talk/search do nothing. Unseen 1F ids now: doors 1146/1148, plates 1153–1155 (pattern door 1138+2k ↔ plate 1150+k), exit 1137. The plate for 1144 = 1153 by the pattern.
+- Saves s16a (1F yard landing), s16b (yard east), s16c (1F corridor (576,1648) near stairs 1134), s16d (1F at door 1144 (432,1544)). Replays ch11_s16_part1..3.

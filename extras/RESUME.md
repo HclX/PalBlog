@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s15c.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s16d.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,16 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 16 state (2026-12-03, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s16d.json` = 1F (432,1544), right beside the NEW door 1144 (416,1536). Li L14, Ling'er L12, Yueru L14 (MP 2!), $15.6k. Got a Royal Jelly (chest 1196).
+- DONE: 2F 1296 ↔ 1F yard 1135 (enter 1296 from the 2F nook (784,1640) with one `ne`). Yard plates 1151/1152 stepped → doors 1140/1142 open. Through 1142 (from the vestibule side) = new west 1F area.
+- TARGET: exit 1134 (640,1712) is a staircase DOWN (not the entrance row!) and chest 1197 (768,1840): both in a walled pocket SW of the corridor (576,1648)/(720,1672)/(800,1792). `goto` says not connected.
+  The likely way in is door 1144 (talk/search do nothing). By the id pattern its plate is 1153 (doors 1138/1140/1142/1144/1146/1148 ↔ plates 1150–1155). Find plates 1153–1155 and doors 1146/1148, and exit 1137.
+  Unexplored on this west side: walk every open direction around (448,1584) (sw 2), (304,1320) room (sw 4, se 9), corridor (560,1304) (nw 2, ne 2), and the corridor (1104,1560) SE of the yard (ne 9 / sw 10) that the explorer found.
+- 2F still cut off: plate room 1352/door 1333/flame 1355 + stairs down beside it (s16_flame.png) — 1134 likely lands there; north room (1398), NW block (1395/1396), lantern corridor (1394).
+- Tools: mmpath `explore` on 1F jumps to far frontiers (wall-less old map): don't use on 1F. maze_60.json/mzpath are stale for the new areas. The 1F minimap '~' ignores doors; trust `goto <id>` "not connected" instead.
+- Token rows for sessions 9–16 due at the chapter end (session 16 = 6af83b40-7ba7-4b51-b39b-aae11c53aa6a.jsonl).
 
 ## Session 15 state (2026-12-03, read this FIRST)
 - BREAKTHROUGH: the way into the 2F hidden network is found (full route in notes.md, session 15). From the 1F stair landing (1408,992): `nw 4` → ledge `sw` along the stair pit
