@@ -46,6 +46,19 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 14 state (2026-12-02, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s14c.json` (2F (1296,1864), north of the stone-lantern wall). Li L14, Ling'er L11, Yueru L14 (MP 74/196), $14.7k.
+  Launch command as above but with `--save /home/xuan/Projects/test/blog/agent_play_ch3_s14c.json`; save/replay names are relative to agent_out (no `agent_out/` prefix, it doubles).
+- SETTLED by 老邢: plates are ONE-SHOT (step once = door opens for good). The release's agent-skill/SKILL.md "two-way toggle" line is wrong.
+  All my toggle bookkeeping from s9–s13 was noise. Every door with a stepped plate is open: all 8 on 2F, 1138 on 1F. Stop thinking about plates on my side.
+- The 2F hidden region ('~') = west strip (stairs 1296/1297, flame 1355) + north room (zombies, chest 1398) + south stone-lantern corridor (flame 1354, chest 1394).
+  `goto 1354/1394/1296` → disconnected, reachable_exits []. The minimap '~' seems to ignore doors (1F yard / 2F pocket 1399 are '.' behind shut doors), so it's walled off from my side.
+  Only unexplored exits in the whole tomb: 1F 1135 (yard stairs) and 2F 1296/1297. The 1F yard (door 1140, plates 1151/1152 inside) and pocket 1399 (door 1327, plate 1349 inside) look like EXITS from the hidden network, not entrances.
+- Ideas not tried yet: touch a wandering blue flame on purpose (s12: stepping onto flame 1361's cell gave a dialog + battle; what was said? recover from ch12 replay, ~16:42Z); unexplored 2F frontier cells (1296,1448), (1328,1432), (512,1648), (1200,1880);
+  terracotta guards (does one move/talk after all doors are open?); re-talk party members / use items at walls; check that 1F really has no unexplored stairs (event ids 1136/1137, 1144–1149 never seen).
+- New tool: `mmdiff.py "cmd" ...` (minimap diff around commands).
+- Token rows for sessions 9–14 due at the chapter end (session 14 = 9435fe24-a72e-4c0c-ad80-9e5b0cb5ca40.jsonl).
+
 ## Session 13 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_s13b.json` (2F, beside plate 1339, (1264,1192), near the arrival). Li L14, Ling'er L11, Yueru L13 (MP 4!), $14.1k, HP ~55%: heal first.
 - Crossed off this session (notes.md s13): the "missing" exit ids (= entrance row / staircase width, no hidden stairs); 2F corridor west end by stairs 1297;

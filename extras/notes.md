@@ -231,3 +231,14 @@
 - Door states now: 1331 OPEN, 1329 probably open (1350 stepped), 1307 open.
 - Saves agent_play_ch3_s13a.json (2F corridor west end), s13b.json (2F beside plate 1339 (1264,1192)). Replays ch13_part1, ch13_part2. Shots s13_*.png (HD: s13_stairs.png).
 - 老邢 read the shots (2026-12-02): the pink-edged "plank" is the TOP of a lift-type stone door that has sunk to floor level (so 1307 is open/lowered, as I thought). The "skull" NW of the stairs is a monster's HEAD: its body is hidden by a wall, and that area is another room on the SAME floor level, not a raised ledge. So my "2F has two height levels / the zombie rooms sit higher" theory was a misread of the isometric picture. Drop it, and the stairs-side-landing idea with it.
+
+## Session 14 (2026-12-02) — the plates were never toggles
+- Reused the running repal (save s13b); 老邢 closed the window mid-session, relaunched from s14b. Branch agent-s14.
+- New tool mmdiff.py (minimap diff around commands).
+- Tested plates 1339, 1335, 1351 (2F) and 1150 (1F), several steps each, shots right after and 2 s later (s14_a..v): doors never moved, minimap never changed. Door 1331 walked through = open.
+- 老邢 (2026-12-02): plates are ONE-SHOT. Step once → door opens for good; stepping again does nothing. The release's agent-skill/SKILL.md line 156 ("two-way toggles") is wrong. So all my toggle bookkeeping since s9 was noise; every door whose plate I've stepped is open (all 8 on 2F, 1138 on 1F). Shot s14_1150_marked.png.
+- Blue flames move around and vanish (2F 1359 gone; 1F 1168/1169 wander INSIDE the yard). 1F yard gap beside door 1140: door slab fills it (re-checked).
+- Minimap '~' seems to ignore doors (1F yard and 2F pocket 1399 show '.' behind closed doors), so the 2F hidden region is walled off from my side: reached by stairs (1F yard 1135 ↔ 2F 1296?) or something else.
+- Saves agent_play_ch3_s14a.json (2F), s14b.json (1F on plate 1150). Replays ch14_part1, ch14_part2.
+- 2F south: the stone-lantern corridor south of the long wall (flame 1354 now (1168,1848), chest 1394 (1264,1896)) is part of the hidden region too: `goto 1354/1394` → disconnected, reachable_exits [] (shot s14_w). So the hidden region wraps W strip + N room + S lantern corridor.
+- Save s14c (2F (1216,1824), north side of the lantern-corridor wall). Replay ch14_part3.
