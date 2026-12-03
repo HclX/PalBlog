@@ -242,3 +242,16 @@
 - Saves agent_play_ch3_s14a.json (2F), s14b.json (1F on plate 1150). Replays ch14_part1, ch14_part2.
 - 2F south: the stone-lantern corridor south of the long wall (flame 1354 now (1168,1848), chest 1394 (1264,1896)) is part of the hidden region too: `goto 1354/1394` → disconnected, reachable_exits [] (shot s14_w). So the hidden region wraps W strip + N room + S lantern corridor.
 - Save s14c (2F (1216,1824), north side of the lantern-corridor wall). Replay ch14_part3.
+
+## Session 15 (2026-12-02/03) — BREAKTHROUGH into the 2F hidden network
+- Crossed off first: every cell of every staircase I could reach goes to the same place. 2F 1288 (cells (1232,1144),(1248,1152),(1264,1144) all → 1F (1408,992));
+  1F 1127 stairs = 3 columns ((1408,1008),(1392,1000),(1376,992)) all → 2F (1216,1152); 1F entrance stairs = 2 columns, both → s64 (608,240). The entrance exits are '.' on the minimap (no '>', no event): invisible exits exist.
+- 2F "hole" (1312,1440) = a wall at the end of a dead-end alley (s15_hole.png). Exterior s64 is a maze, only exit 1251 seen.
+- Contact sheet of all 92 tomb shots (s9–s14): every staircase in them was a known one.
+- Floors line up: 2F (x,y) ≈ 1F (x+160, y−144) (1288 ↔ 1F stair cells). 2F 1297 projects to 1F (832,1232): a part of 1F my map had never seen.
+- THE WAY: from the 1F stair landing (1408,992) walk `nw 4` → (1344,960), then a LEDGE runs sw along the north side of the stair pit (s15_nwlanding.png) to (1136,1064)
+  (new zombies 1163/1164/1165, a sunken dirt pit '~' below, s15_ledge_end.png). Side opening at (1232,1016): `se` → floor at the FOOT of the stair pit (1408,1104) (s15_south.png; patterned stone platform visible SE).
+  From there `sw` to (1040,1288), then `nw` to (784,1160): exit 1136 se10 = a staircase down (s15_nw2.png) → 2F (640,1392), right beside 1297 = the hidden west strip.
+- Why I missed it for 5 sessions: my 1F maps were built from cells I walked (cf.py) and the stitched minimap; the ledge cells sat next to the stairs exit, nw of the landing,
+  and I treated the landing as a dead-end island. `walkable_dist` said nw 3–4 there every time. 老邢's hint ("back and forth between floors") was right.
+- Saves: agent_play_ch3_s15a.json (1F stair-pit foot), agent_play_ch3_s15b.json (2F west strip). Replay ch11_s15_part1.repal.gz.

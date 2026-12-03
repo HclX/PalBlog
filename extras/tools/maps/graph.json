@@ -215,6 +215,24 @@
 "to_name": "General's Tomb - 2F",
 "x": 1216,
 "y": 1152
+},
+"60:@1360,1528": {
+"to": 64,
+"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+"x": 608,
+"y": 240
+},
+"60:@1344,1520": {
+"to": 64,
+"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+"x": 608,
+"y": 240
+},
+"60:1136": {
+"to": 65,
+"to_name": "General's Tomb - 2F",
+"x": 640,
+"y": 1392
 }
 },
 "exits": {
@@ -344,6 +362,10 @@
 "1127": [
 1376,
 1008
+],
+"1136": [
+784,
+1240
 ]
 },
 "64": {

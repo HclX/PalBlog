@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_tomb2f_alcove.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s15c.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,18 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 15 state (2026-12-03, read this FIRST)
+- BREAKTHROUGH: the way into the 2F hidden network is found (full route in notes.md, session 15). From the 1F stair landing (1408,992): `nw 4` → ledge `sw` along the stair pit
+  → side opening at (1232,1016) `se` → pit floor (1408,1104) → `sw` to (1040,1288) → `nw` to (784,1160) → exit 1136 (stairs down) → 2F (640,1392), foot of staircase 1297.
+- "2F" is actually one level DOWN (1297 climbs NE back to 1F 1136). Floors line up: 2F (x,y) ≈ 1F (x+160, y−144).
+- Launch save: `blog/agent_play_ch3_s15c.json` = 2F (768,1360), top of a side column of staircase 1297. Li L14, Ling'er L12, Yueru L14 (MP 2!), $15.4k. Saves s15a (1F pit foot), s15b (2F arrival 640,1392).
+- NEXT: (1) staircase 1297 is ~4 cells wide: the rightmost column (688,1416) → `ne` climbs to (784,1368) WITHOUT a scene change (dead end at the top, nw 1 then walls).
+  Test EVERY column by single steps (probe.py "se N" -- ne 12 from the arrival (624,1384)); one may lead to a new 1F area or the west-strip rooms. (2) Chests 1395 (512,1344) and 1396 (nw20 from the stair top) are in another region: find the way.
+  (3) Then flame 1355/1356, stairs 1296, the north room (zombies, chest 1398), the SW lantern corridor (chest 1394), the 9 unseen plates/doors 1340–1348/1309–1325.
+  (4) 1F still has unexplored ground around the ledge: dirt pit '~' south of (1136,1064), zombies 1163–1165, a patterned stone platform SE of (1408,1104).
+- Tools: new `probe.py "pre" ... -- DIR N` (one stair column, stops on scene change). mmpath `explore` is useless on 1F (old wall-less stitched map) and in areas the old map marks '~' (no frontier): walk by hand.
+- Yueru MP 2: buy/use MP items when possible. Token rows for sessions 9–15 due at the chapter end (session 15 = 885e97d6-a557-4883-b284-e6a73e33b895.jsonl).
 
 ## Session 14 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_s14c.json` (2F (1296,1864), north of the stone-lantern wall). Li L14, Ling'er L11, Yueru L14 (MP 74/196), $14.7k.
