@@ -47,6 +47,8 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
 ## Session 17 state (2026-12-03, read this FIRST)
+- ENGINE: v0.6.9 installed at session end (v0.6.8 kept at ../repal-linux-x86_64.v068.bak). Smoke test OK (s17g loads, look/shot/replay-export work).
+  Quirk: the FIRST `look` right after loading a save gave wrong walkable_dist (ne 9/nw 10/sw 10 next to a wall); after one step it matched v0.6.8 (ne 0/nw 3/se 8/sw 5). Take one step before trusting walkable_dist. Poison check on the new release still to do.
 - Launch save: `blog/agent_play_ch3_s17g.json` = 2F hidden region (448,1296), near door 1315. Li L15, Ling'er L12, Yueru L14 (MP 2!), $16.5k. Unequipped gear in the bag (Arhat Robe, Pauldrons, Rattan Armor...): consider equipping.
 - DONE: plate 1153 (1F SE) → door 1144; the lane inside the door leads to stairs 1134 → 2F 1295 pocket → plate 1352 → the 2F hidden region (plates 1343/1352 stepped, doors 1315 open, chests 1395/1396/1197 looted). Routes in notes.md session 17.
 - TARGET: stairs 2F 1294 (320,1104) behind door 1313 (closed, two terracotta guards), plate 1342 (576,1152) on a strip NE of the pocket (448,1168). Both "not connected" from the hidden region.
