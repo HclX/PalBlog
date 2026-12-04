@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s21a.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s22c.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,7 +46,22 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
-## Session 21 state (2026-12-04, read this FIRST)
+## Session 22 state (2026-12-04, read this FIRST)
+- Game RUNNING on 9999, explore mode, SAFE inside s62 Abandoned Homes house B (928,1600) (entered from s61 door 1203). Not paused.
+  Save `agent_play_ch3_s22c.json` (same spot). Li 71/333 MP3, Ling'er 140/345 MP1, Yueru 18/382 MP9. Replays ch3_s22a/b.repal (blog/).
+- s63 retry: Soul-Forgetting Flowers did NOT work as hoped: turn 1 Li `item 127 0`, Ling'er `item 127 1`, Yueru dart `item 153 0`
+  -> both zombies kept attacking and LI fell asleep (flower on own party? or a Hag spell; unclear; fair mode shows no enemy statuses).
+  Fled instead (`flee` from each hero, 3 for 3 this session, flee is reliable), walked mmpath to town.
+- Blackwater: door 1204 -> s62 house A (empty, tea table); door 1203 -> s62 house B (a bed behind shelves, walled off, no event: decoration).
+  Chest 1215 (960,496) in town = Guide Bee. NO shop, NO working bed in Blackwater.
+- Bag now: no flowers left (all 3 thrown), Plum Blossom Dart x1, Soul-Reviving Incense x1, Silver Needle x4 (cures Sleep), cures for poison, Guide Bee.
+- Town s61 is full of wandering zombies (1208-1210, 1213/1214; Zombie x3 packs, Cleaver Hag). pal.py auto-fights any battle, even on a plain `look`:
+  it lost 2 town fights (retried + fled). Use `PAL_NOFIGHT=1` with pal.py near visible monsters and play battles with bt.py ("flee" x3).
+- Poison watch v0.6.9: poisons 551-553 listed on all three, NO field HP drain over 20 steps.
+- Open problem (supplies): nothing in reach heals. Ideas: White River houses/clinic for a bed; s54 crossroads other roads; grind only with flee as fallback.
+- Target unchanged: tomb 2F plate 1342 behind door 1313.
+
+## Session 21 state (2026-12-04)
 - GAME IS AT A DEFEAT DIALOG on s63 Graveyard Path (1216,960), after 3 losses to the same fight (pale zombies 1241/1243, grey robes).
   Next prompt is "Retry from just before this battle?": Yes = same fight again at Li 127 / Ling'er 135 / Yueru 221 HP, MP 3/1/9; No = title screen.
   My one load is spent, so this needs 老邢 (NEED_LAOXING). Server on 9999 still up, not paused.
@@ -57,21 +72,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Untried in that fight (bag): Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2 (-90 HP), Soul-Reviving Incense x1, Garlic. pal.choose now skips refused items (no soups left) and falls back to the Incense.
 - Leads: Blackwater s61 exits 1203 (912,664), 1204 (528,520) UNEXPLORED. mm_63 has no path to exit 1230 yet (arrival from town was (1824,1888)); watch for zombie NPCs on s63 (`look -e`) and walk around them.
 - Target unchanged: 2F plate 1342 behind door 1313.
-
-## Session 20 state (2026-12-04)
-- (Ended at the title screen; session 21 loaded s20a.)
-  Recommended: `load agent_play_ch3_s20a.json` (relative name over TCP; file also in blog/) = s64 at the tomb door (512,304),
-  Li 261/333 HP 3 MP, Ling'er 213/345 HP 11 MP, Yueru 265/382 HP 9 MP, 2 Hemostatic Herbs, Ling'er now wears the Jade Buddha Pearl (MAG 186).
-  s20b = same spot outside but 1/1/18 HP, no soups: a dead end, don't use it.
-- What went wrong (my supply call): I chose "go in anyway" at s20a. The 1F route back to the 1133 pocket (mzpath + RESUME moves) ate 9 Meng Po's Soups
-  and 2 herbs in ~180 steps (auto-battle + soup revives). Ran out with 1/1/96 HP, fled back out with ROUTE_FIGHTER=flee.py (2 wipes + retries on the way),
-  then at 1 HP every s64 fight was a loss and the retry restores the 1-HP state (30 straight retries vs 3 Flying Heads). Chose "No" at the retry: title screen.
-- LESSON: retry = same pre-battle state, so a party at 1 HP can't climb out. Before entering the tomb, grind on s64 at decent HP: its random encounters
-  (Black Fuzzball, Ghost Lantern, Red Slime, Flying Head) are easy at 2/3 HP, drop Hemostatic Herbs, and level-ups refill HP/MP. Enter only after a level-up.
-  The s64 upper plateau near the door had no encounters; they happen on the lower winding path ((640,528) down to (688,1608)).
-- Wandering zombies by the 1F entrance (1156/1158/1159 around (1408–1552,1552–1688)) are Cleaver Hag / Ripper Ghost packs; her taunt line opens the fight.
-- Tools: route.py `ROUTE_FIGHTER=flee.py` (flee every fight, take wipe retry), handles taunt lines; new grind.py `[secs] [dir] [n]` (GRIND_MAX=n flees bigger packs).
-  The 1F tomb exit to s64: from arrival (1344,1520) step `ne`.
-- Target unchanged: 2F plate 1342 behind door 1313 (see session 18/19). Token rows for sessions 9–20 due at the chapter end.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.

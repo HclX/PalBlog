@@ -1,4 +1,22 @@
-# RESUME archive: session states 1–17 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
+# RESUME archive: session states 1–20 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
+
+## Session 20 state (2026-12-04)
+- (Ended at the title screen; session 21 loaded s20a.)
+  Recommended: `load agent_play_ch3_s20a.json` (relative name over TCP; file also in blog/) = s64 at the tomb door (512,304),
+  Li 261/333 HP 3 MP, Ling'er 213/345 HP 11 MP, Yueru 265/382 HP 9 MP, 2 Hemostatic Herbs, Ling'er now wears the Jade Buddha Pearl (MAG 186).
+  s20b = same spot outside but 1/1/18 HP, no soups: a dead end, don't use it.
+- What went wrong (my supply call): I chose "go in anyway" at s20a. The 1F route back to the 1133 pocket (mzpath + RESUME moves) ate 9 Meng Po's Soups
+  and 2 herbs in ~180 steps (auto-battle + soup revives). Ran out with 1/1/96 HP, fled back out with ROUTE_FIGHTER=flee.py (2 wipes + retries on the way),
+  then at 1 HP every s64 fight was a loss and the retry restores the 1-HP state (30 straight retries vs 3 Flying Heads). Chose "No" at the retry: title screen.
+- LESSON: retry = same pre-battle state, so a party at 1 HP can't climb out. Before entering the tomb, grind on s64 at decent HP: its random encounters
+  (Black Fuzzball, Ghost Lantern, Red Slime, Flying Head) are easy at 2/3 HP, drop Hemostatic Herbs, and level-ups refill HP/MP. Enter only after a level-up.
+  The s64 upper plateau near the door had no encounters; they happen on the lower winding path ((640,528) down to (688,1608)).
+- Wandering zombies by the 1F entrance (1156/1158/1159 around (1408–1552,1552–1688)) are Cleaver Hag / Ripper Ghost packs; her taunt line opens the fight.
+- Tools: route.py `ROUTE_FIGHTER=flee.py` (flee every fight, take wipe retry), handles taunt lines; new grind.py `[secs] [dir] [n]` (GRIND_MAX=n flees bigger packs).
+  The 1F tomb exit to s64: from arrival (1344,1520) step `ne`.
+- Target unchanged: 2F plate 1342 behind door 1313 (see session 18/19). Token rows for sessions 9–20 due at the chapter end.
+
+
 
 ## Session 19 state (2026-12-04, read this FIRST)
 - Launch save: `blog/agent_play_ch3_s19d.json` = s64 Graveyard & Tomb Exterior (416,1840), just arrived from the graveyard path. Tomb door = exit 1251 (560,264).

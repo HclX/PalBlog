@@ -326,3 +326,12 @@
 - Tool bug found: pal.choose sent Meng Po's Soup (item 97) for every downed member with none in the bag; the engine refused, the turn fell back to attack, and the Soul-Reviving Incense never got used. Fixed (NOITEM).
 - Untried: Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2, Garlic. Lesson: before walking a scene with visible monsters, `look -e` and route round them; an explorer that steps toward frontiers doesn't know zombies are fights.
 - Replays ch3_s21a.repal, ch3_s21b.repal. Shots s21_start/b/c.png.
+
+## Session 22 (2026-12-04) — sleep flowers that put the wrong man to sleep, and a ghost town with no inn
+- Reused the running game at the s63 defeat dialog; retry = Yes (`1`). Fight: Cleaver Hag + Ripper Ghost (s63, ~t110261). Taunt: "Heh... heh... heh... more sweet, tasty human flesh, delivered right to my door!"
+- Plan "use the bag": Li `item 127 0` (Soul-Forgetting Flower at the Hag), Ling'er `item 127 1` (at the Ghost), Yueru `item 153 0` (Plum Blossom Dart). Result: both enemies still hit all three (Li -40, Ling'er -50, Yueru -39) and LI was the one with `sleep (2 turns)`. Hag: "Oh... oh... looks like this meal won't be so easy to eat..." (s63, after the dart). Shot shots/s22_b1.png. Fair mode shows no enemy statuses, so I can't tell whether the flowers missed or hit my own side.
+- Fled (each hero sends `flee`; worked 3 out of 3 times this session) — and walked straight into the second pack (Ripper Ghost x2 + Hag). Fled again. Walked mmpath to town (s63 → 1230).
+- Blackwater s61: door 1204 → s62 house A (tea table, nothing). Door 1203 → s62 house B: a bed behind bookshelves (shots/s22_d1203.png, s22_d1203b.png), walled off on the minimap, no event on it. Town chest 1215 (960,496): "Obtained Guide Bee!". No shop, no inn.
+- My mistakes: a "poison check" lap with pal.py steps auto-fought two zombie packs (won one, lost one), then a plain pal.py `look` auto-fought a zombie that bumped into us right after a flee (lost). Both retried + fled by hand. Fix: PAL_NOFIGHT=1 in pal.py; new bt.py for hand-played turns.
+- Poison watch (v0.6.9): poisons 551–553 on all three, no HP drain over 20 field steps.
+- End: inside house B (928,1600), Li 71 / Ling'er 140 / Yueru 18, MP 3/1/9. Save s22c. Flowers all used up.

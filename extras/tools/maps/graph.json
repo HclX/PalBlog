@@ -299,6 +299,18 @@
 "to_name": "East White River - Crossroads",
 "x": 1056,
 "y": 1792
+},
+"62:1218": {
+"to": 61,
+"to_name": "Blackwater Town",
+"x": 480,
+"y": 528
+},
+"62:1217": {
+"to": 61,
+"to_name": "Blackwater Town",
+"x": 928,
+"y": 672
 }
 },
 "exits": {
@@ -523,6 +535,16 @@
 1104,
 1816
 ]
+},
+"62": {
+"1218": [
+1216,
+1328
+],
+"1217": [
+960,
+1616
+]
 }
 },
 "names": {
@@ -555,6 +577,9 @@
 ],
 "48": [
 "map bug RePal#47: void/bamboo walkable"
+],
+"61": [
+"1204 -> s62 (1264,1304) house A (empty, tea table); 1203 -> s62 (912,1592) house B (bed behind shelves); chest 1215 (960,496) = Guide Bee (s22)"
 ]
 }
 }
