@@ -203,6 +203,7 @@ LOOT = ("經驗", "经验", "升", "得到", "獲得", "获得", "學會", "学�
 SEENUI = []; LV0 = {}; SHOT = set()
 BOSS = ("Half-Serpent", "Demon", "Hydra", "Ling'er", "King", "Queen", "Zhixiu", "Master")
 BEE = [12]
+NOITEM = set()  # item ids the engine refused (none left); s21: choose() kept sending Meng Po's Soup with 0 in the bag
 def choose(b):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
     h = next((x for x in heroes if x.get("idx") == idx), None)
@@ -211,7 +212,8 @@ def choose(b):
     low = sorted([x for x in heroes if not x.get("ko") and x["hp"] < x["max_hp"] * 0.45], key=lambda x: x["hp"] / x["max_hp"])
     if not h: return f"attack {tgt}"
     ko = [x for x in heroes if x.get("ko")]
-    if ko: return f"item 97 {ko[0]['idx']}"  # Meng Po's Soup revives at 50% HP (s18: herbs ran out, soup x26)
+    rev = next((i for i in (97, 95) if i not in NOITEM), None)  # Meng Po's Soup (50% HP), then Soul-Reviving Incense (10%)
+    if ko and rev: return f"item {rev} {ko[0]['idx']}"
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or any(k in (e.get("name") or "") for e in ens for k in BOSS)
     if h.get("role_id") == 1:
         if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
@@ -270,6 +272,7 @@ def fight(send, r):
             if r2.get("error"): r2 = send("attack")
             r = r2; continue
         r2 = send(act)
+        if r2.get("error") and act.startswith("item "): NOITEM.add(int(act.split()[1])) if act.split()[1].isdigit() else None
         if r2.get("error") and act != "attack":
             r2 = send("attack")
         if r2.get("error") and "attack" in (r2.get("cmd") or ""):

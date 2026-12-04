@@ -13,6 +13,7 @@ while (r.get('mode')=='battle' or (r.get('mode')=='dialog' and (r.get('battle') 
     hp=' '.join(f"{p['name'].split()[0]}:{p['hp']}/{p['mp']}" for p in r['party'])
     en=[(e.get('name'),e.get('hp')) for e in b.get('enemies',[])]
     r2=raw(act)
+    if r2.get('error') and act.split()[0]=='item' and act.split()[1].isdigit(): pal.NOITEM.add(int(act.split()[1]))
     if r2.get('error'): r2=raw('attack')
     n+=1; print(f"T{n} {hp} vs {en} -> {act} | {' / '.join(str(l)[:80] for l in (r2.get('log') or []))[:300]}",flush=True)
     r=r2; time.sleep(0.3)
