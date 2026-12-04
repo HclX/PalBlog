@@ -47,6 +47,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
 ## Session 26 state (2026-12-04, short: quota stop)
+- MAIN AGENT (retro 2026-12-04): FIRST add a frugal mode to pal.choose (far from restock: MP only for heals/cures; s26's new AI burned all MP on 5 trash fights). Then White River: re-talk A-Bao (898, s52) for a medicine shop (老邢's lookup; verify). Supplies now: Li 55% HP / 3 MP, Ling'er 71% / 2 MP, Yueru 25% (poisoned) / 2 MP, Meng Po's Soup ~8, no herbs.
 - Game RUNNING on 9999, explore, s64 Graveyard & Tomb Exterior (368,248), on the trench maze just outside the tomb door. Not paused.
   Save `agent_play_ch3_s26a.json` (same spot): Li 183/333 MP3, Ling'er 244/345 MP2, Yueru 96/382 MP2 (poisoned again). Soup x10. Replays ch3_s26a/b.repal.
 - NO MP left: the new choose() spent everything in 4 exit fights. Flee (ROUTE_FIGHTER=flee.py) on the walk to White River.
