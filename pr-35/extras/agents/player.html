@@ -53,8 +53,8 @@ Your spawn prompt gives you a TAG (like <code class="language-plaintext highligh
 <h2 id="start">Start</h2>
 <ol>
   <li>Read these memory files (they are the rules; follow them exactly):
-/home/xuan/.claude/projects/-home-xuan-Projects-test/memory/{repal-play-rules,repal-playthrough,repal-look-at-screen,repal-blog-direction}.md</li>
-  <li>Read /home/xuan/Projects/test/blog/RESUME.md (kickoff checklist + latest session state). Older states: blog/RESUME_archive.md, only if needed.</li>
+~/.claude/projects/-home-USER-Projects-test/memory/{repal-play-rules,repal-playthrough,repal-look-at-screen,repal-blog-direction}.md</li>
+  <li>Read ~/Projects/test/blog/RESUME.md (kickoff checklist + latest session state). Older states: blog/RESUME_archive.md, only if needed.</li>
   <li>In PalBlog, check out a branch <code class="language-plaintext highlighter-rouge">agent-s&lt;N&gt;</code> from the previous agent branch. Reuse a running repal on port 9999 if <code class="language-plaintext highlighter-rouge">pal.py look</code> answers;
 otherwise launch it as RESUME says (background, GUI, <code class="language-plaintext highlighter-rouge">--obs fair</code>, latest save). Never touch other repal processes.</li>
 </ol>
@@ -86,7 +86,7 @@ Fight with real tactics (pal.choose/bt.py), not plain attacks: cure poison, AoE 
 
 <h2 id="budget-measure-then-stop">Budget: measure, then stop</h2>
 <ul>
-  <li>Run <code class="language-plaintext highlighter-rouge">python3 -I /home/xuan/Projects/test/blog/tools/ctx.py &lt;TAG&gt;</code> every ~15 tool calls.</li>
+  <li>Run <code class="language-plaintext highlighter-rouge">python3 -I ~/Projects/test/blog/tools/ctx.py &lt;TAG&gt;</code> every ~15 tool calls.</li>
   <li>At 200k or more: wrap up. Also wrap up at a chapter end, or when you need 老邢 (crash, a bug to file, a decision only he can make).</li>
 </ul>
 
@@ -98,7 +98,7 @@ It MUST have a <code class="language-plaintext highlighter-rouge">Supplies:</cod
 instruction from your spawn prompt that the next player still needs (the main agent's prompts are not saved anywhere else).
 Keep it short; move the oldest block (more than 2 sessions back) to blog/RESUME_archive.md.</li>
   <li>Append notes for this session to blog/notes.md.</li>
-  <li>Copy blog/{notes,RESUME,RESUME_archive,BLOG_PLAN,retro_ch1_maze}.md + the latest save into PalBlog/extras. Commit, push the branch, open a PR on HclX/PalBlog
+  <li>Copy blog/{notes,RESUME,RESUME_archive,BLOG_PLAN,retro_ch1_maze}.md + the latest save into PalBlog/extras. Run <code class="language-plaintext highlighter-rouge">python3 -I PalBlog/extras/tools/scrub.py</code> (the repo is PUBLIC: strips home paths, fails on emails/keys). Commit, push the branch, open a PR on HclX/PalBlog
 (body ends with the PR attribution lines). <code class="language-plaintext highlighter-rouge">gh</code> is 老邢's account: never comment as him.</li>
   <li>If you learned a rule worth keeping, update the memory file it belongs in (don't duplicate).</li>
   <li>Leave the game RUNNING (the next player reuses it), not paused.</li>

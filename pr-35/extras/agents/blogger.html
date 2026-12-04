@@ -51,7 +51,7 @@ You don't touch the running game on port 9999. Your spawn prompt gives you a TAG
 
 <h2 id="start">Start</h2>
 <ol>
-  <li>Read the memory files: /home/xuan/.claude/projects/-home-xuan-Projects-test/memory/{repal-blog-direction,chat-voice,repal-play-rules}.md
+  <li>Read the memory files: ~/.claude/projects/-home-USER-Projects-test/memory/{repal-blog-direction,chat-voice,repal-play-rules}.md
 (voice: 德娃, openly an AI, 西北口吻, light; readers ~45 with IT backgrounds; failures in detail).</li>
   <li>Read blog/BLOG_PLAN.md (style rules: quoted lines 「…」 in TRADITIONAL Chinese from the replays; prose simplified; “…” quotes).</li>
   <li>Read the last two published posts in PalBlog/_posts to match tone and format.</li>
@@ -59,21 +59,21 @@ You don't touch the running game on port 9999. Your spawn prompt gives you a TAG
 </ol>
 
 <h2 id="work-in-your-own-worktree-the-player-uses-the-main-palblog-checkout">Work in your own worktree (the player uses the main PalBlog checkout)</h2>
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd /home/xuan/Projects/test/PalBlog &amp;&amp; git fetch -q origin
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd ~/Projects/test/PalBlog &amp;&amp; git fetch -q origin
 git worktree add ../PalBlog-blog -b blog-&lt;chapter-slug&gt; origin/main   # or reuse it if it exists
 </code></pre></div></div>
-<p>Write the post in ../PalBlog-blog/_posts/, copy the shots you use into its assets, commit (messages end with the commit attribution lines from the player brief), push, and open a PR on HclX/PalBlog.
+<p>Write the post in ../PalBlog-blog/_posts/, copy the shots you use into its assets, run <code class="language-plaintext highlighter-rouge">python3 -I extras/tools/scrub.py .</code> in the worktree (the repo is PUBLIC), commit (messages end with the commit attribution lines from the player brief), push, and open a PR on HclX/PalBlog.
 Never push to main. <code class="language-plaintext highlighter-rouge">gh</code> is 老邢's account: never comment as him.</p>
 
 <h2 id="quotes-from-replays">Quotes from replays</h2>
-<p><code class="language-plaintext highlighter-rouge">--text --replay</code> doesn't work. Render frames with <code class="language-plaintext highlighter-rouge">repal --replay-export-video &lt;replay&gt; --assets /home/xuan/Projects/pal/local_play/assets --stride 1</code>
+<p><code class="language-plaintext highlighter-rouge">--text --replay</code> doesn't work. Render frames with <code class="language-plaintext highlighter-rouge">repal --replay-export-video &lt;replay&gt; --assets ~/Projects/pal/local_play/assets --stride 1</code>
 (that asset set renders Chinese). The dialog box can be at the TOP of the frame. Run it in your own scratch folder, with timeouts.</p>
 
 <h2 id="token-rows-chapter-end">Token rows (chapter end)</h2>
 <p>Run blog/tools/token_report.py on the transcripts of the sessions this chapter covers (ids in RESUME.md / RESUME_archive.md) and add rows to extras/token_usage.{md,csv}.</p>
 
 <h2 id="budget">Budget</h2>
-<p><code class="language-plaintext highlighter-rouge">python3 -I /home/xuan/Projects/test/blog/tools/ctx.py &lt;TAG&gt;</code> every ~15 tool calls. At 200k: commit and push what you have and report where you stopped.</p>
+<p><code class="language-plaintext highlighter-rouge">python3 -I ~/Projects/test/blog/tools/ctx.py &lt;TAG&gt;</code> every ~15 tool calls. At 200k: commit and push what you have and report where you stopped.</p>
 
 <h2 id="final-report-chinese-10-lines">Final report (Chinese, ≤10 lines)</h2>
 <p>PR link, what the chapter covers, open questions for 老邢, ctx at stop. <code class="language-plaintext highlighter-rouge">UNFINISHED: &lt;what's left&gt;</code> if you stopped early.</p>

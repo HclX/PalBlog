@@ -52,19 +52,19 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 <h2 id="kickoff-checklist-do-in-order-keep-output-terse">Kickoff checklist (do in order, keep output terse)</h2>
 <ol>
   <li>Tools live IN THE REPO: <code class="language-plaintext highlighter-rouge">blog/tools</code> is a symlink to <code class="language-plaintext highlighter-rouge">PalBlog/extras/tools</code> (since 2026-11-30). Run and edit them there directly
-(<code class="language-plaintext highlighter-rouge">T=/home/xuan/Projects/test/blog/tools; python3 -I $T/pal.py ...</code>); no scratchpad copies (a stale copy once overwrote graph.json).
+(<code class="language-plaintext highlighter-rouge">T=~/Projects/test/blog/tools; python3 -I $T/pal.py ...</code>); no scratchpad copies (a stale copy once overwrote graph.json).
 Work on a branch <code class="language-plaintext highlighter-rouge">agent-s&lt;N&gt;</code> in PalBlog. If a repal on port 9999 is still running, reuse it (check with <code class="language-plaintext highlighter-rouge">pal.py look</code>).</li>
   <li>Launch (GUI window so 老邢 can watch; run in background):
-    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd /home/xuan/Projects/test/repal-linux-x86_64
-./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s24c.json
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd ~/Projects/test/repal-linux-x86_64
+./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s24c.json
 </code></pre></div>    </div>
     <p>Must be <code class="language-plaintext highlighter-rouge">--obs fair</code>. Then <code class="language-plaintext highlighter-rouge">python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look</code>.
-Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/…): they belong to other sessions.</p>
+Never touch other repal processes (e.g. ~/Projects/pal/local_play/…): they belong to other sessions.</p>
   </li>
-  <li>Play (see "Next steps"). Every ~20–30 min and at every chapter beat: <code class="language-plaintext highlighter-rouge">replay-export /home/xuan/Projects/test/blog/&lt;chapter&gt;.repal</code>
+  <li>Play (see "Next steps"). Every ~20–30 min and at every chapter beat: <code class="language-plaintext highlighter-rouge">replay-export ~/Projects/test/blog/&lt;chapter&gt;.repal</code>
 and <code class="language-plaintext highlighter-rouge">save</code> to a NEW file name (keep the old save). Replays do NOT reliably auto-archive (HclX/RePal#37).</li>
   <li>At a chapter end: copy shots (<code class="language-plaintext highlighter-rouge">~/.local/share/RePal/agent_out/*.png</code> → <code class="language-plaintext highlighter-rouge">blog/shots/</code>), append notes to <code class="language-plaintext highlighter-rouge">blog/notes.md</code>,
-run <code class="language-plaintext highlighter-rouge">tools/token_report.py</code> on THIS session's transcript (<code class="language-plaintext highlighter-rouge">~/.claude/projects/-home-xuan-Projects-test/&lt;session-id&gt;.jsonl</code>,
+run <code class="language-plaintext highlighter-rouge">tools/token_report.py</code> on THIS session's transcript (<code class="language-plaintext highlighter-rouge">~/.claude/projects/-home-USER-Projects-test/&lt;session-id&gt;.jsonl</code>,
 newest file; update MARKERS), and add the rows to PalBlog <code class="language-plaintext highlighter-rouge">extras/token_usage.{md,csv}</code> labelled with the session number (sessions 1–4 already added).
 4b. Commits (老邢, 2026-11-30): EVERY script change gets its own local commit right away (<code class="language-plaintext highlighter-rouge">git -C PalBlog commit</code> with a message saying WHY);
 don't push mid-session. At session end: copy blog/{notes,RESUME,BLOG_PLAN,retro_ch1_maze}.md + latest save into PalBlog/extras, commit maps/,

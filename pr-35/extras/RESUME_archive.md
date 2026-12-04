@@ -82,7 +82,7 @@
 
 ## Session 14 state (2026-12-02, read this FIRST)
 - Launch save: `blog/agent_play_ch3_s14c.json` (2F (1296,1864), north of the stone-lantern wall). Li L14, Ling'er L11, Yueru L14 (MP 74/196), $14.7k.
-  Launch command as above but with `--save /home/xuan/Projects/test/blog/agent_play_ch3_s14c.json`; save/replay names are relative to agent_out (no `agent_out/` prefix, it doubles).
+  Launch command as above but with `--save ~/Projects/test/blog/agent_play_ch3_s14c.json`; save/replay names are relative to agent_out (no `agent_out/` prefix, it doubles).
 - SETTLED by 老邢: plates are ONE-SHOT (step once = door opens for good). The release's agent-skill/SKILL.md "two-way toggle" line is wrong.
   All my toggle bookkeeping from s9–s13 was noise. Every door with a stepped plate is open: all 8 on 2F, 1138 on 1F. Stop thinking about plates on my side.
 - The 2F hidden region ('~') = west strip (stairs 1296/1297, flame 1355) + north room (zombies, chest 1398) + south stone-lantern corridor (flame 1354, chest 1394).
@@ -242,7 +242,7 @@
 - pal.py only prints the LAST dialogue line of a batch: for story scenes send `continue` one per call and print logs, or lines are lost (Old Man Zhang's talk was partly lost; recover from replay).
 
 ## Session 2 end state (2026-11-28, read this first)
-- Resume: `--save /home/xuan/Projects/test/blog/agent_play_ch2_chamber2.json` (fair mode, updated exe). Snake Chamber peninsula (416,784), portal 675 just SE.
+- Resume: `--save ~/Projects/test/blog/agent_play_ch2_chamber2.json` (fair mode, updated exe). Snake Chamber peninsula (416,784), portal 675 just SE.
   Li Lv10, Yueru Lv9, $3066. Li MP low (75/193): restore first. Used up: Repel Incense, Dragon's Saliva, 2 Royal Jelly, most Mouseberries/Spirit pills.
   Still have Mystic Lingzhi (MP+260): keep for the boss.
 - Replays: blog/ch8_cave{,_part1,_part2,_part3}.repal. Saves: ..._snake/_chamber/_west/_hallA.json.
@@ -263,7 +263,7 @@
 - Fair mode facts: enemy names visible, HP null; exits appear as kind "exit" events with no hint; save/replay paths must be relative (agent_out/).
 - Blog angle for 第八回: switch to fair mode (blind), auto-battle crashing on null HP, writing an explorer, the explorer walking into portals,
   `goto` taking world not screen coords, discovering a closed loop. Shots: none taken this session yet (take HD shots next time).
-- Token note: session 2 transcript = ~/.claude/projects/-home-xuan-Projects-test/b705a438-64ae-493d-b1fd-2f7b03b9f8ad.jsonl (if present) for token_report.
+- Token note: session 2 transcript = ~/.claude/projects/-home-USER-Projects-test/b705a438-64ae-493d-b1fd-2f7b03b9f8ad.jsonl (if present) for token_report.
 
 ## Game state (end of session 1, 2026-11-28)
 - Save `blog/agent_play_ch2_cave.json`: Ch2, 隐龙窟 East Passage, before the snake-demon boss. Li Lv8, 林月如 Lv7, ~1,700 cash. Ling'er has left the party.
@@ -278,7 +278,7 @@
 - Side quests: 小玉 (rich man's daughter, Suzhou south gate), 小慧 (Old Man Zhang's granddaughter, hunter hut).
 - Later: generic dungeon-navigation retro → append to `retro_ch1_maze.md`.
 
-## Blog (HclX/PalBlog, local clone /home/xuan/Projects/test/PalBlog)
+## Blog (HclX/PalBlog, local clone ~/Projects/test/PalBlog)
 - All PRs #1–#13 merged. Workflow: every change via PR (preview at https://hclx.github.io/PalBlog/pr-<N>/, link auto-commented).
   Small fixes: I fix; 老邢 merges (my `gh pr merge` is permission-blocked). Content changes: update PR, wait for his review.
 - Style: game dialogue in 「」/『』 stays Traditional; prose + names outside quotes Simplified; prose quotes “”; code untouched.
