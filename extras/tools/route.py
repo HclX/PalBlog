@@ -12,6 +12,7 @@ src = open(os.path.join(HERE, "mmpath.py")).read().replace("\nmain()\n", "\n")
 mmp = {"__file__": os.path.join(HERE, "mmpath.py"), "__name__": "mmp"}; exec(compile(src, "mmpath.py", "exec"), mmp)
 D = mmp["D"]
 
+FIGHTER = os.environ.get("ROUTE_FIGHTER", "fw.py")
 def req(f, c): f.write(c + "\n"); f.flush(); return json.loads(f.readline())
 s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
 r = req(f, "look"); sc = r["scene"]["id"]; M = mmp["Map"](sc); M.absorb(r)
@@ -22,9 +23,13 @@ while i < len(steps) and time.time() - t0 < 150:
     req(f, steps[i]); r = req(f, "look")
     if r.get("mode") != "explore":
         if "battle" in (r.get("mode") or ""):
-            s.close(); out = subprocess.run([sys.executable, "-I", os.path.join(HERE, "fw.py")], capture_output=True, text=True, timeout=110).stdout
-            print("  fight:", out.strip().splitlines()[-1][:90] if out.strip() else "?")
-            s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
+            for _try in range(4):  # ROUTE_FIGHTER=flee.py: run from every fight; on a wipe take the in-game retry and run again
+                s.close(); out = subprocess.run([sys.executable, "-I", os.path.join(HERE, FIGHTER)], capture_output=True, text=True, timeout=110).stdout
+                print("  fight:", out.strip().splitlines()[-1][:110] if out.strip() else "?")
+                s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
+                r = req(f, "look")
+                if r.get("mode") != "choice": break
+                print("  wipe -> retry:", (r.get("prompt") or {}).get("text")); req(f, "yes")
             for _ in range(3):
                 r = req(f, "look")
                 if r.get("mode") == "explore": break
