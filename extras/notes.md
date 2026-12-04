@@ -372,3 +372,12 @@
 - Verdict for the blog: the numbers are fine; we played badly. Poison carried from earlier fights, a healer told to never attack, and an auto-heal that only
   asked the one hero with no MP. "No healing source" was false: Ling'er's Five-Qi Harmony was in her spell list all along.
 - Lead from 老邢's walkthrough lookup (said honestly in the blog): after the cure, talk to Herb Boy A-Bao (npc 898, s52) again: medicine shop (还神丹).
+
+## Session 26 (2026-12-04): tool fixes + the walk out (stopped early: quota)
+- pal.choose rewritten from the s25 diagnostic (poison cures, group spells, Five-Qi, sane field heal), then per 老邢: tactics table, focus fire, steal, battles.jsonl.
+- New lists: tools/maps/items.md and skills.md (kb.py). Li has Cloud-Stealing Hand 377 (飞龙探云手). Ling'er has all five elements single + four group spells.
+- Glutinous Rice x2 cured the Corpse poison in the field. Sachets on Li + Yueru.
+- Walk out: 2F 1294 -> 1F pocket (a `sw` from (448,944) walks back up the 1133 stairs) -> loop -> tomb door. Fights won: 2 on 1F, Zombie Soldier B, Flying Head x3 and two more at the door.
+  The s64 door ditch: three times a `sw` (mmpath's path) dropped us back into the tomb; nw 6 first.
+- Cost: the new auto-battle burned all MP (Ling'er 23, Yueru 43) in ~5 fights. Damage was fine; the MP budget wasn't. Next: reserve MP for heals when far from supplies.
+- Shots: s26_s64a.png (Flying Heads), s26_s64b.png (tomb door ditch), s26_s64c.png (trench maze). Save ch3_s26a; replays ch3_s26a/b.

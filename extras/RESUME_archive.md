@@ -336,3 +336,18 @@
   Yueru's Coin Dart costs 1 MP. Avoid s54 wasps and s61 zombies; random-encounter-free maps so far: s54 (besides wasps), s55, towns.
 - Target unchanged: tomb 2F plate 1342 behind door 1313.
 
+## Session 24 state (2026-12-04, read this FIRST)
+- Started from a load of s19c (White River clinic; sessions 20-23 discarded). Game RUNNING on 9999, explore, 1F tomb lane under the 1133 stairs (560,984). Not paused.
+  Save `agent_play_ch3_s24c.json` (same spot): Li 169/333 MP3, Ling'er 199/345 MP117, Yueru 262/382 MP81, Meng Po's Soup x8, no herbs. Jade Buddha Pearl now on Ling'er.
+  Other saves: s24a = s64 tomb grounds (416,1840) 231/326/268, Ling'er MP177; s24b = 2F (288,1120) just up from 1133. Replays ch3_s24a/b.repal.
+- Walk-in worked: clinic -> s64 -> tomb -> 1133 pocket -> 2F with flee on every fight (mmpath/route.py + ROUTE_FIGHTER=flee.py). Cost ~550 HP + 120 Ling'er MP.
+  Fights won: lone Cleaver Hag on s61 (cost ~400 HP! never fight her), Ghost Lantern (free), Ghost Lantern + 2 Zombies blocking the pocket cell (304,1000) (~240 HP).
+- FLEE IS NOT FREE in the tomb: enemies hit before you escape. 2F Zombie Soldier x3 flee cost 290 HP; 1F Zombie x3 flee ~160. Encounters every ~10 steps on 2F north, almost all packs of 3.
+- pal.choose changed: Ling'er never casts Flame Spell (MP = heals only); Yueru throws Coin Dart (344, 1 MP + 500 Wen) at tough packs when MP >= 40. Untested in battle yet.
+- New facts: 2F exit 1294 (320,1104) -> 1F (448,944), the SAME 1133 pocket (no new area). Door-1313 alcove (528,1144) is a dead end (all 4 directions blocked).
+  From (496,1160) the 2F view shows plate 1342 ne/se ~4-6 beyond a wall, zombie 1357 + flame 1356 in a corridor to the SW ("not connected"), chest 1396 se24.
+  1F pocket walked: (288,864) sw 7 -> corner (176,920) dead end; (320,992) se 7 -> lane (432,1048) ne 8 -> (560,984) dead end (lane under the stairs, nw back to 1133).
+- Open problem unchanged: no healing source in reach; MP only refills on level-ups (Ling'er L13 EXP 164, next maybe ~430). I stopped at ~45-60% HP / Ling'er 36% MP
+  instead of pushing on. Decision needed: push into the 2F north with the 8 soups as buffer, or another plan.
+- Target unchanged: 2F plate 1342 behind door 1313. Untested leads: 2F arrival (288,1120) ne 6 / nw 1, (384,1168) nw 7; unseen plates 1340/1341/1344-1348, doors 1309/1311/1317-1325, 1F exit 1137.
+

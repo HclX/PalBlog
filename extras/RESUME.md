@@ -46,6 +46,20 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 26 state (2026-12-04, short: quota stop)
+- Game RUNNING on 9999, explore, s64 Graveyard & Tomb Exterior (368,248), on the trench maze just outside the tomb door. Not paused.
+  Save `agent_play_ch3_s26a.json` (same spot): Li 183/333 MP3, Ling'er 244/345 MP2, Yueru 96/382 MP2 (poisoned again). Soup x10. Replays ch3_s26a/b.repal.
+- NO MP left: the new choose() spent everything in 4 exit fights. Flee (ROUTE_FIGHTER=flee.py) on the walk to White River.
+- Target: walk s64 -> 1250 (352,1872) -> s63 -> 1230 -> s61 -> 1200 -> s54 -> 924 -> s49 -> 803 -> s52, re-talk Herb Boy A-Bao (npc 898): medicine shop? (lead from 老邢's lookup).
+  mmpath's stitched mm_64 is wrong at (368,248): `sw` blocked (marked). Walk by shot: s64 is a trench maze of raised tile paths with terracotta soldiers.
+  The s64 arrival (608,240) sits in a ditch: any `sw` from it re-enters the tomb; go nw 6 to (512,192) first.
+- Tools (s26): pal.choose rewritten (Purify 306, Five-Qi 300, Samadhi 328 / Thunder 316, Yueru 337 at 3+ enemies, Li cure items, field heal via Ling'er/Yueru,
+  ENEMY tactics table (focus/avoid -> flee), Li steal 377, battles.jsonl action log). kb.py regenerates maps/items.md + maps/skills.md (rerun after loot/level-ups).
+  Raw socket scripts: the server sends a greeting line first (read it, or replies are off by one).
+- Sachets (poison res +20%) now on Li and Yueru (Iron Bracers / Jade Bangle back in the bag).
+- Exit route that worked: 2F `goto 1294` -> 1F (448,944); route.py "se 7" "sw 7" "nw 7" "sw 3" "sw 3" "se 8" "sw 3" "se 2" "ne 15" "se 2" -> (608,1040);
+  then "se 7" "sw 4" "nw 3" "sw 16" "se 9" "ne 2" "se 20" "sw 9" "se 36" "ne 22" "nw 13" "sw 2" "nw 3" -> (1344,1520), `ne` out.
+
 ## Session 25 state (2026-12-04, COMBAT DIAGNOSTIC, read this FIRST)
 - Game RUNNING on 9999, explore, 2F arrival area (384,1136) (I wandered up the 1133 stairs while pacing for encounters). Not paused.
   Save `agent_play_ch3_s25b.json` (same spot): Li 333/333 MP3, Ling'er 237/345 MP23, Yueru 353/382 MP45, Soup x9. Replays ch3_s25a/b.repal.
@@ -65,20 +79,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   post-fight field heal only uses Li 296 (Li has 3 MP) -> it never heals. Fix these before the next auto-run.
 - Enemy statuses: battle JSON has `statuses`/`poisons` per enemy, but a Soul-Forgetting Flower (`item 127 2`) showed nothing in JSON/feed/screen and the
   zombie kept acting. The bag tags the flower "1 ally", so the throw may target allies: unverified.
-
-## Session 24 state (2026-12-04, read this FIRST)
-- Started from a load of s19c (White River clinic; sessions 20-23 discarded). Game RUNNING on 9999, explore, 1F tomb lane under the 1133 stairs (560,984). Not paused.
-  Save `agent_play_ch3_s24c.json` (same spot): Li 169/333 MP3, Ling'er 199/345 MP117, Yueru 262/382 MP81, Meng Po's Soup x8, no herbs. Jade Buddha Pearl now on Ling'er.
-  Other saves: s24a = s64 tomb grounds (416,1840) 231/326/268, Ling'er MP177; s24b = 2F (288,1120) just up from 1133. Replays ch3_s24a/b.repal.
-- Walk-in worked: clinic -> s64 -> tomb -> 1133 pocket -> 2F with flee on every fight (mmpath/route.py + ROUTE_FIGHTER=flee.py). Cost ~550 HP + 120 Ling'er MP.
-  Fights won: lone Cleaver Hag on s61 (cost ~400 HP! never fight her), Ghost Lantern (free), Ghost Lantern + 2 Zombies blocking the pocket cell (304,1000) (~240 HP).
-- FLEE IS NOT FREE in the tomb: enemies hit before you escape. 2F Zombie Soldier x3 flee cost 290 HP; 1F Zombie x3 flee ~160. Encounters every ~10 steps on 2F north, almost all packs of 3.
-- pal.choose changed: Ling'er never casts Flame Spell (MP = heals only); Yueru throws Coin Dart (344, 1 MP + 500 Wen) at tough packs when MP >= 40. Untested in battle yet.
-- New facts: 2F exit 1294 (320,1104) -> 1F (448,944), the SAME 1133 pocket (no new area). Door-1313 alcove (528,1144) is a dead end (all 4 directions blocked).
-  From (496,1160) the 2F view shows plate 1342 ne/se ~4-6 beyond a wall, zombie 1357 + flame 1356 in a corridor to the SW ("not connected"), chest 1396 se24.
-  1F pocket walked: (288,864) sw 7 -> corner (176,920) dead end; (320,992) se 7 -> lane (432,1048) ne 8 -> (560,984) dead end (lane under the stairs, nw back to 1133).
-- Open problem unchanged: no healing source in reach; MP only refills on level-ups (Ling'er L13 EXP 164, next maybe ~430). I stopped at ~45-60% HP / Ling'er 36% MP
-  instead of pushing on. Decision needed: push into the 2F north with the 8 soups as buffer, or another plan.
-- Target unchanged: 2F plate 1342 behind door 1313. Untested leads: 2F arrival (288,1120) ne 6 / nw 1, (384,1168) nw 7; unseen plates 1340/1341/1344-1348, doors 1309/1311/1317-1325, 1F exit 1137.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.
