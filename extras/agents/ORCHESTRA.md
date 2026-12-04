@@ -23,6 +23,10 @@
 Mon–Fri: nobody watches unless 老邢 says so → tell the player "nobody is watching (weekday): headless/fast". Weekends or when he says he's watching → "老邢 is watching".
 When he's away and asks to see: send the player's HD shots with SendUserFile.
 
+## PRs (老邢, 2026-12-04)
+- Play-note/tool PRs from players: the main agent checks them (scrub.py clean, no emails/keys/personal info: the repo is PUBLIC) and merges them itself. 老邢 doesn't review these.
+- Blog post PRs from the blogger: 老邢 reviews. Never merge a post PR yourself.
+
 ## Safety
 - One player at a time (one game, port 9999). A blogger never touches the game.
 - Subagents can't ask 老邢; they stop and report instead. Bug issues on HclX/RePal only when 老邢 says so.

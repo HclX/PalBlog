@@ -8,7 +8,7 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
 1. Read these memory files (they are the rules; follow them exactly):
    ~/.claude/projects/-home-USER-Projects-test/memory/{repal-play-rules,repal-playthrough,repal-look-at-screen,repal-blog-direction}.md
 2. Read ~/Projects/test/blog/RESUME.md (kickoff checklist + latest session state). Older states: blog/RESUME_archive.md, only if needed.
-3. In PalBlog, check out a branch `agent-s<N>` from the previous agent branch. Reuse a running repal on port 9999 if `pal.py look` answers;
+3. In PalBlog, check out a branch `agent-s<N>` from origin/main (play-note PRs target main; the main agent merges them). Reuse a running repal on port 9999 if `pal.py look` answers;
    otherwise launch it as RESUME says (background, GUI, `--obs fair`, latest save). Never touch other repal processes.
 
 ## Play
