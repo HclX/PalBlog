@@ -1,6 +1,7 @@
 # watch.py SECS [ID ...]: poll `look` and print moving events' positions when they change
 # (default: every npc in view). Prints each id's x/y range at the end (add -v for every move).
 import json,socket,sys,time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("r",encoding="utf-8")
 def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 V='-v' in sys.argv

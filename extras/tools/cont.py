@@ -1,5 +1,6 @@
 # cont.py N: advance dialogue N times (1.5 s apart), printing each line; stops when not in dialog
 import json,socket,sys,time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("r",encoding="utf-8")
 def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 r=raw("look")

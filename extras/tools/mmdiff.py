@@ -4,6 +4,7 @@
 # Why (session 14): the engine marks floor it can't reach on foot as '~'. If doors count, stepping a plate
 # flips a whole room between '.' and '~' -> a clean test of what each plate does, without reading the picture.
 import json, socket, sys, time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 def req(f, s, c): s.sendall((c + "\n").encode()); return json.loads(f.readline())
 def grid(r):
     m = r.get("minimap") or {}; o = m.get("origin") or {}; out = {}

@@ -1,2 +1,3 @@
 __pycache__/
 extras/tools/play_log.jsonl
+extras/tools/paused.flag

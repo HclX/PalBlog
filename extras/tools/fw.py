@@ -1,5 +1,6 @@
 # fw.py: watched fight. Each turn: party HP/MP, chosen action, battle log lines. Stops at victory/dialog/choice. 100 s cap.
 import json,socket,time,sys
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 sys.argv=[sys.argv[0]]; sys.path.insert(0,__import__("os").path.dirname(__import__("os").path.abspath(__file__))); import pal
 s=socket.create_connection(('127.0.0.1',9999),timeout=30);f=s.makefile('r')
 def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())

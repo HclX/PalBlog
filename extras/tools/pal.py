@@ -4,6 +4,10 @@
 Compact by default: dialog lines, errors, and final status line."""
 import json, socket, sys, time, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; track.py lives here
+import pauseguard; pauseguard.LAZY = True  # resume per command below (HclX/RePal#53)
+# Commands that don't advance the game: safe while paused. Anything else resumes first.
+SAFE_PAUSED = {"look", "l", "map", "minimap", "shot", "screenshot", "ss", "think", "items", "bag",
+               "save", "replay-export", "lang", "pause", "help", "status", "log"}
 
 def main():
     flags = {a for a in sys.argv[1:] if a in ("-e", "-f", "-m")}
@@ -20,6 +24,11 @@ def main():
     import os
     logf = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "play_log.jsonl"), "a")
     def raw(cmd):
+        verb = cmd.split()[0] if cmd.split() else ""
+        if pauseguard.is_paused() and verb not in SAFE_PAUSED and verb != "resume":
+            sock.sendall(b"resume\n"); json.loads(f.readline()); pauseguard.set_paused(False)
+            print("  [auto-resume before", repr(cmd) + "]")
+        if verb in ("pause", "resume"): pauseguard.set_paused(verb == "pause")
         sock.sendall((cmd + "\n").encode())
         r = json.loads(f.readline())
         sc = r.get("scene") or {}

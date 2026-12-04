@@ -5,6 +5,7 @@
 # dialogue or scene change and says so. Records every cell + its open directions
 # to maps/maze_<scene>.json so I can draw the maze afterwards (cfmap.py).
 import json, os, socket, sys, time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 D = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 40
 HERE = os.path.dirname(os.path.realpath(__file__))
 s = socket.create_connection(("127.0.0.1", 9999), timeout=30); f = s.makefile("r", encoding="utf-8")

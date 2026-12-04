@@ -3,6 +3,7 @@
 # Stops on: dialogue/story, a step that doesn't move (prints where), scene change, 150 s wall clock.
 # Why: replaying an old route through a high-encounter maze took 3 tool calls per segment with cf.py + fw.py.
 import json, os, socket, subprocess, sys, time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 HERE = os.path.dirname(os.path.realpath(__file__))
 sys.argv, args = sys.argv[:1] + ["look"], sys.argv[1:]
 import importlib.util

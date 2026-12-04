@@ -1,5 +1,6 @@
 # ww.py DIR N : walk N single steps in DIR on one connection, looking after each; print deer/other events
 import json,socket,sys,time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("r",encoding="utf-8")
 def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 t0=time.time()

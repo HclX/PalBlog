@@ -1,4 +1,5 @@
 import json, socket, sys, time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 # ride.py pad1 [pad2 ...]: ride pads in order (touch trigger), print landing + nearby pads + statue dists
 sock = socket.create_connection(("127.0.0.1", 9999), timeout=120); f = sock.makefile("r", encoding="utf-8"); f.readline()
 def send(c):

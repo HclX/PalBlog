@@ -9,6 +9,7 @@
 # Why: in the tomb the minimap DOES draw walls; reading the staggered ASCII by eye cost ~10 calls, and one
 # window (320x200) is too small to plan across. Stitching every window lets me plan across the whole floor.
 import json, os, socket, sys, time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 from collections import deque
 
 HERE = os.path.dirname(os.path.realpath(__file__))
