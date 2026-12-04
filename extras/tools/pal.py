@@ -210,6 +210,8 @@ def choose(b):
     tgt = min(ens, key=lambda e: ((e.get("hp") or 0), e["slot"]))["slot"] if ens else 0  # fair mode: hp None -> focus lowest slot
     low = sorted([x for x in heroes if not x.get("ko") and x["hp"] < x["max_hp"] * 0.45], key=lambda x: x["hp"] / x["max_hp"])
     if not h: return f"attack {tgt}"
+    ko = [x for x in heroes if x.get("ko")]
+    if ko: return f"item 97 {ko[0]['idx']}"  # Meng Po's Soup revives at 50% HP (s18: herbs ran out, soup x26)
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or any(k in (e.get("name") or "") for e in ens for k in BOSS)
     if h.get("role_id") == 1:
         if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
