@@ -204,34 +204,53 @@ SEENUI = []; LV0 = {}; SHOT = set()
 BOSS = ("Half-Serpent", "Demon", "Hydra", "Ling'er", "King", "Queen", "Zhixiu", "Master")
 BEE = [12]
 NOITEM = set()  # item ids the engine refused (none left); s21: choose() kept sending Meng Po's Soup with 0 in the bag
-def choose(b):
+POISON_ITEM = {552: 75}  # s26: Glutinous Rice cures Corpse (552); Cleansing Talisman (64) cures Crimson/Corpse/Miasma
+POISON_TICK = {551: 7, 552: 12, 553: 20}  # s25: HP lost per hero per BATTLE round (no drain in the field)
+def choose(b, party=None):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
+    pz = {p.get("idx"): p.get("poisons") or [] for p in party or []}
+    for x in heroes: x.setdefault("poisons", pz.get(x.get("idx"), []))
     h = next((x for x in heroes if x.get("idx") == idx), None)
     ens = [e for e in b.get("enemies") or [] if e.get("alive")]
     tgt = min(ens, key=lambda e: ((e.get("hp") or 0), e["slot"]))["slot"] if ens else 0  # fair mode: hp None -> focus lowest slot
-    low = sorted([x for x in heroes if not x.get("ko") and x["hp"] < x["max_hp"] * 0.45], key=lambda x: x["hp"] / x["max_hp"])
+    alive = [x for x in heroes if not x.get("ko")]
+    low = sorted([x for x in alive if x["hp"] < x["max_hp"] * 0.45], key=lambda x: x["hp"] / x["max_hp"])
+    hurt = [x for x in alive if x["hp"] < x["max_hp"] * 0.6]
+    pois = sorted([x for x in alive if x["poisons"]], key=lambda x: -sum(POISON_TICK.get(q, 10) for q in x["poisons"]))
     if not h: return f"attack {tgt}"
     ko = [x for x in heroes if x.get("ko")]
     rev = next((i for i in (97, 95) if i not in NOITEM), None)  # Meng Po's Soup (50% HP), then Soul-Reviving Incense (10%)
     if ko and rev: return f"item {rev} {ko[0]['idx']}"
-    tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or any(k in (e.get("name") or "") for e in ens for k in BOSS)
+    isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
+    tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or isboss
     if h.get("role_id") == 1:
+        # s25: poison ticks were 80% of tomb damage and her heals/fire are the party's real weapons (s24 "heals only" rule was wrong)
+        if len(hurt) >= 2 and h["mp"] >= 40: return "magic 300"
         if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
-        isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
-        # s24: her 297 heal is the party's ONLY healing (no shops/beds in reach): no attack spells at all
+        if pois and len(ens) <= 2 and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
+        if len(ens) >= 3 and h["mp"] >= 16 + 10: return "magic 328"
+        if (len(ens) >= 2 or isboss) and h["mp"] >= 7 + 10: return f"magic 316 {tgt}"
+        if pois and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
         return f"attack {tgt}"
     if h.get("role_id") == 2:
         if low and h["mp"] >= 18 and low[0]["hp"] < low[0]["max_hp"] * 0.4: return f"magic 298 {low[0]['idx']}"
-        if h["mp"] >= 18 and any(k in (e.get("name") or "") for e in ens for k in BOSS): return f"magic 340 {tgt}"
-        if h["mp"] >= 180 and len(ens) >= 4: return "magic 337"  # s19: no shops near the tomb, MP is the only healing
-        if h["mp"] >= 40 and tough: return f"magic 344 {tgt}"  # s24: Coin Dart = 1 MP + 500 Wen; we have $18k and nothing to buy
+        if h["mp"] >= 18 and isboss: return f"magic 340 {tgt}"
+        if len(ens) >= 3 and h["mp"] >= 7 + 18: return "magic 337"  # s25: Sword-Qi Finger 7 MP hits all; old >=180 gate never fired
+        if h["mp"] >= 40 and tough: return f"magic 344 {tgt}"  # s24: Coin Dart = 1 MP + 500 Wen
         return f"attack {tgt}"
-    boss = any(k in (e.get("name") or "") for e in ens for k in BOSS) or any((e.get("max_hp") or 0) >= 250 for e in ens)
+    boss = isboss or any((e.get("max_hp") or 0) >= 250 for e in ens)
     if boss and h["mp"] >= 28 and not low: return f"magic 349 {tgt}"
     if len(ens) >= 4 and not low and BEE[0] > 0: BEE[0] -= 1; return "item 115"
     if low and h["mp"] >= 40 and low[0]["hp"] < low[0]["max_hp"] * 0.35: return f"magic 296 {low[0]['idx']}"
     if low and not any(x.get("role_id") == 1 and x["mp"] >= 10 and not x.get("ko") for x in heroes):
         return "ITEMHEAL"
+    # s26: Li has ~3 MP; with no Ling'er MP to Purify, he spends cure items on heavy poison (>=19 HP/round on one hero)
+    lingmp = any(x.get("role_id") == 1 and x["mp"] >= 7 and not x.get("ko") for x in heroes)
+    heavy = [x for x in pois if sum(POISON_TICK.get(q, 10) for q in x["poisons"]) >= 19]
+    if heavy and not lingmp:
+        q = heavy[0]["poisons"]; it = POISON_ITEM.get(q[0]) if len(q) == 1 else None
+        for i in ([it] if it else []) + [64]:
+            if i not in NOITEM: return f"item {i} {heavy[0]['idx']}"
     if boss and h["mp"] >= 10: return f"magic 345 {tgt}"
     return f"attack {tgt}"
 def fight(send, r):
@@ -266,7 +285,7 @@ def fight(send, r):
         if m != "battle":
             break
         b = r.get("battle") or {}
-        act = choose(b)
+        act = choose(b, r.get("party"))
         if act == "ITEMHEAL":
             r2 = None
             for it in ("金創藥", "蜂王蜜", "鼠兒果", "醃肉", "止血草", "水果"):
@@ -284,13 +303,20 @@ def fight(send, r):
         r = r2
         for l in r.get("log") or []:
             if isinstance(l, str) and any(k in l for k in LOOT): msgs.append(l.replace("\n", ""))
-    for _ in range(4):
+    for _ in range(4):  # s26 field heal: Li has no MP; ask Ling'er (300 all / 297) and Yueru (298). Never Li.
         if r.get("mode") != "explore": break
-        low = [p for p in r.get("party") or [] if p["hp"] < p["max_hp"] * 0.55]
-        li = next((p for p in r.get("party") or [] if p.get("role_id") == 0), None)
-        if not low or not li: break
-        if li.get("mp", 0) >= 60: r = send(f"magic 296 {low[0]['idx']} {li['idx']}")
-        else: r = send(f"use 99 {low[0]['idx']}")
+        pt = r.get("party") or []
+        low = sorted([p for p in pt if p["hp"] < p["max_hp"] * 0.6], key=lambda p: p["hp"] / p["max_hp"])
+        if not low: break
+        ling = next((p for p in pt if p.get("role_id") == 1 and p["hp"] > 0), None)
+        yue = next((p for p in pt if p.get("role_id") == 2 and p["hp"] > 0), None)
+        if len(low) >= 2 and ling and ling["mp"] >= 40: c = f"magic 300 {low[0]['idx']} {ling['idx']}"
+        elif ling and ling["mp"] >= 10 + 7: c = f"magic 297 {low[0]['idx']} {ling['idx']}"
+        elif yue and yue["mp"] >= 18: c = f"magic 298 {low[0]['idx']} {yue['idx']}"
+        else: break
+        r2 = send(c); msgs.append(f"[heal {c}{' ERR ' + str(r2.get('error')) if r2.get('error') else ''}]")
+        if r2.get("error"): break
+        r = r2
     if r.get("mode") == "explore":
         import track; r0 = r; track.bag_diff(send("bag")); r = r0
     hp = " ".join(f"{p['name']}:{p['hp']}/{p['max_hp']}" for p in r.get("party") or [])
