@@ -235,6 +235,8 @@ def choose(b):
     return f"attack {tgt}"
 def fight(send, r):
     import os
+    if os.environ.get("PAL_NOFIGHT"):  # s22: a bare `look` auto-fought (and lost) a zombie that bumped into us
+        print("  [BATTLE started: PAL_NOFIGHT set, leaving it to bt.py]"); return r
     names = [e.get("name") for e in (r.get("battle") or {}).get("enemies", [])]
     import track; track.enemies(names)
     LV0.clear(); LV0.update({p["name"]: p.get("level") for p in r.get("party") or []})
