@@ -22,7 +22,9 @@ while i < len(steps) and time.time() - t0 < 150:
     p = r["party"][0]; b4 = (p["x"], p["y"])
     req(f, steps[i]); r = req(f, "look")
     if r.get("mode") != "explore":
-        if "battle" in (r.get("mode") or ""):
+        if r.get("mode") == "dialog" and any(e.get("alive") for e in (r.get("battle") or {}).get("enemies") or []):
+            print("  battle line:", (r.get("prompt") or {}).get("text", "")[:60]); r = req(f, "next")  # e.g. Cleaver Hag's taunt opens the fight
+        if "battle" in (r.get("mode") or "") or r.get("mode") == "choice":
             for _try in range(4):  # ROUTE_FIGHTER=flee.py: run from every fight; on a wipe take the in-game retry and run again
                 s.close(); out = subprocess.run([sys.executable, "-I", os.path.join(HERE, FIGHTER)], capture_output=True, text=True, timeout=110).stdout
                 print("  fight:", out.strip().splitlines()[-1][:110] if out.strip() else "?")
