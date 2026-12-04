@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s22c.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s24c.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,7 +46,22 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
-## Session 23 state (2026-12-04, read this FIRST)
+## Session 24 state (2026-12-04, read this FIRST)
+- Started from a load of s19c (White River clinic; sessions 20-23 discarded). Game RUNNING on 9999, explore, 1F tomb lane under the 1133 stairs (560,984). Not paused.
+  Save `agent_play_ch3_s24c.json` (same spot): Li 169/333 MP3, Ling'er 199/345 MP117, Yueru 262/382 MP81, Meng Po's Soup x8, no herbs. Jade Buddha Pearl now on Ling'er.
+  Other saves: s24a = s64 tomb grounds (416,1840) 231/326/268, Ling'er MP177; s24b = 2F (288,1120) just up from 1133. Replays ch3_s24a/b.repal.
+- Walk-in worked: clinic -> s64 -> tomb -> 1133 pocket -> 2F with flee on every fight (mmpath/route.py + ROUTE_FIGHTER=flee.py). Cost ~550 HP + 120 Ling'er MP.
+  Fights won: lone Cleaver Hag on s61 (cost ~400 HP! never fight her), Ghost Lantern (free), Ghost Lantern + 2 Zombies blocking the pocket cell (304,1000) (~240 HP).
+- FLEE IS NOT FREE in the tomb: enemies hit before you escape. 2F Zombie Soldier x3 flee cost 290 HP; 1F Zombie x3 flee ~160. Encounters every ~10 steps on 2F north, almost all packs of 3.
+- pal.choose changed: Ling'er never casts Flame Spell (MP = heals only); Yueru throws Coin Dart (344, 1 MP + 500 Wen) at tough packs when MP >= 40. Untested in battle yet.
+- New facts: 2F exit 1294 (320,1104) -> 1F (448,944), the SAME 1133 pocket (no new area). Door-1313 alcove (528,1144) is a dead end (all 4 directions blocked).
+  From (496,1160) the 2F view shows plate 1342 ne/se ~4-6 beyond a wall, zombie 1357 + flame 1356 in a corridor to the SW ("not connected"), chest 1396 se24.
+  1F pocket walked: (288,864) sw 7 -> corner (176,920) dead end; (320,992) se 7 -> lane (432,1048) ne 8 -> (560,984) dead end (lane under the stairs, nw back to 1133).
+- Open problem unchanged: no healing source in reach; MP only refills on level-ups (Ling'er L13 EXP 164, next maybe ~430). I stopped at ~45-60% HP / Ling'er 36% MP
+  instead of pushing on. Decision needed: push into the 2F north with the 8 soups as buffer, or another plan.
+- Target unchanged: 2F plate 1342 behind door 1313. Untested leads: 2F arrival (288,1120) ne 6 / nw 1, (384,1168) nw 7; unseen plates 1340/1341/1344-1348, doors 1309/1311/1317-1325, 1F exit 1137.
+
+## Session 23 state (2026-12-04)
 - GAME IS AT A DEFEAT DIALOG on s54 East White River - Crossroads (512,1392) after 3 losses to the same fight
   (Honeybee x3, from wandering "giant striped wasp" 930). Next prompt "Retry from just before this battle?": Yes = same fight
   at Li 1 / Ling'er 14 / Yueru 1 HP (flee x3 failed 3 times); No = title screen. Needs a load (NEED_LAOXING). Server up, not paused.
@@ -60,21 +75,6 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Jade Buddha Temple is gone (it was conjured; s57 is a clearing). White River houses/clinic searched in s7/s19: no bed, no seller.
   So NOTHING in reach heals. Ideas for the next player after a load: Ling'er L13 (exp 430) may be the cheapest level-up (refills her MP 327 = ~30 Guanyin heals);
   Yueru's Coin Dart costs 1 MP. Avoid s54 wasps and s61 zombies; random-encounter-free maps so far: s54 (besides wasps), s55, towns.
-- Target unchanged: tomb 2F plate 1342 behind door 1313.
-
-## Session 22 state (2026-12-04)
-- Game RUNNING on 9999, explore mode, SAFE inside s62 Abandoned Homes house B (928,1600) (entered from s61 door 1203). Not paused.
-  Save `agent_play_ch3_s22c.json` (same spot). Li 71/333 MP3, Ling'er 140/345 MP1, Yueru 18/382 MP9. Replays ch3_s22a/b.repal (blog/).
-- s63 retry: Soul-Forgetting Flowers did NOT work as hoped: turn 1 Li `item 127 0`, Ling'er `item 127 1`, Yueru dart `item 153 0`
-  -> both zombies kept attacking and LI fell asleep (flower on own party? or a Hag spell; unclear; fair mode shows no enemy statuses).
-  Fled instead (`flee` from each hero, 3 for 3 this session, flee is reliable), walked mmpath to town.
-- Blackwater: door 1204 -> s62 house A (empty, tea table); door 1203 -> s62 house B (a bed behind shelves, walled off, no event: decoration).
-  Chest 1215 (960,496) in town = Guide Bee. NO shop, NO working bed in Blackwater.
-- Bag now: no flowers left (all 3 thrown), Plum Blossom Dart x1, Soul-Reviving Incense x1, Silver Needle x4 (cures Sleep), cures for poison, Guide Bee.
-- Town s61 is full of wandering zombies (1208-1210, 1213/1214; Zombie x3 packs, Cleaver Hag). pal.py auto-fights any battle, even on a plain `look`:
-  it lost 2 town fights (retried + fled). Use `PAL_NOFIGHT=1` with pal.py near visible monsters and play battles with bt.py ("flee" x3).
-- Poison watch v0.6.9: poisons 551-553 listed on all three, NO field HP drain over 20 steps.
-- Open problem (supplies): nothing in reach heals. Ideas: White River houses/clinic for a bed; s54 crossroads other roads; grind only with flee as fallback.
 - Target unchanged: tomb 2F plate 1342 behind door 1313.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.

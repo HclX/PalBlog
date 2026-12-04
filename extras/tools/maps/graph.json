@@ -323,6 +323,12 @@
 "to_name": "East White River - Crossroads",
 "x": 256,
 "y": 1264
+},
+"54:@512,1392": {
+"to": 53,
+"to_name": "White River Village - Doctor Han's Clinic",
+"x": 1184,
+"y": 832
 }
 },
 "exits": {

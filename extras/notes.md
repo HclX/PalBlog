@@ -348,3 +348,15 @@
   Then 930 bumped at once: Honeybee x3, flee x3 failed three times in a row -> 3 losses -> stopped at the defeat dialog (rule). NEED_LAOXING for a load.
 - Blog angle: the AI went looking for an inn and found a "Get lost!" sign and a swarm of bees; the retry button restores 1 HP forever.
 - Saves s23a/b/c, replays ch3_s23a/b/c.repal (blog/).
+
+## Session 24 (2026-12-04) — rewind to White River, walk back into the tomb
+- Session-start load: agent_play_ch3_s19c.json (White River clinic s53); sessions 20–23 discarded (supply spiral). Equipped the Jade Buddha Pearl on Ling'er (`equip 274 1`).
+- pal.choose: Ling'er no longer casts Flame Spell (her MP is the party's only healing); Yueru Coin Dart (344, 1 MP + 500 Wen) at tough packs.
+- Walk: s53 → s52 courtyard (`se 8`, `sw 38`) → s49 → exit 802 → s54 (no wasps this time) → s61 Blackwater. A lone Cleaver Hag (s61 (784,760)) cost ~400 HP to beat: never fight her. → s63 (two flees) → s64 (three flees, one free Ghost Lantern win) → tomb door 1251.
+- s64: the floating blue flames (1254, 1258) are visible encounters (Flying Head x3); they chase. Exit 1251 from (496,296) `goto 1251`.
+- 1F: mzpath to (608,1040) + the s19 moves to (272,1016). Ghost Lantern + 2 Zombies sat on the pocket cell (304,1000): won by auto (~240 HP). 3 Zombies on the next step: fled. 1133 → 2F (288,1120).
+- 2F north: Zombie Soldier x3 (new name) — flee cost 290 HP. Crouching Arhat x1 / x2: fled. `goto 1342` walks to the door-1313 alcove (528,1144) and stops: alcove = dead end. Shots s24_2f_a/b.png.
+- Exit 1294 (2F (320,1104)) → 1F (448,944) = the same 1133 pocket. 1F pocket walked: corner (176,920) dead end; lane under the stairs (432,1048) → (560,984) dead end.
+- Grind test at the lane (GRIND_MAX=1): only packs of 3 came (Zombie x3, Ghost Lantern + 2 Zombies); two flees cost ~160 HP. Losing trade; stopped.
+- Lesson: flee is not free in the tomb (enemies act before the escape). With no healing in reach, every encounter is a net loss; the 8 Meng Po's Soups are the only buffer.
+- Saves s24a (s64 grounds), s24b (2F arrival), s24c (1F lane (560,984)). Replays ch3_s24a/b.repal.

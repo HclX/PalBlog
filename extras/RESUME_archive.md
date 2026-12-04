@@ -1,4 +1,4 @@
-# RESUME archive: session states 1–20 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
+# RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
 ## Session 20 state (2026-12-04)
 - (Ended at the title screen; session 21 loaded s20a.)
@@ -292,6 +292,21 @@
 - Level-up UI screenshot: he asked whether leveling up shows a confirmation UI, and wants a shot if so. fight() now shoots
   `levelup_*.png` when a party level rises or level-up text appears during the victory phase, and prints each new victory-phase
   view as `[ui (...)]`. Check the first level-up next session; if no UI exists, say so. Copy the png to blog/shots/.
+
+## Session 22 state (2026-12-04)
+- Game RUNNING on 9999, explore mode, SAFE inside s62 Abandoned Homes house B (928,1600) (entered from s61 door 1203). Not paused.
+  Save `agent_play_ch3_s22c.json` (same spot). Li 71/333 MP3, Ling'er 140/345 MP1, Yueru 18/382 MP9. Replays ch3_s22a/b.repal (blog/).
+- s63 retry: Soul-Forgetting Flowers did NOT work as hoped: turn 1 Li `item 127 0`, Ling'er `item 127 1`, Yueru dart `item 153 0`
+  -> both zombies kept attacking and LI fell asleep (flower on own party? or a Hag spell; unclear; fair mode shows no enemy statuses).
+  Fled instead (`flee` from each hero, 3 for 3 this session, flee is reliable), walked mmpath to town.
+- Blackwater: door 1204 -> s62 house A (empty, tea table); door 1203 -> s62 house B (a bed behind shelves, walled off, no event: decoration).
+  Chest 1215 (960,496) in town = Guide Bee. NO shop, NO working bed in Blackwater.
+- Bag now: no flowers left (all 3 thrown), Plum Blossom Dart x1, Soul-Reviving Incense x1, Silver Needle x4 (cures Sleep), cures for poison, Guide Bee.
+- Town s61 is full of wandering zombies (1208-1210, 1213/1214; Zombie x3 packs, Cleaver Hag). pal.py auto-fights any battle, even on a plain `look`:
+  it lost 2 town fights (retried + fled). Use `PAL_NOFIGHT=1` with pal.py near visible monsters and play battles with bt.py ("flee" x3).
+- Poison watch v0.6.9: poisons 551-553 listed on all three, NO field HP drain over 20 steps.
+- Open problem (supplies): nothing in reach heals. Ideas: White River houses/clinic for a bed; s54 crossroads other roads; grind only with flee as fallback.
+- Target unchanged: tomb 2F plate 1342 behind door 1313.
 
 ## Session 21 state (2026-12-04)
 - GAME IS AT A DEFEAT DIALOG on s63 Graveyard Path (1216,960), after 3 losses to the same fight (pale zombies 1241/1243, grey robes).
