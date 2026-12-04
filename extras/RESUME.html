@@ -58,7 +58,7 @@ Work on a branch <code class="language-plaintext highlighter-rouge">agent-s&lt;N
     <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd ~/Projects/test/repal-linux-x86_64
 ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s24c.json
 </code></pre></div>    </div>
-    <p>Must be <code class="language-plaintext highlighter-rouge">--obs fair</code>. Then <code class="language-plaintext highlighter-rouge">python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look</code>.
+    <p>Must be <code class="language-plaintext highlighter-rouge">--obs fair</code>. GUI: then <code class="language-plaintext highlighter-rouge">sh blog/tools/mute.sh</code> (no sound, 老邢's rule). Then <code class="language-plaintext highlighter-rouge">python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look</code>.
 Never touch other repal processes (e.g. ~/Projects/pal/local_play/…): they belong to other sessions.</p>
   </li>
   <li>Play (see "Next steps"). Every ~20–30 min and at every chapter beat: <code class="language-plaintext highlighter-rouge">replay-export ~/Projects/test/blog/&lt;chapter&gt;.repal</code>
