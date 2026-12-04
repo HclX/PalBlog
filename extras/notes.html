@@ -293,6 +293,198 @@ None of the 8 plate doors lead there (all checked). Hypothesis: the strip is rea
   <li>Save agent_play_ch3_s12c.json (2F guard alcove (1408,1152), NE of the arrival). Replay ch12_part3.</li>
 </ul>
 
+<h2 id="session-13-2026-12-02--counting-exits-testing-plates-and-a-plate-that-does-nothing">Session 13 (2026-12-02) — counting exits, testing plates, and a plate that does nothing</h2>
+<ul>
+  <li>Reused the running repal (save s12c). Branch agent-s13.</li>
+  <li>The 7 "missing" exit ids are NOT hidden stairs: 1F 1128–1134 = the 7-cell entrance row (v136, the non-event exit to the exterior); 2F 1289–1295 = almost surely the 7-wide staircase 1288 (one <code class="language-plaintext highlighter-rouge">ne</code> step off the arrival = 1F). Cross that idea off.</li>
+  <li>Wandering zombies 1387–1391 live in the 2F north room, behind the guard alcove's back wall; they chase me and jam against walls (watch.py, now generic: <code class="language-plaintext highlighter-rouge">watch.py SECS [ids] [-v]</code>, prints x/y ranges). Their ranges: 1390/1391 x1360–1408 y1080–1120; 1387 x1200–1312 y1024–1112.</li>
+  <li>2F corridor west end (768,1424)→(528,1544): stairs 1297 visible over the NW wall, nw blocked the whole way, dead end (shots s13_b/c/d).</li>
+  <li>Official manual (agent-skill/SKILL.md): <code class="language-plaintext highlighter-rouge">~</code> = floor you can't walk to, "look for touch triggers that move the party (lotus pads, boats)"; doors may open when examined (talk/search). <code class="language-plaintext highlighter-rouge">goto &lt;id&gt;</code> needs the target in the viewport; <code class="language-plaintext highlighter-rouge">goto 1297</code> from (768,1424) just stands still (no <code class="language-plaintext highlighter-rouge">disconnected</code> artifact).</li>
+  <li>Minimap '.' vs doors: pocket 1399 (behind closed door 1327, plate 1349 inside) is '.' on the stitched map. So either the minimap ignores doors or the pocket has a walking entrance I haven't found. Not settled (the 1F minimap draws almost no walls, so it can't be tested there; the 2F 1307 test failed, see below).</li>
+  <li>Cross-floor plate test: 1F doors 1140/1142 were shut in s9 and still are, so plates stepped an odd number of times since (2F 1335–1339) can't control them. Stepped 1350 and 1351 once each (1331 opened, plank visible, s13_h), walked to 1F (784,1400): 1140 and 1142 still shut (s13_j). talk/search/step on 1142: nothing. 1150 can't help either (it gates the entrance door, so it always gets stepped in pairs).</li>
+  <li>The void bands inside 2F rooms (unknown cells on the stitched map) are thick walls, not pits (s13_g).</li>
+  <li>SURPRISE: stepping plate 1339 (once with <code class="language-plaintext highlighter-rouge">se 4</code>, once with a single <code class="language-plaintext highlighter-rouge">ne 1</code>) did NOT close door 1307: the plank stays flat in s13_k and s13_l. Either 1339 isn't 1307's plate or plates don't fire the way I think. My door-state bookkeeping from s9–s12 may be wrong. Next: re-check which plate really moves which door (stand where the door is on screen, step, shoot right away and again 2 s later).</li>
+  <li>Door states now: 1331 OPEN, 1329 probably open (1350 stepped), 1307 open.</li>
+  <li>Saves agent_play_ch3<em>s13a.json (2F corridor west end), s13b.json (2F beside plate 1339 (1264,1192)). Replays ch13_part1, ch13_part2. Shots s13</em>*.png (HD: s13_stairs.png).</li>
+  <li>老邢 read the shots (2026-12-02): the pink-edged "plank" is the TOP of a lift-type stone door that has sunk to floor level (so 1307 is open/lowered, as I thought). The "skull" NW of the stairs is a monster's HEAD: its body is hidden by a wall, and that area is another room on the SAME floor level, not a raised ledge. So my "2F has two height levels / the zombie rooms sit higher" theory was a misread of the isometric picture. Drop it, and the stairs-side-landing idea with it.</li>
+</ul>
+
+<h2 id="session-14-2026-12-02--the-plates-were-never-toggles">Session 14 (2026-12-02) — the plates were never toggles</h2>
+<ul>
+  <li>Reused the running repal (save s13b); 老邢 closed the window mid-session, relaunched from s14b. Branch agent-s14.</li>
+  <li>New tool mmdiff.py (minimap diff around commands).</li>
+  <li>Tested plates 1339, 1335, 1351 (2F) and 1150 (1F), several steps each, shots right after and 2 s later (s14_a..v): doors never moved, minimap never changed. Door 1331 walked through = open.</li>
+  <li>老邢 (2026-12-02): plates are ONE-SHOT. Step once → door opens for good; stepping again does nothing. The release's agent-skill/SKILL.md line 156 ("two-way toggles") is wrong. So all my toggle bookkeeping since s9 was noise; every door whose plate I've stepped is open (all 8 on 2F, 1138 on 1F). Shot s14_1150_marked.png.</li>
+  <li>Blue flames move around and vanish (2F 1359 gone; 1F 1168/1169 wander INSIDE the yard). 1F yard gap beside door 1140: door slab fills it (re-checked).</li>
+  <li>Minimap '~' seems to ignore doors (1F yard and 2F pocket 1399 show '.' behind closed doors), so the 2F hidden region is walled off from my side: reached by stairs (1F yard 1135 ↔ 2F 1296?) or something else.</li>
+  <li>Saves agent_play_ch3_s14a.json (2F), s14b.json (1F on plate 1150). Replays ch14_part1, ch14_part2.</li>
+  <li>2F south: the stone-lantern corridor south of the long wall (flame 1354 now (1168,1848), chest 1394 (1264,1896)) is part of the hidden region too: <code class="language-plaintext highlighter-rouge">goto 1354/1394</code> → disconnected, reachable_exits [] (shot s14_w). So the hidden region wraps W strip + N room + S lantern corridor.</li>
+  <li>Save s14c (2F (1216,1824), north side of the lantern-corridor wall). Replay ch14_part3.</li>
+</ul>
+
+<h2 id="session-15-2026-12-0203--breakthrough-into-the-2f-hidden-network">Session 15 (2026-12-02/03) — BREAKTHROUGH into the 2F hidden network</h2>
+<ul>
+  <li>Crossed off first: every cell of every staircase I could reach goes to the same place. 2F 1288 (cells (1232,1144),(1248,1152),(1264,1144) all → 1F (1408,992));
+1F 1127 stairs = 3 columns ((1408,1008),(1392,1000),(1376,992)) all → 2F (1216,1152); 1F entrance stairs = 2 columns, both → s64 (608,240). The entrance exits are '.' on the minimap (no '&gt;', no event): invisible exits exist.</li>
+  <li>2F "hole" (1312,1440) = a wall at the end of a dead-end alley (s15_hole.png). Exterior s64 is a maze, only exit 1251 seen.</li>
+  <li>Contact sheet of all 92 tomb shots (s9–s14): every staircase in them was a known one.</li>
+  <li>Floors line up: 2F (x,y) ≈ 1F (x+160, y−144) (1288 ↔ 1F stair cells). 2F 1297 projects to 1F (832,1232): a part of 1F my map had never seen.</li>
+  <li>THE WAY: from the 1F stair landing (1408,992) walk <code class="language-plaintext highlighter-rouge">nw 4</code> → (1344,960), then a LEDGE runs sw along the north side of the stair pit (s15_nwlanding.png) to (1136,1064)
+(new zombies 1163/1164/1165, a sunken dirt pit '~' below, s15_ledge_end.png). Side opening at (1232,1016): <code class="language-plaintext highlighter-rouge">se</code> → floor at the FOOT of the stair pit (1408,1104) (s15_south.png; patterned stone platform visible SE).
+From there <code class="language-plaintext highlighter-rouge">sw</code> to (1040,1288), then <code class="language-plaintext highlighter-rouge">nw</code> to (784,1160): exit 1136 se10 = a staircase down (s15_nw2.png) → 2F (640,1392), right beside 1297 = the hidden west strip.</li>
+  <li>Why I missed it for 5 sessions: my 1F maps were built from cells I walked (cf.py) and the stitched minimap; the ledge cells sat next to the stairs exit, nw of the landing,
+and I treated the landing as a dead-end island. <code class="language-plaintext highlighter-rouge">walkable_dist</code> said nw 3–4 there every time. 老邢's hint ("back and forth between floors") was right.</li>
+  <li>Saves: agent_play_ch3_s15a.json (1F stair-pit foot), agent_play_ch3_s15b.json (2F west strip). Replay ch11_s15_part1.repal.gz.</li>
+</ul>
+
+<h2 id="session-16-2026-12-03--into-the-yard-and-the-entrance-row-that-wasnt">Session 16 (2026-12-03) — into the yard, and the "entrance row" that wasn't</h2>
+<ul>
+  <li>Reused the running repal (save s15c). Branch agent-s16.</li>
+  <li>Staircase 1297 columns: (624,1384) and (640,1392) → 1F (800,1216); (656,1400) blocked; (672,1408)/(688,1416) climb to a dead-end top. Nothing new.</li>
+  <li>Coordinate trick paid off: 2F stairs 1296 (816,1624) projects to 1F (976,1480), right beside the yard's stairs 1135. Walked the 2F west strip south: arrival → <code class="language-plaintext highlighter-rouge">sw 18</code> → <code class="language-plaintext highlighter-rouge">se 18</code> → flame corner (640,1680) → ne/se to the loop (752,1688)…(880,1624); the stair cell is reached from the nook (784,1640) with ONE <code class="language-plaintext highlighter-rouge">ne</code> → 1F (960,1472) = INSIDE THE YARD (s16_yard*.png). This is 老邢's "1F stairs A → 2F → stairs B → a 1F area you can't walk to on 1F".</li>
+  <li>Yard: stepped plates 1151 + 1152 → door 1140 sank (s16_k.png). Chest 1194 (vestibule between the doors) was empty. Yard = small pocket + south corridor, joined to the vestibule through 1140.</li>
+  <li>West strip on 2F is closed: <code class="language-plaintext highlighter-rouge">goto 1352</code> → "not connected; reachable exits #1296". Plate 1352 (640,1744) + door 1333 + flame 1355 are in a separate room next to a staircase going down (s16_flame.png HD, stairs at bottom).</li>
+  <li>The 1F dirt pit: reachable from the SOUTH (path 1136 landing → se → (960,1248) <code class="language-plaintext highlighter-rouge">ne</code> → (1136,1160)). I'm on a stone walkway; the dirt floor itself is lower and '~' (zombies 1163/1164 roam it) (s16_pit.png).</li>
+  <li>1F minimap '~' ignores doors, and the engine's goto regions don't match the minimap: from (784,1352) <code class="language-plaintext highlighter-rouge">goto 1142/1194</code> = "not connected" while the minimap shows all '.'.</li>
+  <li>Through door 1142 (from the vestibule side, <code class="language-plaintext highlighter-rouge">goto 1142</code> then <code class="language-plaintext highlighter-rouge">nw</code>): corridor (560,1304) under the west ledge → <code class="language-plaintext highlighter-rouge">sw</code>/<code class="language-plaintext highlighter-rouge">nw</code> → room with NEW chest 1196 (304,1320): Royal Jelly. Room → <code class="language-plaintext highlighter-rouge">se</code> → (496,1416): NEW door 1144 (416,1536). Corridor south of it (448,1584) → <code class="language-plaintext highlighter-rouge">se 8</code> → (576,1648).</li>
+  <li>BIG: exit 1134 (640,1712) is a STAIRCASE DOWN (s16_x.png, s16_y.png). I had filed 1128–1134 as the 7-cell entrance row in s13. Wrong for 1134 at least. It projects to 2F (480,1856): likely the stairs beside plate 1352 / the south lantern corridor.
+<code class="language-plaintext highlighter-rouge">goto 1134</code> → "not connected". Also NEW chest 1197 (768,1840): "not connected". Both sit in a walled pocket SW of the corridor (720,1672)…(880,1752)…(800,1792).</li>
+  <li>Door 1144: talk/search do nothing. Unseen 1F ids now: doors 1146/1148, plates 1153–1155 (pattern door 1138+2k ↔ plate 1150+k), exit 1137. The plate for 1144 = 1153 by the pattern.</li>
+  <li>Saves s16a (1F yard landing), s16b (yard east), s16c (1F corridor (576,1648) near stairs 1134), s16d (1F at door 1144 (432,1544)). Replays ch11_s16_part1..3.</li>
+</ul>
+
+<h2 id="session-17-2026-12-03--plate-1153-stairs-1134-and-the-2f-hidden-region-at-last">Session 17 (2026-12-03) — plate 1153, stairs 1134, and the 2F hidden region at last</h2>
+<ul>
+  <li>Launched from s16d (new repal on port 9999). Branch agent-s17. Li reached L15.</li>
+  <li>1F SE: from the corridor (784,1688) <code class="language-plaintext highlighter-rouge">se 9</code> → (928,1760) → <code class="language-plaintext highlighter-rouge">sw 6</code> (832,1808) → back <code class="language-plaintext highlighter-rouge">ne</code>, <code class="language-plaintext highlighter-rouge">se 9</code> from (832,1728) → (976,1800): plate 1153 came into view (s17_k.png). Stood on it at (1104,1880) (s17_l.png).</li>
+  <li>Door 1144 sank (pink-edged plank behind Li, s17_n.png). The cell beyond it (304,1480) is a tiny dead-end nook (s17_p.png), BUT from the cell just inside the door (400,1528) a lane runs <code class="language-plaintext highlighter-rouge">sw 10</code> → (240,1608) → <code class="language-plaintext highlighter-rouge">se 5</code> → (320,1648) → small room → (320,1600) <code class="language-plaintext highlighter-rouge">se 9</code> → (464,1672) → <code class="language-plaintext highlighter-rouge">se 4</code> → (544,1712) = the landing of stairs 1134 (s17_w.png). Lesson: a door cell can be a junction, not just a passage; check walkable_dist on every cell of a doorway.</li>
+  <li>The landing has walkable stairs going down WITHOUT a scene change (s17_x/z.png): (640,1664) <code class="language-plaintext highlighter-rouge">se 8</code> → (768,1728) <code class="language-plaintext highlighter-rouge">sw 7</code> → (656,1784) <code class="language-plaintext highlighter-rouge">sw 10</code> → (480,1872) <code class="language-plaintext highlighter-rouge">nw 10</code> → (320,1792) <code class="language-plaintext highlighter-rouge">sw 7</code> → (208,1848) <code class="language-plaintext highlighter-rouge">se</code> lanes → (336,1912) <code class="language-plaintext highlighter-rouge">ne</code> → chest lane (496,1896)…(832,1856). Chest 1197 = Marching Pill. (Engine <code class="language-plaintext highlighter-rouge">goto 1197</code> found the way first; I walked it back by hand to make sure it wasn't a wall cut. It's legit.)</li>
+  <li>Exit 1134 → 2F (480,1856), exactly where the coordinate trick (2F ≈ 1F (x−160, y+144)) predicted. Its 2F side is exit 1295 (so 2F 1289–1295 are NOT all staircase 1288).</li>
+  <li>2F pocket around 1295: stair foot, corridor to door 1333 (closed, s17_2c/2d.png), nook. Stair columns (480,1872)/(496,1864) go straight up to 1F (672,1696). The way on is <code class="language-plaintext highlighter-rouge">nw</code> along the stair's west side: (432,1864) <code class="language-plaintext highlighter-rouge">nw 4</code> → (368,1832) <code class="language-plaintext highlighter-rouge">ne 10</code> → (528,1752) <code class="language-plaintext highlighter-rouge">ne 8</code> → plate 1352 (640,1744) (terracotta guards, s17_2g.png).</li>
+  <li>Hidden region walked: plate 1352 → <code class="language-plaintext highlighter-rouge">nw</code> (480,1664) (stone lanterns, flame 1355) → <code class="language-plaintext highlighter-rouge">sw</code> (368,1720) → <code class="language-plaintext highlighter-rouge">nw</code> → (224,1648) → <code class="language-plaintext highlighter-rouge">ne 8</code> (352,1584) → <code class="language-plaintext highlighter-rouge">nw</code> (176,1496) → <code class="language-plaintext highlighter-rouge">ne 12</code> (368,1400) → <code class="language-plaintext highlighter-rouge">nw 8</code> (272,1320) → plate 1343 (288,1232) → door 1315 opened → room with chests 1395 (Pauldrons) and 1396 (800 Wen). The room also reaches the top of staircase 1297 (688,1304) (s17_2u.png).</li>
+  <li>NEW: exit 1294 (320,1104), a staircase, and door 1313 (closed, between two terracotta guards), seen from a dead-end pocket (448,1168) (s17_2s.png). <code class="language-plaintext highlighter-rouge">goto 1294</code> → not connected. Plate 1342 (576,1152) lies on a strip NE of that pocket, beyond a wall: "not connected" too. Zombies 1376–1378, 1392 roam there.</li>
+  <li>Lead: 2F 1294 (320,1104) projects to 1F ≈ (480,960), north of the 1F west corridor (560,1304) whose nw 2 / ne 2 I never walked. Probably 1F → stairs (1137?) → 2F 1294 side → plate 1342 → door 1313.</li>
+  <li>Saves s17a (1F door-1144 nook), s17b (1F 1134 landing), s17c (chest 1197), s17d (landing again), s17e (2F plate 1352), s17f (2F chest room), s17g (2F (448,1296), near door 1315). Replays ch11_s17_part1..3.</li>
+</ul>
+
+<h2 id="session-18-2026-12-0304--door-1333-the-coffin-room-and-exit-1133-into-the-sealed-north">Session 18 (2026-12-03/04) — door 1333, the coffin room, and exit 1133 into the sealed north</h2>
+<ul>
+  <li>Reused the running repal (port 9999), branch agent-s18. No level-ups. Poisons 551–553 showed on all three in a battle (HP drain not checked).</li>
+  <li>2F hidden region leftovers walked: (160,1504) sw, (352,1584) se, (224,1648) sw: all dead ends. The big floor SW of the region (s18_e/f) is void ('~'), the camera just draws it.</li>
+  <li>1F west corridor (560,1304) nw 2 / ne 2: a 2×2 nook only (s18_g/h). Room (304,1320) sw/se: walked, joins the lane to door 1144.</li>
+  <li>MISSED FOR A SESSION: plate 1352 had opened door 1333 (beside stairs 1295) and I never looked back. Door down (s18_m vs s17_2c). Behind it: a lantern room with a huge open coffin (s18_coffin.png, HD; <code class="language-plaintext highlighter-rouge">search</code> beside it: nothing), which loops round to the south lantern corridor: chest 1394 = Wound Salve (s18_q). No exits; the "big floor" south of it is void too.</li>
+  <li>Staircase 1297's top (seen from beside chest 1396, s18_stairs1297.png / s18_t) is a dead end against a wall, as session 15 said.</li>
+  <li>1F: <code class="language-plaintext highlighter-rouge">goto 688 1120</code> from the 1136 pit says "not connected; reachable exits #1136": the pit/landing region's only exit is 1136. The engine's "reachable exits" reply is a cheap region test.</li>
+  <li>Explorer detour: mmpath explore walked to 1F (1552,904) (dirt pit with zombies 1181–1183 beyond a wall, s18_x). First wipe (Ripper Ghost ×2, Cleaver Hag, Flying Head ×2); won on retry, 2 Meng Po's Soups.</li>
+  <li>BREAKTHROUGH: the 1F west corridor's FAR (sw) side runs on north: from (512,1312) <code class="language-plaintext highlighter-rouge">nw 10</code> → (352,1232) / (320,1216) → <code class="language-plaintext highlighter-rouge">ne 12</code> lane → (576,1088) (stairs visible top-left, s18_z) → <code class="language-plaintext highlighter-rouge">se 8</code> → (704,1152) → <code class="language-plaintext highlighter-rouge">ne 4</code> (768,1120) → <code class="language-plaintext highlighter-rouge">nw 8</code> → (640,1056) → <code class="language-plaintext highlighter-rouge">nw 2</code> (608,1040) → exit 1133 at nw16. (Engine <code class="language-plaintext highlighter-rouge">goto 1133</code> walked it; not yet re-walked by hand.)
+1133 is NOT part of the entrance row: it is the staircase down to 2F (288,1120), right beside 2F 1294 (so 1F 1133 ↔ 2F 1294). Chest 1198 (304,888) on 1F next to 1133 = 1,000 Wen.</li>
+  <li>2F north side (from 1294): door 1313 alcove between two terracotta guards (528,1144) (s18_ad). Minimap: plate 1342 is BEHIND door 1313, in a room that runs SE (toward zombie 1392 / chest 1398).
+Plate↔door rule found: door 1299+2k ↔ plate 1335+k (1307↔1339, 1315↔1343, 1327↔1349, 1333↔1352 all fit). So 1313↔1342: the room behind needs another way in. Unseen plates 1340, 1341, 1344–1348; doors 1309, 1311, 1317–1325.
+Lesson: the exit-id bookkeeping was half right: 1F 1128–1133 are NOT all one entrance row.</li>
+  <li>Out of resources: Hemostatic Herbs gone, MP ~0 (Li 39, Ling'er 8, Yueru 10). Two more wipes (2 Crouching Arhats on 2F: won on retry by auto; 3 Zombies on 1F by 1133: fled on retry). pal.choose now feeds Meng Po's Soup to a fallen member (it didn't save the second wipe).</li>
+  <li>Saves s18a (1F 1134 landing), s18b (coffin room), s18d (1F 1136 pit), s18e, s18f (1F north lane), s18h (2F door 1313 alcove), s18i (1F (336,888) by chest 1198, near 1133). Replays ch11_s18_part1..4.</li>
+</ul>
+
+<h2 id="session-19-2026-12-04--out-of-the-tomb-a-frozen-server-and-no-shop-anywhere">Session 19 (2026-12-04) — out of the tomb, a frozen server, and no shop anywhere</h2>
+<ul>
+  <li>Pocket by 1F exit 1133 (336,888) looked sealed (ne 0 everywhere along it). The stitched map (<code class="language-plaintext highlighter-rouge">mmpath.py show</code>) showed walkable cells on the FAR side of the room's west wall. Gap: from (304,1000) <code class="language-plaintext highlighter-rouge">sw</code> (only that cell; (320,1008) and (288,992) are sw 0) → (272,1016) → <code class="language-plaintext highlighter-rouge">sw 3</code> (224,1040) → <code class="language-plaintext highlighter-rouge">se 8</code> (352,1104) → <code class="language-plaintext highlighter-rouge">sw 3, se 2, ne 15, se 2</code> → (608,1040) = the known east lane. Then mzpath to the door: "se 7" "sw 4" "nw 3" "sw 16" "se 9" "ne 2" "se 20" "sw 9" "se 36" "ne 22" "nw 13" "sw 2" "nw 2", then sw 1, nw 2 to the arrival (1344,1520), <code class="language-plaintext highlighter-rouge">ne</code> = out.
+So the session-18 "engine goto 1133 walked it" was NOT a straight lane: the real way loops round the west wall. Reverse it to get back to 1133.</li>
+  <li>Li's Qi Heal (296) costs only 6 MP for ~+75 HP; Ling'er's 297 costs 10 MP for ~+150. I'd been saving MP for "emergencies" while burning herbs.</li>
+  <li>Wipe by 3 zombies at 1F (1568,1664) on the way out → retry → fled (new tools/flee.py).</li>
+  <li>08:31Z: <code class="language-plaintext highlighter-rouge">goto 1250</code> → <code class="language-plaintext highlighter-rouge">look</code> → <code class="language-plaintext highlighter-rouge">pause</code>, then the next connection's <code class="language-plaintext highlighter-rouge">resume</code> never got a reply; the server hung for good (process alive, sockets in CLOSE-WAIT). Killed it, relaunched from s19b. Lost the replay from the end of s18 to here. Filed HclX/RePal#54 (老邢 OK'd). Lesson: export the replay early; no <code class="language-plaintext highlighter-rouge">pause</code> right after a scene change.</li>
+  <li>Supplies: no shop anywhere near. Blackwater = ghost town; White River: Squire Luo weapons only, pawnshop sell-only, Doctor Han's clinic EMPTY now (Han and Mengci gone). Healed with spells, equipped spare gear (Li: Arhat Robe, Pauldrons, Iron Bracers; Ling'er: Bronze Mirror, Rattan Armor; Yueru: Rattan Armor; Ling'er can't wear the Arhat Robe).
+Auto-battles on the walk back burned ~230 MP (Yueru 337 at 4+ enemies, Ling'er heals) → pal.choose thresholds raised (327 at ≥220 MP, 337 at ≥180).</li>
+  <li>Saves s19b (tomb exterior), s19c (clinic, full HP), s19d (graveyard exterior, back from town). Replays ch11_s19_part1/2.</li>
+</ul>
+
+<h2 id="session-20-2026-12-04--the-supply-gamble-lost">Session 20 (2026-12-04) — the supply gamble, lost</h2>
+<ul>
+  <li>Start s64 Graveyard &amp; Tomb Exterior (416,1840). Found an unequipped Jade Buddha Pearl (MAG +88, DEF +18) in the bag → Ling'er, MAG 100→186. Her Guanyin heal (297) still +150 flat.</li>
+  <li>Decision: no shop in reach, so "go in anyway" (option a). Graveyard Path s63 had no wandering ghosts left; s64's lower path has random encounters (Black Fuzzball ×3, Ghost Lantern ×2, Red Slime, Flying Head ×1–3), easy at 2/3 HP, 2 Hemostatic Herbs dropped. Save s20a at the tomb door.</li>
+  <li>1F: the reverse route toward the 1133 pocket cost all 9 Meng Po's Soups and both herbs in ~180 steps. At (272,1016): Li 16, Ling'er 1, Yueru 96. Turned round; fled every fight (route.py ROUTE_FIGHTER=flee.py). A Cleaver Hag opens with 「Heh… heh… heh… more sweet, tasty human flesh」 (s60, ~1F (1552,1688)); wiped twice by her + Ripper Ghost; retried, fled, got poisoned, out via <code class="language-plaintext highlighter-rouge">ne</code> at (1344,1520). Save s20b (1/1/18 HP).</li>
+  <li>On s64 at 1 HP: every fight lost. Retry restores the pre-battle 1-HP state → 30 retries vs 3 Flying Heads. On the defeat screen the party shows 25% HP (83/86/95). Chose "No" at "Retry from just before this battle?" → title screen. Game over; stopped for 老邢.</li>
+  <li>Defeat line (s64): "Victory and defeat are all part of a warrior's life. Please try again, great hero!" (original 「勝敗乃兵家常事也 大俠請重新來過吧」).</li>
+  <li>Lesson for the blog: a retry button is not a heal. The bad call was entering with 11 MP and no herbs instead of grinding outside while the party still had HP. Shots: s20_hag.png, s20_wipe1.png, s20_title.png, s20_up2.png.</li>
+  <li>Replays: ch3_s20a/b/c.repal (c = up to the title screen).</li>
+</ul>
+
+<h2 id="session-21-2026-12-04--the-grind-that-wasnt-and-three-zombie-wipes">Session 21 (2026-12-04) — the grind that wasn't, and three zombie wipes</h2>
+<ul>
+  <li>Session-start load (老邢's new rule): s20a at the tomb door (512,304), HP 261/213/265, MP 3/11/9.</li>
+  <li>Plan from the s20 lessons: grind outside first. grind.py paced se/nw at s64 (640,528) for 170 s + 100 s: zero fights. Both directions were walls there (walk se 0, nw 0); the tool never checked that it moved. The upper path has no encounters anyway.</li>
+  <li>Lower path: fights happen (Ghost Lantern etc.) but give 2, 8, 12 EXP and cost ~50 HP each; <code class="language-plaintext highlighter-rouge">status</code> shows Li exp 1180 at L15. With no MP or herbs to heal, grinding is a losing trade. Saved s21a on the lower path (1296,792).</li>
+  <li>New idea: Blackwater Town s61 exits 1203/1204 were never entered (graph.py UNEXPLORED): maybe a shop or a bed. Walked s64 → s63 (mmpath + route.py; the slope is a zig-zag: sw/se alternate, mmpath's stitched map is wrong there).</li>
+  <li>s63: mm_63 had no path to exit 1230, so <code class="language-plaintext highlighter-rouge">mmpath explore</code> toward it — and it walked into two wandering grey-robed zombies (1241/1243, "pale zombie in grey robe"). Wipe 1 (auto-battle), retry + flee.py: wipe 2, retry + auto: wipe 3. Stopped per the 3-loss rule at the defeat dialog.</li>
+  <li>Tool bug found: pal.choose sent Meng Po's Soup (item 97) for every downed member with none in the bag; the engine refused, the turn fell back to attack, and the Soul-Reviving Incense never got used. Fixed (NOITEM).</li>
+  <li>Untried: Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2, Garlic. Lesson: before walking a scene with visible monsters, <code class="language-plaintext highlighter-rouge">look -e</code> and route round them; an explorer that steps toward frontiers doesn't know zombies are fights.</li>
+  <li>Replays ch3_s21a.repal, ch3_s21b.repal. Shots s21_start/b/c.png.</li>
+</ul>
+
+<h2 id="session-22-2026-12-04--sleep-flowers-that-put-the-wrong-man-to-sleep-and-a-ghost-town-with-no-inn">Session 22 (2026-12-04) — sleep flowers that put the wrong man to sleep, and a ghost town with no inn</h2>
+<ul>
+  <li>Reused the running game at the s63 defeat dialog; retry = Yes (<code class="language-plaintext highlighter-rouge">1</code>). Fight: Cleaver Hag + Ripper Ghost (s63, ~t110261). Taunt: "Heh… heh… heh… more sweet, tasty human flesh, delivered right to my door!"</li>
+  <li>Plan "use the bag": Li <code class="language-plaintext highlighter-rouge">item 127 0</code> (Soul-Forgetting Flower at the Hag), Ling'er <code class="language-plaintext highlighter-rouge">item 127 1</code> (at the Ghost), Yueru <code class="language-plaintext highlighter-rouge">item 153 0</code> (Plum Blossom Dart). Result: both enemies still hit all three (Li -40, Ling'er -50, Yueru -39) and LI was the one with <code class="language-plaintext highlighter-rouge">sleep (2 turns)</code>. Hag: "Oh… oh… looks like this meal won't be so easy to eat…" (s63, after the dart). Shot shots/s22_b1.png. Fair mode shows no enemy statuses, so I can't tell whether the flowers missed or hit my own side.</li>
+  <li>Fled (each hero sends <code class="language-plaintext highlighter-rouge">flee</code>; worked 3 out of 3 times this session) — and walked straight into the second pack (Ripper Ghost x2 + Hag). Fled again. Walked mmpath to town (s63 → 1230).</li>
+  <li>Blackwater s61: door 1204 → s62 house A (tea table, nothing). Door 1203 → s62 house B: a bed behind bookshelves (shots/s22_d1203.png, s22_d1203b.png), walled off on the minimap, no event on it. Town chest 1215 (960,496): "Obtained Guide Bee!". No shop, no inn.</li>
+  <li>My mistakes: a "poison check" lap with pal.py steps auto-fought two zombie packs (won one, lost one), then a plain pal.py <code class="language-plaintext highlighter-rouge">look</code> auto-fought a zombie that bumped into us right after a flee (lost). Both retried + fled by hand. Fix: PAL_NOFIGHT=1 in pal.py; new bt.py for hand-played turns.</li>
+  <li>Poison watch (v0.6.9): poisons 551–553 on all three, no HP drain over 20 field steps.</li>
+  <li>End: inside house B (928,1600), Li 71 / Ling'er 140 / Yueru 18, MP 3/1/9. Save s22c. Flowers all used up.</li>
+</ul>
+
+<h2 id="session-23-2026-12-04--the-road-west-the-miao-gate-and-the-bees">Session 23 (2026-12-04) — the road west, the Miao gate, and the bees</h2>
+<ul>
+  <li>Main agent's call: stop grinding, find a heal. Blackwater s61: a zombie bumped us at the house door and another on the way (fled both, Ling'er -18). Out via 1200 to s54.</li>
+  <li>s54 exit 926 (192,1296) -&gt; s55 Guiyin Mountain - Entrance Path (new). Winding forest trail (alternating diagonals), two cliff dead ends over a dark river,
+stone stele 932 鬼陰山 (shots s23_guiyin4.png). End of the trail: two Miao Clansmen (935/936, sabers) guard exit 934 (192,1504):
+「What are you looking at? Get lost!」 (s55 t~171500). No town, no shop. No random encounters on the whole trail. Shots s23_guiyin1..16, s23_miao.png, s23_fork*.png.</li>
+  <li>Back on s54: wandering "giant striped wasp" 929 (kind Animal) bumped us: Chrysalis x2 + Honeybee x3. I tested one round (Li/Ling'er attack, Yueru defend):
+two bees died, but Yueru 18 -&gt; KO, Li -40, Ling'er -32. Flee then failed twice (Li KO); Ling'er got us out at 15 HP; KO'd members came back at 1 HP.
+Lesson: "early-game bug" (enemy ids 6/7) was a wrong guess; they hit hard. At low HP, don't "test a round": flee from turn one.</li>
+  <li>Second wasp 930 + 929 closed in while mmpath walked (added a monster-proximity stop to mmpath, too late). Fight vs 929: wipe, retry + flee = escaped.
+Then 930 bumped at once: Honeybee x3, flee x3 failed three times in a row -&gt; 3 losses -&gt; stopped at the defeat dialog (rule). NEED_LAOXING for a load.</li>
+  <li>Blog angle: the AI went looking for an inn and found a "Get lost!" sign and a swarm of bees; the retry button restores 1 HP forever.</li>
+  <li>Saves s23a/b/c, replays ch3_s23a/b/c.repal (blog/).</li>
+</ul>
+
+<h2 id="session-24-2026-12-04--rewind-to-white-river-walk-back-into-the-tomb">Session 24 (2026-12-04) — rewind to White River, walk back into the tomb</h2>
+<ul>
+  <li>Session-start load: agent_play_ch3_s19c.json (White River clinic s53); sessions 20–23 discarded (supply spiral). Equipped the Jade Buddha Pearl on Ling'er (<code class="language-plaintext highlighter-rouge">equip 274 1</code>).</li>
+  <li>pal.choose: Ling'er no longer casts Flame Spell (her MP is the party's only healing); Yueru Coin Dart (344, 1 MP + 500 Wen) at tough packs.</li>
+  <li>Walk: s53 → s52 courtyard (<code class="language-plaintext highlighter-rouge">se 8</code>, <code class="language-plaintext highlighter-rouge">sw 38</code>) → s49 → exit 802 → s54 (no wasps this time) → s61 Blackwater. A lone Cleaver Hag (s61 (784,760)) cost ~400 HP to beat: never fight her. → s63 (two flees) → s64 (three flees, one free Ghost Lantern win) → tomb door 1251.</li>
+  <li>s64: the floating blue flames (1254, 1258) are visible encounters (Flying Head x3); they chase. Exit 1251 from (496,296) <code class="language-plaintext highlighter-rouge">goto 1251</code>.</li>
+  <li>1F: mzpath to (608,1040) + the s19 moves to (272,1016). Ghost Lantern + 2 Zombies sat on the pocket cell (304,1000): won by auto (~240 HP). 3 Zombies on the next step: fled. 1133 → 2F (288,1120).</li>
+  <li>2F north: Zombie Soldier x3 (new name) — flee cost 290 HP. Crouching Arhat x1 / x2: fled. <code class="language-plaintext highlighter-rouge">goto 1342</code> walks to the door-1313 alcove (528,1144) and stops: alcove = dead end. Shots s24_2f_a/b.png.</li>
+  <li>Exit 1294 (2F (320,1104)) → 1F (448,944) = the same 1133 pocket. 1F pocket walked: corner (176,920) dead end; lane under the stairs (432,1048) → (560,984) dead end.</li>
+  <li>Grind test at the lane (GRIND_MAX=1): only packs of 3 came (Zombie x3, Ghost Lantern + 2 Zombies); two flees cost ~160 HP. Losing trade; stopped.</li>
+  <li>Lesson: flee is not free in the tomb (enemies act before the escape). With no healing in reach, every encounter is a net loss; the 8 Meng Po's Soups are the only buffer.</li>
+  <li>Saves s24a (s64 grounds), s24b (2F arrival), s24c (1F lane (560,984)). Replays ch3_s24a/b.repal.</li>
+</ul>
+
+<h2 id="session-25-2026-12-04-combat-diagnostic-老邢-我记得里面的小怪很好打啊">Session 25 (2026-12-04): combat diagnostic (老邢: 「我记得里面的小怪很好打啊」)</h2>
+<ul>
+  <li>No story. Measured 5 tomb fights by hand (bt-style, every feed line logged). 老邢 was away; shots instead: blog/shots/s25_*.png.</li>
+  <li>Gear counts: Ling'er Jade Buddha Pearl -&gt; Bronze Mirror swap: MAG 186 -&gt; 98, DEF 83 -&gt; 71 (Pearl back on).</li>
+  <li>Fight 1, 3 Zombies, plain attacks, 7 rounds: party lost 559 HP; 445 of it was poison ticks (551=7, 552=12, 553=20 per hero per round),
+113 from zombie hits. Li ~95/hit, Yueru ~74, Ling'er ~38. Purify (306) stopped the ticks; zombie hits re-poison even through Defend.</li>
+  <li>Fight 2, Ghost Lantern + 2 Zombies: Five-Qi Harmony healed 187+221+300; Samadhi Fire 269+267. 4 rounds.</li>
+  <li>Fight 3, Crouching Arhat: 1 round, 0 damage (Yueru 189, Thunder Spell 133, Li 83). Fight 4, 2 Arhats, plain attacks: 4 rounds, -197 (Wind Spell 26-51 + poison).</li>
+  <li>Fight 5, Arhat, all flee: escaped after one enemy round (-50).</li>
+  <li>Verdict for the blog: the numbers are fine; we played badly. Poison carried from earlier fights, a healer told to never attack, and an auto-heal that only
+asked the one hero with no MP. "No healing source" was false: Ling'er's Five-Qi Harmony was in her spell list all along.</li>
+  <li>Lead from 老邢's walkthrough lookup (said honestly in the blog): after the cure, talk to Herb Boy A-Bao (npc 898, s52) again: medicine shop (还神丹).</li>
+</ul>
+
+<h2 id="session-26-2026-12-04-tool-fixes--the-walk-out-stopped-early-quota">Session 26 (2026-12-04): tool fixes + the walk out (stopped early: quota)</h2>
+<ul>
+  <li>pal.choose rewritten from the s25 diagnostic (poison cures, group spells, Five-Qi, sane field heal), then per 老邢: tactics table, focus fire, steal, battles.jsonl.</li>
+  <li>New lists: tools/maps/items.md and skills.md (kb.py). Li has Cloud-Stealing Hand 377 (飞龙探云手). Ling'er has all five elements single + four group spells.</li>
+  <li>Glutinous Rice x2 cured the Corpse poison in the field. Sachets on Li + Yueru.</li>
+  <li>Walk out: 2F 1294 -&gt; 1F pocket (a <code class="language-plaintext highlighter-rouge">sw</code> from (448,944) walks back up the 1133 stairs) -&gt; loop -&gt; tomb door. Fights won: 2 on 1F, Zombie Soldier B, Flying Head x3 and two more at the door.
+The s64 door ditch: three times a <code class="language-plaintext highlighter-rouge">sw</code> (mmpath's path) dropped us back into the tomb; nw 6 first.</li>
+  <li>Cost: the new auto-battle burned all MP (Ling'er 23, Yueru 43) in ~5 fights. Damage was fine; the MP budget wasn't. Next: reserve MP for heals when far from supplies.</li>
+  <li>Shots: s26_s64a.png (Flying Heads), s26_s64b.png (tomb door ditch), s26_s64c.png (trench maze). Save ch3_s26a; replays ch3_s26a/b.</li>
+</ul>
+
   </div>
 
 </article>
