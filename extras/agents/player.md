@@ -12,7 +12,9 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
    otherwise launch it as RESUME says (background, GUI, `--obs fair`, latest save). Never touch other repal processes.
 
 ## Play
-- Watchable pacing, English `think` captions often, paced dialogue (tk.py), no manual loads (in-game retry OK), timeouts on every loop.
+- Watchable pacing, English `think` captions often, paced dialogue (tk.py), timeouts on every loop.
+- Loads (老邢, 2026-12-04): ONE `load` allowed at the start of your session without asking (last good save, crash, game over). No other loads; in-game battle retry is OK,
+  but a retry restores the exact pre-battle state: after 3 losses of the same fight, stop retrying and rethink or report.
 - Export the replay within your first 30 minutes and then every ~30 min; save to a NEW file name at every beat.
   Don't end a batch with `pause` right after a scene change (HclX/RePal#54).
 - Find things yourself; don't ask for hints.

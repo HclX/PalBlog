@@ -27,7 +27,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 
 ## Rules (from 老邢)
 - Main story first, side quests when cheap; minimize tokens (compact pal.py output; `-e/-m/-f` only when needed; `shot --small` over JSON dumps).
-- Watchable: NO manual loads (in-game battle retry OK); `think` captions often, in English; dialogue via paced `next` (line by line; `continue` skips ALL lines).
+- Watchable: one `load` allowed at session start, no other manual loads (in-game battle retry OK, max 3 losses per fight); `think` captions often, in English; dialogue via paced `next` (line by line; `continue` skips ALL lines).
 - Notes: next to every English line quoted in notes.md, add the scene id and tick (e.g. `s56 t12345`) so the blog agent can find the original in the replay. The blog quotes lines 「」 in Traditional Chinese (老邢's rule), taken from the replay video; the dialog box can be at the TOP of the screen, so read the whole frame.
 - When 老邢 says nobody is watching, skip dialogue pacing and move fast (per-session; ask again next session).
 - Every scripted loop has a wall-clock timeout. Puzzles/mazes: read `map` grid + a small screenshot, reason back from the goal; never brute-force (see `blog/retro_ch1_maze.md`).
