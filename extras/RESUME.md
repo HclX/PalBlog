@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s20a.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s21a.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,8 +46,20 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
-## Session 20 state (2026-12-04, read this FIRST)
-- GAME IS AT THE TITLE SCREEN (game over). Continuing needs a load = 老邢's call (NEED_LAOXING). The server on 9999 is still up.
+## Session 21 state (2026-12-04, read this FIRST)
+- GAME IS AT A DEFEAT DIALOG on s63 Graveyard Path (1216,960), after 3 losses to the same fight (pale zombies 1241/1243, grey robes).
+  Next prompt is "Retry from just before this battle?": Yes = same fight again at Li 127 / Ling'er 135 / Yueru 221 HP, MP 3/1/9; No = title screen.
+  My one load is spent, so this needs 老邢 (NEED_LAOXING). Server on 9999 still up, not paused.
+- Last good save: `agent_play_ch3_s21a.json` (blog/ and agent_out) = s64 lower path (1296,792), Li 205/333, Ling'er 181/345, Yueru 226/382, MP 3/11/9, no herbs/soups.
+- What happened: loaded s20a. Grinding s64: the upper path (640,528) has NO encounters (grind.py paced 4.5 min for nothing: se/nw were walls there);
+  the lower path does, but a win gives only 2-12 EXP and costs ~50 HP with no MP to heal. Li needs a lot more EXP (status: exp 1180 at L15). Grinding without heals = losing trade.
+  New plan was Blackwater Town s61 exits 1203/1204 (never entered: maybe a shop/bed). On s63 mmpath explore walked into wandering zombies 1241/1243 → wipe; retry + flee.py → wipe; retry + auto → wipe.
+- Untried in that fight (bag): Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2 (-90 HP), Soul-Reviving Incense x1, Garlic. pal.choose now skips refused items (no soups left) and falls back to the Incense.
+- Leads: Blackwater s61 exits 1203 (912,664), 1204 (528,520) UNEXPLORED. mm_63 has no path to exit 1230 yet (arrival from town was (1824,1888)); watch for zombie NPCs on s63 (`look -e`) and walk around them.
+- Target unchanged: 2F plate 1342 behind door 1313.
+
+## Session 20 state (2026-12-04)
+- (Ended at the title screen; session 21 loaded s20a.)
   Recommended: `load agent_play_ch3_s20a.json` (relative name over TCP; file also in blog/) = s64 at the tomb door (512,304),
   Li 261/333 HP 3 MP, Ling'er 213/345 HP 11 MP, Yueru 265/382 HP 9 MP, 2 Hemostatic Herbs, Ling'er now wears the Jade Buddha Pearl (MAG 186).
   s20b = same spot outside but 1/1/18 HP, no soups: a dead end, don't use it.
@@ -61,18 +73,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Tools: route.py `ROUTE_FIGHTER=flee.py` (flee every fight, take wipe retry), handles taunt lines; new grind.py `[secs] [dir] [n]` (GRIND_MAX=n flees bigger packs).
   The 1F tomb exit to s64: from arrival (1344,1520) step `ne`.
 - Target unchanged: 2F plate 1342 behind door 1313 (see session 18/19). Token rows for sessions 9–20 due at the chapter end.
-
-## Session 19 state (2026-12-04, read this FIRST)
-- Launch save: `blog/agent_play_ch3_s19d.json` = s64 Graveyard & Tomb Exterior (416,1840), just arrived from the graveyard path. Tomb door = exit 1251 (560,264).
-  Li L15 156/333 HP, MP 3 (!); Ling'er L13 297/345, 61 MP; Yueru L15 188/382, 9 MP. $18.3k. Meng Po's Soup x29, no herbs. Spare gear now equipped.
-- SUPPLY PROBLEM (decide first): no shop or inn within reach (Blackwater ghost town; White River: weapons + sell-only pawnshop; clinic empty). MP only comes back on level-ups
-  (they refill HP/MP). Options: (a) go in anyway, fight with plain attacks, heal with Ling'er 297 (10 MP ≈ +150) and Li 296 (6 MP ≈ +75), flee from big packs (tools/flee.py);
-  (b) look harder for a seller: unvisited White River houses (exits 804–809), Blackwater Abandoned Homes s62, Jade Buddha Temple; (c) grind a level on the graveyard first.
-- Route back to the 1133 pocket, ALL 1F (reverse of this session's way out; walked forward, not yet backward): door arrival (1344,1520) → mzpath to (608,1040)
-  → `nw 2` `sw 15` `nw 2` `ne 3` → (352,1104) → `nw 8` → (224,1040) → `ne 3` → (272,1016) → step to (304,1000) (the one cell whose ne side opens into the pocket) → pocket → 1133 (432,968).
-  Check with `mmpath.py X Y` first (the stitched map now has these cells). Forward moves in notes.md session 19.
-- TARGET unchanged: 2F plate 1342 (576,1152) behind door 1313 (1313 ↔ 1342); find another way into that room (see session 18 list of unwalked cells near 2F 1294 and 1F 1133).
-- ENGINE: v0.6.9. NEW HANG (HclX/RePal#54): don't end a batch with `pause` right after an exit `goto`; export the replay within the first ~30 min of every session.
-- pal.choose thresholds raised to keep MP for heals. New tool flee.py. Token rows for sessions 9–19 due at the chapter end (session 19 = c60b935a-bd3c-4084-8ab5-6565d9352c4e.jsonl).
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.

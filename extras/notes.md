@@ -316,3 +316,13 @@
 - Defeat line (s64): "Victory and defeat are all part of a warrior's life. Please try again, great hero!" (original 「勝敗乃兵家常事也 大俠請重新來過吧」).
 - Lesson for the blog: a retry button is not a heal. The bad call was entering with 11 MP and no herbs instead of grinding outside while the party still had HP. Shots: s20_hag.png, s20_wipe1.png, s20_title.png, s20_up2.png.
 - Replays: ch3_s20a/b/c.repal (c = up to the title screen).
+
+## Session 21 (2026-12-04) — the grind that wasn't, and three zombie wipes
+- Session-start load (老邢's new rule): s20a at the tomb door (512,304), HP 261/213/265, MP 3/11/9.
+- Plan from the s20 lessons: grind outside first. grind.py paced se/nw at s64 (640,528) for 170 s + 100 s: zero fights. Both directions were walls there (walk se 0, nw 0); the tool never checked that it moved. The upper path has no encounters anyway.
+- Lower path: fights happen (Ghost Lantern etc.) but give 2, 8, 12 EXP and cost ~50 HP each; `status` shows Li exp 1180 at L15. With no MP or herbs to heal, grinding is a losing trade. Saved s21a on the lower path (1296,792).
+- New idea: Blackwater Town s61 exits 1203/1204 were never entered (graph.py UNEXPLORED): maybe a shop or a bed. Walked s64 → s63 (mmpath + route.py; the slope is a zig-zag: sw/se alternate, mmpath's stitched map is wrong there).
+- s63: mm_63 had no path to exit 1230, so `mmpath explore` toward it — and it walked into two wandering grey-robed zombies (1241/1243, "pale zombie in grey robe"). Wipe 1 (auto-battle), retry + flee.py: wipe 2, retry + auto: wipe 3. Stopped per the 3-loss rule at the defeat dialog.
+- Tool bug found: pal.choose sent Meng Po's Soup (item 97) for every downed member with none in the bag; the engine refused, the turn fell back to attack, and the Soul-Reviving Incense never got used. Fixed (NOITEM).
+- Untried: Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2, Garlic. Lesson: before walking a scene with visible monsters, `look -e` and route round them; an explorer that steps toward frontiers doesn't know zombies are fights.
+- Replays ch3_s21a.repal, ch3_s21b.repal. Shots s21_start/b/c.png.
