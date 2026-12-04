@@ -61,7 +61,9 @@ otherwise launch it as RESUME says (background, GUI, <code class="language-plain
 
 <h2 id="play">Play</h2>
 <ul>
-  <li>Watchable pacing, English <code class="language-plaintext highlighter-rouge">think</code> captions often, paced dialogue (tk.py), no manual loads (in-game retry OK), timeouts on every loop.</li>
+  <li>Watchable pacing, English <code class="language-plaintext highlighter-rouge">think</code> captions often, paced dialogue (tk.py), timeouts on every loop.</li>
+  <li>Loads (老邢, 2026-12-04): ONE <code class="language-plaintext highlighter-rouge">load</code> allowed at the start of your session without asking (last good save, crash, game over). No other loads; in-game battle retry is OK,
+but a retry restores the exact pre-battle state: after 3 losses of the same fight, stop retrying and rethink or report.</li>
   <li>Export the replay within your first 30 minutes and then every ~30 min; save to a NEW file name at every beat.
 Don't end a batch with <code class="language-plaintext highlighter-rouge">pause</code> right after a scene change (HclX/RePal#54).</li>
   <li>Find things yourself; don't ask for hints.</li>
