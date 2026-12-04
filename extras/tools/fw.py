@@ -8,7 +8,7 @@ r=raw('look'); t0=time.time(); n=0
 while (r.get('mode')=='battle' or (r.get('mode')=='dialog' and (r.get('battle') or {}).get('active'))) and time.time()-t0<100:
     if r.get('mode')!='battle': print('  ',(r.get('prompt') or {}).get('text')); r=raw('next'); continue
     b=r.get('battle') or {}
-    act=pal.choose(b)
+    act=pal.choose(b, r.get("party"))  # s26: party carries poisons
     if act=='ITEMHEAL': act='item 金創藥'
     hp=' '.join(f"{p['name'].split()[0]}:{p['hp']}/{p['mp']}" for p in r['party'])
     en=[(e.get('name'),e.get('hp')) for e in b.get('enemies',[])]
