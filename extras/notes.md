@@ -281,3 +281,19 @@
 - NEW: exit 1294 (320,1104), a staircase, and door 1313 (closed, between two terracotta guards), seen from a dead-end pocket (448,1168) (s17_2s.png). `goto 1294` → not connected. Plate 1342 (576,1152) lies on a strip NE of that pocket, beyond a wall: "not connected" too. Zombies 1376–1378, 1392 roam there.
 - Lead: 2F 1294 (320,1104) projects to 1F ≈ (480,960), north of the 1F west corridor (560,1304) whose nw 2 / ne 2 I never walked. Probably 1F → stairs (1137?) → 2F 1294 side → plate 1342 → door 1313.
 - Saves s17a (1F door-1144 nook), s17b (1F 1134 landing), s17c (chest 1197), s17d (landing again), s17e (2F plate 1352), s17f (2F chest room), s17g (2F (448,1296), near door 1315). Replays ch11_s17_part1..3.
+
+## Session 18 (2026-12-03/04) — door 1333, the coffin room, and exit 1133 into the sealed north
+- Reused the running repal (port 9999), branch agent-s18. No level-ups. Poisons 551–553 showed on all three in a battle (HP drain not checked).
+- 2F hidden region leftovers walked: (160,1504) sw, (352,1584) se, (224,1648) sw: all dead ends. The big floor SW of the region (s18_e/f) is void ('~'), the camera just draws it.
+- 1F west corridor (560,1304) nw 2 / ne 2: a 2×2 nook only (s18_g/h). Room (304,1320) sw/se: walked, joins the lane to door 1144.
+- MISSED FOR A SESSION: plate 1352 had opened door 1333 (beside stairs 1295) and I never looked back. Door down (s18_m vs s17_2c). Behind it: a lantern room with a huge open coffin (s18_coffin.png, HD; `search` beside it: nothing), which loops round to the south lantern corridor: chest 1394 = Wound Salve (s18_q). No exits; the "big floor" south of it is void too.
+- Staircase 1297's top (seen from beside chest 1396, s18_stairs1297.png / s18_t) is a dead end against a wall, as session 15 said.
+- 1F: `goto 688 1120` from the 1136 pit says "not connected; reachable exits #1136": the pit/landing region's only exit is 1136. The engine's "reachable exits" reply is a cheap region test.
+- Explorer detour: mmpath explore walked to 1F (1552,904) (dirt pit with zombies 1181–1183 beyond a wall, s18_x). First wipe (Ripper Ghost ×2, Cleaver Hag, Flying Head ×2); won on retry, 2 Meng Po's Soups.
+- BREAKTHROUGH: the 1F west corridor's FAR (sw) side runs on north: from (512,1312) `nw 10` → (352,1232) / (320,1216) → `ne 12` lane → (576,1088) (stairs visible top-left, s18_z) → `se 8` → (704,1152) → `ne 4` (768,1120) → `nw 8` → (640,1056) → `nw 2` (608,1040) → exit 1133 at nw16. (Engine `goto 1133` walked it; not yet re-walked by hand.)
+  1133 is NOT part of the entrance row: it is the staircase down to 2F (288,1120), right beside 2F 1294 (so 1F 1133 ↔ 2F 1294). Chest 1198 (304,888) on 1F next to 1133 = 1,000 Wen.
+- 2F north side (from 1294): door 1313 alcove between two terracotta guards (528,1144) (s18_ad). Minimap: plate 1342 is BEHIND door 1313, in a room that runs SE (toward zombie 1392 / chest 1398).
+  Plate↔door rule found: door 1299+2k ↔ plate 1335+k (1307↔1339, 1315↔1343, 1327↔1349, 1333↔1352 all fit). So 1313↔1342: the room behind needs another way in. Unseen plates 1340, 1341, 1344–1348; doors 1309, 1311, 1317–1325.
+  Lesson: the exit-id bookkeeping was half right: 1F 1128–1133 are NOT all one entrance row.
+- Out of resources: Hemostatic Herbs gone, MP ~0 (Li 39, Ling'er 8, Yueru 10). Two more wipes (2 Crouching Arhats on 2F: won on retry by auto; 3 Zombies on 1F by 1133: fled on retry). pal.choose now feeds Meng Po's Soup to a fallen member (it didn't save the second wipe).
+- Saves s18a (1F 1134 landing), s18b (coffin room), s18d (1F 1136 pit), s18e, s18f (1F north lane), s18h (2F door 1313 alcove), s18i (1F (336,888) by chest 1198, near 1133). Replays ch11_s18_part1..4.

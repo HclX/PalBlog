@@ -11,14 +11,6 @@
 "Sea Salt",
 1
 ],
-"79": [
-"Egg",
-1
-],
-"80": [
-"Candied Skewer",
-1
-],
 "84": [
 "Garlic",
 1
@@ -27,37 +19,17 @@
 "Realgar",
 4
 ],
-"92": [
-"Fresh Fruit",
-2
-],
 "95": [
 "Soul-Reviving Incense",
 1
 ],
 "97": [
 "Meng Po's Soup",
-25
-],
-"99": [
-"Hemostatic Herb",
-29
-],
-"100": [
-"Marching Pill",
-3
-],
-"101": [
-"Wound Salve",
-1
+26
 ],
 "127": [
 "Soul-Forgetting Flower",
 3
-],
-"131": [
-"Royal Jelly",
-1
 ],
 "153": [
 "Plum Blossom Dart",
@@ -85,6 +57,10 @@
 ],
 "225": [
 "Cloak",
+1
+],
+"226": [
+"Pauldrons",
 1
 ],
 "237": [

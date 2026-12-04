@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s17g.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s18i.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,21 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 18 state (2026-12-04, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s18i.json` = 1F NW corner (336,888), beside chest 1198 (looted) and exit 1133. Li L15 191/333 HP 39 MP, Ling'er 176 HP 8 MP, Yueru 164 HP 10 MP. $17.9k.
+  NO healing items left except Meng Po's Soup x26 (revive 50%), Soul-Reviving Incense, a Royal Jelly used. Three wipes this session (two won/fled on retry).
+- FIRST: restock. Walk out of the tomb (1F entrance stairs in the east; mzpath to the arrival side) to Blackwater Town: inn (full HP/MP), buy lots of Hemostatic Herbs / Wound Salve / MP items
+  (Yueru and Ling'er live on MP). Consider equipping the unused gear in the bag (Arhat Robe, Pauldrons, Rattan Armor, Cloak). Then come back.
+- Route back to the north part (all 1F): west corridor (512,1312) `nw 10` → (320,1216) → `ne 12` → (576,1088) → `se 8` → (704,1152) → `ne 4` → `nw 8` → (640,1056) → `nw 2` → exit 1133 (nw ~16). Re-walk that last stretch by hand once (engine `goto 1133` did it).
+  1133 → 2F (288,1120) beside 2F 1294 (1133 ↔ 1294).
+- TARGET on 2F north: plate 1342 (576,1152) is BEHIND door 1313 (alcove (528,1144), s18_ad). Rule: door 1299+2k ↔ plate 1335+k, so 1313 ↔ 1342. Find the other way into that room
+  (it runs SE toward zombie 1392 (880,1288) and chest 1398 (960,1184)). Unwalked near 1294: (288,1120) ne 6 / nw 1, (384,1168) nw 7, (464,1128) se 3; on 1F around 1133: (336,888) se 9 / sw 7, (384,944) nw 8.
+  Unseen: plates 1340, 1341, 1344–1348; doors 1309, 1311, 1317–1325; 1F doors 1146/1148, plates 1154/1155, exit 1137.
+- DONE this session: door 1333 (opened by plate 1352 in s17) → coffin room + south lantern corridor (chest 1394 Wound Salve), a loop, no exits. Stair 1297 top = dead end. 1F west corridor nooks, 2F hidden-region side lanes: dead ends.
+- Tools: pal.choose revives a fallen member with Meng Po's Soup (item 97 <idx>). Engine `goto x y` to a far point replies "reachable exits/stairs: #..." for your region: a cheap region test.
+  The stitched 2F map has gaps (mmpath often says "no path"): fall back to route.py with the moves in notes.md. A flee loop lives in the scratchpad only (wait for `prompting`, send `flee`); add it to tools if needed.
+- Token rows for sessions 9–18 due at the chapter end (session 18 = 5e12f1dd-1bb5-4b98-a770-e0cf88cdd300.jsonl).
 
 ## Session 17 state (2026-12-03, read this FIRST)
 - ENGINE: v0.6.9 installed at session end (v0.6.8 kept at ../repal-linux-x86_64.v068.bak). Smoke test OK (s17g loads, look/shot/replay-export work).
