@@ -7,7 +7,7 @@
 
 ## Main agent loop
 1. Spawn the player: Agent tool, subagent_type general-purpose, run in the background. Prompt:
-   "TAG=PLAYER-S<N>. Session number N. Read and follow /home/xuan/Projects/test/blog/agents/player.md." (+ anything 老邢 just said that matters to play).
+   "TAG=PLAYER-S<N>. Session number N. Read and follow ~/Projects/test/blog/agents/player.md." (+ anything 老邢 just said that matters to play).
 2. While it runs: chat with 老邢 in Chinese (chat-voice memory). Don't poll the subagent; you get a notification when it finishes.
    If 老邢 says something the player must know right now (stop, nobody is watching so play fast, a rule), SendMessage it to the running player.
 3. When the player reports:

@@ -6,7 +6,7 @@ All files live in blog/tools/maps (durable), whatever directory the tools run fr
 import json, os
 ALERTS = []  # every ★/graph line this process printed; nav.py repeats them at the end
 def _say(m): print(m, flush=True); ALERTS.append(m.strip())
-MAPS = "/home/xuan/Projects/test/blog/tools/maps"
+MAPS = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.realpath(__file__)), "maps")  # no home path: repo is public
 def _load(n, d):
     p = os.path.join(MAPS, n)
     try: return json.load(open(p))

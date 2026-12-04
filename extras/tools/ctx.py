@@ -6,7 +6,7 @@
 import glob, json, os, sys, time
 
 tag = sys.argv[1]
-root = os.path.expanduser("~/.claude/projects/-home-xuan-Projects-test")
+root = os.path.expanduser("~/.claude/projects")  # all projects: the tag is unique; no user name in a public repo
 best = None
 for p in glob.glob(root + "/**/*.jsonl", recursive=True):
     if time.time() - os.path.getmtime(p) > 12 * 3600: continue

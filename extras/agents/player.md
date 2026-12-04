@@ -6,8 +6,8 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
 
 ## Start
 1. Read these memory files (they are the rules; follow them exactly):
-   /home/xuan/.claude/projects/-home-xuan-Projects-test/memory/{repal-play-rules,repal-playthrough,repal-look-at-screen,repal-blog-direction}.md
-2. Read /home/xuan/Projects/test/blog/RESUME.md (kickoff checklist + latest session state). Older states: blog/RESUME_archive.md, only if needed.
+   ~/.claude/projects/-home-USER-Projects-test/memory/{repal-play-rules,repal-playthrough,repal-look-at-screen,repal-blog-direction}.md
+2. Read ~/Projects/test/blog/RESUME.md (kickoff checklist + latest session state). Older states: blog/RESUME_archive.md, only if needed.
 3. In PalBlog, check out a branch `agent-s<N>` from the previous agent branch. Reuse a running repal on port 9999 if `pal.py look` answers;
    otherwise launch it as RESUME says (background, GUI, `--obs fair`, latest save). Never touch other repal processes.
 
@@ -33,7 +33,7 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
 - Far from a restock point, MP is for heals and cures only (frugal mode in pal.choose).
 
 ## Budget: measure, then stop
-- Run `python3 -I /home/xuan/Projects/test/blog/tools/ctx.py <TAG>` every ~15 tool calls.
+- Run `python3 -I ~/Projects/test/blog/tools/ctx.py <TAG>` every ~15 tool calls.
 - At 200k or more: wrap up. Also wrap up at a chapter end, or when you need 老邢 (crash, a bug to file, a decision only he can make).
 
 ## Wrap-up (always, in this order)
@@ -43,7 +43,7 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
    instruction from your spawn prompt that the next player still needs (the main agent's prompts are not saved anywhere else).
    Keep it short; move the oldest block (more than 2 sessions back) to blog/RESUME_archive.md.
 3. Append notes for this session to blog/notes.md.
-4. Copy blog/{notes,RESUME,RESUME_archive,BLOG_PLAN,retro_ch1_maze}.md + the latest save into PalBlog/extras. Commit, push the branch, open a PR on HclX/PalBlog
+4. Copy blog/{notes,RESUME,RESUME_archive,BLOG_PLAN,retro_ch1_maze}.md + the latest save into PalBlog/extras. Run `python3 -I PalBlog/extras/tools/scrub.py` (the repo is PUBLIC: strips home paths, fails on emails/keys). Commit, push the branch, open a PR on HclX/PalBlog
    (body ends with the PR attribution lines). `gh` is 老邢's account: never comment as him.
 5. If you learned a rule worth keeping, update the memory file it belongs in (don't duplicate).
 6. Leave the game RUNNING (the next player reuses it), not paused.
