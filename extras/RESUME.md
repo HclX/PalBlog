@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s16d.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s17g.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,15 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 17 state (2026-12-03, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s17g.json` = 2F hidden region (448,1296), near door 1315. Li L15, Ling'er L12, Yueru L14 (MP 2!), $16.5k. Unequipped gear in the bag (Arhat Robe, Pauldrons, Rattan Armor...): consider equipping.
+- DONE: plate 1153 (1F SE) → door 1144; the lane inside the door leads to stairs 1134 → 2F 1295 pocket → plate 1352 → the 2F hidden region (plates 1343/1352 stepped, doors 1315 open, chests 1395/1396/1197 looted). Routes in notes.md session 17.
+- TARGET: stairs 2F 1294 (320,1104) behind door 1313 (closed, two terracotta guards), plate 1342 (576,1152) on a strip NE of the pocket (448,1168). Both "not connected" from the hidden region.
+- LEAD (test first): 1294 projects to 1F ≈ (480,960) (2F (x,y) ≈ 1F (x+160, y−144)). The 1F west corridor (560,1304) has nw 2 / ne 2 never walked, and 1F exit 1137 is still unseen. From the 2F region go back up 1295 → 1F 1134 landing → lane → door 1144 → (400,1528) → the vestibule/1142 side → corridor (560,1304).
+  Also unwalked on 2F hidden region: (352,1584) sw 10 / se 6, (320,1744) sw 4 / se 5, (480,1664) ne 2, (176,1496) sw 1. North room (zombies, chest 1398) and lantern corridor (chest 1394, flame 1354) still unreached.
+- Unseen ids: 1F doors 1146/1148, plates 1154/1155, exit 1137; 2F exits 1289–1293.
+- Token rows for sessions 9–17 due at the chapter end (session 17 = fd13a932-7b7f-46dc-a110-a1c6d3824d45.jsonl).
 
 ## Session 16 state (2026-12-03, read this FIRST)
 - Launch save: `blog/agent_play_ch3_s16d.json` = 1F (432,1544), right beside the NEW door 1144 (416,1536). Li L14, Ling'er L12, Yueru L14 (MP 2!), $15.6k. Got a Royal Jelly (chest 1196).
