@@ -329,6 +329,12 @@
 "to_name": "White River Village - Doctor Han's Clinic",
 "x": 1184,
 "y": 832
+},
+"65:1294": {
+"to": 60,
+"to_name": "General's Tomb - 1F",
+"x": 448,
+"y": 944
 }
 },
 "exits": {
