@@ -15,7 +15,9 @@
    - `NEED_LAOXING:` → ask him, then pass his answer to the next player prompt;
    - `CHAPTER_END:` → spawn a blogger (TAG=BLOG-CH<n>, chapter + sessions covered); it can run alongside the next player;
    - otherwise spawn the next player (N+1) right away, unless 老邢 said to stop.
-4. Keep this agent lean: don't play or read game output yourself, and don't re-read big files. If 老邢 /clears this agent, the next one reads this file and RESUME.md's latest state and carries on.
+4. Brake: after 2 sessions in a row with no main-story progress, don't spawn another player. Review the strategy (retro) and talk to 老邢 first.
+   Before relaying a report, check its key claims are marked verified; ask/flag guesses.
+5. Keep this agent lean: don't play or read game output yourself, and don't re-read big files. If 老邢 /clears this agent, the next one reads this file and RESUME.md's latest state and carries on.
 
 ## Watching
 Mon–Fri: nobody watches unless 老邢 says so → tell the player "nobody is watching (weekday): headless/fast". Weekends or when he says he's watching → "老邢 is watching".
