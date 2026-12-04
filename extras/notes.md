@@ -335,3 +335,16 @@
 - My mistakes: a "poison check" lap with pal.py steps auto-fought two zombie packs (won one, lost one), then a plain pal.py `look` auto-fought a zombie that bumped into us right after a flee (lost). Both retried + fled by hand. Fix: PAL_NOFIGHT=1 in pal.py; new bt.py for hand-played turns.
 - Poison watch (v0.6.9): poisons 551–553 on all three, no HP drain over 20 field steps.
 - End: inside house B (928,1600), Li 71 / Ling'er 140 / Yueru 18, MP 3/1/9. Save s22c. Flowers all used up.
+
+## Session 23 (2026-12-04) — the road west, the Miao gate, and the bees
+- Main agent's call: stop grinding, find a heal. Blackwater s61: a zombie bumped us at the house door and another on the way (fled both, Ling'er -18). Out via 1200 to s54.
+- s54 exit 926 (192,1296) -> s55 Guiyin Mountain - Entrance Path (new). Winding forest trail (alternating diagonals), two cliff dead ends over a dark river,
+  stone stele 932 鬼陰山 (shots s23_guiyin4.png). End of the trail: two Miao Clansmen (935/936, sabers) guard exit 934 (192,1504):
+  「What are you looking at? Get lost!」 (s55 t~171500). No town, no shop. No random encounters on the whole trail. Shots s23_guiyin1..16, s23_miao.png, s23_fork*.png.
+- Back on s54: wandering "giant striped wasp" 929 (kind Animal) bumped us: Chrysalis x2 + Honeybee x3. I tested one round (Li/Ling'er attack, Yueru defend):
+  two bees died, but Yueru 18 -> KO, Li -40, Ling'er -32. Flee then failed twice (Li KO); Ling'er got us out at 15 HP; KO'd members came back at 1 HP.
+  Lesson: "early-game bug" (enemy ids 6/7) was a wrong guess; they hit hard. At low HP, don't "test a round": flee from turn one.
+- Second wasp 930 + 929 closed in while mmpath walked (added a monster-proximity stop to mmpath, too late). Fight vs 929: wipe, retry + flee = escaped.
+  Then 930 bumped at once: Honeybee x3, flee x3 failed three times in a row -> 3 losses -> stopped at the defeat dialog (rule). NEED_LAOXING for a load.
+- Blog angle: the AI went looking for an inn and found a "Get lost!" sign and a swarm of bees; the retry button restores 1 HP forever.
+- Saves s23a/b/c, replays ch3_s23a/b/c.repal (blog/).

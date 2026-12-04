@@ -46,7 +46,23 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
-## Session 22 state (2026-12-04, read this FIRST)
+## Session 23 state (2026-12-04, read this FIRST)
+- GAME IS AT A DEFEAT DIALOG on s54 East White River - Crossroads (512,1392) after 3 losses to the same fight
+  (Honeybee x3, from wandering "giant striped wasp" 930). Next prompt "Retry from just before this battle?": Yes = same fight
+  at Li 1 / Ling'er 14 / Yueru 1 HP (flee x3 failed 3 times); No = title screen. Needs a load (NEED_LAOXING). Server up, not paused.
+- Saves: s23a = s62 house B (71/140/18, = s22c); s23b = s55 Guiyin path by the Miao guards (71/122/18); s23c = s54 (256,1264) at 1/15/1 HP (DON'T load: a wasp is next to it).
+  Better-HP save from earlier: agent_play_ch3_s21a.json (s64 lower path, 205/181/226, MP 3/11/9).
+- Found: s54 exit 926 -> s55 Guiyin Mountain - Entrance Path. No town: a winding forest trail, cliff dead ends, stele 932 "Guiyinshan",
+  and two Miao Clansmen (935/936) guarding exit 934 (192,1504): "What are you looking at? Get lost!" (story gate). No random encounters on s55.
+- s54 now has wandering "giant striped wasp" animals (929, 930; kind Animal). Touch = Chrysalis x2 + Honeybee x3 or Honeybee x3.
+  They hit HARD (one round: Yueru 18 -> KO while defending, Li -40, Ling'er -32) and chase; flee failed 4 of 5 times at low HP.
+  Low enemy ids do not mean weak. mmpath --go now stops when an Animal/zombie is within 7 cells (too late here: they move fast).
+- Jade Buddha Temple is gone (it was conjured; s57 is a clearing). White River houses/clinic searched in s7/s19: no bed, no seller.
+  So NOTHING in reach heals. Ideas for the next player after a load: Ling'er L13 (exp 430) may be the cheapest level-up (refills her MP 327 = ~30 Guanyin heals);
+  Yueru's Coin Dart costs 1 MP. Avoid s54 wasps and s61 zombies; random-encounter-free maps so far: s54 (besides wasps), s55, towns.
+- Target unchanged: tomb 2F plate 1342 behind door 1313.
+
+## Session 22 state (2026-12-04)
 - Game RUNNING on 9999, explore mode, SAFE inside s62 Abandoned Homes house B (928,1600) (entered from s61 door 1203). Not paused.
   Save `agent_play_ch3_s22c.json` (same spot). Li 71/333 MP3, Ling'er 140/345 MP1, Yueru 18/382 MP9. Replays ch3_s22a/b.repal (blog/).
 - s63 retry: Soul-Forgetting Flowers did NOT work as hoped: turn 1 Li `item 127 0`, Ling'er `item 127 1`, Yueru dart `item 153 0`
@@ -60,17 +76,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Poison watch v0.6.9: poisons 551-553 listed on all three, NO field HP drain over 20 steps.
 - Open problem (supplies): nothing in reach heals. Ideas: White River houses/clinic for a bed; s54 crossroads other roads; grind only with flee as fallback.
 - Target unchanged: tomb 2F plate 1342 behind door 1313.
-
-## Session 21 state (2026-12-04)
-- GAME IS AT A DEFEAT DIALOG on s63 Graveyard Path (1216,960), after 3 losses to the same fight (pale zombies 1241/1243, grey robes).
-  Next prompt is "Retry from just before this battle?": Yes = same fight again at Li 127 / Ling'er 135 / Yueru 221 HP, MP 3/1/9; No = title screen.
-  My one load is spent, so this needs 老邢 (NEED_LAOXING). Server on 9999 still up, not paused.
-- Last good save: `agent_play_ch3_s21a.json` (blog/ and agent_out) = s64 lower path (1296,792), Li 205/333, Ling'er 181/345, Yueru 226/382, MP 3/11/9, no herbs/soups.
-- What happened: loaded s20a. Grinding s64: the upper path (640,528) has NO encounters (grind.py paced 4.5 min for nothing: se/nw were walls there);
-  the lower path does, but a win gives only 2-12 EXP and costs ~50 HP with no MP to heal. Li needs a lot more EXP (status: exp 1180 at L15). Grinding without heals = losing trade.
-  New plan was Blackwater Town s61 exits 1203/1204 (never entered: maybe a shop/bed). On s63 mmpath explore walked into wandering zombies 1241/1243 → wipe; retry + flee.py → wipe; retry + auto → wipe.
-- Untried in that fight (bag): Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2 (-90 HP), Soul-Reviving Incense x1, Garlic. pal.choose now skips refused items (no soups left) and falls back to the Incense.
-- Leads: Blackwater s61 exits 1203 (912,664), 1204 (528,520) UNEXPLORED. mm_63 has no path to exit 1230 yet (arrival from town was (1824,1888)); watch for zombie NPCs on s63 (`look -e`) and walk around them.
-- Target unchanged: 2F plate 1342 behind door 1313.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.

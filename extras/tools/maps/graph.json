@@ -311,6 +311,18 @@
 "to_name": "Blackwater Town",
 "x": 928,
 "y": 672
+},
+"54:926": {
+"to": 55,
+"to_name": "Guiyin Mountain - Entrance Path",
+"x": 1728,
+"y": 1488
+},
+"55:933": {
+"to": 54,
+"to_name": "East White River - Crossroads",
+"x": 256,
+"y": 1264
 }
 },
 "exits": {
@@ -534,6 +546,10 @@
 "924": [
 1104,
 1816
+],
+"926": [
+192,
+1296
 ]
 },
 "62": {
@@ -544,6 +560,16 @@
 "1217": [
 960,
 1616
+]
+},
+"55": {
+"933": [
+1808,
+1464
+],
+"934": [
+192,
+1504
 ]
 }
 },
@@ -566,7 +592,8 @@
 "64": "Blackwater Town - Graveyard & Tomb Exterior",
 "60": "General's Tomb - 1F",
 "57": "Jade Buddha Temple - Forest Clearing",
-"65": "General's Tomb - 2F"
+"65": "General's Tomb - 2F",
+"55": "Guiyin Mountain - Entrance Path"
 },
 "notes": {
 "41": [

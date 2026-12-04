@@ -292,3 +292,16 @@
 - Level-up UI screenshot: he asked whether leveling up shows a confirmation UI, and wants a shot if so. fight() now shoots
   `levelup_*.png` when a party level rises or level-up text appears during the victory phase, and prints each new victory-phase
   view as `[ui (...)]`. Check the first level-up next session; if no UI exists, say so. Copy the png to blog/shots/.
+
+## Session 21 state (2026-12-04)
+- GAME IS AT A DEFEAT DIALOG on s63 Graveyard Path (1216,960), after 3 losses to the same fight (pale zombies 1241/1243, grey robes).
+  Next prompt is "Retry from just before this battle?": Yes = same fight again at Li 127 / Ling'er 135 / Yueru 221 HP, MP 3/1/9; No = title screen.
+  My one load is spent, so this needs 老邢 (NEED_LAOXING). Server on 9999 still up, not paused.
+- Last good save: `agent_play_ch3_s21a.json` (blog/ and agent_out) = s64 lower path (1296,792), Li 205/333, Ling'er 181/345, Yueru 226/382, MP 3/11/9, no herbs/soups.
+- What happened: loaded s20a. Grinding s64: the upper path (640,528) has NO encounters (grind.py paced 4.5 min for nothing: se/nw were walls there);
+  the lower path does, but a win gives only 2-12 EXP and costs ~50 HP with no MP to heal. Li needs a lot more EXP (status: exp 1180 at L15). Grinding without heals = losing trade.
+  New plan was Blackwater Town s61 exits 1203/1204 (never entered: maybe a shop/bed). On s63 mmpath explore walked into wandering zombies 1241/1243 → wipe; retry + flee.py → wipe; retry + auto → wipe.
+- Untried in that fight (bag): Soul-Forgetting Flower x3 (sleep 3 turns), Plum Blossom Dart x2 (-90 HP), Soul-Reviving Incense x1, Garlic. pal.choose now skips refused items (no soups left) and falls back to the Incense.
+- Leads: Blackwater s61 exits 1203 (912,664), 1204 (528,520) UNEXPLORED. mm_63 has no path to exit 1230 yet (arrival from town was (1824,1888)); watch for zombie NPCs on s63 (`look -e`) and walk around them.
+- Target unchanged: 2F plate 1342 behind door 1313.
+
