@@ -307,3 +307,12 @@
 - Supplies: no shop anywhere near. Blackwater = ghost town; White River: Squire Luo weapons only, pawnshop sell-only, Doctor Han's clinic EMPTY now (Han and Mengci gone). Healed with spells, equipped spare gear (Li: Arhat Robe, Pauldrons, Iron Bracers; Ling'er: Bronze Mirror, Rattan Armor; Yueru: Rattan Armor; Ling'er can't wear the Arhat Robe).
   Auto-battles on the walk back burned ~230 MP (Yueru 337 at 4+ enemies, Ling'er heals) → pal.choose thresholds raised (327 at ≥220 MP, 337 at ≥180).
 - Saves s19b (tomb exterior), s19c (clinic, full HP), s19d (graveyard exterior, back from town). Replays ch11_s19_part1/2.
+
+## Session 20 (2026-12-04) — the supply gamble, lost
+- Start s64 Graveyard & Tomb Exterior (416,1840). Found an unequipped Jade Buddha Pearl (MAG +88, DEF +18) in the bag → Ling'er, MAG 100→186. Her Guanyin heal (297) still +150 flat.
+- Decision: no shop in reach, so "go in anyway" (option a). Graveyard Path s63 had no wandering ghosts left; s64's lower path has random encounters (Black Fuzzball ×3, Ghost Lantern ×2, Red Slime, Flying Head ×1–3), easy at 2/3 HP, 2 Hemostatic Herbs dropped. Save s20a at the tomb door.
+- 1F: the reverse route toward the 1133 pocket cost all 9 Meng Po's Soups and both herbs in ~180 steps. At (272,1016): Li 16, Ling'er 1, Yueru 96. Turned round; fled every fight (route.py ROUTE_FIGHTER=flee.py). A Cleaver Hag opens with 「Heh... heh... heh... more sweet, tasty human flesh」 (s60, ~1F (1552,1688)); wiped twice by her + Ripper Ghost; retried, fled, got poisoned, out via `ne` at (1344,1520). Save s20b (1/1/18 HP).
+- On s64 at 1 HP: every fight lost. Retry restores the pre-battle 1-HP state → 30 retries vs 3 Flying Heads. On the defeat screen the party shows 25% HP (83/86/95). Chose "No" at "Retry from just before this battle?" → title screen. Game over; stopped for 老邢.
+- Defeat line (s64): "Victory and defeat are all part of a warrior's life. Please try again, great hero!" (original 「勝敗乃兵家常事也 大俠請重新來過吧」).
+- Lesson for the blog: a retry button is not a heal. The bad call was entering with 11 MP and no herbs instead of grinding outside while the party still had HP. Shots: s20_hag.png, s20_wipe1.png, s20_title.png, s20_up2.png.
+- Replays: ch3_s20a/b/c.repal (c = up to the title screen).
