@@ -1,4 +1,5 @@
 import json, socket, sys, time, os
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pal
 # dfs.py [timeout] [step]: explore current scene by DFS walking; stop on scene change/timeout

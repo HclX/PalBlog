@@ -1,5 +1,6 @@
 # tk.py "cmd" [N]: send a raw command (talk/use/step), then pace dialogue line by line (1.5 s), print every line + choices
 import json,socket,sys,time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("r",encoding="utf-8")
 def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 r=raw(sys.argv[1])

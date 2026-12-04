@@ -5,10 +5,12 @@
 #                          events seen (E), marks (*), and frontier '.' cells next to unknown space (o).
 # mmpath.py explore [secs [X Y]] : (with X Y: the frontier nearest that goal first) walk to the nearest frontier again and again (6 steps per hop), never onto
 #                          objects (plates are toggles!) or exits; prints new events.
+# --go stops when a visible monster/animal (wasp, zombie) is within 7 cells (s23: a wasp bumped a 1-HP party).
 # mmpath.py look         : just absorb the current minimap window.
 # Why: in the tomb the minimap DOES draw walls; reading the staggered ASCII by eye cost ~10 calls, and one
 # window (320x200) is too small to plan across. Stitching every window lets me plan across the whole floor.
 import json, os, socket, sys, time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 from collections import deque
 
 HERE = os.path.dirname(os.path.realpath(__file__))
@@ -125,6 +127,9 @@ def main():
         b4 = req(f, "look")["party"][0]; b4 = (b4["x"], b4["y"])
         req(f, d); r = req(f, "look"); M.absorb(r)
         if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode"), "prompt", bool(r.get("prompt"))); break
+        near = [e for e in r.get("events") or [] if e.get("kind_label") in ("Animal", "Monster") or "zombie" in (e.get("hint") or "")]
+        near = [e for e in near if (e.get("dist") or 99) <= 7]
+        if near: print("STOP monster near:", [(e["id"], e.get("hint"), e.get("dir"), e.get("dist")) for e in near]); break
         q0 = r["party"][0]
         if (q0["x"], q0["y"]) == b4:
             M.G[(b4[0] + D[d][0], b4[1] + D[d][1])] = "b"; print("  blocked", d, "at", b4, "(marked; rerun to replan)"); break

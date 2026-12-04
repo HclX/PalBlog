@@ -1,5 +1,6 @@
 # fb.py: boss fight with a focused policy, printed turn by turn. 100 s cap.
 import json,socket,time
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 s=socket.create_connection(('127.0.0.1',9999),timeout=30);f=s.makefile('r')
 def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 TAL=[3]; JEL=[0]  # set JEL=[1] only for a real boss (uses Mystic Lingzhi)

@@ -6,7 +6,7 @@
   graph.py note <scene> <text...>   attach a note (e.g. 'chamber: 676 side and 677 side not joined')"""
 import json, sys
 from collections import deque
-P = "/home/xuan/Projects/test/blog/tools/maps/graph.json"
+P = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.realpath(__file__)), "maps", "graph.json")  # no home path: repo is public
 g = json.load(open(P)); g.setdefault("notes", {})
 def show(s):
     s = str(s); print(f"s{s} {g['names'].get(s, '?')}")
