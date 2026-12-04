@@ -25,7 +25,7 @@
 ],
 "97": [
 "Meng Po's Soup",
-26
+9
 ],
 "127": [
 "Soul-Forgetting Flower",
@@ -47,21 +47,17 @@
 "Silver Hairpin",
 1
 ],
-"209": [
-"Rattan Armor",
+"210": [
+"Silk Garment",
 2
 ],
-"214": [
-"Arhat Robe",
+"211": [
+"Chainmail",
 1
 ],
 "225": [
 "Cloak",
-1
-],
-"226": [
-"Pauldrons",
-1
+2
 ],
 "237": [
 "Cloth Boots",
@@ -75,8 +71,8 @@
 "Scented Sachet",
 2
 ],
-"250": [
-"Iron Bracers",
+"249": [
+"Cloth Bracers",
 1
 ],
 "252": [
@@ -93,6 +89,10 @@
 ],
 "256": [
 "Bronze Mirror",
-2
+1
+],
+"274": [
+"Jade Buddha Pearl",
+1
 ]
 }
