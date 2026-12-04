@@ -28,6 +28,7 @@ while i < len(steps) and time.time() - t0 < 150:
                 print("  fight:", out.strip().splitlines()[-1][:110] if out.strip() else "?")
                 s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
                 r = req(f, "look")
+                if "try again" in ((r.get("prompt") or {}).get("text") or ""): r = req(f, "next")  # defeat line comes before the retry choice
                 if r.get("mode") != "choice": break
                 print("  wipe -> retry:", (r.get("prompt") or {}).get("text")); req(f, "yes")
             for _ in range(3):
