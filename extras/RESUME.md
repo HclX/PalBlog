@@ -46,6 +46,26 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 25 state (2026-12-04, COMBAT DIAGNOSTIC, read this FIRST)
+- Game RUNNING on 9999, explore, 2F arrival area (384,1136) (I wandered up the 1133 stairs while pacing for encounters). Not paused.
+  Save `agent_play_ch3_s25b.json` (same spot): Li 333/333 MP3, Ling'er 237/345 MP23, Yueru 353/382 MP45, Soup x9. Replays ch3_s25a/b.repal.
+- LEAD #1 (from 老邢's walkthrough lookup, verify): after the cure, talk to Herb Boy A-Bao (npc 898, s52 Doctor Han's Courtyard) AGAIN:
+  he should open a medicine shop (Spirit-Restoring Pill 还神丹 for MP, maybe herbs). We never re-talked him. Tomb lower floors / Blood Pool chests also hold 还神丹.
+- WHY FIGHTS HURT (measured): POISON. Zombie hits (even a defended 1-dmg hit) add poisons that persist after battle and tick EVERY battle round:
+  551 = 7, 552 (Corpse) = 12, 553 = 20 per hero per round. We carried all three on everyone: 110 HP/round = 80% of fight-1 damage
+  (3 Zombies, 7 rounds: 445 poison vs 113 from hits). No drain in the field. Ling'er Purify 306 (7 MP, battle only) cures one hero. The feed
+  labels the ticks as an attack by the last enemy (log bug). Portraits turn green when poisoned (visible on screen; `party[].poisons` in JSON).
+- WE HAVE BIG HEALS: Ling'er Five-Qi Harmony 300 (40 MP, all allies +300, field OK; in battle healed 708), Guanyin 297 (10 MP/150),
+  Yueru Spirit Renewal 298 (18 MP/220, field OK), Li 298 too. "No healing in reach" was wrong: MP is the healing; MP items are the bottleneck.
+- WE HAVE BIG DAMAGE: Ling'er Samadhi Fire 328 (16 MP) hit 2 zombies for 268 each; Thunder 316 (7 MP) 133. Her melee is ~38. Zombie HP ~350-380,
+  Crouching Arhat ~400-500. Melee: Li ~90 (crits 180-280), Yueru ~70 (crit ~190). Yueru Sword-Qi Finger 337 = 7 MP all enemies (untested).
+- Enemy hits are small: Zombie 17-31 (often "Block"), Arhat Wind Spell 26-51. Defend works (zombie 17 -> 1). Flee works only when all 3 choose flee,
+  and the enemies get a full round first (single Arhat flee cost 50).
+- pal.choose problems (NOT changed yet): never Purifies; Ling'er never casts attack spells (s24 rule); never uses 300; Yueru 337 only at MP>=180;
+  post-fight field heal only uses Li 296 (Li has 3 MP) -> it never heals. Fix these before the next auto-run.
+- Enemy statuses: battle JSON has `statuses`/`poisons` per enemy, but a Soul-Forgetting Flower (`item 127 2`) showed nothing in JSON/feed/screen and the
+  zombie kept acting. The bag tags the flower "1 ally", so the throw may target allies: unverified.
+
 ## Session 24 state (2026-12-04, read this FIRST)
 - Started from a load of s19c (White River clinic; sessions 20-23 discarded). Game RUNNING on 9999, explore, 1F tomb lane under the 1133 stairs (560,984). Not paused.
   Save `agent_play_ch3_s24c.json` (same spot): Li 169/333 MP3, Ling'er 199/345 MP117, Yueru 262/382 MP81, Meng Po's Soup x8, no herbs. Jade Buddha Pearl now on Ling'er.
@@ -60,21 +80,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Open problem unchanged: no healing source in reach; MP only refills on level-ups (Ling'er L13 EXP 164, next maybe ~430). I stopped at ~45-60% HP / Ling'er 36% MP
   instead of pushing on. Decision needed: push into the 2F north with the 8 soups as buffer, or another plan.
 - Target unchanged: 2F plate 1342 behind door 1313. Untested leads: 2F arrival (288,1120) ne 6 / nw 1, (384,1168) nw 7; unseen plates 1340/1341/1344-1348, doors 1309/1311/1317-1325, 1F exit 1137.
-
-## Session 23 state (2026-12-04)
-- GAME IS AT A DEFEAT DIALOG on s54 East White River - Crossroads (512,1392) after 3 losses to the same fight
-  (Honeybee x3, from wandering "giant striped wasp" 930). Next prompt "Retry from just before this battle?": Yes = same fight
-  at Li 1 / Ling'er 14 / Yueru 1 HP (flee x3 failed 3 times); No = title screen. Needs a load (NEED_LAOXING). Server up, not paused.
-- Saves: s23a = s62 house B (71/140/18, = s22c); s23b = s55 Guiyin path by the Miao guards (71/122/18); s23c = s54 (256,1264) at 1/15/1 HP (DON'T load: a wasp is next to it).
-  Better-HP save from earlier: agent_play_ch3_s21a.json (s64 lower path, 205/181/226, MP 3/11/9).
-- Found: s54 exit 926 -> s55 Guiyin Mountain - Entrance Path. No town: a winding forest trail, cliff dead ends, stele 932 "Guiyinshan",
-  and two Miao Clansmen (935/936) guarding exit 934 (192,1504): "What are you looking at? Get lost!" (story gate). No random encounters on s55.
-- s54 now has wandering "giant striped wasp" animals (929, 930; kind Animal). Touch = Chrysalis x2 + Honeybee x3 or Honeybee x3.
-  They hit HARD (one round: Yueru 18 -> KO while defending, Li -40, Ling'er -32) and chase; flee failed 4 of 5 times at low HP.
-  Low enemy ids do not mean weak. mmpath --go now stops when an Animal/zombie is within 7 cells (too late here: they move fast).
-- Jade Buddha Temple is gone (it was conjured; s57 is a clearing). White River houses/clinic searched in s7/s19: no bed, no seller.
-  So NOTHING in reach heals. Ideas for the next player after a load: Ling'er L13 (exp 430) may be the cheapest level-up (refills her MP 327 = ~30 Guanyin heals);
-  Yueru's Coin Dart costs 1 MP. Avoid s54 wasps and s61 zombies; random-encounter-free maps so far: s54 (besides wasps), s55, towns.
-- Target unchanged: tomb 2F plate 1342 behind door 1313.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.

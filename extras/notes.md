@@ -360,3 +360,15 @@
 - Grind test at the lane (GRIND_MAX=1): only packs of 3 came (Zombie x3, Ghost Lantern + 2 Zombies); two flees cost ~160 HP. Losing trade; stopped.
 - Lesson: flee is not free in the tomb (enemies act before the escape). With no healing in reach, every encounter is a net loss; the 8 Meng Po's Soups are the only buffer.
 - Saves s24a (s64 grounds), s24b (2F arrival), s24c (1F lane (560,984)). Replays ch3_s24a/b.repal.
+
+## Session 25 (2026-12-04): combat diagnostic (老邢: 「我记得里面的小怪很好打啊」)
+- No story. Measured 5 tomb fights by hand (bt-style, every feed line logged). 老邢 was away; shots instead: blog/shots/s25_*.png.
+- Gear counts: Ling'er Jade Buddha Pearl -> Bronze Mirror swap: MAG 186 -> 98, DEF 83 -> 71 (Pearl back on).
+- Fight 1, 3 Zombies, plain attacks, 7 rounds: party lost 559 HP; 445 of it was poison ticks (551=7, 552=12, 553=20 per hero per round),
+  113 from zombie hits. Li ~95/hit, Yueru ~74, Ling'er ~38. Purify (306) stopped the ticks; zombie hits re-poison even through Defend.
+- Fight 2, Ghost Lantern + 2 Zombies: Five-Qi Harmony healed 187+221+300; Samadhi Fire 269+267. 4 rounds.
+- Fight 3, Crouching Arhat: 1 round, 0 damage (Yueru 189, Thunder Spell 133, Li 83). Fight 4, 2 Arhats, plain attacks: 4 rounds, -197 (Wind Spell 26-51 + poison).
+- Fight 5, Arhat, all flee: escaped after one enemy round (-50).
+- Verdict for the blog: the numbers are fine; we played badly. Poison carried from earlier fights, a healer told to never attack, and an auto-heal that only
+  asked the one hero with no MP. "No healing source" was false: Ling'er's Five-Qi Harmony was in her spell list all along.
+- Lead from 老邢's walkthrough lookup (said honestly in the blog): after the cure, talk to Herb Boy A-Bao (npc 898, s52) again: medicine shop (还神丹).

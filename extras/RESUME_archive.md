@@ -320,3 +320,19 @@
 - Leads: Blackwater s61 exits 1203 (912,664), 1204 (528,520) UNEXPLORED. mm_63 has no path to exit 1230 yet (arrival from town was (1824,1888)); watch for zombie NPCs on s63 (`look -e`) and walk around them.
 - Target unchanged: 2F plate 1342 behind door 1313.
 
+## Session 23 state (2026-12-04)
+- GAME IS AT A DEFEAT DIALOG on s54 East White River - Crossroads (512,1392) after 3 losses to the same fight
+  (Honeybee x3, from wandering "giant striped wasp" 930). Next prompt "Retry from just before this battle?": Yes = same fight
+  at Li 1 / Ling'er 14 / Yueru 1 HP (flee x3 failed 3 times); No = title screen. Needs a load (NEED_LAOXING). Server up, not paused.
+- Saves: s23a = s62 house B (71/140/18, = s22c); s23b = s55 Guiyin path by the Miao guards (71/122/18); s23c = s54 (256,1264) at 1/15/1 HP (DON'T load: a wasp is next to it).
+  Better-HP save from earlier: agent_play_ch3_s21a.json (s64 lower path, 205/181/226, MP 3/11/9).
+- Found: s54 exit 926 -> s55 Guiyin Mountain - Entrance Path. No town: a winding forest trail, cliff dead ends, stele 932 "Guiyinshan",
+  and two Miao Clansmen (935/936) guarding exit 934 (192,1504): "What are you looking at? Get lost!" (story gate). No random encounters on s55.
+- s54 now has wandering "giant striped wasp" animals (929, 930; kind Animal). Touch = Chrysalis x2 + Honeybee x3 or Honeybee x3.
+  They hit HARD (one round: Yueru 18 -> KO while defending, Li -40, Ling'er -32) and chase; flee failed 4 of 5 times at low HP.
+  Low enemy ids do not mean weak. mmpath --go now stops when an Animal/zombie is within 7 cells (too late here: they move fast).
+- Jade Buddha Temple is gone (it was conjured; s57 is a clearing). White River houses/clinic searched in s7/s19: no bed, no seller.
+  So NOTHING in reach heals. Ideas for the next player after a load: Ling'er L13 (exp 430) may be the cheapest level-up (refills her MP 327 = ~30 Guanyin heals);
+  Yueru's Coin Dart costs 1 MP. Avoid s54 wasps and s61 zombies; random-encounter-free maps so far: s54 (besides wasps), s55, towns.
+- Target unchanged: tomb 2F plate 1342 behind door 1313.
+
