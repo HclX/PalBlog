@@ -297,3 +297,13 @@
   Lesson: the exit-id bookkeeping was half right: 1F 1128–1133 are NOT all one entrance row.
 - Out of resources: Hemostatic Herbs gone, MP ~0 (Li 39, Ling'er 8, Yueru 10). Two more wipes (2 Crouching Arhats on 2F: won on retry by auto; 3 Zombies on 1F by 1133: fled on retry). pal.choose now feeds Meng Po's Soup to a fallen member (it didn't save the second wipe).
 - Saves s18a (1F 1134 landing), s18b (coffin room), s18d (1F 1136 pit), s18e, s18f (1F north lane), s18h (2F door 1313 alcove), s18i (1F (336,888) by chest 1198, near 1133). Replays ch11_s18_part1..4.
+
+## Session 19 (2026-12-04) — out of the tomb, a frozen server, and no shop anywhere
+- Pocket by 1F exit 1133 (336,888) looked sealed (ne 0 everywhere along it). The stitched map (`mmpath.py show`) showed walkable cells on the FAR side of the room's west wall. Gap: from (304,1000) `sw` (only that cell; (320,1008) and (288,992) are sw 0) → (272,1016) → `sw 3` (224,1040) → `se 8` (352,1104) → `sw 3, se 2, ne 15, se 2` → (608,1040) = the known east lane. Then mzpath to the door: "se 7" "sw 4" "nw 3" "sw 16" "se 9" "ne 2" "se 20" "sw 9" "se 36" "ne 22" "nw 13" "sw 2" "nw 2", then sw 1, nw 2 to the arrival (1344,1520), `ne` = out.
+  So the session-18 "engine goto 1133 walked it" was NOT a straight lane: the real way loops round the west wall. Reverse it to get back to 1133.
+- Li's Qi Heal (296) costs only 6 MP for ~+75 HP; Ling'er's 297 costs 10 MP for ~+150. I'd been saving MP for "emergencies" while burning herbs.
+- Wipe by 3 zombies at 1F (1568,1664) on the way out → retry → fled (new tools/flee.py).
+- 08:31Z: `goto 1250` → `look` → `pause`, then the next connection's `resume` never got a reply; the server hung for good (process alive, sockets in CLOSE-WAIT). Killed it, relaunched from s19b. Lost the replay from the end of s18 to here. Filed HclX/RePal#54 (老邢 OK'd). Lesson: export the replay early; no `pause` right after a scene change.
+- Supplies: no shop anywhere near. Blackwater = ghost town; White River: Squire Luo weapons only, pawnshop sell-only, Doctor Han's clinic EMPTY now (Han and Mengci gone). Healed with spells, equipped spare gear (Li: Arhat Robe, Pauldrons, Iron Bracers; Ling'er: Bronze Mirror, Rattan Armor; Yueru: Rattan Armor; Ling'er can't wear the Arhat Robe).
+  Auto-battles on the walk back burned ~230 MP (Yueru 337 at 4+ enemies, Ling'er heals) → pal.choose thresholds raised (327 at ≥220 MP, 337 at ≥180).
+- Saves s19b (tomb exterior), s19c (clinic, full HP), s19d (graveyard exterior, back from town). Replays ch11_s19_part1/2.

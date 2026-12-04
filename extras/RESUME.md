@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd /home/xuan/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s18i.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save /home/xuan/Projects/test/blog/agent_play_ch3_s19d.json
    ```
    Must be `--obs fair`. Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. /home/xuan/Projects/pal/local_play/...): they belong to other sessions.
@@ -45,6 +45,19 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 19 state (2026-12-04, read this FIRST)
+- Launch save: `blog/agent_play_ch3_s19d.json` = s64 Graveyard & Tomb Exterior (416,1840), just arrived from the graveyard path. Tomb door = exit 1251 (560,264).
+  Li L15 156/333 HP, MP 3 (!); Ling'er L13 297/345, 61 MP; Yueru L15 188/382, 9 MP. $18.3k. Meng Po's Soup x29, no herbs. Spare gear now equipped.
+- SUPPLY PROBLEM (decide first): no shop or inn within reach (Blackwater ghost town; White River: weapons + sell-only pawnshop; clinic empty). MP only comes back on level-ups
+  (they refill HP/MP). Options: (a) go in anyway, fight with plain attacks, heal with Ling'er 297 (10 MP ≈ +150) and Li 296 (6 MP ≈ +75), flee from big packs (tools/flee.py);
+  (b) look harder for a seller: unvisited White River houses (exits 804–809), Blackwater Abandoned Homes s62, Jade Buddha Temple; (c) grind a level on the graveyard first.
+- Route back to the 1133 pocket, ALL 1F (reverse of this session's way out; walked forward, not yet backward): door arrival (1344,1520) → mzpath to (608,1040)
+  → `nw 2` `sw 15` `nw 2` `ne 3` → (352,1104) → `nw 8` → (224,1040) → `ne 3` → (272,1016) → step to (304,1000) (the one cell whose ne side opens into the pocket) → pocket → 1133 (432,968).
+  Check with `mmpath.py X Y` first (the stitched map now has these cells). Forward moves in notes.md session 19.
+- TARGET unchanged: 2F plate 1342 (576,1152) behind door 1313 (1313 ↔ 1342); find another way into that room (see session 18 list of unwalked cells near 2F 1294 and 1F 1133).
+- ENGINE: v0.6.9. NEW HANG (HclX/RePal#54): don't end a batch with `pause` right after an exit `goto`; export the replay within the first ~30 min of every session.
+- pal.choose thresholds raised to keep MP for heals. New tool flee.py. Token rows for sessions 9–19 due at the chapter end (session 19 = c60b935a-bd3c-4084-8ab5-6565d9352c4e.jsonl).
 
 ## Session 18 state (2026-12-04, read this FIRST)
 - Launch save: `blog/agent_play_ch3_s18i.json` = 1F NW corner (336,888), beside chest 1198 (looted) and exit 1133. Li L15 191/333 HP 39 MP, Ling'er 176 HP 8 MP, Yueru 164 HP 10 MP. $17.9k.
