@@ -12,7 +12,11 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
    otherwise launch it as RESUME says (background, GUI, `--obs fair`, latest save). Never touch other repal processes.
 
 ## Play
-- Watchable pacing, English `think` captions often, paced dialogue (tk.py), timeouts on every loop.
+- Who's watching (老邢, 2026-12-04): Mon–Fri nobody, unless the main agent's prompt says he is: then launch headless if you need to launch
+  (`./repal --text --listen 127.0.0.1:9999 --json --obs fair --save <save>`; an already-running GUI game is fine to reuse) and play fast (no slow dialogue pacing).
+  Weekends or when told he's watching: GUI launch + watchable pacing. `think` captions and replay exports always (blog material).
+  Check the weekday with `date`. Take HD shots at key beats into blog/shots/ and list them in your report: the main agent sends them to him.
+- English `think` captions often, paced dialogue (tk.py) when watched, timeouts on every loop.
 - Loads (老邢, 2026-12-04): ONE `load` allowed at the start of your session without asking (last good save, crash, game over). No other loads; in-game battle retry is OK,
   but a retry restores the exact pre-battle state: after 3 losses of the same fight, stop retrying and rethink or report.
 - Export the replay within your first 30 minutes and then every ~30 min; save to a NEW file name at every beat.
