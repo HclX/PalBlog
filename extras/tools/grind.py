@@ -21,7 +21,10 @@ while time.time() - t0 < secs:
         if r["scene"]["id"] != sc: print("SCENE", r["scene"]); break
         lv = [p["level"] for p in r["party"]]
         if lv != lv0: print("LEVEL UP", lv0, "->", lv); break
-        dd = d if (leg // n) % 2 == 0 else OPP[d]; req(f, dd + " 1"); leg += 1; r = req(f, "look"); continue
+        dd = d if (leg // n) % 2 == 0 else OPP[d]; pos = (r["party"][0]["x"], r["party"][0]["y"]); req(f, dd + " 1"); leg += 1; r = req(f, "look")
+        if r.get("mode") == "explore" and (r["party"][0]["x"], r["party"][0]["y"]) == pos:
+            print("STUCK", dd, "at", pos, "walk", r.get("walkable_dist")); break  # s21: paced into walls for 4.5 min
+        continue
     if m == "choice" and "Retry" in ((r.get("prompt") or {}).get("text") or ""):
         print("  wipe -> retry"); req(f, "yes"); time.sleep(0.3); r = req(f, "look"); continue
     if m == "dialog" and "try again" in ((r.get("prompt") or {}).get("text") or ""):
