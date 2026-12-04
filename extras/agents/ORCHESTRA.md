@@ -17,6 +17,10 @@
    - otherwise spawn the next player (N+1) right away, unless 老邢 said to stop.
 4. Keep this agent lean: don't play or read game output yourself, and don't re-read big files. If 老邢 /clears this agent, the next one reads this file and RESUME.md's latest state and carries on.
 
+## Watching
+Mon–Fri: nobody watches unless 老邢 says so → tell the player "nobody is watching (weekday): headless/fast". Weekends or when he says he's watching → "老邢 is watching".
+When he's away and asks to see: send the player's HD shots with SendUserFile.
+
 ## Safety
 - One player at a time (one game, port 9999). A blogger never touches the game.
 - Subagents can't ask 老邢; they stop and report instead. Bug issues on HclX/RePal only when 老邢 says so.
