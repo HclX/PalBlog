@@ -218,12 +218,13 @@ def choose(b):
     if h.get("role_id") == 1:
         if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
         isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
-        if h["mp"] >= 8 and (isboss or (len(ens) >= 4 and h["mp"] >= 220)): return f"magic 327 {tgt}"  # MP-thrifty (session 8)
+        # s24: her 297 heal is the party's ONLY healing (no shops/beds in reach): no attack spells at all
         return f"attack {tgt}"
     if h.get("role_id") == 2:
         if low and h["mp"] >= 18 and low[0]["hp"] < low[0]["max_hp"] * 0.4: return f"magic 298 {low[0]['idx']}"
         if h["mp"] >= 18 and any(k in (e.get("name") or "") for e in ens for k in BOSS): return f"magic 340 {tgt}"
         if h["mp"] >= 180 and len(ens) >= 4: return "magic 337"  # s19: no shops near the tomb, MP is the only healing
+        if h["mp"] >= 40 and tough: return f"magic 344 {tgt}"  # s24: Coin Dart = 1 MP + 500 Wen; we have $18k and nothing to buy
         return f"attack {tgt}"
     boss = any(k in (e.get("name") or "") for e in ens for k in BOSS) or any((e.get("max_hp") or 0) >= 250 for e in ens)
     if boss and h["mp"] >= 28 and not low: return f"magic 349 {tgt}"
