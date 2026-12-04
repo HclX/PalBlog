@@ -10,6 +10,7 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
 2. Read ~/Projects/test/blog/RESUME.md (kickoff checklist + latest session state). Older states: blog/RESUME_archive.md, only if needed.
 3. In PalBlog, check out a branch `agent-s<N>` from origin/main (play-note PRs target main; the main agent merges them). Reuse a running repal on port 9999 if `pal.py look` answers;
    otherwise launch it as RESUME says (background, GUI, `--obs fair`, latest save). Never touch other repal processes.
+   GUI game: run `sh blog/tools/mute.sh` right after it starts (and once at session start for a reused game). 老邢: no sound at night.
 
 ## Play
 - Who's watching (老邢, 2026-12-04): Mon–Fri nobody, unless the main agent's prompt says he is: then launch headless if you need to launch
