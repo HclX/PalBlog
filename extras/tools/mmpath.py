@@ -112,6 +112,8 @@ def main():
         print("at", start, "new events:", [(k,) + tuple(M.E[k]) for k in new]); return
     tx, ty = int(sys.argv[1]), int(sys.argv[2]); go = "--go" in sys.argv
     avoid = {(x, y) for x, y, kind, h in M.E.values() if kind == "exit" or "plate" in (h or "")}  # plates are toggles
+    # MM_AVOID="x,y;x,y": extra cells to keep off (s39: tomb door 1251 triggers one cell off its event spot)
+    avoid |= {tuple(map(int, c.split(","))) for c in os.environ.get("MM_AVOID", "").split(";") if c}
     t0 = time.time(); blk = set()  # blocks seen this run (absorb() repaints them '.' from the minimap)
     for _plan in range(25):  # s27: replan in-run after a block (blocked marks are reset on load, so "rerun to replan" re-tried the same wall)
         prev = bfs(M, start, lambda c: (M.G.get(c) == "." and c not in avoid and c not in blk) or c == (tx, ty), lambda c: c == (tx, ty))

@@ -15,7 +15,7 @@ for d in ("extras", "_posts"):
     for dp, _, fs in os.walk(os.path.join(root, d)):
         if "/maps" in dp or "__pycache__" in dp: continue
         for f in fs:
-            if not f.endswith((".md", ".jsonl", ".txt", ".csv", ".sh")): continue
+            if not f.endswith((".md", ".jsonl", ".txt", ".csv", ".sh", ".py")): continue
             p = os.path.join(dp, f)
             s = open(p, encoding="utf-8", errors="ignore").read(); t = s
             for a, b in subs: t = t.replace(a, b)
