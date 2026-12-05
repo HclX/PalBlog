@@ -457,3 +457,15 @@
 - Fights: White Impermanence x2 + Ghost Lantern (twice), each won in one round with Wind Spirit Talisman x2 + Samadhi Fire. First real use of the throwables.
 - Chinese names read in-game (lang hans): Exorcist Talisman 天师符法, Solitary Sun Finger 一阳指, Jade Buddha Pearl 玉佛珠, Soul-Forgetting Flower 忘魂花, Wind Spirit Talisman 风灵符, Soul Revival 还魂咒, Spirit-Restoring Pill 还神丹, Marching Pill 行军丹 (Royal Jelly: none in the bag, not read).
 - Saves s31a/b/c. Shots shots/s31_*.png.
+
+## Session 32 (2026-12-05, Sat morning) - Blood Pool, the pillar rule
+- s59 Blood Pool. No new story lines. Replays ch3_s32a..c.repal. Shots shots/s32_*.png (s32_bridge_hd = the full pillar bridge).
+- Fair-play check (main agent asked): s31 climbed the island's W steps with engine `goto 1552 1760`. Single steps DO work: ledge (1488,1720) `se 6` -> island (1584,1768) and `nw 6` back.
+  walkable_dist shows 0 on stair cells, which fooled s31. The east loop stairs and the 1033/1035/1036 pillars also walk with plain steps (s31 used `goto 1536 1328` there).
+- Pillar rule, seen and walked: six tall pillars 997..1003 stand in a row across the pool and Li walks over them to a south block with plate 1005 (pressed, nothing visible changed).
+  So tall = bridge. The two west rows each still have one flat stone (1015, 1016) at the start; upper row's last pillar 1030 is sunk (not drawn).
+  Plate 1032 shares a cell with pillar 1026 at the lower row's far end. Guess: id blocks of five (4 pillars + plate): plate 1019 raises 1015/1016. 1019 is on a high block NW of the east ridge, no route yet.
+- Engine reachability probes from plate 1029: `goto 1030`/`goto 1066` = "not connected (different floor/region)" (zombie ledge), `goto 1026` = "could not reach" (same region).
+- Chests: 1083 (592,1320) Bone-Piercing Nail (throw, 250 damage, new item), 1082 (304,1608) Cleansing Talisman. Li reached L17 on the way (MP max 266).
+- New ids: plates 1005 (800,1568), 1011 (848,1656), 1032 (1040,1288); red tiles 1109-1113 in the west; zombies 1060 (near 1011), 1068; flames 1067, 1069.
+- Tools: seenwalk.py (walk over dfs-seen cells, replan on blocks). `save` needs a relative name over TCP. pal.py without PAL_NOFIGHT auto-fought several encounters (Ling'er MP 311 -> 157).
