@@ -5,8 +5,8 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 
 | id | name | x | use | target | effect (game text) | found | notes |
 |---|---|---|---|---|---|---|---|
-| 64 | C Cleansing Talisman | 2 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
-| 67 | Wind Spirit Talisman | 10 | battle/throw | all_enemies | A talisman that unleashes a wind-element spell. | ? |  |
+| 64 | C Cleansing Talisman | 3 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
+| 67 | Wind Spirit Talisman | 8 | battle/throw | all_enemies | A talisman that unleashes a wind-element spell. | ? |  |
 | 77 | Sea Salt | 1 | battle/field/throw | all_allies | Evaporated from seawater. Used for seasoning and mild detoxification. | ? |  |
 | 84 | Garlic | 1 | battle/field/throw | ally | Wards off evil and illness. In battle, raises poison resistance by 30%. | ? | Battle buff +30% poison res |
 | 87 | C Realgar | 5 | battle/field | ally | A natural yellow mineral lump that cures Crimson Poison. | ? | C. Crimson only (551? unverified) |
