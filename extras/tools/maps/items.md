@@ -6,12 +6,20 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | id | name | x | use | target | effect (game text) | found | notes |
 |---|---|---|---|---|---|---|---|
 | 64 | C Cleansing Talisman | 2 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
+| 67 | Wind Spirit Talisman | 2 | battle/throw | all_enemies | A talisman that unleashes a wind-element spell. | ? |  |
 | 77 | Sea Salt | 1 | battle/field/throw | all_allies | Evaporated from seawater. Used for seasoning and mild detoxification. | ? |  |
 | 84 | Garlic | 1 | battle/field/throw | ally | Wards off evil and illness. In battle, raises poison resistance by 30%. | ? | Battle buff +30% poison res |
-| 87 | C Realgar | 4 | battle/field | ally | A natural yellow mineral lump that cures Crimson Poison. | ? | C. Crimson only (551? unverified) |
+| 87 | C Realgar | 5 | battle/field | ally | A natural yellow mineral lump that cures Crimson Poison. | ? | C. Crimson only (551? unverified) |
+| 89 | Nine-Node Calamus | 3 | battle/field | ally | A sword-leafed water herb. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. | ? |  |
 | 95 | C Soul-Reviving Incense | 1 | battle/field | ally | Its mystic smoke guides a departed soul back to its body. Revives with 10% HP. | ? | C |
-| 97 | C Meng Po's Soup | 10 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
+| 97 | C Meng Po's Soup | 7 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
+| 99 | Hemostatic Herb | 7 | battle/field | ally | Chew and press onto a wound to stop bleeding quickly. HP +50. | ? |  |
+| 100 | Marching Pill | 10 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
+| 105 | Spirit-Restoring Pill | 31 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |
+| 116 | Putrid Flesh | 2 | battle/field/throw | ally | Rotting meat tainted with corpse venom. Inflicts Corpse Poison. | ? |  |
 | 127 | Soul-Forgetting Flower | 2 | battle/field/throw | ally | A pale blue blossom whose faint fragrance lulls victims into a trance. Sleep for 3 turns. | ? | Tag says '1 ally'; thrown at a zombie in s25: no visible effect. Don't rely on it |
+| 129 | Ghost Wither Vine | 1 | battle/field | ally | A toxic dark-brown wild vine. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. HP -30. | ? |  |
+| 131 | Royal Jelly | 1 | battle/field | ally | The finest honey produced by bees. HP & MP +150. | ? |  |
 | 153 | Plum Blossom Dart | 2 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
 | 170 | Maiden's Twin Swords | 1 | equip s3 by [1] | enemy | Foot-long twin swords suited for women. Strikes twice. ATK +8, DEF +5. | ? |  |
 | 197 | Azure Silk Ribbon | 1 | equip s0 by [1, 2, 4] | none | A hair ribbon woven from pale azure silk. DEF+2 | ? |  |
@@ -39,7 +47,8 @@ Equipped:
 
 ## Not in the bag / known elsewhere
 - KEY Stone Key: Hidden Dragon Cave, Fox Spirit drop (s4).
-- C Hemostatic Herb: s64 drops. C 还神丹 Spirit-Restoring Pill (MP): not seen yet; lead = Herb Boy A-Bao (s52) shop, tomb lower floors.
+- C Hemostatic Herb: s64 drops. C 还神丹 Spirit-Restoring Pill (MP): A-Bao shop 200 (MP+50).
+- SHOP (s27, verified): Herb Boy A-Bao (npc 898, s52 courtyard, "girl in purple sitting" hint) sells after the cure: Realgar 50 (Crimson), Hemostatic Herb 50 (HP+50), Marching Pill 120 (HP+100), Spirit-Restoring Pill 200 (MP+50, the best MP/$), Soul-Reviving Incense 550 (revive 10%), Nine-Node Calamus 330 (cures Crimson/Corpse/Miasma/Venom Silk), Royal Jelly 1200 (HP&MP+150). Field: `use <id> <hero idx>`.
 - Jade Buddha Pearl #274 (MAG+88 DEF+18): sat unequipped in the bag until s20; on Ling'er.
 
 ## Anti-poison gear

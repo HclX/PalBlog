@@ -1,5 +1,25 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 25 state (2026-12-04, COMBAT DIAGNOSTIC, read this FIRST)
+- Game RUNNING on 9999, explore, 2F arrival area (384,1136) (I wandered up the 1133 stairs while pacing for encounters). Not paused.
+  Save `agent_play_ch3_s25b.json` (same spot): Li 333/333 MP3, Ling'er 237/345 MP23, Yueru 353/382 MP45, Soup x9. Replays ch3_s25a/b.repal.
+- LEAD #1 (from 老邢's walkthrough lookup, verify): after the cure, talk to Herb Boy A-Bao (npc 898, s52 Doctor Han's Courtyard) AGAIN:
+  he should open a medicine shop (Spirit-Restoring Pill 还神丹 for MP, maybe herbs). We never re-talked him. Tomb lower floors / Blood Pool chests also hold 还神丹.
+- WHY FIGHTS HURT (measured): POISON. Zombie hits (even a defended 1-dmg hit) add poisons that persist after battle and tick EVERY battle round:
+  551 = 7, 552 (Corpse) = 12, 553 = 20 per hero per round. We carried all three on everyone: 110 HP/round = 80% of fight-1 damage
+  (3 Zombies, 7 rounds: 445 poison vs 113 from hits). No drain in the field. Ling'er Purify 306 (7 MP, battle only) cures one hero. The feed
+  labels the ticks as an attack by the last enemy (log bug). Portraits turn green when poisoned (visible on screen; `party[].poisons` in JSON).
+- WE HAVE BIG HEALS: Ling'er Five-Qi Harmony 300 (40 MP, all allies +300, field OK; in battle healed 708), Guanyin 297 (10 MP/150),
+  Yueru Spirit Renewal 298 (18 MP/220, field OK), Li 298 too. "No healing in reach" was wrong: MP is the healing; MP items are the bottleneck.
+- WE HAVE BIG DAMAGE: Ling'er Samadhi Fire 328 (16 MP) hit 2 zombies for 268 each; Thunder 316 (7 MP) 133. Her melee is ~38. Zombie HP ~350-380,
+  Crouching Arhat ~400-500. Melee: Li ~90 (crits 180-280), Yueru ~70 (crit ~190). Yueru Sword-Qi Finger 337 = 7 MP all enemies (untested).
+- Enemy hits are small: Zombie 17-31 (often "Block"), Arhat Wind Spell 26-51. Defend works (zombie 17 -> 1). Flee works only when all 3 choose flee,
+  and the enemies get a full round first (single Arhat flee cost 50).
+- pal.choose problems (NOT changed yet): never Purifies; Ling'er never casts attack spells (s24 rule); never uses 300; Yueru 337 only at MP>=180;
+  post-fight field heal only uses Li 296 (Li has 3 MP) -> it never heals. Fix these before the next auto-run.
+- Enemy statuses: battle JSON has `statuses`/`poisons` per enemy, but a Soul-Forgetting Flower (`item 127 2`) showed nothing in JSON/feed/screen and the
+  zombie kept acting. The bag tags the flower "1 ally", so the throw may target allies: unverified.
+
 ## Session 20 state (2026-12-04)
 - (Ended at the title screen; session 21 loaded s20a.)
   Recommended: `load agent_play_ch3_s20a.json` (relative name over TCP; file also in blog/) = s64 at the tomb door (512,304),

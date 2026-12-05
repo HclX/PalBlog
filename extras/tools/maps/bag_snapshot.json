@@ -3,6 +3,10 @@
 "Cleansing Talisman",
 2
 ],
+"67": [
+"Wind Spirit Talisman",
+2
+],
 "77": [
 "Sea Salt",
 1
@@ -13,7 +17,11 @@
 ],
 "87": [
 "Realgar",
-4
+5
+],
+"89": [
+"Nine-Node Calamus",
+3
 ],
 "95": [
 "Soul-Reviving Incense",
@@ -21,11 +29,35 @@
 ],
 "97": [
 "Meng Po's Soup",
+7
+],
+"99": [
+"Hemostatic Herb",
+7
+],
+"100": [
+"Marching Pill",
 10
+],
+"105": [
+"Spirit-Restoring Pill",
+31
+],
+"116": [
+"Putrid Flesh",
+2
 ],
 "127": [
 "Soul-Forgetting Flower",
 2
+],
+"129": [
+"Ghost Wither Vine",
+1
+],
+"131": [
+"Royal Jelly",
+1
 ],
 "153": [
 "Plum Blossom Dart",
@@ -63,12 +95,12 @@
 "Embroidered Shoes",
 1
 ],
-"248": [
-"Scented Sachet",
-2
-],
 "249": [
 "Cloth Bracers",
+1
+],
+"250": [
+"Iron Bracers",
 1
 ],
 "252": [
@@ -77,7 +109,7 @@
 ],
 "253": [
 "Jade Bangle",
-2
+3
 ],
 "255": [
 "Silver Needle",

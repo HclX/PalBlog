@@ -46,6 +46,24 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 27 state (2026-12-04, Fri night, nobody watching)
+- Game RUNNING on 9999 (GUI, muted), explore, s65 tomb 2F (928,1184) in the zombie room behind door 1309 (chest 1398 opened). Not paused.
+  Save `agent_play_ch3_s27d.json` (same spot). Earlier saves s27a (A-Bao shop), s27b (tomb door), s27c (new 2F wing). Replays ch3_s27a..e.repal.
+- Supplies: Li 301/333 HP (90%) 58/243 MP, Ling'er 240/345 (70%) 144/327 MP, Yueru 309/382 (81%) 85/207 MP. Bag: Spirit-Restoring Pill x32 (MP+50),
+  Marching Pill x10 (HP+100), Hemostatic Herb x6, Nine-Node Calamus x3, Ghost Wither Vine x1 (poison cures), Royal Jelly x1, Meng Po's Soup ~8, Incense x1. $5515.
+  Nearest restock: Herb Boy A-Bao (npc 898, s52 Doctor Han's Courtyard): VERIFIED medicine shop (talk -> shop): Realgar 50, Hemostatic 50, Marching 120,
+  Spirit-Restoring 200, Incense 550, Calamus 330, Royal Jelly 1200. Field use: `use <id> <hero idx>`; field heal `magic 300 <tgt> <caster>`.
+- 2F BREAKTHROUGH: plates are reached through a chain: 1341 (720,1064) -> door 1311 (768,1056); from (832,1024) nw lane to (672,944), ne lane to (944,808);
+  `goto 1347` (plate, (800,736)) -> door 1323 (928,784); `goto 1346` (1040,792) -> door 1321 (1088,928); `goto 1340` (960,960) -> door 1309 (896,1120) = zombie room.
+  All stepped (one-shot). Pairing rule holds: door 1299+2k <-> plate 1335+k. Chests 1397 (976,680), 1404, 1407 seen, not opened.
+- NEXT: exit 1298 (ne20 from door 1309) = new exit, never taken. Plate 1342 / door 1313 not reached yet (maybe no longer needed). Open chests 1397/1404/1407 on the way.
+- Tools (s27): PAL_FRUGAL=1 frugal mode in pal.choose (heals/cures only; flee packs ENEMY marks danger=N: Zombie x3, Flying Head x2, Cleaver Hag). ENEMY has Chinese
+  aliases (the game had been in Chinese mode: run `lang en` at start). mmpath --go replans in-run, --brave skips the monster-near stop; explore remembers blocks.
+  `goto <id>` (engine pathing) answers "unreachable" honestly and was the fastest way to reach visible plates; mmpath's stitched 2F map is unreliable (wrong '.').
+- Lessons: on s64 weak packs (Red Slime, Ghost Lantern, Black Fuzzball) are free kills, but flee there failed with a KO'd member and cost a near-wipe: fight weak packs, flee danger packs.
+  Meng Po's Soup on a KO'd hero = 50% HP: it is also our emergency heal.
+- Standing instructions (main agent): frugal mode (PAL_FRUGAL=1) whenever far from restock and supplies < ~40%; restock at A-Bao. PR against main, main agent merges; scrub.py before committing.
+
 ## Session 26 state (2026-12-04, short: quota stop)
 - MAIN AGENT (retro 2026-12-04): FIRST add a frugal mode to pal.choose (far from restock: MP only for heals/cures; s26's new AI burned all MP on 5 trash fights). Then White River: re-talk A-Bao (898, s52) for a medicine shop (老邢's lookup; verify). Supplies now: Li 55% HP / 3 MP, Ling'er 71% / 2 MP, Yueru 25% (poisoned) / 2 MP, Meng Po's Soup ~8, no herbs.
 - Game RUNNING on 9999, explore, s64 Graveyard & Tomb Exterior (368,248), on the trench maze just outside the tomb door. Not paused.
@@ -60,25 +78,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Sachets (poison res +20%) now on Li and Yueru (Iron Bracers / Jade Bangle back in the bag).
 - Exit route that worked: 2F `goto 1294` -> 1F (448,944); route.py "se 7" "sw 7" "nw 7" "sw 3" "sw 3" "se 8" "sw 3" "se 2" "ne 15" "se 2" -> (608,1040);
   then "se 7" "sw 4" "nw 3" "sw 16" "se 9" "ne 2" "se 20" "sw 9" "se 36" "ne 22" "nw 13" "sw 2" "nw 3" -> (1344,1520), `ne` out.
-
-## Session 25 state (2026-12-04, COMBAT DIAGNOSTIC, read this FIRST)
-- Game RUNNING on 9999, explore, 2F arrival area (384,1136) (I wandered up the 1133 stairs while pacing for encounters). Not paused.
-  Save `agent_play_ch3_s25b.json` (same spot): Li 333/333 MP3, Ling'er 237/345 MP23, Yueru 353/382 MP45, Soup x9. Replays ch3_s25a/b.repal.
-- LEAD #1 (from 老邢's walkthrough lookup, verify): after the cure, talk to Herb Boy A-Bao (npc 898, s52 Doctor Han's Courtyard) AGAIN:
-  he should open a medicine shop (Spirit-Restoring Pill 还神丹 for MP, maybe herbs). We never re-talked him. Tomb lower floors / Blood Pool chests also hold 还神丹.
-- WHY FIGHTS HURT (measured): POISON. Zombie hits (even a defended 1-dmg hit) add poisons that persist after battle and tick EVERY battle round:
-  551 = 7, 552 (Corpse) = 12, 553 = 20 per hero per round. We carried all three on everyone: 110 HP/round = 80% of fight-1 damage
-  (3 Zombies, 7 rounds: 445 poison vs 113 from hits). No drain in the field. Ling'er Purify 306 (7 MP, battle only) cures one hero. The feed
-  labels the ticks as an attack by the last enemy (log bug). Portraits turn green when poisoned (visible on screen; `party[].poisons` in JSON).
-- WE HAVE BIG HEALS: Ling'er Five-Qi Harmony 300 (40 MP, all allies +300, field OK; in battle healed 708), Guanyin 297 (10 MP/150),
-  Yueru Spirit Renewal 298 (18 MP/220, field OK), Li 298 too. "No healing in reach" was wrong: MP is the healing; MP items are the bottleneck.
-- WE HAVE BIG DAMAGE: Ling'er Samadhi Fire 328 (16 MP) hit 2 zombies for 268 each; Thunder 316 (7 MP) 133. Her melee is ~38. Zombie HP ~350-380,
-  Crouching Arhat ~400-500. Melee: Li ~90 (crits 180-280), Yueru ~70 (crit ~190). Yueru Sword-Qi Finger 337 = 7 MP all enemies (untested).
-- Enemy hits are small: Zombie 17-31 (often "Block"), Arhat Wind Spell 26-51. Defend works (zombie 17 -> 1). Flee works only when all 3 choose flee,
-  and the enemies get a full round first (single Arhat flee cost 50).
-- pal.choose problems (NOT changed yet): never Purifies; Ling'er never casts attack spells (s24 rule); never uses 300; Yueru 337 only at MP>=180;
-  post-fight field heal only uses Li 296 (Li has 3 MP) -> it never heals. Fix these before the next auto-run.
-- Enemy statuses: battle JSON has `statuses`/`poisons` per enemy, but a Soul-Forgetting Flower (`item 127 2`) showed nothing in JSON/feed/screen and the
-  zombie kept acting. The bag tags the flower "1 ally", so the throw may target allies: unverified.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.
