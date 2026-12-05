@@ -46,6 +46,31 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 31 state (2026-12-05, Sat early morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1024,1136)**, NW part of the pool, on the ledge with plate 1029. Not paused.
+  Saves: `agent_play_ch3_s31c.json` (here, latest), s31b (same area, right after the DFS sweep), s31a (east, (1344,1520)). Replays ch3_s31a/b.repal.
+- NO EXIT FOUND YET (verified only for the areas walked; the pool is big: event ids 986..1125, many never seen). Don't fight the Crimson Demon King before it shows up anyway.
+- Blood Pool layout (verified by walking / engine goto):
+  * Start island (1760,1792) -> stairs at its W end (engine `goto 1552 1760`, single steps from (1584,1768) were blocked) -> ledge (1488,1720) -> `ne 9` -> bridge `nw 8` -> plateau.
+  * East: plate 996 (1296,1432) pressed; pillar row 1033/1035/1036 walkable, 1037/1038 not; red tile 1115 (1584,1320) blocks the foot of stairs going NE (talk/search on it = nothing).
+    Stairs SE from (1632,1408) loop back to the bridge plateau. Stone row 986-991 (987 missing) + chest 1081 (1424,1640) on a block: not connected from the ledge.
+  * West/North (found by dfs.py: 262 cells, x192..1344, y1024..1584, done=True): from (1344,1520) a long way W and N. Plates 1029 (992,1136) and 1024 (976,1224) pressed.
+    Two pillar rows lead E to other ledges: upper 1015/1020/1025/1030 (toward zombie NPC 1065 + blue flame 1064), lower 1016/1021 (toward a ledge with an UNPRESSED plate).
+    Each row now shows 1 low stone + 2 tall pillars (shots s31_r1/r2, s31_pillars2_hd); after plates the count of tall ones went up, so plates RAISE pillars (猜测: tall = bridge at ledge height).
+    Re-stepping a pressed plate changed nothing visible (one-shot, like the tomb; 猜测).
+  * Red "interlocking" tiles 1114/1115/1120-1125: same region per engine ("could not reach", not "different region") but blocked; trigger unknown.
+  * Plates not reached: 993 (W of the first ledge, ~(1376,1720)?), 1019 (1344,1280), 1040 (1552,1256, behind red tile 1115), the one on the lower-row ledge. Lead: id blocks of 5 (1015..1034) look like row/plate groups.
+- Random encounters here: White Impermanence x2 + Ghost Lantern. Won in ONE round twice: Li Wind Spirit Talisman (item 67), Ling'er Samadhi Fire 328 (16 MP), Yueru item 67.
+- Supplies: Li 327/346 (95%) 0/255 MP, Ling'er 372/372 (100%) 311/353 MP (88%, L15 level-up refilled her), Yueru 372/393 (95%) 16/217 MP (7%).
+  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Reviving Incense x1, Realgar x5, Nine-Node Calamus x3, Cleansing Talisman x2, Ghost Wither Vine x2,
+  Wind Spirit Talisman x10, Star-Draining Claw x2, Plum Blossom Dart x2, Soul-Forgetting Flower x2, Silver Needle x4. $8531. Nearest restock: A-Bao (s52), no way back found.
+- Level-up: Ling'er L14 exp 2043 -> L15 exp 9 (exp counts inside the level: verified). HP 360->372, MP 340->353; stats now atk87 def88 dex85 flee38 mag195.
+- Lessons: single steps and `walk=` miss diagonal ledges here; dfs.py found the whole west part in 5 min. `goto <plate>` re-steps a plate if its path crosses it.
+  Chinese names for items/skills are now in tools/maps/items.md and skills.md (lang hans).
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; supplies first; restock at A-Bao if there is a way out; do NOT start the Crimson Demon King
+  underpowered: before any boss everyone full HP/MP, save, plan by hand (bt.py), use the throwables (Star-Draining Claw 180 drain, Plum Blossom Dart 90, Wind Spirit Talisman).
+  If there's no way out and supplies are low, stop and report instead of forcing the boss. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
 ## Session 30 state (2026-12-04/05, Fri night, nobody watching)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1760,1792)**, on a small island in a red pool. Not paused.
   Saves: `agent_play_ch3_s30c.json` (Blood Pool, latest), s30b (2F (480,320) right before the coffin / Zombie King), s30a (2F door 1317). Replays ch3_s30a..c.repal.
@@ -66,24 +91,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   The scratchpad is shared between sessions: dfs.py seen_<scene>.json from older runs make it stop at once; run dfs in a fresh subfolder.
 - Standing instructions (main agent): weekday nights nobody watches -> play fast; supplies first; restock at A-Bao if pills drop to ~4 or a boss is expected; frugal mode (PAL_FRUGAL=1);
   before a boss everyone full, save, plan by hand (bt.py). On every level-up record level, exp before/after, stat changes in notes.md. CHAPTER_END on a story beat. PR against main, scrub.py first.
-
-## Session 29 state (2026-12-04, Fri night, nobody watching)
-- Game RUNNING on 9999 (GUI, muted), explore, s60 tomb 1F (1712,472), NE chest room behind door 1146 (chest 1199 opened). Not paused.
-  Saves: `agent_play_ch3_s29e.json` (same spot, latest), s29a (1F by stairs 1128), s29b (2F N band), s29c (2F east, by chest 1399). Replays ch3_s29a..d.repal.
-- Supplies: Li 256/346 (74%) 177/255 MP, Ling'er 322/360 (89%) 96/340 MP (28%), Yueru 392/393 (100%) 210/217. Bag: Spirit-Restoring Pill x8, Marching Pill x11,
-  Hemostatic Herb x8, Nine-Node Calamus x3, Ghost Wither Vine x2, Cleansing Talisman x2, Meng Po's Soup x7, Royal Jelly x1. $6880. PAL_FRUGAL=1 all session.
-  Ling'er MP is the bottleneck (her heals). Restock: Herb Boy A-Bao (npc 898, s52): pills 200 / Marching 120. With 8 pills left, restock before any boss.
-- SOLVED (verified by walking): every 1F<->2F stair pair is now known: 1F 1127..1137 <-> 2F 1288..1298 (same order). New this session:
-  1F 1128 (lane `ne 9` from (1264,824)) <-> 2F 1289 (1376,896) NE stairs; 1F 1129 <-> 2F 1290 (east, north room zombies 1387-91); 1F 1130 <-> 2F 1291 (small dead-end pocket);
-  1F 1131 <-> 2F 1292 (1200,408); 1F 1132 <-> 2F 1293 (432,824); 1F 1137 <-> 2F 1298 (via 1F door 1148, plate 1155 stepped).
-  1F plates 1154/1155 stepped, doors 1146/1148 open (both just shortcuts). Chests opened: 1F 1198 (empty), 1199 (Iron-Soled Boots -> Yueru); 2F 1399 (pill), 1404 (Ghost Wither Vine), 1406 (herb).
-- No story beat found yet. LEFT: 2F north doors 1317 (592,440), 1319 (336,392), 1325 (960,240), all closed. Their plates by the pairing rule: 1344 (752,424, seen,
-  `goto` = not connected from the 2F north band), 1345 and 1348 (never seen). 2F chest 1397 (976,680) and 1407 also unreached. The story is probably behind these doors.
-  Next: find which region reaches plate 1344 (try 2F around the 1293 landing / west band; and the east part of 2F 1291 pocket); look for 1345/1348.
-- Tools: dfs.py (step 2, `ORDER=` env, optional `noexit TGT`) explored new areas well, handles fights; it writes seen_<scene>.json in the CWD (run it from the scratchpad).
-  It sometimes walks into exits (that is how 1129 and 1130 were found). `goto <id>` walks the engine path even far out of view and stops at the first battle;
-  then the target is "not visible" again. Note: from the 1F (1264,824) lane, goto works; 1F plate 1154 is reached by the long loop (512,416) `se 36` `ne 26` `se 2`.
-- Standing instructions (main agent): nobody watching on weekdays -> play fast; supplies first (top up from the bag; if the bag can't bring everyone above ~60% with >=10 pills left,
-  restock at A-Bao); frugal mode (PAL_FRUGAL=1) when far from restock; fight weak packs, flee danger packs; before a boss top up, plan by hand (bt.py), save.
-  CHAPTER_END in the report at a story beat (boss, leaving the tomb). PR against main (main agent merges), scrub.py first.
-
