@@ -17,10 +17,12 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 96 | C Soul-Ransom Lantern | 1 | battle/field | ally | A lotus lantern used to bargain with underworld wardens for a soul. Revives with 30% HP. | s59 chest 1085 (1488,1128), s34 | C. Revive 30% (between Incense 10% and Meng Po 50%) |
 | 97 | C Meng Po's Soup | 6 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
 | 105 | Spirit-Restoring Pill | 2 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |
+| 115 | Beehive | 1 | battle/throw | all_enemies | A buzzing hive of bees that can be hurled at enemies. | ? |  |
 | 116 | Putrid Flesh | 20 | battle/field/throw | ally | Rotting meat tainted with corpse venom. Inflicts Corpse Poison. | ? |  |
 | 127 | Soul-Forgetting Flower | 2 | battle/field/throw | ally | A pale blue blossom whose faint fragrance lulls victims into a trance. Sleep for 3 turns. | ? | Tag says '1 ally'; thrown at a zombie in s25: no visible effect. Don't rely on it |
 | 129 | Ghost Wither Vine | 2 | battle/field | ally | A toxic dark-brown wild vine. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. HP -30. | ? |  |
 | 130 | Pit Viper Venom | 1 | battle/field/throw | ally | Venomous spittle from a pit viper. Inflicts Miasma Poison. | ? |  |
+| 131 | Royal Jelly | 1 | battle/field | ally | The finest honey produced by bees. HP & MP +150. | ? |  |
 | 152 | Puppet Bug | 2 | battle/field | ally | Used by western shamans to animate corpses. Lets a fallen ally keep attacking for 9 turns. | s59 skull 1053 (s38) | boss: KO'd ally keeps attacking 9 turns |
 | 153 | Plum Blossom Dart | 2 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
 | 158 | Star-Draining Claw | 2 | battle/throw | enemy | An iron claw strung with Spirit Gu silk. Drains 180 HP from an enemy. | ? |  |
@@ -42,7 +44,6 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 75 | C Glutinous Rice | 0 | battle/field/throw | ally | Sticky rice known to draw out and cure Corpse Poison. | ? | C. Corpse 552 only. s26: used the last 2 in the field |
 | 99 | Hemostatic Herb | 0 | battle/field | ally | Chew and press onto a wound to stop bleeding quickly. HP +50. | ? |  |
 | 100 | Marching Pill | 0 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
-| 131 | Royal Jelly | 0 | battle/field | ally | The finest honey produced by bees. HP & MP +150. | ? |  |
 | 155 | Bone-Piercing Nail | 0 | battle/throw | enemy | A razor-sharp three-inch iron needle. Enemy HP -250. | s59 chest 1083 (s32) | boss throw: 250 dmg |
 | 239 | Iron-Soled Boots | 0 | equip s4 by [0, 1, 2] | none | Heavier than cloth boots, reinforced with iron plates in the soles. DEF+6 | ? |  |
 | 248 | Scented Sachet | 0 | equip s5 by [0, 1, 2, 4] | none | A fragrant pouch of wood shavings and incense, worn to ward off evil. MAG+8 LUK+9 Poison Res+20% | ? | Poison Res +20%, slot 5. Tomb zombies poison every hit |

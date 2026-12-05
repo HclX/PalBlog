@@ -553,3 +553,18 @@
   Lesson: kill the adds first (Samadhi Fire / attacks on adds); I lost ground while hitting only the King. Used all 12 Marching Pills, 2 Spirit-Restoring Pills (4 -> 2), the Nail. Hand policy script: scratchpad boss.py.
   After: "[Obtained an Earth Spirit Pearl]". Ling'er: Nuwa forged five pearls (wind, thunder, water, fire, earth) "to hold back the demons"; "This pearl is our way out of the cavern." / "maybe it means... I shouldn't hide anymore."
   Yueru: "Money is all you ever think about!" Li reached L19 (full refill). Earth Spirit Pearl (267): "Escapes dungeons", Earth Res+50%, combo Mount Tai Crush.
+
+## Session 39 (2026-12-05, Sat) - the pearl, an empty village, Guiyin Mountain
+- s59 Blood Pool: `use 267` (Earth Spirit Pearl, usable in the field) -> instantly at s64 Blackwater graveyard, tomb gate (608,240). No lines. Shot s39_out_graveyard.png.
+- s64: mmpath --go ping-ponged through the tomb door 1251 (trigger one cell off its event spot) -> added MM_AVOID. Walk home: s64 -> s63 -> s61 -> s54 -> s49 -> s52 -> s53.
+- s53 clinic ward empty (shot s39_f.png: beds empty, Healer Han kneeling bound in the room below). Healer Han (907) s53 t~4307000:
+  "Disaster! Mengci's been kidnapped!" / Li "Who did it?" / Han "Their leader called himself an elder of the Moon Cult. He said... if I want my daughter safe, Miss Zhao must come alone to [Guiyin Mountain]."
+  Li "Damn it... those Miao again! They just won't leave us alone!" / Ling'er "Uncle Han, don't worry. It's me they're after. They won't harm Sister Mengci." / "Brother Xiaoyao, Sister Mengci was so kind to me. I have to save her."
+  Li "Of course! This time I'll send every last one of them packing so they never dare bother you again!"
+- No shop: A-Bao (898) gone, courtyard empty, Squire Luo (845): "This is all your fault! Now I've lost my shirt!"; s51 townsperson (883): "We people of White River Village can never repay your great kindness."
+- s54: a wasp pack (Chrysalis x2 + Honeybee x3) dropped Royal Jelly (HP&MP +150); first pack gave a Beehive (115, thrown at all enemies). Easy at L17-19 now (s23 they wiped us).
+- s55 Miao gate (shot s39_miao_gate.png), s55 t~4360000: Clansman "Who goes there? State your name!" / Ling'er "I'm Zhao Ling'er. Let Sister Mengci go at once." /
+  Clansman "Yes, Miss Zhao, please follow me. Our elder has been expecting you. As for the rest of you... kindly go home." / Li "Like hell! Out of my way, all of you! I'm going through, and nobody's stopping me!" /
+  Clansman "Hmph! Trespassers will be killed without mercy!" -> fight Miao Spearman + Blademan (won, Li spent ~125 MP on Myriad Swords vs 2 enemies: wasteful).
+- s70 Guiyin Mountain - Cave 1 (new; shot s39_guiyin_cave1.png). Visible soldiers are fights: Spearman+Blademan again (~150 HP), Iron-Leg Arhat x2 (weak), honeybees.
+- Blog angle: the magic pearl works like a "home" key; the AI walks back to the pharmacy and finds the village emptied out; the medicine now comes from bees.
