@@ -1272,3 +1272,49 @@
 {"t": 1796457307, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
 {"t": 1796457307, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
 {"t": 1796457309, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467230, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467230, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1796467233, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467233, "en": ["White Impermanence", "Ghost Lantern"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467234, "en": ["White Impermanence", "Ghost Lantern"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796467236, "en": ["White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467236, "en": ["Ghost Lantern"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796467236, "en": ["Ghost Lantern"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796467237, "en": ["Ghost Lantern"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796467238, "en": ["Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467238, "en": ["Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467240, "en": ["Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467240, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467240, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467241, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467264, "en": ["Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467264, "en": ["Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467266, "en": ["Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467267, "en": ["Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467268, "en": ["Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467277, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467280, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467280, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467282, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467283, "en": ["White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467284, "en": ["White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467369, "en": ["Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467372, "en": ["Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467372, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467374, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467375, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467377, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467377, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467379, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467392, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467395, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467395, "en": ["White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467397, "en": ["White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467398, "en": ["Ghost Lantern"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796467398, "en": ["Ghost Lantern"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796467495, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467497, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796467498, "en": ["White Impermanence", "Ghost Lantern"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467500, "en": ["White Impermanence", "Ghost Lantern"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796467500, "en": ["Ghost Lantern"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796467501, "en": ["Ghost Lantern"], "who": 2, "act": "attack 2", "log": [], "err": null}

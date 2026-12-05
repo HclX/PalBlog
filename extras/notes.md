@@ -446,3 +446,14 @@
   Yueru L16 exp 1375 (393/217, atk118 def106 dex88 flee63 mag88). Yueru was L15 exp 2322 before s29, so she levelled; exp seems to count inside a level (guess).
 - Tool: pal.py field heals use Li's Qi Heal first (commit 86729ae). mmpath `--go` keeps walking after a scene change (bug, not fixed).
 - Saves s30a (door 1317), s30b (before the coffin), s30c (Blood Pool). Replays ch3_s30a..c.repal. Shots shots/s30_*.png.
+
+## Session 31 (2026-12-05, Sat early morning) - Blood Pool, plates and pillars
+- s59 Blood Pool. No dialogue this session (no new story lines). Replays ch3_s31a/b.repal.
+- Start island: red "dark red interlocking floor tiles" 1120-1125 float around it; none reachable (`goto 1124`: "could not reach", same region). talk 1125 = "interaction triggered nothing".
+- Wooden stairs at the island's W end (shot s31_b) -> ledge (shot s31_c: chest 1081 on a block, row of 5 stones 986-991, 987 missing) -> bridge -> plateaus.
+- Plate 996 (1296,1432): pressed (s31_f). Pillars 1033/1035/1036 walkable, 1037/1038 blocked; red tile 1115 blocks the stair foot NE (s31_pillars_hd).
+- I believed everything reachable was one small area; dfs.py (5 min) found a long route W and N (262 cells) that my single steps had missed. It also won fights; Ling'er L14->L15 (exp 2043 -> 9), HP 360->372, MP 340->353.
+- West: plates 1029 and 1024 pressed; two pillar rows (1015/1020/1025/1030 upper, 1016/1021 lower) now each 1 low stone + 2 tall pillars (s31_o before, s31_r1/r2 + s31_pillars2_hd after). Plates seem to raise pillars; re-stepping does nothing visible.
+- Fights: White Impermanence x2 + Ghost Lantern (twice), each won in one round with Wind Spirit Talisman x2 + Samadhi Fire. First real use of the throwables.
+- Chinese names read in-game (lang hans): Exorcist Talisman 天师符法, Solitary Sun Finger 一阳指, Jade Buddha Pearl 玉佛珠, Soul-Forgetting Flower 忘魂花, Wind Spirit Talisman 风灵符, Soul Revival 还魂咒, Spirit-Restoring Pill 还神丹, Marching Pill 行军丹 (Royal Jelly: none in the bag, not read).
+- Saves s31a/b/c. Shots shots/s31_*.png.
