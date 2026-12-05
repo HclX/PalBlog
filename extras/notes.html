@@ -537,6 +537,27 @@ the pocket we couldn't reach since session 10). New enemy: Haunted Broom (x3, tr
   <li>Saves s29a/b/c/e, replays ch3<em>s29a..d.repal, shots shots/s29</em>*.png (HD: s29_1146room_hd.png).</li>
 </ul>
 
+<h2 id="session-30-2026-12-0405-fri-night-nobody-watching-fast-play">Session 30 (2026-12-04/05, Fri night, nobody watching; fast play)</h2>
+<ul>
+  <li>Start 1F (1712,472). <code class="language-plaintext highlighter-rouge">goto 1130</code> wandered west through the 1F north band (fights). Took 1130 -&gt; 2F 1291 pocket by accident (dfs with exits); its lane ends at a dead end near flame 1375. Back to 1F, <code class="language-plaintext highlighter-rouge">goto 1131</code> -&gt; 2F N band (1152,416).</li>
+  <li>Map analysis (scratchpad comp.py on mm_65): plate 1344's pocket (x672-800, y384-480) is walled on NE/SE by the V-shaped lane and only opens WEST (unseen), where door 1317 (592,440) stands.</li>
+  <li>Walking the V-lane: from (784,488) <code class="language-plaintext highlighter-rouge">goto 1344</code> started an engine path WEST through the 1404 region to (528,616) (interrupted by a fight); further west (240,632)/(448,528) new zombies 1367/1368/1386.
+mmpath explore toward (620,430) ended at (752,376) on the upper arm; from there <code class="language-plaintext highlighter-rouge">goto 1344</code> walked onto the plate (752,424). Door 1317 then open (stood on its cell).</li>
+  <li>West of 1317: (464,504) <code class="language-plaintext highlighter-rouge">nw 8</code> -&gt; (336,440): plate <strong>1345 (256,384)</strong> found -&gt; stepped -&gt; door <strong>1319</strong> (336,392) open -&gt; <code class="language-plaintext highlighter-rouge">ne 9</code> -&gt; (480,320): object 1353 "armored skeleton in open coffin" in a sunken pit (shot s30_e.png, HD s30_coffin_hd.png). New chest seen: 1405 (1248,256).</li>
+  <li><code class="language-plaintext highlighter-rouge">goto 1353</code>: s65 "Whooo… dares… to wake… this… General…?" -&gt; <strong>BOSS Zombie King</strong> (enemy 75). By hand (bt.py), ~16 rounds:
+R1-7 Li 349 Exorcist Talisman + Yueru 340 Solitary Sun Finger every round, Ling'er Samadhi 328 / Flame 327, Five-Qi 300 when hurt. It hits ~135 to all three, some rounds twice.
+R7 Li KO'd (77 HP left after a double hit), Royal Jelly -&gt; Ling'er (+150 HP/MP), Soul Revival 301 + Spirit Renewal 298 on Li; then Yueru KO'd -&gt; Meng Po's Soup. Li out of MP -&gt; plain attacks; won with Li 187, Ling'er 267, Yueru 327, MP ~0 for all.
+No level-up. $7110 -&gt; $8363. (Victory lines were skipped by tk.py: get them from the replay.)</li>
+  <li>Cutscene -&gt; "General's Tomb - Lower Passage" -&gt; <strong>s59 Blood Pool</strong> (t~2226000; lines partly skipped, recover from replay ch3_s30c):
+"Ling'er! Yueru!" / Lin Yueru: "What a stench! What kind of hellhole is this?" / Zhao Ling'er: "This huge red pool must be the Blood Pool where the Crimson Demon King lives." /
+Lin Yueru: "Oh gods, that's disgusting… where did all this blood come from?!" / Li Xiaoyao: "Ugh… it reeks! I can't stand this bloody stench!" / Zhao Ling'er: "So much blood… who knows how many lives this demon has destroyed."</li>
+  <li>Blood Pool: party on a small island (1760,1792); "dark red interlocking" objects 1120-1125 around it. Shot s30_f.png, HD s30_bloodpool_hd.png.</li>
+  <li>Levels (已验证 by <code class="language-plaintext highlighter-rouge">status</code>): Li L16 exp 2231 (346 HP/255 MP, atk137 def99 dex64 flee81 mag106); Ling'er L14 exp 2043 (360/340, atk83 def86 dex83 flee36 mag191);
+Yueru L16 exp 1375 (393/217, atk118 def106 dex88 flee63 mag88). Yueru was L15 exp 2322 before s29, so she levelled; exp seems to count inside a level (guess).</li>
+  <li>Tool: pal.py field heals use Li's Qi Heal first (commit 86729ae). mmpath <code class="language-plaintext highlighter-rouge">--go</code> keeps walking after a scene change (bug, not fixed).</li>
+  <li>Saves s30a (door 1317), s30b (before the coffin), s30c (Blood Pool). Replays ch3<em>s30a..c.repal. Shots shots/s30</em>*.png.</li>
+</ul>
+
   </div>
 
 </article>

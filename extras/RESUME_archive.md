@@ -1,5 +1,27 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 28 state (2026-12-04, Fri night, nobody watching)
+- Game RUNNING on 9999 (GUI, muted), explore, s60 tomb 1F (288,864), NW dead end by the 1133 stairs landing. Not paused.
+  Saves: `agent_play_ch3_s28b.json` (1F (288,864), same spot, latest), s28a (2F (720,920), west region). Replays ch3_s28a..c.repal.
+- Supplies: Li 266/333 (80%) 15/243 MP, Ling'er 192/345 (56%) 55/327, Yueru 200/382 (52%) 69/207. Bag: Spirit-Restoring Pill x19, Marching Pill x11,
+  Hemostatic Herb x7, Nine-Node Calamus x3, Ghost Wither Vine x1, Royal Jelly x1, Meng Po's Soup x7, Incense x1. $5995. Drink pills before moving (MP low).
+  Restock: Herb Boy A-Bao (npc 898, s52), Spirit-Restoring 200 / Marching 120 / herbs 50. Encounters on 1F/2F come every ~15 steps; each costs ~20 MP with auto-battle.
+- FOUND (verified): exit ids pair across floors: 1F 1127/1133/1134/1135/1136 <-> 2F 1288/1294/1295/1296/1297, so 2F 1298 <-> 1F exit **1137**,
+  seen at 1F (1152,896) (event list from (1232,936); stairs in shots/s28_1137_hd.png, behind the north wall of the corridor (1104,1016)->(1360,872)).
+  `goto 1137` = "not connected". 2F 1298 (1040,1032) = a staircase with 2 zombies, also "not connected" from both 2F regions (shots/s28_door1321_hd.png).
+- 2F: the west region (via 1F 1133) and the arrival region (via 1F 1127) are both fully explored ("no frontier left"). The NE quadrant of 2F (x>1250, y<1100)
+  is 174 '~' cells (floor you can't reach): north room with zombies 1387-1391, the 1298 stairs, and another staircase east (~(1400,910), shots/s28_h_hd.png).
+  Plate 1342 stepped this session (door 1313 = just a shortcut by the 1294 stairs).
+- NEXT: reach 1F exit 1137 (1152,896). Untried: from 1F (1264,824) the lane runs `ne 9` (unwalked) and may loop round north to the stairs top
+  (route there: mzpath 60 from the corridor; (1360,872) `nw 6` -> (1264,824)). Unseen ids still: 1F doors 1146/1148, plates 1154/1155; 2F doors 1317/1319/1325, plates 1344/1345/1348.
+  1F 1128-1132 <-> 2F 1289-1293 may be more stair pairs (same pairing logic). Then 1137 -> 2F north room -> story (Crimson Demon King / Blood Pool).
+- Tools: route.py + mzpath.py (60) walk 1F fine; cf.py for new 1F corridors. replay-export takes a RELATIVE name (lands in ~/.local/share/RePal/agent_out/).
+- Standing instructions (main agent): nobody watching on weekdays -> play fast; frugal mode (PAL_FRUGAL=1) only when supplies < ~40% far from restock; fight weak s64-type packs, flee
+  only danger packs (flee needs every living member); before a boss (★ NEW ENEMY / story dialogue) top up, plan by hand (bt.py), save. CHAPTER_END in the report at a chapter beat.
+  PR against main (main agent merges), scrub.py first.
+
+Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.
+
 ## Session 27 state (2026-12-04, Fri night, nobody watching)
 - Game RUNNING on 9999 (GUI, muted), explore, s65 tomb 2F (928,1184) in the zombie room behind door 1309 (chest 1398 opened). Not paused.
   Save `agent_play_ch3_s27d.json` (same spot). Earlier saves s27a (A-Bao shop), s27b (tomb door), s27c (new 2F wing). Replays ch3_s27a..e.repal.
