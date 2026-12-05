@@ -448,3 +448,23 @@ Older session states (1–18): blog/RESUME_archive.md. Read only when a lead the
   restock at A-Bao); frugal mode (PAL_FRUGAL=1) when far from restock; fight weak packs, flee danger packs; before a boss top up, plan by hand (bt.py), save.
   CHAPTER_END in the report at a story beat (boss, leaving the tomb). PR against main (main agent merges), scrub.py first.
 
+## Session 30 state (2026-12-04/05, Fri night, nobody watching)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1760,1792)**, on a small island in a red pool. Not paused.
+  Saves: `agent_play_ch3_s30c.json` (Blood Pool, latest), s30b (2F (480,320) right before the coffin / Zombie King), s30a (2F door 1317). Replays ch3_s30a..c.repal.
+- STORY (verified): 2F plate 1344 -> door 1317 open; west of it plate 1345 (256,384) -> door 1319 (336,392) open; `ne 9` from 1319 -> sunken pit, open coffin,
+  "armored skeleton" object 1353 (~(560,240)). Walking up: "Whooo... dares... to wake... this... General...?" -> BOSS Zombie King (enemy 75), won by hand (bt.py) in ~16 rounds.
+  Then a cutscene drops the party to "General's Tomb - Lower Passage" -> s59 Blood Pool: Ling'er: "the Blood Pool where the Crimson Demon King lives" (t~2226000). NEXT BOSS is likely the Crimson Demon King.
+- How 1344 was reached: engine `goto 1344` from the 2F north band upper V-lane (752,376) walked straight onto it (s29's "not connected" came from another spot). Door 1325 / plate 1348, chests 1397/1407/1405 (1248,256 new) left behind.
+- Zombie King (verified): hits ~135 to EVERY hero, sometimes twice per round; Li and Yueru each got KO'd once. What worked: Li 349 + Yueru 340 every round, Ling'er Five-Qi 300 whenever two are under ~60%,
+  Royal Jelly on Ling'er when she ran dry, Meng Po's Soup to revive (50% HP). No level-up from it ($7110 -> $8363).
+- Supplies: Li 187/346 (54%) 0/255 MP, Ling'er 267/360 (74%) 20/340 MP (6%), Yueru 327/393 (83%) 16/217 MP (7%). MP IS EMPTY. Bag: Spirit-Restoring Pill x5, Marching Pill x12,
+  Hemostatic Herb x8, Meng Po's Soup x6, Soul-Reviving Incense x1, Nine-Node Calamus x3, Cleansing Talisman x2; battle throws unused so far: Wind Spirit Talisman x12 (all enemies),
+  Star-Draining Claw x2 (drain 180), Plum Blossom Dart x2 (90). $8363. Restock = Herb Boy A-Bao (s52), but we're in the Blood Pool now; unknown if the way back is open.
+  FIRST: find out whether the Blood Pool lets you leave (look for an exit); if yes, go restock (pills, ~$8k) before the Crimson Demon King. If not, drink pills, and plan the boss by hand.
+- Blood Pool: "dark red interlocking" objects 1120-1125 float around the island (pads/stepping stones? ride.py). Shots s30_f.png (small), s30_bloodpool_hd.png.
+- Levels (老邢's question, data): end of s30: Li L16 exp 2231, Ling'er L14 exp 2043, Yueru L16 exp 1375 (she was L15 exp 2322 earlier, so she DID level; exp looks like it counts inside
+  the level, not total: guess). Keep logging level, exp before/after and stats on every level-up.
+- Tools: pal.py field heals now use Li's Qi Heal 296 first while he has >=60 MP (saves Ling'er). mmpath `--go` does NOT stop on a scene change (it walked through 1291 into 1F and kept going).
+  The scratchpad is shared between sessions: dfs.py seen_<scene>.json from older runs make it stop at once; run dfs in a fresh subfolder.
+- Standing instructions (main agent): weekday nights nobody watches -> play fast; supplies first; restock at A-Bao if pills drop to ~4 or a boss is expected; frugal mode (PAL_FRUGAL=1);
+  before a boss everyone full, save, plan by hand (bt.py). On every level-up record level, exp before/after, stat changes in notes.md. CHAPTER_END on a story beat. PR against main, scrub.py first.

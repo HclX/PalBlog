@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s24c.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s32b.json
    ```
    Must be `--obs fair`. GUI: then `sh blog/tools/mute.sh` (no sound, 老邢's rule). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,6 +46,34 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 32 state (2026-12-05, Sat morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (896,1184)** (west, just N of the lower block with plate 1024). Not paused.
+  Saves: `agent_play_ch3_s32b.json` (here, latest), s32a (SW, (432,1512)). Replays ch3_s32a..c.repal. Shots shots/s32_*.png.
+- FAIR-PLAY CHECK (已验证 by single steps): the island's W wooden steps work with plain steps: from the ledge (1488,1720) `se 6` -> (1584,1768), `nw 6` back.
+  walkable_dist reads 0 on stair/bridge cells, that's why s31 thought steps were blocked. The east loop stairs and pillar row 1033/1035/1036 are also step-walkable
+  (s31's `goto 1536 1328` not needed): plateau (1504,1584) `ne 7`, `ne 3`, `nw 7` -> (1552,1448); `se 3, ne 2, se 1, ne 1`, `nw 4` -> (1568,1408); `ne 2`, `nw 7` -> upper ridge (1488,1336).
+  The lower block with plate 1024 also connects by steps (dfs walked from it into the west region).
+- PILLAR RULE (已验证 by sight + walking): a row of ALL-TALL pillars is a walkable bridge: 6 tall pillars 997..1003 (800..880,1520..1560) cross from the west region
+  to a south block with plate 1005 (pressed s32; no visible change). Flat (low) stones / sunk ones break a row.
+- West rows: upper 1015(flat) 1020 1025(tall) 1030(sunk, not drawn) -> zombie ledge (engine: "different region"); lower 1016(flat) 1021 1026(tall) -> block with plate 1032
+  (shares the cell with 1026). Id groups of 5 (pillars 1015+5k..1018+5k, plate 1019+5k) fit 1019/1024/1029 (猜测): plate 1019 (1344,1280) should raise 1015/1016
+  and finish both rows. 1019 sits on a high block NW of the east ridge (seen from (1488,1336), shot s32_e7); NO ROUTE FOUND YET.
+- Other open plates: 1011 (848,1656) on a block S of plate 1005 (zombie 1060 there; pillars 1006-1010 unseen = probably its bridge), 1040 (1552,1256, behind red tile 1115),
+  1032 (end of the lower row), 993?. Red tiles 1109-1113 in the west (496,1080)/(432,1176)/(528,1256)/(448,1280)/(640,1312), 1114/1115/1120-1125 east: trigger unknown.
+  Pillars 986-991 by chest 1081 still low. Zombies 1057/1060/1065/1068 wander (fights).
+- Chests: 1083 (592,1320) Bone-Piercing Nail #155 (throw 250 dmg, keep for the boss); 1082 (304,1608) Cleansing Talisman. 1081 (1424,1640) still closed (on a block).
+- Li L17 (exp from s32 fights; MP max 266).
+- Supplies: Li 307/362 (85%) 236/266 MP (89%), Ling'er 279/372 (75%) 157/353 MP (44%), Yueru 393/393 (100%) 16/217 MP (7%).
+  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Reviving Incense x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x10,
+  Bone-Piercing Nail x1, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $9130. No restock reachable (A-Bao s52, no way out found).
+  Note: pal.py auto-fights when PAL_NOFIGHT isn't exported; route/seenwalk fights cost Ling'er ~150 MP this session. Keep PAL_FRUGAL=1 and use talismans.
+- Tools: new `tools/seenwalk.py X Y seen.json...` walks over dfs-seen cells and replans on blocks. dfs seen files: scratchpad dfs31/, dfs32a/ (ridge+west), dfs32b/c/ (lower block, south).
+  `save` takes a RELATIVE name over TCP (lands in ~/.local/share/RePal/agent_out/).
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; legit movement only (single steps; engine `goto x y` can cross void; verify any
+  goto-made route by steps and say so); a time-limited DFS once per new area before calling a dead end; supplies first; use a couple of pills on Li/Yueru only if needed;
+  before the Crimson Demon King: everyone full, save, plan by hand (bt.py), throwables (Bone-Piercing Nail 250, Star-Draining Claw 180, Plum Blossom Dart 90, Wind Spirit Talisman);
+  if he shows up and we're weak, stop and report. CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
 ## Session 31 state (2026-12-05, Sat early morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1024,1136)**, NW part of the pool, on the ledge with plate 1029. Not paused.
   Saves: `agent_play_ch3_s31c.json` (here, latest), s31b (same area, right after the DFS sweep), s31a (east, (1344,1520)). Replays ch3_s31a/b.repal.
@@ -70,24 +98,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; supplies first; restock at A-Bao if there is a way out; do NOT start the Crimson Demon King
   underpowered: before any boss everyone full HP/MP, save, plan by hand (bt.py), use the throwables (Star-Draining Claw 180 drain, Plum Blossom Dart 90, Wind Spirit Talisman).
   If there's no way out and supplies are low, stop and report instead of forcing the boss. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
-
-## Session 30 state (2026-12-04/05, Fri night, nobody watching)
-- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1760,1792)**, on a small island in a red pool. Not paused.
-  Saves: `agent_play_ch3_s30c.json` (Blood Pool, latest), s30b (2F (480,320) right before the coffin / Zombie King), s30a (2F door 1317). Replays ch3_s30a..c.repal.
-- STORY (verified): 2F plate 1344 -> door 1317 open; west of it plate 1345 (256,384) -> door 1319 (336,392) open; `ne 9` from 1319 -> sunken pit, open coffin,
-  "armored skeleton" object 1353 (~(560,240)). Walking up: "Whooo... dares... to wake... this... General...?" -> BOSS Zombie King (enemy 75), won by hand (bt.py) in ~16 rounds.
-  Then a cutscene drops the party to "General's Tomb - Lower Passage" -> s59 Blood Pool: Ling'er: "the Blood Pool where the Crimson Demon King lives" (t~2226000). NEXT BOSS is likely the Crimson Demon King.
-- How 1344 was reached: engine `goto 1344` from the 2F north band upper V-lane (752,376) walked straight onto it (s29's "not connected" came from another spot). Door 1325 / plate 1348, chests 1397/1407/1405 (1248,256 new) left behind.
-- Zombie King (verified): hits ~135 to EVERY hero, sometimes twice per round; Li and Yueru each got KO'd once. What worked: Li 349 + Yueru 340 every round, Ling'er Five-Qi 300 whenever two are under ~60%,
-  Royal Jelly on Ling'er when she ran dry, Meng Po's Soup to revive (50% HP). No level-up from it ($7110 -> $8363).
-- Supplies: Li 187/346 (54%) 0/255 MP, Ling'er 267/360 (74%) 20/340 MP (6%), Yueru 327/393 (83%) 16/217 MP (7%). MP IS EMPTY. Bag: Spirit-Restoring Pill x5, Marching Pill x12,
-  Hemostatic Herb x8, Meng Po's Soup x6, Soul-Reviving Incense x1, Nine-Node Calamus x3, Cleansing Talisman x2; battle throws unused so far: Wind Spirit Talisman x12 (all enemies),
-  Star-Draining Claw x2 (drain 180), Plum Blossom Dart x2 (90). $8363. Restock = Herb Boy A-Bao (s52), but we're in the Blood Pool now; unknown if the way back is open.
-  FIRST: find out whether the Blood Pool lets you leave (look for an exit); if yes, go restock (pills, ~$8k) before the Crimson Demon King. If not, drink pills, and plan the boss by hand.
-- Blood Pool: "dark red interlocking" objects 1120-1125 float around the island (pads/stepping stones? ride.py). Shots s30_f.png (small), s30_bloodpool_hd.png.
-- Levels (老邢's question, data): end of s30: Li L16 exp 2231, Ling'er L14 exp 2043, Yueru L16 exp 1375 (she was L15 exp 2322 earlier, so she DID level; exp looks like it counts inside
-  the level, not total: guess). Keep logging level, exp before/after and stats on every level-up.
-- Tools: pal.py field heals now use Li's Qi Heal 296 first while he has >=60 MP (saves Ling'er). mmpath `--go` does NOT stop on a scene change (it walked through 1291 into 1F and kept going).
-  The scratchpad is shared between sessions: dfs.py seen_<scene>.json from older runs make it stop at once; run dfs in a fresh subfolder.
-- Standing instructions (main agent): weekday nights nobody watches -> play fast; supplies first; restock at A-Bao if pills drop to ~4 or a boss is expected; frugal mode (PAL_FRUGAL=1);
-  before a boss everyone full, save, plan by hand (bt.py). On every level-up record level, exp before/after, stat changes in notes.md. CHAPTER_END on a story beat. PR against main, scrub.py first.
