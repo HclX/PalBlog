@@ -1,5 +1,21 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 26 state (2026-12-04, short: quota stop)
+- MAIN AGENT (retro 2026-12-04): FIRST add a frugal mode to pal.choose (far from restock: MP only for heals/cures; s26's new AI burned all MP on 5 trash fights). Then White River: re-talk A-Bao (898, s52) for a medicine shop (老邢's lookup; verify). Supplies now: Li 55% HP / 3 MP, Ling'er 71% / 2 MP, Yueru 25% (poisoned) / 2 MP, Meng Po's Soup ~8, no herbs.
+- Game RUNNING on 9999, explore, s64 Graveyard & Tomb Exterior (368,248), on the trench maze just outside the tomb door. Not paused.
+  Save `agent_play_ch3_s26a.json` (same spot): Li 183/333 MP3, Ling'er 244/345 MP2, Yueru 96/382 MP2 (poisoned again). Soup x10. Replays ch3_s26a/b.repal.
+- NO MP left: the new choose() spent everything in 4 exit fights. Flee (ROUTE_FIGHTER=flee.py) on the walk to White River.
+- Target: walk s64 -> 1250 (352,1872) -> s63 -> 1230 -> s61 -> 1200 -> s54 -> 924 -> s49 -> 803 -> s52, re-talk Herb Boy A-Bao (npc 898): medicine shop? (lead from 老邢's lookup).
+  mmpath's stitched mm_64 is wrong at (368,248): `sw` blocked (marked). Walk by shot: s64 is a trench maze of raised tile paths with terracotta soldiers.
+  The s64 arrival (608,240) sits in a ditch: any `sw` from it re-enters the tomb; go nw 6 to (512,192) first.
+- Tools (s26): pal.choose rewritten (Purify 306, Five-Qi 300, Samadhi 328 / Thunder 316, Yueru 337 at 3+ enemies, Li cure items, field heal via Ling'er/Yueru,
+  ENEMY tactics table (focus/avoid -> flee), Li steal 377, battles.jsonl action log). kb.py regenerates maps/items.md + maps/skills.md (rerun after loot/level-ups).
+  Raw socket scripts: the server sends a greeting line first (read it, or replies are off by one).
+- Sachets (poison res +20%) now on Li and Yueru (Iron Bracers / Jade Bangle back in the bag).
+- Exit route that worked: 2F `goto 1294` -> 1F (448,944); route.py "se 7" "sw 7" "nw 7" "sw 3" "sw 3" "se 8" "sw 3" "se 2" "ne 15" "se 2" -> (608,1040);
+  then "se 7" "sw 4" "nw 3" "sw 16" "se 9" "ne 2" "se 20" "sw 9" "se 36" "ne 22" "nw 13" "sw 2" "nw 3" -> (1344,1520), `ne` out.
+
+
 ## Session 25 state (2026-12-04, COMBAT DIAGNOSTIC, read this FIRST)
 - Game RUNNING on 9999, explore, 2F arrival area (384,1136) (I wandered up the 1133 stairs while pacing for encounters). Not paused.
   Save `agent_play_ch3_s25b.json` (same spot): Li 333/333 MP3, Ling'er 237/345 MP23, Yueru 353/382 MP45, Soup x9. Replays ch3_s25a/b.repal.

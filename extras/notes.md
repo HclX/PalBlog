@@ -398,3 +398,16 @@
   New exit 1298 ne of door 1309: next target. New enemy names: White Impermanence (with Ghost Lanterns), Zombie Soldier A/B/C, Half-Zombie.
   The pairing rule (door 1299+2k <-> plate 1335+k) held for all four. Shot shots/s27_room1309_hd.png.
 - Saves s27a (shop), s27b (tomb door), s27c (new wing), s27d (zombie room). Replays ch3_s27a..e.repal.
+
+## Session 28 (2026-12-04, Fri night, nobody watching; fast play)
+- Reused the GUI game (muted). `replay-export` must take a relative name now (absolute = path_forbidden over TCP).
+- 2F: stepped plate 1342 (576,1152) at last; door 1313 turned out to be a shortcut next to the 1294 stairs, nothing new.
+- Exit 1298 (1040,1032) is a staircase with two zombies on it, seen over the wall from door 1321's lane (shots/s28_door1321_hd.png). `goto 1298` = not connected.
+  East of it, a second staircase behind walls (~(1400,910), shots/s28_h_hd.png). Both west 2F (via 1F 1133) and arrival 2F (via 1F 1127) are fully explored
+  ("no frontier left"); the 2F NE quadrant is all '~' on the stitched minimap (floor we can't reach).
+- Idea that worked: exit ids pair across floors (1F 1127/1133/1134/1135/1136 = 2F 1288/1294/1295/1296/1297), so 2F 1298 = 1F 1137, and the floor offset
+  (2F ≈ 1F (x−160, y+144)) put it near 1F (1200,888). Took 2F 1288 up to 1F, walked the corridor (1104,1016)->(1360,872): 1137 showed up at (1152,896), stairs behind
+  the corridor's north wall (shots/s28_1137_hd.png). Not connected from that corridor; the (1264,824) lane `ne 9` is the untried lead.
+- Fights: ~20 auto-battles (Crouching Arhat x2 = Wind Spirit Talisman drops, Zombie Soldiers, Flying Heads, White Impermanence, Green Viper/Venom Serpent,
+  Ripper Ghost + Cleaver Hag (fled)). No losses. Used ~13 Spirit-Restoring Pills: encounters every ~15 steps eat MP.
+- Saves s28a (2F west), s28b (1F 1133 landing). Replays ch3_s28a..c.repal.
