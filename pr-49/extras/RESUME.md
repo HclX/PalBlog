@@ -48,8 +48,8 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 
 ## Session 35 state (2026-12-05, Sat morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (816,1832)** on chest 1084's block (SW). Not paused.
-  Save: `agent_play_ch3_s35b.json` (here; the s35a save FAILED: `save` now needs a RELATIVE name, it lands in ~/.local/share/RePal/agent_out/, copy it here).
-  Launch it with `--save ~/Projects/test/blog/agent_play_ch3_s35b.json`. Replays ch3_s35a/b.repal. Shots shots/s35_*.png.
+  Save: `agent_play_ch3_s35c.json` (here, latest, party full HP; s35b = before one more fight; the s35a save FAILED: `save` now needs a RELATIVE name, it lands in ~/.local/share/RePal/agent_out/, copy it here).
+  Launch it with `--save ~/Projects/test/blog/agent_play_ch3_s35c.json`. Replays ch3_s35a/b/c.repal. Shots shots/s35_*.png.
 - FOUND (已验证 by single steps, no goto): plate 1011's block (848,1720) walks `se` x12 down a path (walk read 9, old sweeps just never went there) -> (1040,1816),
   then `sw` x7 -> plate 1014 (928,1872), pressed. Pillar 1012 rose (shot s35_row1012: 1006/1009/1012 all tall; rule "plate raises a few ids below" held a 5th time).
   Walked over the pillar tops from the south strip (688,1880) `ne` x7 -> (800,1824), `se` -> (816,1832) = chest 1084 block. Chest 1084: Guanyin Talisman #61 (HP+150).
@@ -64,8 +64,8 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   (whole west region, south strip): a stair link may hide there like today's path; (3) where the lower block meets the ridge junction (1104,1544) / 1005 block.
 - Tools: `save`/`replay-export` take relative names only. bfs over all dfs seen files: scratchpad bfs59.py (`python3 bfs59.py x0 y0 x1 y1` -> route.py args); cells keep (x/16+y/8) parity.
   dfs seen files s35: scratchpad dfs35a..f. route.py honours PAL_FRUGAL=1 (pass it: Li's MP drained in trash fights before I set it).
-- Supplies: Li 248/362 (69%) 23/266 MP (9%!), Ling'er 320/382 (84%) 194/362 MP (54%), Yueru 207/409 (51%) 78/225 MP (35%). Heal in the field before moving
-  (Ling'er 297 / 300; Yueru `magic 299 <t> 2`); consider 1-2 Spirit-Restoring Pills on Li before the boss.
+- Supplies: Li 362/362 (100%) 23/266 MP (9%!), Ling'er 382/382 (100%) 154/362 MP (43%), Yueru 409/409 (100%) 78/225 MP (35%). Field heals: Ling'er `magic 300 0 1`
+  (Five-Qi Harmony, whole party, 40 MP, 已验证 s35), 297; Yueru `magic 299 <t> 2`; consider 1-2 Spirit-Restoring Pills on Li before the boss.
   Bag: Guanyin Talisman x1 (new, HP+150), Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Ransom Lantern x1, Soul-Reviving Incense x1, Cleansing Talisman x3,
   Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $11509. No restock reachable.
 - Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; NO goto for travel (it teleports; only to enter a target <=3 steps away);
