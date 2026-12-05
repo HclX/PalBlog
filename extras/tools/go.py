@@ -10,7 +10,7 @@ def send(c): return pal.paced(raw, c)
 t0 = time.time(); r = raw("look"); sc = r["scene"]["id"]; hops = 0; fails = 0
 while time.time() - t0 < T:
     while r.get("mode") != "explore" and time.time() - t0 < T:
-        r = pal.fight(send, r) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
+        r = pal.fight(send, r, auto=True) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
     if r["scene"]["id"] != sc: break
     p = (r["party"][0]["x"], r["party"][0]["y"])
     if abs(p[0]-X) + abs(p[1]-Y) <= 24: break

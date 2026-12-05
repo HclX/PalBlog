@@ -23,7 +23,7 @@ def step(d):
     while r.get("mode") == "cutscene": r = raw("wait 30")
     for _ in range(8):
         m = r.get("mode")
-        if m in ("battle", "battle_victory", "dialog"): r = pal.fight(send, r)
+        if m in ("battle", "battle_victory", "dialog"): r = pal.fight(send, r, auto=True)
         elif m != "explore": r = raw("wait 30")
         else: break
     for e in r.get("events") or []: evs[e["id"]] = (e.get("hint") or "")[:24], e["x"], e["y"]

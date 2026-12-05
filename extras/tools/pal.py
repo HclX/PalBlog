@@ -61,7 +61,10 @@ def main():
                 if time.time() - t0 > 60: print("[reach] TIMEOUT 60s"); break
                 r = send(f"{verb} {tgt}")
                 while r.get("mode") == "cutscene": r = send("wait 40")
-                if r.get("mode") in ("battle", "battle_victory"): r = fight(send, r); continue
+                if r.get("mode") in ("battle", "battle_victory"):
+                    r = fight(send, r)
+                    if r.get("mode") == "battle": break  # not auto-fighting: stop, leave it to bt.py
+                    continue
                 te = {e["id"]: e for e in r.get("events") or []}.get(tgt); p0 = r["party"][0]
                 g = (r.get("artifacts") or {}).get("goto") or {}
                 if r.get("mode") != "explore" or (te and abs(te["x"]-p0["x"]) + abs(te["y"]-p0["y"]) <= 64) or g.get("adjacent"):
@@ -290,10 +293,13 @@ def choose(b, party=None):
     if st and h["mp"] >= 9 and not low and not frugal() and len(ens) <= 2:
         STOLE.add(st["slot"]); return f"magic 377 {st['slot']}"
     return f"attack {tgt}"
-def fight(send, r):
+def fight(send, r, auto=False):
     import os
-    if os.environ.get("PAL_NOFIGHT"):  # s22: a bare `look` auto-fought (and lost) a zombie that bumped into us
-        print("  [BATTLE started: PAL_NOFIGHT set, leaving it to bt.py]"); return r
+    # s33: auto-fight is OPT-IN. Forgetting PAL_NOFIGHT made a bare pal.py call fight on its own in s22, s24 and s32
+    # (s32 burned half of Ling'er's MP). Now pal.py only fights with PAL_FIGHT=1, or when a walker that is meant to
+    # fight (nav/dfs/go/path) passes auto=True. PAL_NOFIGHT=1 still overrides everything.
+    if os.environ.get("PAL_NOFIGHT") or not (auto or os.environ.get("PAL_FIGHT")):
+        print("  [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]"); return r
     names = [e.get("name") for e in (r.get("battle") or {}).get("enemies", [])]
     import track; track.enemies(names)
     STOLE.clear(); LV0.clear(); LV0.update({p["name"]: p.get("level") for p in r.get("party") or []})

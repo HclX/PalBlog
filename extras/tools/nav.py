@@ -66,7 +66,7 @@ while time.time() - t0 < T:
     if r.get("mode") == "dialog" and not (r.get("battle") or {}).get("active") and not ((r.get("prompt") or {}).get("text") or "").startswith("["):
         pr = r.get("prompt") or {}; print(f"STORY DIALOG: {pr.get('speaker') or ''}: {pr.get('text')}"); why = "dialog"; break
     while r.get("mode") != "explore" and time.time() - t0 < T:
-        r = pal.fight(send, r) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
+        r = pal.fight(send, r, auto=True) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
     if r["scene"]["id"] != sc: why = "scene"; break
     r = raw("map"); absorb(r)
     if EV and any(e["id"] == EV for e in r.get("events") or []): why = f"ev{EV} visible"; break
