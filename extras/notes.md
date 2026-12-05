@@ -411,3 +411,19 @@
 - Fights: ~20 auto-battles (Crouching Arhat x2 = Wind Spirit Talisman drops, Zombie Soldiers, Flying Heads, White Impermanence, Green Viper/Venom Serpent,
   Ripper Ghost + Cleaver Hag (fled)). No losses. Used ~13 Spirit-Restoring Pills: encounters every ~15 steps eat MP.
 - Saves s28a (2F west), s28b (1F 1133 landing). Replays ch3_s28a..c.repal.
+
+## Session 29 (2026-12-04, Fri night, nobody watching; fast play)
+- Start: drank 9 Spirit-Restoring Pills (10 left). 1F (288,864) landing chest 1198 = empty. The 1133 landing is NOT connected to the main 1F on my walked-cell map,
+  but mmpath's stitched map routes it (via (544,992) -> se): walked landing -> corridor -> (1264,824) fine.
+- THE LEAD WORKED: from 1F (1264,824) `ne 9` -> (1408,752), zombies 1181-1183 by a staircase = NEW exit **1128** (se8). 1128 -> 2F (1376,896) = the NE quadrant staircase.
+  (So 1137 was never needed; 1128 <-> 2F 1289.) Shots s29_a/b.
+- 2F NE/N region (terracotta-warrior halls, shots s29_e/g): chest 1406 = Hemostatic Herb, chest 1404 = Ghost Wither Vine. Chest 1397 / plate 1344 (752,424) not connected.
+  Doors seen: 1317 (592,440), 1319 (336,392), 1325 (960,240), all closed. New exits 1292 (1200,408) and 1293 (432,824).
+- 1293 -> 1F (576,672) (1F 1132), a new 1F pocket north of the 1133 landing.
+- 1F north pocket (via 1132) also holds exit 1129 -> 2F 1290 = the east region: the "north room" zombies 1387-1391, door 1327, and from the far side chest 1399 (Spirit-Restoring Pill,
+  the pocket we couldn't reach since session 10). New enemy: Haunted Broom (x3, trash).
+- 2F 1292 -> 1F 1131 = 1F far north (y~250). From there: plate 1155 (336,344) -> door 1148 (432,472) opened; behind it the lane leads to 1F 1137 -> 2F 1298 (zombie room): the loop closes.
+  1F 1130 (1616,376) -> 2F 1291 = a small dead-end pocket. Plate 1154 (1520,504) reached by a long loop ((512,416) se 36, ne 26, se 2) -> door 1146 opened -> chest 1199 = Iron-Soled Boots (DEF+6, on Yueru).
+- So all eleven stair pairs (1F 1127-1137 <-> 2F 1288-1298) are walked. Still closed: 2F doors 1317/1319/1325 (plates 1344 seen but not connected, 1345/1348 unseen). No story beat yet.
+- Tool lesson: dfs.py from the scratchpad (seen file per run) + `ORDER=` explored 4 new areas in ~3 min each, fights included. Ling'er's heals ate MP (Spirit-Restoring Pills 19 -> 8).
+- Saves s29a/b/c/e, replays ch3_s29a..d.repal, shots shots/s29_*.png (HD: s29_1146room_hd.png).
