@@ -22,6 +22,8 @@ Your spawn prompt gives you a TAG (like `PLAYER-S20`) and a session number N.
   but a retry restores the exact pre-battle state: after 3 losses of the same fight, stop retrying and rethink or report.
 - Export the replay within your first 30 minutes and then every ~30 min; save to a NEW file name at every beat.
   Don't end a batch with `pause` right after a scene change (HclX/RePal#54).
+- Movement (s31–s34): NO `goto` for travel. It's instant (a teleport, not a walk) and crosses walls and height steps, so a route found with it
+  proves nothing. Allowed only to enter an exit/NPC/plate that is ≤3 single steps away. Single steps, route.py, dfs.py TRYALL=1 BOX=... instead.
 - Find things yourself; don't ask for hints, never look up walkthroughs.
 - Know your kit: keep blog/tools/maps/items.md and skills.md current (read every description; research each ★ NEW ITEM and new skill right away).
   Fight with real tactics (pal.choose/bt.py), not plain attacks: cure poison, AoE on packs, heal early, steal (飞龙探云手), use the bag.
