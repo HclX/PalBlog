@@ -6,21 +6,23 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | id | name | x | use | target | effect (game text) | found | notes |
 |---|---|---|---|---|---|---|---|
 | 64 | C Cleansing Talisman | 2 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
-| 67 | Wind Spirit Talisman | 2 | battle/throw | all_enemies | A talisman that unleashes a wind-element spell. | ? |  |
+| 67 | Wind Spirit Talisman | 11 | battle/throw | all_enemies | A talisman that unleashes a wind-element spell. | ? |  |
 | 77 | Sea Salt | 1 | battle/field/throw | all_allies | Evaporated from seawater. Used for seasoning and mild detoxification. | ? |  |
 | 84 | Garlic | 1 | battle/field/throw | ally | Wards off evil and illness. In battle, raises poison resistance by 30%. | ? | Battle buff +30% poison res |
 | 87 | C Realgar | 5 | battle/field | ally | A natural yellow mineral lump that cures Crimson Poison. | ? | C. Crimson only (551? unverified) |
 | 89 | Nine-Node Calamus | 3 | battle/field | ally | A sword-leafed water herb. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. | ? |  |
 | 95 | C Soul-Reviving Incense | 1 | battle/field | ally | Its mystic smoke guides a departed soul back to its body. Revives with 10% HP. | ? | C |
 | 97 | C Meng Po's Soup | 7 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
-| 99 | Hemostatic Herb | 7 | battle/field | ally | Chew and press onto a wound to stop bleeding quickly. HP +50. | ? |  |
-| 100 | Marching Pill | 10 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
-| 105 | Spirit-Restoring Pill | 31 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |
-| 116 | Putrid Flesh | 2 | battle/field/throw | ally | Rotting meat tainted with corpse venom. Inflicts Corpse Poison. | ? |  |
+| 99 | Hemostatic Herb | 8 | battle/field | ally | Chew and press onto a wound to stop bleeding quickly. HP +50. | ? |  |
+| 100 | Marching Pill | 11 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
+| 105 | Spirit-Restoring Pill | 8 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |
+| 116 | Putrid Flesh | 19 | battle/field/throw | ally | Rotting meat tainted with corpse venom. Inflicts Corpse Poison. | ? |  |
 | 127 | Soul-Forgetting Flower | 2 | battle/field/throw | ally | A pale blue blossom whose faint fragrance lulls victims into a trance. Sleep for 3 turns. | ? | Tag says '1 ally'; thrown at a zombie in s25: no visible effect. Don't rely on it |
-| 129 | Ghost Wither Vine | 1 | battle/field | ally | A toxic dark-brown wild vine. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. HP -30. | ? |  |
+| 129 | Ghost Wither Vine | 2 | battle/field | ally | A toxic dark-brown wild vine. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. HP -30. | ? |  |
+| 130 | Pit Viper Venom | 1 | battle/field/throw | ally | Venomous spittle from a pit viper. Inflicts Miasma Poison. | ? |  |
 | 131 | Royal Jelly | 1 | battle/field | ally | The finest honey produced by bees. HP & MP +150. | ? |  |
 | 153 | Plum Blossom Dart | 2 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
+| 158 | Star-Draining Claw | 2 | battle/throw | enemy | An iron claw strung with Spirit Gu silk. Drains 180 HP from an enemy. | ? |  |
 | 170 | Maiden's Twin Swords | 1 | equip s3 by [1] | enemy | Foot-long twin swords suited for women. Strikes twice. ATK +8, DEF +5. | ? |  |
 | 197 | Azure Silk Ribbon | 1 | equip s0 by [1, 2, 4] | none | A hair ribbon woven from pale azure silk. DEF+2 | ? |  |
 | 199 | Silver Hairpin | 1 | equip s0 by [1, 2, 4] | none | A hairpin crafted from pure silver. DEF+5 | ? |  |
@@ -29,6 +31,7 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 225 | Cloak | 2 | equip s1 by [0, 2] | none | A simple sleeveless, collarless traveling cloak. DEF+2 | ? |  |
 | 237 | Cloth Boots | 1 | equip s4 by [0, 1, 2] | none | High boots sewn from sturdy coarse cloth. DEF+3 AGI+2 | ? |  |
 | 238 | Embroidered Shoes | 1 | equip s4 by [1, 2] | none | Silk satin slippers embroidered with dragon-and-phoenix blossoms. DEF+4 | ? |  |
+| 239 | Iron-Soled Boots | 1 | equip s4 by [0, 1, 2] | none | Heavier than cloth boots, reinforced with iron plates in the soles. DEF+6 | ? |  |
 | 249 | Cloth Bracers | 1 | equip s5 by [0, 1, 2, 4] | none | Simple wrist wraps sewn from coarse cloth. DEF+2 | ? |  |
 | 250 | Iron Bracers | 1 | equip s5 by [0, 1, 2, 4] | none | Sturdy wrist guards forged from refined steel. DEF+5 | ? |  |
 | 252 | Pearl | 1 | equip s5 by [1, 2, 4] | none | A lustrous gem formed within a clam, prized as an ornament. LUK+20 | ? |  |

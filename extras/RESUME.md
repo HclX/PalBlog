@@ -46,6 +46,26 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 29 state (2026-12-04, Fri night, nobody watching)
+- Game RUNNING on 9999 (GUI, muted), explore, s60 tomb 1F (1712,472), NE chest room behind door 1146 (chest 1199 opened). Not paused.
+  Saves: `agent_play_ch3_s29e.json` (same spot, latest), s29a (1F by stairs 1128), s29b (2F N band), s29c (2F east, by chest 1399). Replays ch3_s29a..d.repal.
+- Supplies: Li 256/346 (74%) 177/255 MP, Ling'er 322/360 (89%) 96/340 MP (28%), Yueru 392/393 (100%) 210/217. Bag: Spirit-Restoring Pill x8, Marching Pill x11,
+  Hemostatic Herb x8, Nine-Node Calamus x3, Ghost Wither Vine x2, Cleansing Talisman x2, Meng Po's Soup x7, Royal Jelly x1. $6880. PAL_FRUGAL=1 all session.
+  Ling'er MP is the bottleneck (her heals). Restock: Herb Boy A-Bao (npc 898, s52): pills 200 / Marching 120. With 8 pills left, restock before any boss.
+- SOLVED (verified by walking): every 1F<->2F stair pair is now known: 1F 1127..1137 <-> 2F 1288..1298 (same order). New this session:
+  1F 1128 (lane `ne 9` from (1264,824)) <-> 2F 1289 (1376,896) NE stairs; 1F 1129 <-> 2F 1290 (east, north room zombies 1387-91); 1F 1130 <-> 2F 1291 (small dead-end pocket);
+  1F 1131 <-> 2F 1292 (1200,408); 1F 1132 <-> 2F 1293 (432,824); 1F 1137 <-> 2F 1298 (via 1F door 1148, plate 1155 stepped).
+  1F plates 1154/1155 stepped, doors 1146/1148 open (both just shortcuts). Chests opened: 1F 1198 (empty), 1199 (Iron-Soled Boots -> Yueru); 2F 1399 (pill), 1404 (Ghost Wither Vine), 1406 (herb).
+- No story beat found yet. LEFT: 2F north doors 1317 (592,440), 1319 (336,392), 1325 (960,240), all closed. Their plates by the pairing rule: 1344 (752,424, seen,
+  `goto` = not connected from the 2F north band), 1345 and 1348 (never seen). 2F chest 1397 (976,680) and 1407 also unreached. The story is probably behind these doors.
+  Next: find which region reaches plate 1344 (try 2F around the 1293 landing / west band; and the east part of 2F 1291 pocket); look for 1345/1348.
+- Tools: dfs.py (step 2, `ORDER=` env, optional `noexit TGT`) explored new areas well, handles fights; it writes seen_<scene>.json in the CWD (run it from the scratchpad).
+  It sometimes walks into exits (that is how 1129 and 1130 were found). `goto <id>` walks the engine path even far out of view and stops at the first battle;
+  then the target is "not visible" again. Note: from the 1F (1264,824) lane, goto works; 1F plate 1154 is reached by the long loop (512,416) `se 36` `ne 26` `se 2`.
+- Standing instructions (main agent): nobody watching on weekdays -> play fast; supplies first (top up from the bag; if the bag can't bring everyone above ~60% with >=10 pills left,
+  restock at A-Bao); frugal mode (PAL_FRUGAL=1) when far from restock; fight weak packs, flee danger packs; before a boss top up, plan by hand (bt.py), save.
+  CHAPTER_END in the report at a story beat (boss, leaving the tomb). PR against main (main agent merges), scrub.py first.
+
 ## Session 28 state (2026-12-04, Fri night, nobody watching)
 - Game RUNNING on 9999 (GUI, muted), explore, s60 tomb 1F (288,864), NW dead end by the 1133 stairs landing. Not paused.
   Saves: `agent_play_ch3_s28b.json` (1F (288,864), same spot, latest), s28a (2F (720,920), west region). Replays ch3_s28a..c.repal.
@@ -65,23 +85,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Standing instructions (main agent): nobody watching on weekdays -> play fast; frugal mode (PAL_FRUGAL=1) only when supplies < ~40% far from restock; fight weak s64-type packs, flee
   only danger packs (flee needs every living member); before a boss (★ NEW ENEMY / story dialogue) top up, plan by hand (bt.py), save. CHAPTER_END in the report at a chapter beat.
   PR against main (main agent merges), scrub.py first.
-
-## Session 27 state (2026-12-04, Fri night, nobody watching)
-- Game RUNNING on 9999 (GUI, muted), explore, s65 tomb 2F (928,1184) in the zombie room behind door 1309 (chest 1398 opened). Not paused.
-  Save `agent_play_ch3_s27d.json` (same spot). Earlier saves s27a (A-Bao shop), s27b (tomb door), s27c (new 2F wing). Replays ch3_s27a..e.repal.
-- Supplies: Li 301/333 HP (90%) 58/243 MP, Ling'er 240/345 (70%) 144/327 MP, Yueru 309/382 (81%) 85/207 MP. Bag: Spirit-Restoring Pill x32 (MP+50),
-  Marching Pill x10 (HP+100), Hemostatic Herb x6, Nine-Node Calamus x3, Ghost Wither Vine x1 (poison cures), Royal Jelly x1, Meng Po's Soup ~8, Incense x1. $5515.
-  Nearest restock: Herb Boy A-Bao (npc 898, s52 Doctor Han's Courtyard): VERIFIED medicine shop (talk -> shop): Realgar 50, Hemostatic 50, Marching 120,
-  Spirit-Restoring 200, Incense 550, Calamus 330, Royal Jelly 1200. Field use: `use <id> <hero idx>`; field heal `magic 300 <tgt> <caster>`.
-- 2F BREAKTHROUGH: plates are reached through a chain: 1341 (720,1064) -> door 1311 (768,1056); from (832,1024) nw lane to (672,944), ne lane to (944,808);
-  `goto 1347` (plate, (800,736)) -> door 1323 (928,784); `goto 1346` (1040,792) -> door 1321 (1088,928); `goto 1340` (960,960) -> door 1309 (896,1120) = zombie room.
-  All stepped (one-shot). Pairing rule holds: door 1299+2k <-> plate 1335+k. Chests 1397 (976,680), 1404, 1407 seen, not opened.
-- NEXT: exit 1298 (ne20 from door 1309) = new exit, never taken. Plate 1342 / door 1313 not reached yet (maybe no longer needed). Open chests 1397/1404/1407 on the way.
-- Tools (s27): PAL_FRUGAL=1 frugal mode in pal.choose (heals/cures only; flee packs ENEMY marks danger=N: Zombie x3, Flying Head x2, Cleaver Hag). ENEMY has Chinese
-  aliases (the game had been in Chinese mode: run `lang en` at start). mmpath --go replans in-run, --brave skips the monster-near stop; explore remembers blocks.
-  `goto <id>` (engine pathing) answers "unreachable" honestly and was the fastest way to reach visible plates; mmpath's stitched 2F map is unreliable (wrong '.').
-- Lessons: on s64 weak packs (Red Slime, Ghost Lantern, Black Fuzzball) are free kills, but flee there failed with a KO'd member and cost a near-wipe: fight weak packs, flee danger packs.
-  Meng Po's Soup on a KO'd hero = 50% HP: it is also our emergency heal.
-- Standing instructions (main agent): frugal mode (PAL_FRUGAL=1) whenever far from restock and supplies < ~40%; restock at A-Bao. PR against main, main agent merges; scrub.py before committing.
 
 Older session states (1–18): blog/RESUME_archive.md. Read only when a lead there is needed.

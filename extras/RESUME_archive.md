@@ -1,5 +1,24 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 27 state (2026-12-04, Fri night, nobody watching)
+- Game RUNNING on 9999 (GUI, muted), explore, s65 tomb 2F (928,1184) in the zombie room behind door 1309 (chest 1398 opened). Not paused.
+  Save `agent_play_ch3_s27d.json` (same spot). Earlier saves s27a (A-Bao shop), s27b (tomb door), s27c (new 2F wing). Replays ch3_s27a..e.repal.
+- Supplies: Li 301/333 HP (90%) 58/243 MP, Ling'er 240/345 (70%) 144/327 MP, Yueru 309/382 (81%) 85/207 MP. Bag: Spirit-Restoring Pill x32 (MP+50),
+  Marching Pill x10 (HP+100), Hemostatic Herb x6, Nine-Node Calamus x3, Ghost Wither Vine x1 (poison cures), Royal Jelly x1, Meng Po's Soup ~8, Incense x1. $5515.
+  Nearest restock: Herb Boy A-Bao (npc 898, s52 Doctor Han's Courtyard): VERIFIED medicine shop (talk -> shop): Realgar 50, Hemostatic 50, Marching 120,
+  Spirit-Restoring 200, Incense 550, Calamus 330, Royal Jelly 1200. Field use: `use <id> <hero idx>`; field heal `magic 300 <tgt> <caster>`.
+- 2F BREAKTHROUGH: plates are reached through a chain: 1341 (720,1064) -> door 1311 (768,1056); from (832,1024) nw lane to (672,944), ne lane to (944,808);
+  `goto 1347` (plate, (800,736)) -> door 1323 (928,784); `goto 1346` (1040,792) -> door 1321 (1088,928); `goto 1340` (960,960) -> door 1309 (896,1120) = zombie room.
+  All stepped (one-shot). Pairing rule holds: door 1299+2k <-> plate 1335+k. Chests 1397 (976,680), 1404, 1407 seen, not opened.
+- NEXT: exit 1298 (ne20 from door 1309) = new exit, never taken. Plate 1342 / door 1313 not reached yet (maybe no longer needed). Open chests 1397/1404/1407 on the way.
+- Tools (s27): PAL_FRUGAL=1 frugal mode in pal.choose (heals/cures only; flee packs ENEMY marks danger=N: Zombie x3, Flying Head x2, Cleaver Hag). ENEMY has Chinese
+  aliases (the game had been in Chinese mode: run `lang en` at start). mmpath --go replans in-run, --brave skips the monster-near stop; explore remembers blocks.
+  `goto <id>` (engine pathing) answers "unreachable" honestly and was the fastest way to reach visible plates; mmpath's stitched 2F map is unreliable (wrong '.').
+- Lessons: on s64 weak packs (Red Slime, Ghost Lantern, Black Fuzzball) are free kills, but flee there failed with a KO'd member and cost a near-wipe: fight weak packs, flee danger packs.
+  Meng Po's Soup on a KO'd hero = 50% HP: it is also our emergency heal.
+- Standing instructions (main agent): frugal mode (PAL_FRUGAL=1) whenever far from restock and supplies < ~40%; restock at A-Bao. PR against main, main agent merges; scrub.py before committing.
+
+
 ## Session 26 state (2026-12-04, short: quota stop)
 - MAIN AGENT (retro 2026-12-04): FIRST add a frugal mode to pal.choose (far from restock: MP only for heals/cures; s26's new AI burned all MP on 5 trash fights). Then White River: re-talk A-Bao (898, s52) for a medicine shop (老邢's lookup; verify). Supplies now: Li 55% HP / 3 MP, Ling'er 71% / 2 MP, Yueru 25% (poisoned) / 2 MP, Meng Po's Soup ~8, no herbs.
 - Game RUNNING on 9999, explore, s64 Graveyard & Tomb Exterior (368,248), on the trench maze just outside the tomb door. Not paused.
