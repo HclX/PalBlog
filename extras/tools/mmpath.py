@@ -84,9 +84,9 @@ def main():
     if sys.argv[1] == "show":
         show(M, start, [tuple(map(int, a[1:].split(","))) for a in sys.argv[2:] if a.startswith("@")]); return
     if sys.argv[1] == "explore":  # walk to the nearest frontier cell, repeat; never onto objects/exits
-        t0 = time.time(); lim = float(sys.argv[2]) if len(sys.argv) > 2 else 60; tried = set()
+        t0 = time.time(); lim = float(sys.argv[2]) if len(sys.argv) > 2 else 60; tried = set(); blk = set()
         while time.time() - t0 < lim:
-            avoid = {(x, y) for x, y, kind, h in M.E.values() if kind == "exit" or "plate" in (h or "")}
+            avoid = {(x, y) for x, y, kind, h in M.E.values() if kind == "exit" or "plate" in (h or "")} | blk
             fr = {c for c, v in M.G.items() if v == "." and c not in avoid and c not in tried and
                   any((c[0] + dx, c[1] + dy) not in M.G for dx, dy in D.values())}
             prev = bfs(M, start, lambda c: M.G.get(c) == "." and c not in avoid, lambda c: c in fr and c != start)
@@ -104,7 +104,7 @@ def main():
                 if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode")); stop = True; break
                 q0 = r["party"][0]; now = (q0["x"], q0["y"])
                 if now == cur:  # minimap says '.', engine says no (NPC, flame, ledge): remember it as blocked
-                    nb = (cur[0] + D[d][0], cur[1] + D[d][1]); M.G[nb] = "b"; print("  blocked", d, "at", cur); break
+                    nb = (cur[0] + D[d][0], cur[1] + D[d][1]); M.G[nb] = "b"; blk.add(nb); print("  blocked", d, "at", cur); break
                 cur = now
             M.save(); p = req(f, "look")["party"][0]; start = (p["x"], p["y"])
             if stop: break
