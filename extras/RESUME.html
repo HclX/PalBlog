@@ -98,6 +98,32 @@ Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swa
   <li><code class="language-plaintext highlighter-rouge">ride.py &lt;pad|dir&gt;...</code> rides pads one at a time. Every command is logged to <code class="language-plaintext highlighter-rouge">play_log.jsonl</code> next to pal.py (session 1 log kept at <code class="language-plaintext highlighter-rouge">blog/play_log_session1.jsonl</code>).</li>
 </ul>
 
+<h2 id="session-37-state-2026-12-05-sat-weekend-pacing">Session 37 state (2026-12-05, Sat, weekend pacing)</h2>
+<ul>
+  <li>Game RUNNING on 9999 (GUI, muted), explore, <strong>s59 Blood Pool (1424,392)</strong> in the NEW north sector. Not paused.
+Saves: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s37c.json</code> (here, latest), s37b (west boardwalks, (256,864)), s37a (new NW ledge (832,880)). Launch with <code class="language-plaintext highlighter-rouge">--save ~/Projects/test/blog/agent_play_ch3_s37c.json</code>.
+Replays ch3<em>s37a/b/c.repal. Shots shots/s37</em>*.png (s37_lane1100 = the missed lane, s37_west_a = boardwalks, s37_north_a/b = north blocks + pillar row 1041-1045).</li>
+  <li>FOUND (已验证 by single steps): from the north tip cell (1184,1008) <code class="language-plaintext highlighter-rouge">sw 3</code> -&gt; (1136,1032) leads onto a lane NW (<code class="language-plaintext highlighter-rouge">nw</code> ~19) past red tile 1100/1101 to a big new ledge (832,880).
+Every older sweep had a BOX edge there. From the ledge: SW lane (528,1064) <code class="language-plaintext highlighter-rouge">sw 6</code>, then (368,1048) <code class="language-plaintext highlighter-rouge">nw 5</code> -&gt; wooden boardwalks (288,1008) -&gt; a large north region (y 250-1000, x 176-1700),
+mapped with TRYALL dfs (dfs37d/f; all cells merged into tools/maps/seen_59_all.json, 2312 cells; bfs59.py in the scratchpad reads dfs3*/seen_59.json).</li>
+  <li>New north sector events: pillars 1041/1043/1044/1045 (row, tall in s37_north_b) at (1536-1584, 472-496); plate 1047 (1472,608) (the dfs walked over it: what it raised is NOT checked);
+pillars 1048/1050/1051 (1376-1408, 256-272) leading toward <strong>object 1053 "white human skull" (1424,216)</strong>; chest 1086 (1680,856) (not opened); red tiles 1089-1099;
+zombies 1072-1074, 1078, 1079; flames 1062, 1070, 1071, 1075-1077. Unseen ids left: 1042, 1046, 1049, 1052, 1054, 1055, 1087, 1088 (pillars/plate of the 1048 row? another chest?).</li>
+  <li>Red tiles (lead 1, 已验证 nothing): 1125 at the stair head: <code class="language-plaintext highlighter-rouge">ne</code> blocked, <code class="language-plaintext highlighter-rouge">search</code> facing it = nothing. They line the path edges all over the new sector too (1089-1110): likely decoration/markers (猜测).</li>
+  <li>Next: (1) is the 1048-1051 row tall? if not, find its plate (1052/1054?) and cross to the skull 1053; the skull may be the Crimson Demon King trigger (猜测): go FULL first.
+(2) open chest 1086. (3) check what plate 1047 raised (shot near 1041-1045).</li>
+  <li>Lesson (已验证, 3rd time): dfs BOX edges hid the way on again (north tip sw, x0=360 west lane, y0=720 north). Also dfs.py can't resume: a rerun with the old seen file stops at once
+(frontier is lost). Seed a new run only with cells from BEFORE the area, and give a box well past the area.</li>
+  <li>Supplies: Li 318/379 (84%) 106/274 MP (39%), Ling'er 289/382 (76%) <strong>17/362 MP (5%)</strong>, Yueru L18 361/426 (85%) 181/235 MP (77%). Healer MP LOW: field heals from Yueru (<code class="language-plaintext highlighter-rouge">magic 299 &lt;t&gt; 2</code>) / Li 298.
+Bag: Spirit-Restoring Pill x5 (boss; consider 1-2 on Ling'er before the boss), Guanyin Talisman x1, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Meng Po's Soup x6, Marching Pill x12,
+Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x2, Sea Salt x1, Garlic x1, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $13273. No restock reachable.
+Fights are very frequent in the north sector (sweeps met ~10 per 6 min); Yueru reached L18 (level-up refills MP: grinding a little may refill Ling'er when she levels, 猜测).</li>
+  <li>Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; NO goto for travel (only to enter a target &lt;=3 steps away);
+single steps / route.py / dfs.py TRYALL=1 BOX=…; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
+save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
+PR against main; scrub.py first. 老邢 approved s37 as ONE session on the red-tile leads; s37 found new ground, so the main agent decides with him what next.</li>
+</ul>
+
 <h2 id="session-36-state-2026-12-05-sat-early-morning-weekend-pacing">Session 36 state (2026-12-05, Sat early morning, weekend pacing)</h2>
 <ul>
   <li>Game RUNNING on 9999 (GUI, muted), explore, <strong>s59 Blood Pool (1600,1776)</strong> at the stair head W of the start island, red tile 1125 at ne2. Not paused.
@@ -123,36 +149,6 @@ single steps / route.py / dfs.py TRYALL=1 BOX=…; supplies first; Bone-Piercing
 save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
 PR against main; scrub.py first.</li>
 </ul>
-
-<h2 id="session-35-state-2026-12-05-sat-morning-weekend-pacing">Session 35 state (2026-12-05, Sat morning, weekend pacing)</h2>
-<ul>
-  <li>Game RUNNING on 9999 (GUI, muted), explore, <strong>s59 Blood Pool (816,1832)</strong> on chest 1084's block (SW). Not paused.
-Save: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s35c.json</code> (here, latest, party full HP; s35b = before one more fight; the s35a save FAILED: <code class="language-plaintext highlighter-rouge">save</code> now needs a RELATIVE name, it lands in ~/.local/share/RePal/agent_out/, copy it here).
-Launch it with <code class="language-plaintext highlighter-rouge">--save ~/Projects/test/blog/agent_play_ch3_s35c.json</code>. Replays ch3<em>s35a/b/c.repal. Shots shots/s35</em>*.png.</li>
-  <li>FOUND (已验证 by single steps, no goto): plate 1011's block (848,1720) walks <code class="language-plaintext highlighter-rouge">se</code> x12 down a path (walk read 9, old sweeps just never went there) -&gt; (1040,1816),
-then <code class="language-plaintext highlighter-rouge">sw</code> x7 -&gt; plate 1014 (928,1872), pressed. Pillar 1012 rose (shot s35_row1012: 1006/1009/1012 all tall; rule "plate raises a few ids below" held a 5th time).
-Walked over the pillar tops from the south strip (688,1880) <code class="language-plaintext highlighter-rouge">ne</code> x7 -&gt; (800,1824), <code class="language-plaintext highlighter-rouge">se</code> -&gt; (816,1832) = chest 1084 block. Chest 1084: Guanyin Talisman #61 (HP+150).</li>
-  <li>Pillar tops (已验证 on 1006/1009/1012): the walk cell of a TALL pillar is its event (x, y-32), e.g. 1006 (688,1912) -&gt; walked at (688,1880). So lone pillar 994 (1296,1544)
-is just the ridge-edge cell (1296,1512), not a bridge (all steps round it fail, dfs35d).</li>
-  <li>Closed (已验证 TRYALL dfs): the plate-1014 block + path (x880-1088, y1720-1888) has no other exit; east of x1730 at y1400-1520 is open blood; SE block next to the flat stones
-986-991 (dfs35a) does not step onto them. Chest 1081 sits on an ISLAND block whose wooden stairs only reach the flat stones (shot s35_chestblock).
-Plate 993's block + a "lower block" (x~1000-1280, y~1580-1690, shots s35_ridgew/s35_1005e/s35_1011e) are cliff-walled on the N, W and SW sides; the 993 block's wooden ramp
-climbs NW to it. No way in found yet. Only unpressed plate left: 993. Red tiles (Object·Mechanism) float in blood beside paths: 1114 (beside the east column), 1115 (stair foot),
-1116/1119 (channel N of chest 1084); unchanged after 1014.</li>
-  <li>Next ideas: (1) did 1014 change anything else? (re-look at the flat stones 986-991 and red tiles); (2) TRYALL sweeps of areas only swept WITHOUT TRYALL in s31-s33
-(whole west region, south strip): a stair link may hide there like today's path; (3) where the lower block meets the ridge junction (1104,1544) / 1005 block.</li>
-  <li>Tools: <code class="language-plaintext highlighter-rouge">save</code>/<code class="language-plaintext highlighter-rouge">replay-export</code> take relative names only. bfs over all dfs seen files: scratchpad bfs59.py (<code class="language-plaintext highlighter-rouge">python3 bfs59.py x0 y0 x1 y1</code> -&gt; route.py args); cells keep (x/16+y/8) parity.
-dfs seen files s35: scratchpad dfs35a..f. route.py honours PAL_FRUGAL=1 (pass it: Li's MP drained in trash fights before I set it).</li>
-  <li>Supplies: Li 362/362 (100%) 23/266 MP (9%!), Ling'er 382/382 (100%) 154/362 MP (43%), Yueru 409/409 (100%) 78/225 MP (35%). Field heals: Ling'er <code class="language-plaintext highlighter-rouge">magic 300 0 1</code>
-(Five-Qi Harmony, whole party, 40 MP, 已验证 s35), 297; Yueru <code class="language-plaintext highlighter-rouge">magic 299 &lt;t&gt; 2</code>; consider 1-2 Spirit-Restoring Pills on Li before the boss.
-Bag: Guanyin Talisman x1 (new, HP+150), Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Ransom Lantern x1, Soul-Reviving Incense x1, Cleansing Talisman x3,
-Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $11509. No restock reachable.</li>
-  <li>Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; NO goto for travel (it teleports; only to enter a target &lt;=3 steps away);
-single steps / route.py / dfs.py TRYALL=1 BOX=…; a time-limited BOXed DFS once per new area before calling a dead end; supplies first; Bone-Piercing Nail saved for the
-Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
-CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.</li>
-</ul>
-
 
   </div>
 

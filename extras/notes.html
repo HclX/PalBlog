@@ -644,6 +644,21 @@ walk= at the tip said se 1 / sw 2. Three <code class="language-plaintext highlig
   <li>Saves ch3_s36a/b, replays ch3_s36a/b.repal.</li>
 </ul>
 
+<h2 id="session-37-2026-12-05-sat-s59-blood-pool---the-north-sector">Session 37 (2026-12-05, Sat, s59 Blood Pool) - the north sector</h2>
+<ul>
+  <li>No story lines this session. Replays ch3<em>s37a..c.repal, saves ch3_s37a..c. Shots shots/s37</em>*.png.</li>
+  <li>Lead 1 (red tiles): 1125 at the start-island stair head floats in the blood beside the edge (s37_island_a). <code class="language-plaintext highlighter-rouge">ne</code> into it: blocked; <code class="language-plaintext highlighter-rouge">search</code> facing it: nothing.
+Its cell is '.' on the minimap (the tile sits on "floor" but blocks). No change after all plates.</li>
+  <li>Lead 3 paid off instead: comparing the stitched minimap with all dfs-seen cells showed a 17-cell '.' strip west of the north tip that no sweep had touched.
+From (1184,1008) <code class="language-plaintext highlighter-rouge">sw 3</code> -&gt; (1136,1032), then a lane NW past red tiles 1100/1101 (s37_lane1100) to a new ledge (832,880). The old sweeps' BOX had cut it off.</li>
+  <li>My own sweeps then made the same mistake twice (BOX x0=360 cut the west lane; BOX y0=720 cut the north). Walked past each edge by hand: (368,1048) <code class="language-plaintext highlighter-rouge">nw 5</code> -&gt; wooden boardwalks
+over the blood (s37_west_a) -&gt; a huge north region with more boardwalks and blocks (s37_north_a).</li>
+  <li>North sector (dfs37d/f, TRYALL): pillar row 1041/1043/1044/1045 standing tall (s37_north_b), plate 1047 (1472,608, walked over by the sweep),
+pillars 1048/1050/1051 near a "white human skull" 1053 (1424,216), chest 1086 (1680,856), red tiles 1089-1099, zombies 1072-1074/1078/1079, flames 1075-1077.</li>
+  <li>Fights: many (White Impermanence packs, Blood Mist x2-3, Bloodmaw Worm, Ripper Ghost = the zombies). Yueru L18. Ling'er's MP drained to 17 by in-battle heals.</li>
+  <li>Tool note: dfs.py has no resume. A second run with the same seen file stops at once (all neighbours "seen"), so seed new runs only with cells from before the area.</li>
+</ul>
+
   </div>
 
 </article>
