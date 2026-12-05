@@ -1,4 +1,5 @@
 # goalwalk.py X Y SCENE: goal-directed walk (unvisited cell nearest the goal first, backtrack via stack), single steps only, 105 s cap; stops on battle/dialog/scene change.
+# BOX=x0,y0,x1,y1 keeps it inside a box, CAP=seconds (s40: unboxed, it wandered over a cliff face the map marks walkable).
 # Why (s39): mmpath had no stitched path on the s55 zigzag trail and the s70 cave; this got through with plain steps.
 import json,socket,time,sys
 import os as _o; sys.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard
@@ -7,9 +8,12 @@ s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("rw");f.r
 def q(c): f.write(c+"\n");f.flush();return json.loads(f.readline())
 D={"sw":(-16,8),"nw":(-16,-8),"ne":(16,-8),"se":(16,8)}
 t0=time.time(); seen=set(); stack=[]
+BOX=[int(v) for v in _o.environ["BOX"].split(",")] if _o.environ.get("BOX") else None  # x0,y0,x1,y1
+CAP=float(_o.environ.get("CAP","105"))
+def inbox(n): return not BOX or (BOX[0]<=n[0]<=BOX[2] and BOX[1]<=n[1]<=BOX[3])
 def pos():
     r=q("look"); return r,(r["party"][0]["x"],r["party"][0]["y"])
-while time.time()-t0<105:
+while time.time()-t0<CAP:
     r,p=pos(); seen.add(p)
     if r["mode"]!="explore" or r["scene"]["id"]!=SC: print("STOP",r["mode"],r["scene"]); break
     if abs(p[0]-tx)<=32 and abs(p[1]-ty)<=24: print("near"); break
@@ -17,7 +21,7 @@ while time.time()-t0<105:
     for d,(dx,dy) in D.items():
         if w.get(d,0)>=1:
             n=(p[0]+dx,p[1]+dy)
-            if n not in seen: opts.append((abs(n[0]-tx)+abs(n[1]-ty),d))
+            if n not in seen and inbox(n): opts.append((abs(n[0]-tx)+abs(n[1]-ty),d))
     if opts:
         d=min(opts)[1]; q(d+" 1"); r2,p2=pos()
         if p2!=p: stack.append(p); 
