@@ -1,5 +1,29 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 33 state (2026-12-05, Sat morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1120,1200)** = the "zombie ledge" at the EAST end of the upper west pillar row (first time here). Not paused.
+  Saves: `agent_play_ch3_s33e.json` (here, latest), s33d (after plate 1032), s33c (on plate 1019), s33b (plate 1011), s33a (south plate 1008). Replays ch3_s33a/b.repal. Shots shots/s33_*.png.
+- TOOL CHANGE: pal.py no longer auto-fights. Opt in with `PAL_FIGHT=1`; nav/dfs/go/path pass auto=True, grind sets PAL_FIGHT. Battles otherwise: bt.py / `PAL_FRUGAL=1 fw.py`, then `next` to close the victory screen.
+- Plates pressed this session: 1008 (624,1896, far south), 1011 (848,1656), 1019 (1344,1280), 1032 (1040,1288). Effects (已验证 by shots before/after):
+  1011 -> pillar 1009 rose (south row 1006/1009/1012 now 2 tall + 1 flat; 1012 still flat, row leads SE to chest 1084 (832,1840) on a block with red tiles 1116/1119).
+  1019 -> both west rows full (1015/1016 raised; 1030 now drawn): crossed the lower row to plate 1032, and the upper row (via `goto 1015` + `se` steps) to this ledge.
+  1032 -> no visible change checked yet (the east row 1037/1038 not re-checked: do it).
+- Rule guess (猜测, fits 1011->1009, 1019->1015/1016, 1024->1020/1021): a plate raises the pillars a few ids BELOW it. Then plate 1040 raises 1037/1038 (east row, blocked), a plate 1014 (unseen) raises 1012.
+  Sunk pillars are not listed at all (1030 appeared only after 1019): unseen ids may be sunk pillars.
+- New areas: a long SOUTH strip (dfs33a: x272..688 y1528..1912) reached from the west region by a wooden ramp at (560,1480); plate 1008 + pillar row + red tiles 1117/1118 there; 1011's block connects to it at (768,1760).
+  The 1019 strip (dfs33b: x768..1392 y1256..1448) runs SW from 1019. FAIR-PLAY CAVEAT: I got onto it with engine `goto 1019` from the east ridge (201 steps) and back with `goto 996`;
+  my own steps/dfs did NOT find the link (dead end with all-0 walk at (768,1360), maybe stairs). Not re-walked by steps: open item.
+- Next: explore this ledge east (flames 1064/1066/1067; zombie 1065 was here); re-check the east row 1037/1038 and red tile 1115 (after 1032); find plates 1014/1040; find the Crimson Demon King.
+- Supplies: Li 362/362 (100%) 146/266 MP (55%), Ling'er 345/372 (93%) 107/353 MP (30%), Yueru 378/409 (92%) 185/225 MP (82%).
+  Yueru L17 learned **Vital Restoration (299): 40 MP, +500 HP to one ally** (`magic 299 <target> 2`, field+battle, 已验证). Li Qi Heal: `magic 296 <target> 0` (6 MP, ~+75).
+  Bag: Spirit-Restoring Pill x5 (MP+50), Marching Pill x12 (HP+100), Meng Po's Soup x6, Soul-Reviving Incense x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
+  Wind Spirit Talisman x2 (was 10: random packs of White Impermanence eat them), Bone-Piercing Nail x1 (250, for the boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $10102. No restock reachable.
+  Encounter rate is high here (a fight every ~10 steps); frugal fw wins them with little MP.
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; legit movement only (single steps; engine `goto x y` can cross void; verify any
+  goto-made route by steps and say so); a time-limited DFS once per new area before calling a dead end; supplies first; use a couple of pills on Li/Yueru only if needed;
+  Bone-Piercing Nail (250 throw) saved for the Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
+  CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
 ## Session 32 state (2026-12-05, Sat morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (896,1184)** (west, just N of the lower block with plate 1024). Not paused.
   Saves: `agent_play_ch3_s32b.json` (here, latest), s32a (SW, (432,1512)). Replays ch3_s32a..c.repal. Shots shots/s32_*.png.
