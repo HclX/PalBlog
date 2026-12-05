@@ -46,6 +46,30 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 36 state (2026-12-05, Sat early morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1600,1776)** at the stair head W of the start island, red tile 1125 at ne2. Not paused.
+  Saves: `agent_play_ch3_s36b.json` (here, latest), s36a (on plate 993's block right after it went down). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s36b.json`.
+  Replays ch3_s36a/b.repal. Shots shots/s36_*.png (s36_tip = the missed step, s36_993 = new pillar bridge, s36_1125 = red tile at the stair head).
+- ALL PLATES DONE (已验证). Plate 993: from the ridge tip (1040,1576) single `se` steps go DOWN onto the "lower ground" (walk read se 1 / sw 2 there all along);
+  every older sweep, including my own s36 TRYALL with BOX y<=1580, stopped one row short. Route: ridge junction (1104,1544) `sw 4` -> tip (1040,1576) `se 8` -> (1168,1640),
+  then `sw 1, se 9, sw 1` -> (1280,1728) beside 993. The dfs stepped on 993: pillars 986-991 rose (rule "plate raises the ids just below" held a 6th time).
+  Pillar bridge (walk cells y-32): (1312,1696) `ne` x6 -> (1408,1648) -> chest island; chest 1081 = Soul-Reviving Incense (`talk 1081` opens chests). The island only links back to the bridge.
+- Open: no exit, no Crimson Demon King yet. SIX red tiles 1120-1125 (Object·Mechanism, not interactable, static over 400 ticks, talk/search = nothing) ring the start island:
+  1120 (1856,1744), 1121 (1744,1688), 1122 (1824,1872), 1123 (1616,1848), 1124 (1840,1800), 1125 (1616,1768, on the stair head). Other red tiles: 1113-1119 west/south, 1100 north.
+  Island sweep dfs36f (TRYALL, x1440-1824 y1664-1832): 84 cells, no exit. Ideas: (1) watch the red tiles after each story beat / time; (2) the north tip (1232,984) + red tile 1100;
+  (3) unseen ids 1041-1055, 1070-1080, 1086-1108 (an exit or boss event may hide there); (4) stand next to each red tile and try every direction (they may be stepping pads now).
+- Lesson (已验证): a dfs BOX edge hides exits as well as a missing TRYALL. Put the box 2+ rows beyond the area, and read walk= at every tip cell by hand.
+- Tools: pal.choose frugal is now the DEFAULT (PAL_FRUGAL=0 = spend freely); frugal still casts 328/337 on a dangerous pack (danger-tagged or 4+) when MP allows.
+  bfs over all dfs seen files: scratchpad bfs59.py; seen files dfs31..dfs36f; drawseen.py renders them. `save`/`replay-export` relative names only.
+- Li L18 (s36): MP max 274, learned Vital Restoration 299 (40 MP, +500 HP one ally); he also has Spirit Renewal 298 (18 MP, +220). Field heal: `magic 298 <target> 0`.
+- Supplies: Li 379/379 (100%) 220/274 MP (80%), Ling'er 382/382 (100%) 154/362 MP (43%), Yueru 379/409 (93%) 78/225 MP (35%). Bag: Spirit-Restoring Pill x5 (boss),
+  Guanyin Talisman x1 (+150), Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Meng Po's Soup x6, Marching Pill x12, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
+  Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $11851. No restock reachable.
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; NO goto for travel (only to enter a target <=3 steps away);
+  single steps / route.py / dfs.py TRYALL=1 BOX=...; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
+  save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
+  PR against main; scrub.py first.
+
 ## Session 35 state (2026-12-05, Sat morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (816,1832)** on chest 1084's block (SW). Not paused.
   Save: `agent_play_ch3_s35c.json` (here, latest, party full HP; s35b = before one more fight; the s35a save FAILED: `save` now needs a RELATIVE name, it lands in ~/.local/share/RePal/agent_out/, copy it here).
@@ -71,33 +95,5 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; NO goto for travel (it teleports; only to enter a target <=3 steps away);
   single steps / route.py / dfs.py TRYALL=1 BOX=...; a time-limited BOXed DFS once per new area before calling a dead end; supplies first; Bone-Piercing Nail saved for the
   Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
-  CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
-
-## Session 34 state (2026-12-05, Sat morning, weekend pacing)
-- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1600,1344)** (east ridge, just S of red tile 1115). Not paused.
-  Saves: `agent_play_ch3_s34d.json` (here, latest), s34c (after plate 1040), s34b (zombie ledge), s34a (SE, after the fair-play sweep). Replays ch3_s34a/b/c.repal. Shots shots/s34_*.png.
-- FAIR-PLAY CHECK DONE (已验证): the plate-1019 strip IS reachable on foot. dfs.py with TRYALL=1 (only `dir 1` steps, no goto) started on the strip at (1280,1264) and walked
-  out through the west region round to the SE (1504,1728). BFS over its cells puts the link at west region (752,1240) `se 7` -> (864,1296), `sw 1`, `se 1`, `sw 4` -> strip (800,1344)
-  (202 steps, same as s33's goto) - that exact line not re-walked one by one (猜测 for the exact cells).
-  Upper row / zombie ledge (已验证 by steps): the plate-1024 block does NOT step onto pillar 1015 (s33's `goto 1015` cut a height edge); the real way is the plate-1029 block:
-  from (992,1152) `ne, se x7` -> ledge (1120,1200) (bridge cells read walk 0 but step fine). Today's `goto 1264 1288` ledge->strip was a probe (instant teleport-like walk, unfair; not used for progress).
-- Plate 1040 (1552,1256): stepped by the dfs sweep (from the ledge, a path N then E above it). East row 1033/1035-1038 is now 5 tall pillars (shot s34_eastbridge_hd);
-  1040 block <-> east ridge walks by steps (`se, sw x6` -> (1472,1328)). Rule "plate raises pillars a few ids below" held again (1040 -> 1037/1038).
-- Chest 1085 (1488,1128, NE of the ledge): Soul-Ransom Lantern #96 (revive 30%).
-- Dead ends / open leads: north tip (1232,984) over blood, red tile 1100 (1072,968) in the blood to its W. Plate 993 (1296,1736) sits W of the low stone row 986-991 (987 unseen) that starts at
-  the SE block (1408,1712): flat stones don't carry (steps blocked); 993's block has a wooden ramp on its NW side, so it's reached from elsewhere (area x1100-1280 y1560-1700 never seen).
-  Lone tall pillar 994 (1296,1544) S of plate 996 = start of a sunk row (ids 992/995/998 unseen) heading S toward 993's block (猜测). Red tiles 1114/1115/1120-1125 unchanged.
-  Still not found: plate 1014 (would raise 1012 -> chest 1084), any exit, the Crimson Demon King. Unexplored: x>1650 at y1000-1650, the 993 block, south of pillar 994.
-- Tools (s34): `steps.py dir...` (one look per step, stops on battles), `trail.py` (goto is instant, so it can't record a path: don't bother), dfs.py `TRYALL=1` (try every dir: stairs)
-  and `BOX=x0,y0,x1,y1`, `ORDER=ne,se,nw,sw`. dfs seen files: scratchpad dfs34a (strip+SE), dfs34b, dfs34c (ledge + NE + 1040). Do not start a dfs without BOX: it runs off into old ground.
-- Fights: White Impermanence x2 + Ghost Lantern die in one round to Ling'er Samadhi Fire `magic 328` + Yueru Sword-Qi Finger `magic 337` (no talismans needed).
-  3x Bloodmaw Worm hit hard (Ling'er took ~200): open with 328 too. Conjoined Fiend (single): plain attacks.
-- Supplies: Li 311/362 (86%) 128/266 MP (48%), Ling'er L16 263/382 (69%) 322/362 MP (89%, level-up refill), Yueru 333/409 (81%) 117/225 MP (52%).
-  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Ransom Lantern x1 (new), Soul-Reviving Incense x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
-  Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $10798. No restock reachable.
-  Field heals: Li `magic 296 <t> 0` (6 MP ~+75), Yueru `magic 299 <t> 2` (40 MP +500).
-- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; legit movement only (single steps; engine `goto x y` / `goto <id>` can cross void or
-  height edges; verify any goto-made route by steps and say so); a time-limited, BOXed DFS once per new area before calling a dead end; supplies first; pills on Li/Yueru only if needed;
-  Bone-Piercing Nail (250 throw) saved for the Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
   CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
 

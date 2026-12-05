@@ -509,3 +509,14 @@
 - Pillar tops: walking the row, Li stood at (688,1880), (704,1872), (720,1864): each TALL pillar is walked at its event position minus 32 in y. 994's top is a ridge cell.
 - Chest 1084 (832,1840): Guanyin Talisman (HP+150).
 - Left: plate 993 (inside the walled lower block + 993 block), red tiles, exit, Crimson Demon King. Li's MP down to 23 (trash fights before I passed PAL_FRUGAL to route.py).
+
+## Session 36 (2026-12-05, Sat early morning, s59 Blood Pool)
+- Tool first: pal.choose frugal mode is now the default (PAL_FRUGAL=0 to spend freely); frugal still casts Samadhi Fire 328 / Sword-Qi Finger 337 on dangerous packs.
+- Chest-1084 ledge sweep (TRYALL): 25 cells, closed. Ridge sweep (TRYALL, box y<=1580): 50 cells, "closed". 1005 block sweep: 47 cells, closed.
+- Stitched minimap showed a '.' strip from the ridge tip (1040,1576) running SE to plate 993. Screenshot s36_tip: Li was already standing on the low ground's corner.
+  walk= at the tip said se 1 / sw 2. Three `se` steps and I was on it: the ridge sweep's own BOX (y<=1580) had cut the first row. Same failure as s35's plain path.
+- dfs36d (TRYALL) over the strip stepped on plate 993: stone row 986-991 rose to tall pillars (shot s36_993). Sixth time the "plate raises the ids just below" rule held.
+- Walked the pillar bridge ne x6 to chest 1081's island: Soul-Reviving Incense. Island = dead end besides the bridge.
+- Li reached L18 in a White Impermanence fight: MP refilled (274), learned Vital Restoration 299 (+500 HP, 40 MP). Field heals now come from Li (Spirit Renewal 298, 18 MP).
+- Red tiles 1120-1125 ring the start island (one sits on the stair head at (1616,1768), shot s36_1125). Static, not interactable, talk/search nothing. Next puzzle.
+- Saves ch3_s36a/b, replays ch3_s36a/b.repal.
