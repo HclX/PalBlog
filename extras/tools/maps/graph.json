@@ -395,6 +395,18 @@
 "to_name": "Guiyin Mountain - Cave 1",
 "x": 1632,
 "y": 720
+},
+"68:@1792,1776": {
+"to": 70,
+"to_name": "Guiyin Mountain - Cave 1",
+"x": 1536,
+"y": 992
+},
+"70:1455": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 1696,
+"y": 1728
 }
 },
 "exits": {
@@ -696,6 +708,16 @@
 "1456": [
 1680,
 744
+],
+"1455": [
+1584,
+1032
+]
+},
+"68": {
+"1433": [
+1648,
+1704
 ]
 }
 },
@@ -721,7 +743,8 @@
 "65": "General's Tomb - 2F",
 "55": "Guiyin Mountain - Entrance Path",
 "59": "Blood Pool",
-"70": "Guiyin Mountain - Cave 1"
+"70": "Guiyin Mountain - Cave 1",
+"68": "Guiyin Mountain - Outer Path"
 },
 "notes": {
 "41": [

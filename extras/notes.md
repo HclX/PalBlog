@@ -568,3 +568,18 @@
   Clansman "Hmph! Trespassers will be killed without mercy!" -> fight Miao Spearman + Blademan (won, Li spent ~125 MP on Myriad Swords vs 2 enemies: wasteful).
 - s70 Guiyin Mountain - Cave 1 (new; shot s39_guiyin_cave1.png). Visible soldiers are fights: Spearman+Blademan again (~150 HP), Iron-Leg Arhat x2 (weak), honeybees.
 - Blog angle: the magic pearl works like a "home" key; the AI walks back to the pharmacy and finds the village emptied out; the medicine now comes from bees.
+
+## Session 40 (2026-12-05, Sat) -- stopped early by 老邢; party walked off the map in s68
+- Supplies run started: walking out of s70 Cave 1 toward exit 1456 to look for an inn/shop. Fights on the way: Miao Brawler x2 + Burly Miao (~165 HP per hero, plain attacks),
+  Twin-Hook Bandit + Blademan + Iron-Leg Arhat (flee failed twice; healed with Qi Heal 296 / 297 via new tools/hb.py), Honeybee x3 (Beehive drop).
+- Exit 1455/1456 by the cave-tree trunk led ONWARD to s68 Guiyin Mountain - Outer Path (1696,1728), not back to s55 (s39's note was wrong). `use 267` (Earth Spirit Pearl) in Cave 1 = s68 (1696,1728).
+- OFF-MAP WALK (老邢 saw the party walk outside the map). Scene s68, party at (2032,1768), HD shot shots/s40_offmap.png (Li on the grey/black off-map edge, girls on the cliff face).
+  How: NO goto/teleport was used. All moves were single steps (`ne/nw/se/sw 1` and `se 6`/`nw 9`/`nw 10`/`ne 9`/`ne 2`) checked against `walkable_dist`:
+  1. `se 6`, `nw 9` (re-entered Cave 1 at (1520,1000) by accident), `use 267` -> s68 (1696,1728).
+  2. `goalwalk.py 1696 2100 68` (greedy single steps, 105 s, no box) -> ended at (624,1544) on a sheer cliff face (shots s40_outer4).
+  3. `goalwalk.py 1760 1760 68` -> (2016,2032), inside the cliff (s40_outer5). `use 267` there: dialog only.
+  4. `nw 10`, `nw 10`, `ne 9`, `nw 9` -> (1648,1832) just under the ledge (s40_outer6).
+  5. `goalwalk.py 1712 1744 68` (40 s) -> (2000,1784) (s40_outer7); `ne 2`, `nw 10` -> (2032,1768) (s40_outer8); boxed goalwalk BOX=1600,1680,2080,2080 (200 s) ended at the same spot.
+  Verdict: the engine's walkable map lets plain steps go over cliff faces and past the map's right edge (walkable_dist reported those steps open) = likely a map/collision bug like RePal#47
+  (verified: only single steps were sent, each reply from the engine's own step command; guess: that it is the same bug class as #47). The tool's fault: goalwalk follows walkable_dist blindly,
+  so it found the gap; it now has BOX/CAP options.
