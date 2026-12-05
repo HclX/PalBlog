@@ -625,3 +625,28 @@ Older session states (1–18): blog/RESUME_archive.md. Read only when a lead the
   single steps / route.py / dfs.py TRYALL=1 BOX=...; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
   save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
   PR against main; scrub.py first.
+
+## Session 37 state (2026-12-05, Sat, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1424,392)** in the NEW north sector. Not paused.
+  Saves: `agent_play_ch3_s37c.json` (here, latest), s37b (west boardwalks, (256,864)), s37a (new NW ledge (832,880)). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s37c.json`.
+  Replays ch3_s37a/b/c.repal. Shots shots/s37_*.png (s37_lane1100 = the missed lane, s37_west_a = boardwalks, s37_north_a/b = north blocks + pillar row 1041-1045).
+- FOUND (已验证 by single steps): from the north tip cell (1184,1008) `sw 3` -> (1136,1032) leads onto a lane NW (`nw` ~19) past red tile 1100/1101 to a big new ledge (832,880).
+  Every older sweep had a BOX edge there. From the ledge: SW lane (528,1064) `sw 6`, then (368,1048) `nw 5` -> wooden boardwalks (288,1008) -> a large north region (y 250-1000, x 176-1700),
+  mapped with TRYALL dfs (dfs37d/f; all cells merged into tools/maps/seen_59_all.json, 2312 cells; bfs59.py in the scratchpad reads dfs3*/seen_59.json).
+- New north sector events: pillars 1041/1043/1044/1045 (row, tall in s37_north_b) at (1536-1584, 472-496); plate 1047 (1472,608) (the dfs walked over it: what it raised is NOT checked);
+  pillars 1048/1050/1051 (1376-1408, 256-272) leading toward **object 1053 "white human skull" (1424,216)**; chest 1086 (1680,856) (not opened); red tiles 1089-1099;
+  zombies 1072-1074, 1078, 1079; flames 1062, 1070, 1071, 1075-1077. Unseen ids left: 1042, 1046, 1049, 1052, 1054, 1055, 1087, 1088 (pillars/plate of the 1048 row? another chest?).
+- Red tiles (lead 1, 已验证 nothing): 1125 at the stair head: `ne` blocked, `search` facing it = nothing. They line the path edges all over the new sector too (1089-1110): likely decoration/markers (猜测).
+- Next: (1) is the 1048-1051 row tall? if not, find its plate (1052/1054?) and cross to the skull 1053; the skull may be the Crimson Demon King trigger (猜测): go FULL first.
+  (2) open chest 1086. (3) check what plate 1047 raised (shot near 1041-1045).
+- Lesson (已验证, 3rd time): dfs BOX edges hid the way on again (north tip sw, x0=360 west lane, y0=720 north). Also dfs.py can't resume: a rerun with the old seen file stops at once
+  (frontier is lost). Seed a new run only with cells from BEFORE the area, and give a box well past the area.
+- Supplies: Li 318/379 (84%) 106/274 MP (39%), Ling'er 289/382 (76%) **17/362 MP (5%)**, Yueru L18 361/426 (85%) 181/235 MP (77%). Healer MP LOW: field heals from Yueru (`magic 299 <t> 2`) / Li 298.
+  Bag: Spirit-Restoring Pill x5 (boss; consider 1-2 on Ling'er before the boss), Guanyin Talisman x1, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Meng Po's Soup x6, Marching Pill x12,
+  Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x2, Sea Salt x1, Garlic x1, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $13273. No restock reachable.
+  Fights are very frequent in the north sector (sweeps met ~10 per 6 min); Yueru reached L18 (level-up refills MP: grinding a little may refill Ling'er when she levels, 猜测).
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; NO goto for travel (only to enter a target <=3 steps away);
+  single steps / route.py / dfs.py TRYALL=1 BOX=...; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
+  save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
+  PR against main; scrub.py first. 老邢 approved s37 as ONE session on the red-tile leads; s37 found new ground, so the main agent decides with him what next.
+
