@@ -12,6 +12,7 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 87 | C Realgar | 5 | battle/field | ally | A natural yellow mineral lump that cures Crimson Poison. | ? | C. Crimson only (551? unverified) |
 | 89 | Nine-Node Calamus | 3 | battle/field | ally | A sword-leafed water herb. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. | ? |  |
 | 95 | C Soul-Reviving Incense | 1 | battle/field | ally | Its mystic smoke guides a departed soul back to its body. Revives with 10% HP. | ? | C |
+| 96 | C Soul-Ransom Lantern | 1 | battle/field | ally | A lotus lantern used to bargain with underworld wardens for a soul. Revives with 30% HP. | s59 chest 1085 (1488,1128), s34 | C. Revive 30% (between Incense 10% and Meng Po 50%) |
 | 97 | C Meng Po's Soup | 6 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
 | 100 | Marching Pill | 12 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
 | 105 | Spirit-Restoring Pill | 5 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |

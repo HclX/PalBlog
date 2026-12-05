@@ -11,6 +11,9 @@ def send(c): return pal.paced(raw, c)
 ALLOW_EXIT = len(sys.argv) > 3 and sys.argv[3] == "exits"
 TGT = int(sys.argv[4]) if len(sys.argv) > 4 else None
 ORDER = (os.environ.get("ORDER") or "nw,ne,sw,se").split(",")
+BOX = [int(v) for v in os.environ["BOX"].split(",")] if os.environ.get("BOX") else None  # s34: x0,y0,x1,y1 keep the sweep in one area
+TRYALL = os.environ.get("TRYALL", "") not in ("", "0")  # s34: walkable_dist reads 0 on stair cells (s32); try every direction for real
+vx0 = {"ne": (16, -8), "nw": (-16, -8), "se": (16, 8), "sw": (-16, 8)}
 REV = {"ne": "sw", "sw": "ne", "nw": "se", "se": "nw"}
 r = raw("look"); scene0 = r["scene"]["id"]
 pos = lambda r: (r["party"][0]["x"], r["party"][0]["y"])
@@ -35,7 +38,8 @@ while time.time() - t0 < T:
     if TGT and any(e["id"] == TGT and e.get("dist", 99) <= 30 for e in r.get("events") or []): print("[target visible]"); break
     p = pos(r); moved = False
     for d in ORDER:
-        if not r["walkable"].get(d): continue
+        if not TRYALL and not r["walkable"].get(d): continue
+        if BOX and not (BOX[0] <= p[0] + vx0[d][0] <= BOX[2] and BOX[1] <= p[1] + vx0[d][1] <= BOX[3]): continue
         vx, vy = {"ne": (16, -8), "nw": (-16, -8), "se": (16, 8), "sw": (-16, 8)}[d]
         exits = [(e["x"], e["y"]) for e in r.get("events") or [] if e.get("kind") in ("exit", "portal") and not ALLOW_EXIT]
         if any(abs(p[0] + vx * k - ex) + abs(p[1] + vy * k - ey) <= 40 for k in range(1, ST + 1) for ex, ey in exits) or any(abs(p[0] - ex) + abs(p[1] - ey) <= 44 and abs(p[0] + vx - ex) + abs(p[1] + vy - ey) < abs(p[0] - ex) + abs(p[1] - ey) for ex, ey in exits): continue

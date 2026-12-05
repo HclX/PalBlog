@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s32b.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s34d.json
    ```
    Must be `--obs fair`. GUI: then `sh blog/tools/mute.sh` (no sound, 老邢's rule). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,6 +46,34 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 34 state (2026-12-05, Sat morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1600,1344)** (east ridge, just S of red tile 1115). Not paused.
+  Saves: `agent_play_ch3_s34d.json` (here, latest), s34c (after plate 1040), s34b (zombie ledge), s34a (SE, after the fair-play sweep). Replays ch3_s34a/b/c.repal. Shots shots/s34_*.png.
+- FAIR-PLAY CHECK DONE (已验证): the plate-1019 strip IS reachable on foot. dfs.py with TRYALL=1 (only `dir 1` steps, no goto) started on the strip at (1280,1264) and walked
+  out through the west region round to the SE (1504,1728). BFS over its cells puts the link at west region (752,1240) `se 7` -> (864,1296), `sw 1`, `se 1`, `sw 4` -> strip (800,1344)
+  (202 steps, same as s33's goto) - that exact line not re-walked one by one (猜测 for the exact cells).
+  Upper row / zombie ledge (已验证 by steps): the plate-1024 block does NOT step onto pillar 1015 (s33's `goto 1015` cut a height edge); the real way is the plate-1029 block:
+  from (992,1152) `ne, se x7` -> ledge (1120,1200) (bridge cells read walk 0 but step fine). Today's `goto 1264 1288` ledge->strip was a probe (instant teleport-like walk, unfair; not used for progress).
+- Plate 1040 (1552,1256): stepped by the dfs sweep (from the ledge, a path N then E above it). East row 1033/1035-1038 is now 5 tall pillars (shot s34_eastbridge_hd);
+  1040 block <-> east ridge walks by steps (`se, sw x6` -> (1472,1328)). Rule "plate raises pillars a few ids below" held again (1040 -> 1037/1038).
+- Chest 1085 (1488,1128, NE of the ledge): Soul-Ransom Lantern #96 (revive 30%).
+- Dead ends / open leads: north tip (1232,984) over blood, red tile 1100 (1072,968) in the blood to its W. Plate 993 (1296,1736) sits W of the low stone row 986-991 (987 unseen) that starts at
+  the SE block (1408,1712): flat stones don't carry (steps blocked); 993's block has a wooden ramp on its NW side, so it's reached from elsewhere (area x1100-1280 y1560-1700 never seen).
+  Lone tall pillar 994 (1296,1544) S of plate 996 = start of a sunk row (ids 992/995/998 unseen) heading S toward 993's block (猜测). Red tiles 1114/1115/1120-1125 unchanged.
+  Still not found: plate 1014 (would raise 1012 -> chest 1084), any exit, the Crimson Demon King. Unexplored: x>1650 at y1000-1650, the 993 block, south of pillar 994.
+- Tools (s34): `steps.py dir...` (one look per step, stops on battles), `trail.py` (goto is instant, so it can't record a path: don't bother), dfs.py `TRYALL=1` (try every dir: stairs)
+  and `BOX=x0,y0,x1,y1`, `ORDER=ne,se,nw,sw`. dfs seen files: scratchpad dfs34a (strip+SE), dfs34b, dfs34c (ledge + NE + 1040). Do not start a dfs without BOX: it runs off into old ground.
+- Fights: White Impermanence x2 + Ghost Lantern die in one round to Ling'er Samadhi Fire `magic 328` + Yueru Sword-Qi Finger `magic 337` (no talismans needed).
+  3x Bloodmaw Worm hit hard (Ling'er took ~200): open with 328 too. Conjoined Fiend (single): plain attacks.
+- Supplies: Li 311/362 (86%) 128/266 MP (48%), Ling'er L16 263/382 (69%) 322/362 MP (89%, level-up refill), Yueru 333/409 (81%) 117/225 MP (52%).
+  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Ransom Lantern x1 (new), Soul-Reviving Incense x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
+  Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $10798. No restock reachable.
+  Field heals: Li `magic 296 <t> 0` (6 MP ~+75), Yueru `magic 299 <t> 2` (40 MP +500).
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; legit movement only (single steps; engine `goto x y` / `goto <id>` can cross void or
+  height edges; verify any goto-made route by steps and say so); a time-limited, BOXed DFS once per new area before calling a dead end; supplies first; pills on Li/Yueru only if needed;
+  Bone-Piercing Nail (250 throw) saved for the Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
+  CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
 ## Session 33 state (2026-12-05, Sat morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1120,1200)** = the "zombie ledge" at the EAST end of the upper west pillar row (first time here). Not paused.
   Saves: `agent_play_ch3_s33e.json` (here, latest), s33d (after plate 1032), s33c (on plate 1019), s33b (plate 1011), s33a (south plate 1008). Replays ch3_s33a/b.repal. Shots shots/s33_*.png.
@@ -69,31 +97,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   goto-made route by steps and say so); a time-limited DFS once per new area before calling a dead end; supplies first; use a couple of pills on Li/Yueru only if needed;
   Bone-Piercing Nail (250 throw) saved for the Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
   CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
-
-## Session 32 state (2026-12-05, Sat morning, weekend pacing)
-- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (896,1184)** (west, just N of the lower block with plate 1024). Not paused.
-  Saves: `agent_play_ch3_s32b.json` (here, latest), s32a (SW, (432,1512)). Replays ch3_s32a..c.repal. Shots shots/s32_*.png.
-- FAIR-PLAY CHECK (已验证 by single steps): the island's W wooden steps work with plain steps: from the ledge (1488,1720) `se 6` -> (1584,1768), `nw 6` back.
-  walkable_dist reads 0 on stair/bridge cells, that's why s31 thought steps were blocked. The east loop stairs and pillar row 1033/1035/1036 are also step-walkable
-  (s31's `goto 1536 1328` not needed): plateau (1504,1584) `ne 7`, `ne 3`, `nw 7` -> (1552,1448); `se 3, ne 2, se 1, ne 1`, `nw 4` -> (1568,1408); `ne 2`, `nw 7` -> upper ridge (1488,1336).
-  The lower block with plate 1024 also connects by steps (dfs walked from it into the west region).
-- PILLAR RULE (已验证 by sight + walking): a row of ALL-TALL pillars is a walkable bridge: 6 tall pillars 997..1003 (800..880,1520..1560) cross from the west region
-  to a south block with plate 1005 (pressed s32; no visible change). Flat (low) stones / sunk ones break a row.
-- West rows: upper 1015(flat) 1020 1025(tall) 1030(sunk, not drawn) -> zombie ledge (engine: "different region"); lower 1016(flat) 1021 1026(tall) -> block with plate 1032
-  (shares the cell with 1026). Id groups of 5 (pillars 1015+5k..1018+5k, plate 1019+5k) fit 1019/1024/1029 (猜测): plate 1019 (1344,1280) should raise 1015/1016
-  and finish both rows. 1019 sits on a high block NW of the east ridge (seen from (1488,1336), shot s32_e7); NO ROUTE FOUND YET.
-- Other open plates: 1011 (848,1656) on a block S of plate 1005 (zombie 1060 there; pillars 1006-1010 unseen = probably its bridge), 1040 (1552,1256, behind red tile 1115),
-  1032 (end of the lower row), 993?. Red tiles 1109-1113 in the west (496,1080)/(432,1176)/(528,1256)/(448,1280)/(640,1312), 1114/1115/1120-1125 east: trigger unknown.
-  Pillars 986-991 by chest 1081 still low. Zombies 1057/1060/1065/1068 wander (fights).
-- Chests: 1083 (592,1320) Bone-Piercing Nail #155 (throw 250 dmg, keep for the boss); 1082 (304,1608) Cleansing Talisman. 1081 (1424,1640) still closed (on a block).
-- Li L17 (exp from s32 fights; MP max 266).
-- Supplies: Li 307/362 (85%) 236/266 MP (89%), Ling'er 279/372 (75%) 157/353 MP (44%), Yueru 393/393 (100%) 16/217 MP (7%).
-  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Reviving Incense x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x10,
-  Bone-Piercing Nail x1, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $9130. No restock reachable (A-Bao s52, no way out found).
-  Note: (s33: pal.py auto-fight is now opt-in, PAL_FIGHT=1.) Keep PAL_FRUGAL=1.
-- Tools: new `tools/seenwalk.py X Y seen.json...` walks over dfs-seen cells and replans on blocks. dfs seen files: scratchpad dfs31/, dfs32a/ (ridge+west), dfs32b/c/ (lower block, south).
-  `save` takes a RELATIVE name over TCP (lands in ~/.local/share/RePal/agent_out/).
-- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; legit movement only (single steps; engine `goto x y` can cross void; verify any
-  goto-made route by steps and say so); a time-limited DFS once per new area before calling a dead end; supplies first; use a couple of pills on Li/Yueru only if needed;
-  before the Crimson Demon King: everyone full, save, plan by hand (bt.py), throwables (Bone-Piercing Nail 250, Star-Draining Claw 180, Plum Blossom Dart 90, Wind Spirit Talisman);
-  if he shows up and we're weak, stop and report. CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
