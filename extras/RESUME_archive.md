@@ -1,5 +1,23 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 38 state (2026-12-05, Sat, weekend pacing) -- CRIMSON DEMON KING DEFEATED
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (832,128)** right after the boss (NW sector, near vortex 1054 (752,104)). Not paused.
+  Saves: `agent_play_ch3_s38d.json` (here, after the win, latest), s38c (beside skull 1053, before talking), s38b (boardwalk end, full HP), s38a. Launch with `--save ~/Projects/test/blog/agent_play_ch3_s38d.json`.
+  Replays ch3_s38a/b/d.repal (boss fight + Earth Spirit Pearl lines at the end of s38d). Shots shots/s38_*.png.
+- DONE (已验证): chest 1086 (Spirit-Restoring Pill); plate 1047 = bridge 1041-1045 (stood on it); plate 1052 (1344,144) raised 1048-1051 -> bridge to skull 1053 = 2 Puppet Bugs (no boss);
+  chest 1087 (672,544) = Earth Spirit Talisman. The Crimson Demon King triggered on the NW lane (832,128); won first try. Got the **Earth Spirit Pearl** (267, "Escapes dungeons").
+- Next: CHAPTER_END for the blog. Ling'er: "This pearl is our way out of the cavern." / "The villagers are waiting for our good news." -> try `use 267` (field) to leave the Blood Pool
+  (or look for a newly opened exit near vortex 1054/puddle 1055 first: take a shot there). Then back to the village (the Blood Pool was entered for the villagers).
+  Unseen ids left: 1042, 1046, 1049 (maybe nothing now).
+- Tool: dfs.py now warns `!!! BOX CLIP` (open steps refused by the BOX) + a final WARNING list. It found the plate-ledge and plateau links on its first runs. READ those lines after every sweep.
+- Supplies: Li L19 396/396 (100%) 282/282 MP (100%), Ling'er L17 239/398 (60%) **79/372 MP (21%)**, Yueru 359/426 (84%) **20/235 MP (9%)**.
+  Bag: Spirit-Restoring Pill x2, Marching Pill x0, Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Puppet Bug x2, Earth Spirit Talisman x1,
+  Wind Spirit Talisman x2, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. Bone-Piercing Nail used. $16643.
+  Restock: none in the Blood Pool; leave first (pearl), then the nearest town/village shop. Field heals: Li 298 (18 MP) / 299 (40 MP); don't fight more in s59 than needed.
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away);
+  single steps / route.py / seenwalk.py / dfs.py TRYALL=1 BOX=... (read the BOX CLIP warnings); supplies first, frugal far from restock; before any boss: everyone full (pills, Five-Qi), SAVE, fight by hand
+  with real tactics, kill adds first; max 3 losses then stop and report. No walkthrough lookups. save/replay-export relative names. PR against main; scrub.py first.
+
 ## Session 34 state (2026-12-05, Sat morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1600,1344)** (east ridge, just S of red tile 1115). Not paused.
   Saves: `agent_play_ch3_s34d.json` (here, latest), s34c (after plate 1040), s34b (zombie ledge), s34a (SE, after the fair-play sweep). Replays ch3_s34a/b/c.repal. Shots shots/s34_*.png.

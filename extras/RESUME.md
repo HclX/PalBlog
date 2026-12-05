@@ -46,6 +46,30 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 40 state (2026-12-05, Sat, weekend pacing) -- STOPPED EARLY (老邢 said stop), STUCK ON A CLIFF FACE IN s68
+- Game RUNNING on 9999 (GUI, muted), explore, **s68 Guiyin Mountain - Outer Path (2032,1768)**. Not paused.
+  Save: `agent_play_ch3_s40_stop.json` (here, latest). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s40_stop.json`. Replay ch3_s40a.repal. Shots shots/s40_outer*.png.
+  **Position is NOT fair ground**: goalwalk.py (unboxed) walked the party onto the cliff face below the ledge (map collision marks the cliff walkable, like RePal#47).
+  First job: get back to the grass ledge by the cave tree (exit 1433 at (1648,1704); the ledge runs (1696,1728) -> se to (1792,1776) -> sw). Here only `sw` is open.
+  Option: the session-start `load` of s39e (Cave 1, (1296,888)) is cleaner but loses s40's 3 fights (only EXP/$; nothing story).
+- DONE (已验证): Cave 1 exit 1456/1455 (by the tree trunk) leads ONWARD to s68 Outer Path (1696,1728), not back to s55 (s39's note was wrong).
+  `use 267` (Earth Spirit Pearl) inside Cave 1 puts you at s68 (1696,1728) = the "dungeon exit" is the Outer Path. On the cliff it did nothing (dialog only).
+  So the way back to s55/s54 from Cave 1 is still unknown: the s55 entry point (1632,720) area; look for its exit there (not 1456).
+- Fights (已验证): Miao Brawler x2 + Burly Miao = ~165 HP lost per hero with plain attacks; Twin-Hook Bandit + Blademan + Iron-Leg Arhat; Honeybee x3 (Beehive drop).
+  Flee failed 2/2 vs the Bandit pack. Li's Qi Heal 296 heals ~75 in battle but ~225 in the field on Ling'er (scales?).
+  New tool tools/hb.py PRI [LOW] (turn-aware: focus fire, Li 296 / Ling'er 297 heals). bt.py replies show the OLD state: commands landed on other heroes.
+- Supplies: Li L19 284/396 (72%) 70/282 MP (25%), Ling'er L17 395/398 (99%) **49/372 MP (13%)**, Yueru L18 360/426 (85%) **20/235 MP (9%)**. HP ~85%, healer MP far under 40%.
+  Bag: Spirit-Restoring Pill x2, Royal Jelly x1, Guanyin Talisman x1, Marching Pill x0, Beehive x2, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Puppet Bug x2,
+  Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $17449.
+  Restock: STILL NONE FOUND. Unchecked leads: Blackwater Town s61 exits 1203 (912,664) / 1204 (528,520) UNEXPLORED; White River s49 exits 805 (624,1304) / 806 (1072,1256) UNEXPLORED.
+- Standing instructions (main agent, s40, carry on): supplies are the problem. 1) Don't push deep into the cave below the 40% line. First find a rest (inn, MP refill counts) or shop by LOOKING
+  (screenshots, map): Blackwater Town (s61 exits 1203/1204) and White River (805/806). If far, still go: walking back is cheap, a wipe isn't (retro: s18-s24 supply death spiral).
+  2) Restock Spirit-Restoring/Marching Pills, antidotes, herbs; write a real Supplies line. 3) Then back through the Guiyin pass into the cave, follow the story (Baiyue elder, Mengci).
+  Before a suspected boss: top up, SAVE, fight by hand. Small packs of 2-3: normal attacks, no Ten Thousand Swords (~125 MP). If no rest/shop exists anywhere reachable: stop, report NEED_LAOXING.
+  Weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away); single steps / route.py /
+  dfs.py TRYALL=1 BOX=... / goalwalk.py ONLY with BOX=x0,y0,x1,y1 (and check shots: cliffs can read walkable). Max 3 losses then stop. No walkthrough lookups. save/replay-export relative names.
+  Wrap up with scrub.py (also checks .py: no hardcoded home paths, import pauseguard relative to __file__); PR against main.
+
 ## Session 39 state (2026-12-05, Sat, weekend pacing) -- OUT OF THE BLOOD POOL, INTO GUIYIN CAVE 1
 - Game RUNNING on 9999 (GUI, muted), explore, **s70 Guiyin Mountain - Cave 1 (1296,888)** (new dungeon). Not paused.
   Saves: `agent_play_ch3_s39e.json` (here, latest), s39d (s55 by the Miao gate, after the gate fight), s39c (White River rice shop), s39b (clinic, after Han's lines), s39a (Blood Pool, before the pearl).
@@ -68,22 +92,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - Standing instructions (main agent, s39): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away);
   single steps / route.py / mmpath --go / dfs.py TRYALL=1 BOX=... (read BOX CLIP warnings); supplies first, frugal far from restock; save before trying anything risky; before any suspected boss:
   top up, SAVE, fight by hand with real tactics, kill adds first; max 3 losses then stop and report. No walkthrough lookups. save/replay-export relative names. Follow the main story. PR against main; scrub.py first.
-
-## Session 38 state (2026-12-05, Sat, weekend pacing) -- CRIMSON DEMON KING DEFEATED
-- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (832,128)** right after the boss (NW sector, near vortex 1054 (752,104)). Not paused.
-  Saves: `agent_play_ch3_s38d.json` (here, after the win, latest), s38c (beside skull 1053, before talking), s38b (boardwalk end, full HP), s38a. Launch with `--save ~/Projects/test/blog/agent_play_ch3_s38d.json`.
-  Replays ch3_s38a/b/d.repal (boss fight + Earth Spirit Pearl lines at the end of s38d). Shots shots/s38_*.png.
-- DONE (已验证): chest 1086 (Spirit-Restoring Pill); plate 1047 = bridge 1041-1045 (stood on it); plate 1052 (1344,144) raised 1048-1051 -> bridge to skull 1053 = 2 Puppet Bugs (no boss);
-  chest 1087 (672,544) = Earth Spirit Talisman. The Crimson Demon King triggered on the NW lane (832,128); won first try. Got the **Earth Spirit Pearl** (267, "Escapes dungeons").
-- Next: CHAPTER_END for the blog. Ling'er: "This pearl is our way out of the cavern." / "The villagers are waiting for our good news." -> try `use 267` (field) to leave the Blood Pool
-  (or look for a newly opened exit near vortex 1054/puddle 1055 first: take a shot there). Then back to the village (the Blood Pool was entered for the villagers).
-  Unseen ids left: 1042, 1046, 1049 (maybe nothing now).
-- Tool: dfs.py now warns `!!! BOX CLIP` (open steps refused by the BOX) + a final WARNING list. It found the plate-ledge and plateau links on its first runs. READ those lines after every sweep.
-- Supplies: Li L19 396/396 (100%) 282/282 MP (100%), Ling'er L17 239/398 (60%) **79/372 MP (21%)**, Yueru 359/426 (84%) **20/235 MP (9%)**.
-  Bag: Spirit-Restoring Pill x2, Marching Pill x0, Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Puppet Bug x2, Earth Spirit Talisman x1,
-  Wind Spirit Talisman x2, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. Bone-Piercing Nail used. $16643.
-  Restock: none in the Blood Pool; leave first (pearl), then the nearest town/village shop. Field heals: Li 298 (18 MP) / 299 (40 MP); don't fight more in s59 than needed.
-- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away);
-  single steps / route.py / seenwalk.py / dfs.py TRYALL=1 BOX=... (read the BOX CLIP warnings); supplies first, frugal far from restock; before any boss: everyone full (pills, Five-Qi), SAVE, fight by hand
-  with real tactics, kill adds first; max 3 losses then stop and report. No walkthrough lookups. save/replay-export relative names. PR against main; scrub.py first.
-
