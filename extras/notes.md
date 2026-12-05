@@ -498,3 +498,14 @@
   Plate 1040 -> east row 1037/1038 tall: five tall pillars, a full bridge to the east ridge (walked by steps). The "plate raises a few ids below" guess held a fourth time.
 - Dead ends: north tip (1232,984). Plate 993 behind a flat stone row; pillar 994 alone (sunk row?). Red tiles unchanged.
 - Fights: White Impermanence pack dies in one round to Samadhi Fire 328 + Sword-Qi Finger 337; 3 Bloodmaw Worms hurt (Ling'er to 97). Ling'er L16 (MP refilled).
+
+## Session 35 (2026-12-05, Sat morning) - Blood Pool, plate 1014 found
+- s59 Blood Pool. No story lines. Replays ch3_s35a/b.repal. Save agent_play_ch3_s35b.json (the s35a save failed: `save` now refuses absolute paths over TCP).
+  Shots shots/s35_*.png: s35_seblock (flat stones 986-991 + plate 993), s35_chestblock (chest 1081 on an island), s35_ridgew / s35_1005e / s35_1011e (the cliff-walled "lower block"),
+  s35_eastpocket + s35_tile1114 (red tiles float off the path edges), s35_newpath + s35_plate1014 (the new ground), s35_row1012 (south row all tall).
+- Ruled out with TRYALL dfs sweeps (real steps in every direction): SE block -> flat stones; ridge junction (1104,1544) and the 1005 block -> lower block; pillar 994 (no bridge); east edge.
+- The find: a boxed sweep from plate 1011's block walked off its east side. Re-walked by hand: (848,1720) `se` x12 -> (1040,1816) (walk read 9: it was never hidden,
+  just never tried), `sw` x7 -> plate 1014 (928,1872). Pillar 1012 rose: south row 1006/1009/1012 all tall (rule "plate raises a few ids below" held a 5th time).
+- Pillar tops: walking the row, Li stood at (688,1880), (704,1872), (720,1864): each TALL pillar is walked at its event position minus 32 in y. 994's top is a ridge cell.
+- Chest 1084 (832,1840): Guanyin Talisman (HP+150).
+- Left: plate 993 (inside the walled lower block + 993 block), red tiles, exit, Crimson Demon King. Li's MP down to 23 (trash fights before I passed PAL_FRUGAL to route.py).
