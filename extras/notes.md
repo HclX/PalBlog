@@ -533,3 +533,23 @@
   pillars 1048/1050/1051 near a "white human skull" 1053 (1424,216), chest 1086 (1680,856), red tiles 1089-1099, zombies 1072-1074/1078/1079, flames 1075-1077.
 - Fights: many (White Impermanence packs, Blood Mist x2-3, Bloodmaw Worm, Ripper Ghost = the zombies). Yueru L18. Ling'er's MP drained to 17 by in-battle heals.
 - Tool note: dfs.py has no resume. A second run with the same seen file stops at once (all neighbours "seen"), so seed new runs only with cells from before the area.
+
+## Session 38 (2026-12-05, Sat, s59 Blood Pool north sector)
+- Tool first: dfs.py now prints `!!! BOX CLIP: (x,y) dir walk=.. leads OUTSIDE the box` and a final WARNING list (the BOX had silently hidden the way on 3 times). First run already flagged the known lane back south.
+- Gave Ling'er one Spirit-Restoring Pill (17 -> 67 MP). Chest 1086 (1680,856) = another Spirit-Restoring Pill (back to x5).
+- Bridge 1041-1045 stands tall; Li stood on it (shot s38_pillars1041). Plate 1047 raised it (ids-below rule, 7th time; plate itself was stepped in s37).
+- Ling'er L17 after a Blood Mist pack: learned Blizzard (323, 44 MP, all enemies); the level-up refilled her MP to 372/372 (s37's guess confirmed). Field Five-Qi 300 topped everyone up.
+- Missed boardwalk: from lane cell (1232,296) `ne 7` -> boardwalk end (1344,240) (shot s38_row1048). Sunk pillars 1048 (1376,272), 1050 (1392,264), 1051 (1408,256) point NE to a ledge with plate 1052 (1344,144); skull 1053 floats on a spike (1424,216) (shot s38_boardwalk).
+  A second boardwalk NW (dfs38a) ends at a dirt tongue tip (1232,200), short of the plate ledge (shot s38_nwtip). Red tile 1089 at (1056,176) further west.
+- dfs38b (box warning in action): the east lane runs NE then NW from (1648..1792,320) up to the plate ledge (1392-1552,112-168); the sweep flagged the clip at x=1390 right beside plate 1052.
+  Stepped plate 1052 (1344,144): pillars 1048-1051 rose (rule held, 8th time; shot s38_plate1052). The bridge leads from the boardwalk end (1360,248) `ne` x3 to (1408,224) beside the skull.
+  Skull 1053 (`talk 1053`): "Obtained 2 Puppet Bugs from inside the skull" (item 152: a KO'd ally keeps attacking 9 turns). No boss there.
+- West block rim sweeps (dfs38d/e): the block at (896-1024,344) runs W to x=304 (600-680) with chest 1087 (672,544) = Earth Spirit Talisman (71, thrown earth spell, all enemies).
+  Far-west island (zombies 1078/1079) -> north tip (304,504) `ne` -> a raised plateau (dfs38g, x208-752 y232-528) -> east end (752,264) -> a lane NE to (832,128).
+- THE CRIMSON DEMON KING (s59 near vortex 1054 (752,104), end of ch3_s38d.repal ~t4.27M; shots s38_demonking_appears, s38_boss_start, s38_victory). The dfs walked into the trigger, so we started at ~67% HP / ~35% MP.
+  Lines: Little Shitou "Mistress, that's him! The Crimson Demon King!"; King: "So it's the Jade Buddha Pearl helping you." / "Little bald donkey... you cultivate your Buddhahood, I cultivate my demonic arts..." ;
+  Li: "One look at this Blood Pool tells us how many lives you've taken. Today we rid the world of you!" King: "Don't make me laugh...!"
+  Fight (won first try, no KO): R1 Li Celestial Battle Qi, Ling'er Five-Qi, Yueru threw the Bone-Piercing Nail. He summons adds in waves (2 Zombies, then 2 Flying Heads, then 2 White Impermanence) and hits the whole party for ~100-120 each per round.
+  Lesson: kill the adds first (Samadhi Fire / attacks on adds); I lost ground while hitting only the King. Used all 12 Marching Pills, 2 Spirit-Restoring Pills (4 -> 2), the Nail. Hand policy script: scratchpad boss.py.
+  After: "[Obtained an Earth Spirit Pearl]". Ling'er: Nuwa forged five pearls (wind, thunder, water, fire, earth) "to hold back the demons"; "This pearl is our way out of the cavern." / "maybe it means... I shouldn't hide anymore."
+  Yueru: "Money is all you ever think about!" Li reached L19 (full refill). Earth Spirit Pearl (267): "Escapes dungeons", Earth Res+50%, combo Mount Tai Crush.
