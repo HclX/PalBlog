@@ -601,3 +601,27 @@ Older session states (1–18): blog/RESUME_archive.md. Read only when a lead the
   single steps / route.py / dfs.py TRYALL=1 BOX=...; a time-limited BOXed DFS once per new area before calling a dead end; supplies first; Bone-Piercing Nail saved for the
   Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
   CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
+## Session 36 state (2026-12-05, Sat early morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1600,1776)** at the stair head W of the start island, red tile 1125 at ne2. Not paused.
+  Saves: `agent_play_ch3_s36b.json` (here, latest), s36a (on plate 993's block right after it went down). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s36b.json`.
+  Replays ch3_s36a/b.repal. Shots shots/s36_*.png (s36_tip = the missed step, s36_993 = new pillar bridge, s36_1125 = red tile at the stair head).
+- ALL PLATES DONE (已验证). Plate 993: from the ridge tip (1040,1576) single `se` steps go DOWN onto the "lower ground" (walk read se 1 / sw 2 there all along);
+  every older sweep, including my own s36 TRYALL with BOX y<=1580, stopped one row short. Route: ridge junction (1104,1544) `sw 4` -> tip (1040,1576) `se 8` -> (1168,1640),
+  then `sw 1, se 9, sw 1` -> (1280,1728) beside 993. The dfs stepped on 993: pillars 986-991 rose (rule "plate raises the ids just below" held a 6th time).
+  Pillar bridge (walk cells y-32): (1312,1696) `ne` x6 -> (1408,1648) -> chest island; chest 1081 = Soul-Reviving Incense (`talk 1081` opens chests). The island only links back to the bridge.
+- Open: no exit, no Crimson Demon King yet. SIX red tiles 1120-1125 (Object·Mechanism, not interactable, static over 400 ticks, talk/search = nothing) ring the start island:
+  1120 (1856,1744), 1121 (1744,1688), 1122 (1824,1872), 1123 (1616,1848), 1124 (1840,1800), 1125 (1616,1768, on the stair head). Other red tiles: 1113-1119 west/south, 1100 north.
+  Island sweep dfs36f (TRYALL, x1440-1824 y1664-1832): 84 cells, no exit. Ideas: (1) watch the red tiles after each story beat / time; (2) the north tip (1232,984) + red tile 1100;
+  (3) unseen ids 1041-1055, 1070-1080, 1086-1108 (an exit or boss event may hide there); (4) stand next to each red tile and try every direction (they may be stepping pads now).
+- Lesson (已验证): a dfs BOX edge hides exits as well as a missing TRYALL. Put the box 2+ rows beyond the area, and read walk= at every tip cell by hand.
+- Tools: pal.choose frugal is now the DEFAULT (PAL_FRUGAL=0 = spend freely); frugal still casts 328/337 on a dangerous pack (danger-tagged or 4+) when MP allows.
+  bfs over all dfs seen files: scratchpad bfs59.py; seen files dfs31..dfs36f; drawseen.py renders them. `save`/`replay-export` relative names only.
+- Li L18 (s36): MP max 274, learned Vital Restoration 299 (40 MP, +500 HP one ally); he also has Spirit Renewal 298 (18 MP, +220). Field heal: `magic 298 <target> 0`.
+- Supplies: Li 379/379 (100%) 220/274 MP (80%), Ling'er 382/382 (100%) 154/362 MP (43%), Yueru 379/409 (93%) 78/225 MP (35%). Bag: Spirit-Restoring Pill x5 (boss),
+  Guanyin Talisman x1 (+150), Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Meng Po's Soup x6, Marching Pill x12, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
+  Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $11851. No restock reachable.
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; NO goto for travel (only to enter a target <=3 steps away);
+  single steps / route.py / dfs.py TRYALL=1 BOX=...; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
+  save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
+  PR against main; scrub.py first.

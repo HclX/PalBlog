@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s34d.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s38d.json
    ```
    Must be `--obs fair`. GUI: then `sh blog/tools/mute.sh` (no sound, 老邢's rule). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,6 +46,24 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 38 state (2026-12-05, Sat, weekend pacing) -- CRIMSON DEMON KING DEFEATED
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (832,128)** right after the boss (NW sector, near vortex 1054 (752,104)). Not paused.
+  Saves: `agent_play_ch3_s38d.json` (here, after the win, latest), s38c (beside skull 1053, before talking), s38b (boardwalk end, full HP), s38a. Launch with `--save ~/Projects/test/blog/agent_play_ch3_s38d.json`.
+  Replays ch3_s38a/b/d.repal (boss fight + Earth Spirit Pearl lines at the end of s38d). Shots shots/s38_*.png.
+- DONE (已验证): chest 1086 (Spirit-Restoring Pill); plate 1047 = bridge 1041-1045 (stood on it); plate 1052 (1344,144) raised 1048-1051 -> bridge to skull 1053 = 2 Puppet Bugs (no boss);
+  chest 1087 (672,544) = Earth Spirit Talisman. The Crimson Demon King triggered on the NW lane (832,128); won first try. Got the **Earth Spirit Pearl** (267, "Escapes dungeons").
+- Next: CHAPTER_END for the blog. Ling'er: "This pearl is our way out of the cavern." / "The villagers are waiting for our good news." -> try `use 267` (field) to leave the Blood Pool
+  (or look for a newly opened exit near vortex 1054/puddle 1055 first: take a shot there). Then back to the village (the Blood Pool was entered for the villagers).
+  Unseen ids left: 1042, 1046, 1049 (maybe nothing now).
+- Tool: dfs.py now warns `!!! BOX CLIP` (open steps refused by the BOX) + a final WARNING list. It found the plate-ledge and plateau links on its first runs. READ those lines after every sweep.
+- Supplies: Li L19 396/396 (100%) 282/282 MP (100%), Ling'er L17 239/398 (60%) **79/372 MP (21%)**, Yueru 359/426 (84%) **20/235 MP (9%)**.
+  Bag: Spirit-Restoring Pill x2, Marching Pill x0, Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Puppet Bug x2, Earth Spirit Talisman x1,
+  Wind Spirit Talisman x2, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. Bone-Piercing Nail used. $16643.
+  Restock: none in the Blood Pool; leave first (pearl), then the nearest town/village shop. Field heals: Li 298 (18 MP) / 299 (40 MP); don't fight more in s59 than needed.
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away);
+  single steps / route.py / seenwalk.py / dfs.py TRYALL=1 BOX=... (read the BOX CLIP warnings); supplies first, frugal far from restock; before any boss: everyone full (pills, Five-Qi), SAVE, fight by hand
+  with real tactics, kill adds first; max 3 losses then stop and report. No walkthrough lookups. save/replay-export relative names. PR against main; scrub.py first.
+
 ## Session 37 state (2026-12-05, Sat, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1424,392)** in the NEW north sector. Not paused.
   Saves: `agent_play_ch3_s37c.json` (here, latest), s37b (west boardwalks, (256,864)), s37a (new NW ledge (832,880)). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s37c.json`.
@@ -70,26 +88,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
   PR against main; scrub.py first. 老邢 approved s37 as ONE session on the red-tile leads; s37 found new ground, so the main agent decides with him what next.
 
-## Session 36 state (2026-12-05, Sat early morning, weekend pacing)
-- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1600,1776)** at the stair head W of the start island, red tile 1125 at ne2. Not paused.
-  Saves: `agent_play_ch3_s36b.json` (here, latest), s36a (on plate 993's block right after it went down). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s36b.json`.
-  Replays ch3_s36a/b.repal. Shots shots/s36_*.png (s36_tip = the missed step, s36_993 = new pillar bridge, s36_1125 = red tile at the stair head).
-- ALL PLATES DONE (已验证). Plate 993: from the ridge tip (1040,1576) single `se` steps go DOWN onto the "lower ground" (walk read se 1 / sw 2 there all along);
-  every older sweep, including my own s36 TRYALL with BOX y<=1580, stopped one row short. Route: ridge junction (1104,1544) `sw 4` -> tip (1040,1576) `se 8` -> (1168,1640),
-  then `sw 1, se 9, sw 1` -> (1280,1728) beside 993. The dfs stepped on 993: pillars 986-991 rose (rule "plate raises the ids just below" held a 6th time).
-  Pillar bridge (walk cells y-32): (1312,1696) `ne` x6 -> (1408,1648) -> chest island; chest 1081 = Soul-Reviving Incense (`talk 1081` opens chests). The island only links back to the bridge.
-- Open: no exit, no Crimson Demon King yet. SIX red tiles 1120-1125 (Object·Mechanism, not interactable, static over 400 ticks, talk/search = nothing) ring the start island:
-  1120 (1856,1744), 1121 (1744,1688), 1122 (1824,1872), 1123 (1616,1848), 1124 (1840,1800), 1125 (1616,1768, on the stair head). Other red tiles: 1113-1119 west/south, 1100 north.
-  Island sweep dfs36f (TRYALL, x1440-1824 y1664-1832): 84 cells, no exit. Ideas: (1) watch the red tiles after each story beat / time; (2) the north tip (1232,984) + red tile 1100;
-  (3) unseen ids 1041-1055, 1070-1080, 1086-1108 (an exit or boss event may hide there); (4) stand next to each red tile and try every direction (they may be stepping pads now).
-- Lesson (已验证): a dfs BOX edge hides exits as well as a missing TRYALL. Put the box 2+ rows beyond the area, and read walk= at every tip cell by hand.
-- Tools: pal.choose frugal is now the DEFAULT (PAL_FRUGAL=0 = spend freely); frugal still casts 328/337 on a dangerous pack (danger-tagged or 4+) when MP allows.
-  bfs over all dfs seen files: scratchpad bfs59.py; seen files dfs31..dfs36f; drawseen.py renders them. `save`/`replay-export` relative names only.
-- Li L18 (s36): MP max 274, learned Vital Restoration 299 (40 MP, +500 HP one ally); he also has Spirit Renewal 298 (18 MP, +220). Field heal: `magic 298 <target> 0`.
-- Supplies: Li 379/379 (100%) 220/274 MP (80%), Ling'er 382/382 (100%) 154/362 MP (43%), Yueru 379/409 (93%) 78/225 MP (35%). Bag: Spirit-Restoring Pill x5 (boss),
-  Guanyin Talisman x1 (+150), Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Meng Po's Soup x6, Marching Pill x12, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
-  Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $11851. No restock reachable.
-- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; NO goto for travel (only to enter a target <=3 steps away);
-  single steps / route.py / dfs.py TRYALL=1 BOX=...; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
-  save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
-  PR against main; scrub.py first.

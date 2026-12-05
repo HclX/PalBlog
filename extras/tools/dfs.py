@@ -20,6 +20,7 @@ pos = lambda r: (r["party"][0]["x"], r["party"][0]["y"])
 SF = f"seen_{scene0}.json"
 seen = set(map(tuple, json.load(open(SF)))) if os.path.exists(SF) else set()
 seen.add(pos(r)); stack = []; t0 = time.time(); evs = {}
+clip = {}  # s38: (cell, dir) -> walkable reading, for steps the BOX refused; BOX edges hid the way on 3 times (s36, s37 x2)
 def step(d):
     global r
     r = raw(f"{d} {ST}" if d != "look" else "look")
@@ -39,7 +40,10 @@ while time.time() - t0 < T:
     p = pos(r); moved = False
     for d in ORDER:
         if not TRYALL and not r["walkable"].get(d): continue
-        if BOX and not (BOX[0] <= p[0] + vx0[d][0] <= BOX[2] and BOX[1] <= p[1] + vx0[d][1] <= BOX[3]): continue
+        if BOX and not (BOX[0] <= p[0] + vx0[d][0] <= BOX[2] and BOX[1] <= p[1] + vx0[d][1] <= BOX[3]):
+            w = r["walkable"].get(d, 0)
+            if (p, d) not in clip and w: print(f"!!! BOX CLIP: ({p[0]},{p[1]}) {d} walk={w} leads OUTSIDE the box", flush=True)
+            clip[(p, d)] = w; continue
         vx, vy = {"ne": (16, -8), "nw": (-16, -8), "se": (16, 8), "sw": (-16, 8)}[d]
         exits = [(e["x"], e["y"]) for e in r.get("events") or [] if e.get("kind") in ("exit", "portal") and not ALLOW_EXIT]
         if any(abs(p[0] + vx * k - ex) + abs(p[1] + vy * k - ey) <= 40 for k in range(1, ST + 1) for ex, ey in exits) or any(abs(p[0] - ex) + abs(p[1] - ey) <= 44 and abs(p[0] + vx - ex) + abs(p[1] + vy - ey) < abs(p[0] - ex) + abs(p[1] - ey) for ex, ey in exits): continue
@@ -66,3 +70,9 @@ P = pos(r); E = {(v[2] // 16, v[1] // 32): "E" for v in evs.values()}
 for row in range(r0, r1 + 1):
     print(f"{row*16:5d} " + "".join("@" if (row, c) == (P[1] // 16, P[0] // 32) else E.get((row, c), "." if (row, c) in cols else " ") for c in range(c0, c1 + 1)))
 print(f"x0={c0*32} per col 32")
+op = sorted((k, w) for k, w in clip.items() if w); z = sorted(k for k, w in clip.items() if not w)
+if op:
+    print(f"!!! WARNING: {len(op)} OPEN step(s) left the BOX and were NOT explored (BOX={BOX}). The way on may be there:")
+    for (c, d), w in op: print(f"!!!   ({c[0]},{c[1]}) {d} walk={w}")
+if z and TRYALL: print(f"BOX also clipped {len(z)} untested walk=0 step(s) (stairs read 0, s32): " + " ".join(f"({c[0]},{c[1]}){d}" for c, d in z[:40]))
+if not clip and BOX: print("BOX: no edge cell tried to leave the box")

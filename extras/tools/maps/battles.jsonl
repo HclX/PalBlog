@@ -2559,3 +2559,310 @@
 {"t": 1796485150, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
 {"t": 1796485150, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
 {"t": 1796485152, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496734, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496734, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496734, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496737, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496737, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496738, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496739, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496740, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496740, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496742, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496819, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496819, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496819, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496823, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496823, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496823, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496826, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496826, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496826, "en": ["Blood Mist"], "who": 1, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1796496827, "en": ["Blood Mist"], "who": 2, "act": "magic 298 1", "log": [], "err": "active hero has not learned magic #297"}
+{"t": 1796496830, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496830, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496832, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496874, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496874, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496874, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496877, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496877, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496878, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496880, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796496880, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496880, "en": ["Crimson Ghost"], "who": 1, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1796496881, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #297"}
+{"t": 1796496883, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796496883, "en": ["Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796496883, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497009, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497010, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497010, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497013, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497013, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497013, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497015, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497016, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497016, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497018, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497018, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497018, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497020, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497022, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497022, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497022, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497026, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497026, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497026, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497029, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497029, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497029, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497032, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497032, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497032, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497035, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497035, "en": ["Blood Mist"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497035, "en": ["Blood Mist"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497037, "en": ["Blood Mist"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497147, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497147, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497150, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497150, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497150, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497153, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497153, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497153, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497156, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497156, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497156, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497158, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497158, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497158, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497159, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497183, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497183, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497186, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497186, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497186, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497188, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497188, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497189, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497191, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497191, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497191, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497193, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497283, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497284, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497284, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497287, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497287, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497287, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497290, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497291, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497291, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497293, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497293, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497293, "en": ["Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497294, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497296, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497296, "en": ["Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497297, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497323, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497323, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497323, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497324, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497327, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497328, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497328, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "magic 298 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497332, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1796497332, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "magic 300", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1796497337, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1796497337, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497337, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497340, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497341, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497341, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497343, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497344, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497344, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497345, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497504, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497504, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497507, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497507, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497507, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497510, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497510, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497510, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497511, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497640, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497640, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497643, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497643, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497643, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497646, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497646, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497646, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497648, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497648, "en": ["Blood Mist"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497648, "en": ["Blood Mist"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497649, "en": ["Blood Mist"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497673, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497673, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497676, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497676, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497676, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497679, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497679, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497679, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497682, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497682, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497682, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1796497684, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497684, "en": ["Conjoined Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497684, "en": ["Conjoined Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497686, "en": ["Conjoined Fiend"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497687, "en": ["Conjoined Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497687, "en": ["Conjoined Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497688, "en": ["Conjoined Fiend"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497717, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497717, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497720, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497720, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497720, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497723, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497723, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497724, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497725, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497738, "en": ["Crimson Ghost", "Azure Ghost", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497738, "en": ["Crimson Ghost", "Azure Ghost", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497741, "en": ["Crimson Ghost", "Azure Ghost", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497741, "en": ["Crimson Ghost", "Azure Ghost", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497741, "en": ["Crimson Ghost", "Azure Ghost", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497744, "en": ["Crimson Ghost", "Azure Ghost", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497744, "en": ["Azure Ghost", "Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497744, "en": ["Azure Ghost", "Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497746, "en": ["Azure Ghost", "Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497746, "en": ["Azure Ghost", "Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497747, "en": ["Azure Ghost", "Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497749, "en": ["Azure Ghost", "Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497749, "en": ["Crimson Ghost"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497749, "en": ["Crimson Ghost"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497751, "en": ["Crimson Ghost"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497751, "en": ["Crimson Ghost"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497751, "en": ["Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497753, "en": ["Crimson Ghost"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497758, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497758, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497760, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497760, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497761, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497763, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497763, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497763, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497765, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497765, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497765, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497766, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497819, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497819, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497822, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497822, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497822, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497824, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497824, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497824, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497827, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497827, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497827, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497828, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497928, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497928, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497928, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497931, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497931, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497932, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497934, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497934, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497935, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497937, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497937, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497938, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497939, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497972, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497972, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497972, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497975, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497975, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497976, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1796497976, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #297"}
+{"t": 1796497979, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796497980, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497980, "en": ["Azure Ghost", "Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "magic 298 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497983, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497984, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497984, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497987, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497987, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497987, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497990, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796497990, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497991, "en": ["Crimson Ghost", "Conjoined Fiend"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796497993, "en": ["Conjoined Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796497993, "en": ["Conjoined Fiend"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796497993, "en": ["Conjoined Fiend"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796498014, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498014, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498014, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796498014, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796498018, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498018, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796498018, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796498022, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1796498022, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1796498024, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1796498025, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498025, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498028, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498028, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498028, "en": ["Crimson Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498030, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498078, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498078, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498080, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498080, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498081, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498083, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498083, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498083, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498085, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498085, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498085, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498086, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498155, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498155, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498158, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498158, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498158, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498161, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498161, "en": ["Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498161, "en": ["Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498163, "en": ["Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498163, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498163, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498165, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498264, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498264, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498267, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498267, "en": ["Conjoined Fiend", "Blood Mist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498267, "en": ["Conjoined Fiend", "Blood Mist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498270, "en": ["Conjoined Fiend", "Blood Mist"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796498270, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498270, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498272, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796498273, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796498273, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796498275, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796498275, "en": ["Blood Mist", "Blood Mist"], "who": 0, "act": "attack 3", "log": [], "err": null}
+{"t": 1796498275, "en": ["Blood Mist", "Blood Mist"], "who": 1, "act": "attack 3", "log": [], "err": null}
+{"t": 1796498276, "en": ["Blood Mist", "Blood Mist"], "who": 2, "act": "attack 3", "log": [], "err": null}
