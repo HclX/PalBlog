@@ -205,10 +205,11 @@ BOSS = ("Half-Serpent", "Demon", "Hydra", "Ling'er", "King", "Queen", "Zhixiu", 
 BEE = [12]
 # s26 (老邢: "basically auto-attack"): per-enemy tactics. focus = kill first; avoid = flee on sight; spell = Ling'er's best single spell.
 # Weaknesses are filled in from maps/battles.jsonl (every action + its feed lines, recorded by rec()).
-ENEMY = {"Cleaver Hag": dict(focus=1, avoid=1, note="~400 HP cost to beat"),
-         "Zombie": dict(note="poisons on every hit (551/552/553): kill fast with group spells, Purify after"),
+# danger=N: in frugal mode, flee when N or more of these are in the pack (no MP to kill them, poison costs more than the EXP).
+ENEMY = {"Cleaver Hag": dict(focus=1, avoid=1, danger=1, note="~400 HP cost to beat"),
+         "Zombie": dict(danger=3, note="poisons on every hit (551/552/553): kill fast with group spells, Purify after"),
          "Crouching Arhat": dict(note="Wind Spell 26-51, HP 400-500, no poison: cheap fight"),
-         "Flying Head": dict(note="s64 packs of 3, hit hard, poison"),
+         "Flying Head": dict(danger=2, note="s64 packs of 3, hit hard, poison"),
          "Ghost Lantern": dict(focus=0, note="free kill")}
 STOLE = set()  # (enemy slot) already stolen from this battle; reset in fight()
 def tactic(e): return next((v for k, v in ENEMY.items() if k in (e.get("name") or "")), {})
@@ -223,6 +224,8 @@ def rec(b, act, r2):  # append one battle action + result to maps/battles.jsonl
 NOITEM = set()  # item ids the engine refused (none left); s21: choose() kept sending Meng Po's Soup with 0 in the bag
 POISON_ITEM = {552: 75}  # s26: Glutinous Rice cures Corpse (552); Cleansing Talisman (64) cures Crimson/Corpse/Miasma
 POISON_TICK = {551: 7, 552: 12, 553: 20}  # s25: HP lost per hero per BATTLE round (no drain in the field)
+def frugal():  # s27: PAL_FRUGAL=1 far from restock. s26's choose() spent all MP on group spells in 4 trash fights.
+    import os; return os.environ.get("PAL_FRUGAL", "") not in ("", "0")
 def choose(b, party=None):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
     pz = {p.get("idx"): p.get("poisons") or [] for p in party or []}
@@ -242,23 +245,31 @@ def choose(b, party=None):
     if ko and rev: return f"item {rev} {ko[0]['idx']}"
     if any(tactic(e).get("avoid") for e in ens) and not any(k in (e.get("name") or "") for e in ens for k in BOSS): return "flee"  # all three flee
     isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
+    if frugal() and not isboss:
+        for k, v in ENEMY.items():
+            if v.get("danger") and sum(k in (e.get("name") or "") for e in ens) >= v["danger"]: return "flee"
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or isboss
     if h.get("role_id") == 1:
         # s25: poison ticks were 80% of tomb damage and her heals/fire are the party's real weapons (s24 "heals only" rule was wrong)
         if len(hurt) >= 2 and h["mp"] >= 40: return "magic 300"
         if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
         if pois and len(ens) <= 2 and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
+        if frugal() and not isboss:  # heals and cures only
+            if pois and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
+            return f"attack {tgt}"
         if len(ens) >= 3 and h["mp"] >= 16 + 10: return "magic 328"
         if (len(ens) >= 2 or isboss) and h["mp"] >= 7 + 10: return f"magic 316 {tgt}"
         if pois and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
         return f"attack {tgt}"
     if h.get("role_id") == 2:
         if low and h["mp"] >= 18 and low[0]["hp"] < low[0]["max_hp"] * 0.4: return f"magic 298 {low[0]['idx']}"
+        if frugal() and not isboss: return f"attack {tgt}"
         if h["mp"] >= 18 and isboss: return f"magic 340 {tgt}"
         if len(ens) >= 3 and h["mp"] >= 7 + 18: return "magic 337"  # s25: Sword-Qi Finger 7 MP hits all; old >=180 gate never fired
         if h["mp"] >= 40 and tough: return f"magic 344 {tgt}"  # s24: Coin Dart = 1 MP + 500 Wen
         return f"attack {tgt}"
     boss = isboss or any((e.get("max_hp") or 0) >= 250 for e in ens)
+    if frugal() and not isboss: boss = False; BEE[0] = 0  # Li: no Sword Control / bees / steal, keep MP for Qi Heal
     if boss and h["mp"] >= 28 and not low: return f"magic 349 {tgt}"
     if len(ens) >= 4 and not low and BEE[0] > 0: BEE[0] -= 1; return "item 115"
     if low and h["mp"] >= 40 and low[0]["hp"] < low[0]["max_hp"] * 0.35: return f"magic 296 {low[0]['idx']}"
@@ -274,7 +285,7 @@ def choose(b, party=None):
     if boss and h["mp"] >= 10: return f"magic 345 {tgt}"
     # s26: Cloud-Stealing Hand once per enemy when nobody is hurt (loot table goes into items.md)
     st = next((e for e in ens if e["slot"] not in STOLE), None)
-    if st and h["mp"] >= 9 and not low and len(ens) <= 2:
+    if st and h["mp"] >= 9 and not low and not frugal() and len(ens) <= 2:
         STOLE.add(st["slot"]); return f"magic 377 {st['slot']}"
     return f"attack {tgt}"
 def fight(send, r):
