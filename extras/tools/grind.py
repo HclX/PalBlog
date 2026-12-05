@@ -32,7 +32,7 @@ while time.time() - t0 < secs:
     if (m or "").startswith("battle") or (m == "dialog" and (r.get("battle") or {}).get("enemies")):
         names = [e.get("name") for e in (r.get("battle") or {}).get("enemies") or []]
         tool = ["flee.py"] if len(names) > MAXFIGHT else ["pal.py", "look"]  # at 1 HP only lone enemies are winnable
-        s.close(); out = subprocess.run([sys.executable, "-I", os.path.join(HERE, *tool[:1])] + tool[1:], capture_output=True, text=True, timeout=120).stdout
+        s.close(); out = subprocess.run([sys.executable, "-I", os.path.join(HERE, *tool[:1])] + tool[1:], capture_output=True, text=True, timeout=120, env=dict(os.environ, PAL_FIGHT="1")).stdout
         fights += 1; s, f = conn(); r = req(f, "look")
         print(f"  {tool[0][:-3]} {fights} {names} -> {r.get('mode')}", [(p['name'], p['hp'], p['mp']) for p in r['party']], flush=True)
         continue

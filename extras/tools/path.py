@@ -25,7 +25,7 @@ for attempt in range(12):
     if time.time() - t0 > 150: print("TIMEOUT"); break
     r = raw("look")
     while r.get("mode") != "explore" and time.time() - t0 < 150:
-        r = pal.fight(send, r) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
+        r = pal.fight(send, r, auto=True) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
     p = (r["party"][0]["x"], r["party"][0]["y"])
     if r["scene"]["id"] != sc or abs(p[0]-X) + abs(p[1]-Y) <= 24: break
     start = min(cells | {p}, key=lambda c: abs(c[0]-p[0]) + abs(c[1]-p[1])); cells.add(p)
