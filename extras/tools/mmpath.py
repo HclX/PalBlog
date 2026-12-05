@@ -112,27 +112,32 @@ def main():
         print("at", start, "new events:", [(k,) + tuple(M.E[k]) for k in new]); return
     tx, ty = int(sys.argv[1]), int(sys.argv[2]); go = "--go" in sys.argv
     avoid = {(x, y) for x, y, kind, h in M.E.values() if kind == "exit" or "plate" in (h or "")}  # plates are toggles
-    prev = bfs(M, start, lambda c: (M.G.get(c) == "." and c not in avoid) or c == (tx, ty), lambda c: c == (tx, ty))
-    if (tx, ty) not in prev: print("no path on the stitched map", start, "->", (tx, ty)); return
-    path = trace(prev, (tx, ty))
-    runs = []
-    for d in path:
-        if runs and runs[-1][0] == d: runs[-1][1] += 1
-        else: runs.append([d, 1])
-    print("path", ", ".join(f"{d} {n}" for d, n in runs))
-    if not go: return
     t0 = time.time()
-    for d in path:
-        if time.time() - t0 > 80: print("timeout"); break
-        b4 = req(f, "look")["party"][0]; b4 = (b4["x"], b4["y"])
-        req(f, d); r = req(f, "look"); M.absorb(r)
-        if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode"), "prompt", bool(r.get("prompt"))); break
-        near = [e for e in r.get("events") or [] if e.get("kind_label") in ("Animal", "Monster") or "zombie" in (e.get("hint") or "")]
-        near = [e for e in near if (e.get("dist") or 99) <= 7]
-        if near: print("STOP monster near:", [(e["id"], e.get("hint"), e.get("dir"), e.get("dist")) for e in near]); break
-        q0 = r["party"][0]
-        if (q0["x"], q0["y"]) == b4:
-            M.G[(b4[0] + D[d][0], b4[1] + D[d][1])] = "b"; print("  blocked", d, "at", b4, "(marked; rerun to replan)"); break
+    for _plan in range(25):  # s27: replan in-run after a block (blocked marks are reset on load, so "rerun to replan" re-tried the same wall)
+        prev = bfs(M, start, lambda c: (M.G.get(c) == "." and c not in avoid) or c == (tx, ty), lambda c: c == (tx, ty))
+        if (tx, ty) not in prev: print("no path on the stitched map", start, "->", (tx, ty)); break
+        path = trace(prev, (tx, ty))
+        runs = []
+        for d in path:
+            if runs and runs[-1][0] == d: runs[-1][1] += 1
+            else: runs.append([d, 1])
+        print("path", ", ".join(f"{d} {n}" for d, n in runs))
+        if not go: return
+        replan = False
+        for d in path:
+            if time.time() - t0 > 100: print("timeout"); break
+            b4 = req(f, "look")["party"][0]; b4 = (b4["x"], b4["y"])
+            req(f, d); r = req(f, "look"); M.absorb(r)
+            if r.get("mode") != "explore" or r.get("prompt"): print("STOP mode", r.get("mode"), "prompt", bool(r.get("prompt"))); break
+            near = [e for e in r.get("events") or [] if e.get("kind_label") in ("Animal", "Monster") or "zombie" in (e.get("hint") or "")]
+            near = [e for e in near if (e.get("dist") or 99) <= 7]
+            if near: print("STOP monster near:", [(e["id"], e.get("hint"), e.get("dir"), e.get("dist")) for e in near]); break
+            q0 = r["party"][0]
+            if (q0["x"], q0["y"]) == b4:
+                M.G[(b4[0] + D[d][0], b4[1] + D[d][1])] = "b"; print("  blocked", d, "at", b4, "-> replan"); start = b4; replan = True; break
+            if (q0["x"], q0["y"]) != (b4[0] + D[d][0], b4[1] + D[d][1]):
+                start = (q0["x"], q0["y"]); print("  off-path at", start, "-> replan"); replan = True; break
+        if not replan: break
     M.save()
     p = req(f, "look")["party"][0]; print("at", (p["x"], p["y"]))
 

@@ -211,6 +211,8 @@ ENEMY = {"Cleaver Hag": dict(focus=1, avoid=1, danger=1, note="~400 HP cost to b
          "Crouching Arhat": dict(note="Wind Spell 26-51, HP 400-500, no poison: cheap fight"),
          "Flying Head": dict(danger=2, note="s64 packs of 3, hit hard, poison"),
          "Ghost Lantern": dict(focus=0, note="free kill")}
+# s27: the game was in Chinese mode and the English keys never matched (frugal mode fought a Cleaver Hag pack). Chinese aliases:
+for _zh, _en in (("菜刀婆婆", "Cleaver Hag"), ("僵尸", "Zombie"), ("殭屍", "Zombie"), ("灯笼", "Ghost Lantern"), ("燈籠", "Ghost Lantern")): ENEMY[_zh] = ENEMY[_en]
 STOLE = set()  # (enemy slot) already stolen from this battle; reset in fight()
 def tactic(e): return next((v for k, v in ENEMY.items() if k in (e.get("name") or "")), {})
 def rec(b, act, r2):  # append one battle action + result to maps/battles.jsonl
