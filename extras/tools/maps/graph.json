@@ -371,6 +371,12 @@
 "to_name": "General's Tomb - 1F",
 "x": 1632,
 "y": 352
+},
+"60:1131": {
+"to": 65,
+"to_name": "General's Tomb - 2F",
+"x": 1152,
+"y": 416
 }
 },
 "exits": {
