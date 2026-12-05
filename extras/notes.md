@@ -484,3 +484,17 @@
 - Rule guess: a plate raises pillars a few ids below it (1011->1009, 1019->1015/1016, 1024->1020/1021). Sunk pillars aren't listed at all.
 - Fights: very frequent (White Impermanence x2 + Ghost Lantern, Blood Mist, Crimson/Azure Ghost). Wind Spirit Talisman 10 -> 2.
 - Saves s33a..e. Field heals: `magic 296 <target> 0` (Li), `magic 299 <target> 2` (Yueru).
+
+## Session 34 (2026-12-05, Sat morning) - Blood Pool, fair-play check, plate 1040
+- s59 Blood Pool. No story lines. Replays ch3_s34a/b/c.repal. Shots shots/s34_*.png (s34_eastbridge_hd = east row raised by plate 1040; s34_j = flat row to plate 993; s34_k = lone pillar 994).
+- Fair-play check (main agent asked): s33 reached the plate-1019 strip only with `goto 1019`. First idea, trail.py (poll `look` while goto walks), failed: goto lands instantly
+  (`reached: true, dist 0` in the same reply), so there is no path to watch. Funny side effect: the probe `goto 1264 1288` "teleported" us from the zombie ledge to the strip.
+- Real answer: dfs.py only stepped where walkable_dist > 0, and stairs read 0 (s32 lesson). Added TRYALL=1 (try every direction for real). The sweep started on the strip
+  and walked off it on foot, through the west region and round to the SE in 6 minutes: the strip is reachable, 202 steps (s33's goto said 201). Link (BFS over the sweep's cells):
+  (752,1240) -> se 7 -> (864,1296) -> strip (800,1344).
+- Second catch: s33 got onto the upper pillar row with `goto 1015` from the plate-1024 block; by steps that block does NOT reach 1015 (height edge). The legit way: plate-1029 block
+  (992,1152) `ne`, then `se` x7 onto the zombie ledge (1120,1200).
+- The ledge sweep (first try ran off west for 4 min: added BOX=...) found a path N and E above the ledge, chest 1085 (Soul-Ransom Lantern, revive 30%), and walked over plate 1040 by accident.
+  Plate 1040 -> east row 1037/1038 tall: five tall pillars, a full bridge to the east ridge (walked by steps). The "plate raises a few ids below" guess held a fourth time.
+- Dead ends: north tip (1232,984). Plate 993 behind a flat stone row; pillar 994 alone (sunk row?). Red tiles unchanged.
+- Fights: White Impermanence pack dies in one round to Samadhi Fire 328 + Sword-Qi Finger 337; 3 Bloodmaw Worms hurt (Ling'er to 97). Ling'er L16 (MP refilled).

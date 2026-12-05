@@ -1,5 +1,33 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 32 state (2026-12-05, Sat morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (896,1184)** (west, just N of the lower block with plate 1024). Not paused.
+  Saves: `agent_play_ch3_s32b.json` (here, latest), s32a (SW, (432,1512)). Replays ch3_s32a..c.repal. Shots shots/s32_*.png.
+- FAIR-PLAY CHECK (已验证 by single steps): the island's W wooden steps work with plain steps: from the ledge (1488,1720) `se 6` -> (1584,1768), `nw 6` back.
+  walkable_dist reads 0 on stair/bridge cells, that's why s31 thought steps were blocked. The east loop stairs and pillar row 1033/1035/1036 are also step-walkable
+  (s31's `goto 1536 1328` not needed): plateau (1504,1584) `ne 7`, `ne 3`, `nw 7` -> (1552,1448); `se 3, ne 2, se 1, ne 1`, `nw 4` -> (1568,1408); `ne 2`, `nw 7` -> upper ridge (1488,1336).
+  The lower block with plate 1024 also connects by steps (dfs walked from it into the west region).
+- PILLAR RULE (已验证 by sight + walking): a row of ALL-TALL pillars is a walkable bridge: 6 tall pillars 997..1003 (800..880,1520..1560) cross from the west region
+  to a south block with plate 1005 (pressed s32; no visible change). Flat (low) stones / sunk ones break a row.
+- West rows: upper 1015(flat) 1020 1025(tall) 1030(sunk, not drawn) -> zombie ledge (engine: "different region"); lower 1016(flat) 1021 1026(tall) -> block with plate 1032
+  (shares the cell with 1026). Id groups of 5 (pillars 1015+5k..1018+5k, plate 1019+5k) fit 1019/1024/1029 (猜测): plate 1019 (1344,1280) should raise 1015/1016
+  and finish both rows. 1019 sits on a high block NW of the east ridge (seen from (1488,1336), shot s32_e7); NO ROUTE FOUND YET.
+- Other open plates: 1011 (848,1656) on a block S of plate 1005 (zombie 1060 there; pillars 1006-1010 unseen = probably its bridge), 1040 (1552,1256, behind red tile 1115),
+  1032 (end of the lower row), 993?. Red tiles 1109-1113 in the west (496,1080)/(432,1176)/(528,1256)/(448,1280)/(640,1312), 1114/1115/1120-1125 east: trigger unknown.
+  Pillars 986-991 by chest 1081 still low. Zombies 1057/1060/1065/1068 wander (fights).
+- Chests: 1083 (592,1320) Bone-Piercing Nail #155 (throw 250 dmg, keep for the boss); 1082 (304,1608) Cleansing Talisman. 1081 (1424,1640) still closed (on a block).
+- Li L17 (exp from s32 fights; MP max 266).
+- Supplies: Li 307/362 (85%) 236/266 MP (89%), Ling'er 279/372 (75%) 157/353 MP (44%), Yueru 393/393 (100%) 16/217 MP (7%).
+  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Reviving Incense x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x10,
+  Bone-Piercing Nail x1, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $9130. No restock reachable (A-Bao s52, no way out found).
+  Note: (s33: pal.py auto-fight is now opt-in, PAL_FIGHT=1.) Keep PAL_FRUGAL=1.
+- Tools: new `tools/seenwalk.py X Y seen.json...` walks over dfs-seen cells and replans on blocks. dfs seen files: scratchpad dfs31/, dfs32a/ (ridge+west), dfs32b/c/ (lower block, south).
+  `save` takes a RELATIVE name over TCP (lands in ~/.local/share/RePal/agent_out/).
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; legit movement only (single steps; engine `goto x y` can cross void; verify any
+  goto-made route by steps and say so); a time-limited DFS once per new area before calling a dead end; supplies first; use a couple of pills on Li/Yueru only if needed;
+  before the Crimson Demon King: everyone full, save, plan by hand (bt.py), throwables (Bone-Piercing Nail 250, Star-Draining Claw 180, Plum Blossom Dart 90, Wind Spirit Talisman);
+  if he shows up and we're weak, stop and report. CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
 ## Session 31 state (2026-12-05, Sat early morning, weekend pacing)
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1024,1136)**, NW part of the pool, on the ledge with plate 1029. Not paused.
   Saves: `agent_play_ch3_s31c.json` (here, latest), s31b (same area, right after the DFS sweep), s31a (east, (1344,1520)). Replays ch3_s31a/b.repal.
