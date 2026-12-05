@@ -1,0 +1,274 @@
+{"t": 1796449197, "en": ["红史莱姆"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449197, "en": ["红史莱姆"], "who": 0, "act": "item 金創藥", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449198, "en": ["红史莱姆"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449198, "en": ["红史莱姆"], "who": 1, "act": "attack 0", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449199, "en": ["红史莱姆"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449212, "en": ["红史莱姆", "红史莱姆"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449212, "en": ["红史莱姆", "红史莱姆"], "who": 0, "act": "item 金創藥", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449213, "en": ["红史莱姆", "红史莱姆"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449213, "en": ["红史莱姆", "红史莱姆"], "who": 1, "act": "attack 0", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449214, "en": ["红史莱姆", "红史莱姆"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449219, "en": ["灯笼", "灯笼"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449219, "en": ["灯笼", "灯笼"], "who": 0, "act": "item 金創藥", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449220, "en": ["灯笼", "灯笼"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449220, "en": ["灯笼", "灯笼"], "who": 1, "act": "attack 0", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449221, "en": ["灯笼", "灯笼"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449223, "en": ["黑毛球", "黑毛球", "黑毛球"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449223, "en": ["黑毛球", "黑毛球", "黑毛球"], "who": 0, "act": "item 金創藥", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449223, "en": ["黑毛球", "黑毛球", "黑毛球"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449224, "en": ["黑毛球", "黑毛球", "黑毛球"], "who": 1, "act": "attack 0", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449225, "en": ["黑毛球", "黑毛球", "黑毛球"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449250, "en": ["灯笼", "僵尸", "僵尸"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449250, "en": ["灯笼", "僵尸", "僵尸"], "who": 0, "act": "item 金創藥", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449250, "en": ["灯笼", "僵尸", "僵尸"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449251, "en": ["灯笼", "僵尸", "僵尸"], "who": 1, "act": "attack 0", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449253, "en": ["灯笼", "僵尸", "僵尸"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449253, "en": ["僵尸", "僵尸"], "who": 0, "act": "item 97 1", "log": [], "err": null}
+{"t": 1796449255, "en": ["僵尸", "僵尸"], "who": 2, "act": "item 97 1", "log": [], "err": null}
+{"t": 1796449255, "en": ["僵尸"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449255, "en": ["僵尸"], "who": 1, "act": "attack 2", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449257, "en": ["僵尸"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449257, "en": ["僵尸"], "who": 0, "act": "item 金創藥", "log": [], "err": null}
+{"t": 1796449257, "en": ["僵尸"], "who": 1, "act": "attack 2", "log": [], "err": "no 金创药 (#101) in bag"}
+{"t": 1796449259, "en": ["僵尸"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449832, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449832, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449832, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449834, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449869, "en": ["Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449869, "en": ["Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449870, "en": ["Zombie"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449872, "en": ["Zombie"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449872, "en": ["Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449872, "en": ["Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449872, "en": ["Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449887, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449887, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449887, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449887, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449890, "en": ["Zombie", "Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449890, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449891, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449893, "en": ["Zombie"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449893, "en": ["Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449894, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449896, "en": ["Zombie"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449896, "en": ["Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449897, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449903, "en": ["Ripper Ghost", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449903, "en": ["Ripper Ghost", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449904, "en": ["Ripper Ghost", "Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449904, "en": ["Ripper Ghost", "Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449907, "en": ["Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449907, "en": ["Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449907, "en": ["Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449910, "en": ["Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449910, "en": ["Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449910, "en": ["Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449917, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796449917, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796449918, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 1, "act": "flee", "log": [], "err": null}
+{"t": 1796449920, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 2, "act": "flee", "log": [], "err": null}
+{"t": 1796449921, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796449921, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796449922, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 1, "act": "flee", "log": [], "err": null}
+{"t": 1796449924, "en": ["Ripper Ghost", "Cleaver Hag", "Ripper Ghost"], "who": 2, "act": "flee", "log": [], "err": null}
+{"t": 1796449937, "en": ["Zombie", "Zombie", "Zombie"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796449937, "en": ["Zombie", "Zombie", "Zombie"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796449938, "en": ["Zombie", "Zombie", "Zombie"], "who": 1, "act": "flee", "log": [], "err": null}
+{"t": 1796449939, "en": ["Zombie", "Zombie", "Zombie"], "who": 2, "act": "flee", "log": [], "err": null}
+{"t": 1796449940, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449940, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449941, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449941, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449944, "en": ["Zombie", "Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449944, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796449944, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449947, "en": ["Zombie"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449947, "en": ["Zombie"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796449947, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449949, "en": ["Zombie"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449950, "en": ["Zombie"], "who": 1, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1796449950, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #297"}
+{"t": 1796449957, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449957, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449958, "en": ["Half-Zombie"], "who": 1, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1796449958, "en": ["Half-Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #297"}
+{"t": 1796449960, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449961, "en": ["Half-Zombie"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796449961, "en": ["Half-Zombie"], "who": 2, "act": "magic 298 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796449972, "en": ["Ripper Ghost"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796449972, "en": ["Ripper Ghost"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796449972, "en": ["Ripper Ghost"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449975, "en": ["Ripper Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449976, "en": ["Ripper Ghost"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449976, "en": ["Ripper Ghost"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449979, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449979, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449980, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449980, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449983, "en": ["Zombie", "Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449983, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796449983, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796449986, "en": ["Zombie", "Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449986, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796449987, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796449989, "en": ["Zombie"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796449989, "en": ["Zombie"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796449989, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796449995, "en": ["Ripper Ghost", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449995, "en": ["Ripper Ghost", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796449995, "en": ["Ripper Ghost", "Zombie"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796449996, "en": ["Ripper Ghost", "Zombie"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796449998, "en": ["Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796449999, "en": ["Zombie"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796449999, "en": ["Zombie"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796450001, "en": ["Zombie"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450002, "en": ["Zombie"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796450002, "en": ["Zombie"], "who": 2, "act": "magic 298 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796450034, "en": ["Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450035, "en": ["Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450035, "en": ["Flying Head"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450035, "en": ["Flying Head"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450043, "en": ["Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450043, "en": ["Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450044, "en": ["Ghost Lantern"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450044, "en": ["Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450047, "en": ["Haunted Wine Jar", "Haunted Wine Jar"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450047, "en": ["Haunted Wine Jar", "Haunted Wine Jar"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450047, "en": ["Haunted Wine Jar", "Haunted Wine Jar"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450048, "en": ["Haunted Wine Jar", "Haunted Wine Jar"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450052, "en": ["Ghost Lantern", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450052, "en": ["Ghost Lantern", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450052, "en": ["Ghost Lantern", "Ghost Lantern"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450053, "en": ["Ghost Lantern", "Ghost Lantern"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450058, "en": ["Black Fuzzball", "Black Fuzzball"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450058, "en": ["Black Fuzzball", "Black Fuzzball"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450059, "en": ["Black Fuzzball", "Black Fuzzball"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450059, "en": ["Black Fuzzball", "Black Fuzzball"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450066, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796450066, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1796450066, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 1, "act": "flee", "log": [], "err": null}
+{"t": 1796450069, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 2, "act": "flee", "log": [], "err": null}
+{"t": 1796450121, "en": ["Flying Head"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450121, "en": ["Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450122, "en": ["Flying Head"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450122, "en": ["Flying Head"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450124, "en": ["Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450124, "en": ["Flying Head"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450125, "en": ["Flying Head"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450127, "en": ["Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450127, "en": ["Flying Head"], "who": 1, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1796450127, "en": ["Flying Head"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450131, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450132, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450132, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450132, "en": ["Ghost Lantern", "Zombie", "Zombie"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450136, "en": ["Zombie", "Zombie"], "who": 0, "act": "magic 377 1", "log": [], "err": null}
+{"t": 1796450136, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 306 0", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450139, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450139, "en": ["Zombie", "Zombie"], "who": 0, "act": "magic 377 2", "log": [], "err": null}
+{"t": 1796450140, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 306 0", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450142, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450143, "en": ["Zombie"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796450143, "en": ["Zombie"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450143, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450146, "en": ["Zombie", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450147, "en": ["Zombie", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450147, "en": ["Zombie", "Zombie", "Zombie"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450147, "en": ["Zombie", "Zombie", "Zombie"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450151, "en": ["Zombie", "Zombie", "Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450151, "en": ["Zombie", "Zombie", "Zombie"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450152, "en": ["Zombie", "Zombie", "Zombie"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450155, "en": ["Zombie", "Zombie"], "who": 0, "act": "magic 377 1", "log": [], "err": null}
+{"t": 1796450155, "en": ["Zombie", "Zombie"], "who": 1, "act": "magic 306 0", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450158, "en": ["Zombie", "Zombie"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450158, "en": ["Zombie"], "who": 0, "act": "magic 377 2", "log": [], "err": null}
+{"t": 1796450159, "en": ["Zombie"], "who": 1, "act": "magic 300", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450161, "en": ["Zombie"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796450442, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450442, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "magic 377 1", "log": [], "err": null}
+{"t": 1796450443, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "magic 306 0", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450445, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450446, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450446, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450446, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450449, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450449, "en": ["Crouching Arhat"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450449, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450451, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450452, "en": ["Crouching Arhat"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450452, "en": ["Crouching Arhat"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450458, "en": ["Crouching Arhat"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450458, "en": ["Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450458, "en": ["Crouching Arhat"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450459, "en": ["Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450461, "en": ["Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450461, "en": ["Crouching Arhat"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450461, "en": ["Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450464, "en": ["Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450464, "en": ["Crouching Arhat"], "who": 1, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1796450464, "en": ["Crouching Arhat"], "who": 2, "act": "magic 298 1", "log": [], "err": "active hero has not learned magic #297"}
+{"t": 1796450467, "en": ["Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450468, "en": ["Crouching Arhat"], "who": 1, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1796450468, "en": ["Crouching Arhat"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #306"}
+{"t": 1796450476, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450476, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450476, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450477, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450481, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450481, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450481, "en": ["Zombie Soldier A", "Zombie Soldier B", "Zombie Soldier C"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450485, "en": ["Zombie Soldier B", "Zombie Soldier C"], "who": 0, "act": "magic 377 1", "log": [], "err": null}
+{"t": 1796450485, "en": ["Zombie Soldier B", "Zombie Soldier C"], "who": 1, "act": "magic 306 1", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450488, "en": ["Zombie Soldier B", "Zombie Soldier C"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450488, "en": ["Zombie Soldier C"], "who": 0, "act": "magic 377 2", "log": [], "err": null}
+{"t": 1796450488, "en": ["Zombie Soldier C"], "who": 1, "act": "magic 306 2", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450491, "en": ["Zombie Soldier C"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796450491, "en": ["Zombie Soldier C"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796450491, "en": ["Zombie Soldier C"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796450492, "en": ["Zombie Soldier C"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796450502, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450502, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450503, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796450503, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796450506, "en": ["White Impermanence", "White Impermanence"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450507, "en": ["White Impermanence", "White Impermanence"], "who": 1, "act": "magic 300", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450509, "en": ["White Impermanence", "White Impermanence"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450631, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450632, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450632, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450632, "en": ["White Impermanence", "White Impermanence", "Ghost Lantern"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450636, "en": ["White Impermanence", "White Impermanence"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450636, "en": ["White Impermanence", "White Impermanence"], "who": 1, "act": "magic 316 0", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450638, "en": ["White Impermanence", "White Impermanence"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450724, "en": ["Ripper Ghost"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450724, "en": ["Ripper Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450724, "en": ["Ripper Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450726, "en": ["Ripper Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450726, "en": ["Ripper Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450727, "en": ["Ripper Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450729, "en": ["Ripper Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450735, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450735, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450735, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450736, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450740, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450740, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 1, "act": "magic 328", "log": [], "err": null}
+{"t": 1796450740, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 2, "act": "magic 337", "log": [], "err": "active hero has not learned magic #328"}
+{"t": 1796450744, "en": ["Flying Head", "Flying Head"], "who": 0, "act": "magic 377 1", "log": [], "err": null}
+{"t": 1796450744, "en": ["Flying Head", "Flying Head"], "who": 1, "act": "magic 316 1", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450747, "en": ["Flying Head", "Flying Head"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796450747, "en": ["Flying Head"], "who": 0, "act": "magic 377 2", "log": [], "err": null}
+{"t": 1796450747, "en": ["Flying Head"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #377"}
+{"t": 1796450749, "en": ["Flying Head"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796450782, "en": ["Half-Zombie"], "who": 0, "act": "magic 377 0", "log": [], "err": null}
+{"t": 1796450782, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450782, "en": ["Half-Zombie"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450784, "en": ["Half-Zombie"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450784, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450785, "en": ["Half-Zombie"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450787, "en": ["Half-Zombie"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450787, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450787, "en": ["Half-Zombie"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796450789, "en": ["Half-Zombie"], "who": 2, "act": "attack 0", "log": [], "err": null}
