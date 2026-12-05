@@ -602,6 +602,22 @@ At its south end: plate 1008 (624,1896) and a row 1006 (tall) / 1009 / 1012 (fla
   <li>Saves s33a..e. Field heals: <code class="language-plaintext highlighter-rouge">magic 296 &lt;target&gt; 0</code> (Li), <code class="language-plaintext highlighter-rouge">magic 299 &lt;target&gt; 2</code> (Yueru).</li>
 </ul>
 
+<h2 id="session-34-2026-12-05-sat-morning---blood-pool-fair-play-check-plate-1040">Session 34 (2026-12-05, Sat morning) - Blood Pool, fair-play check, plate 1040</h2>
+<ul>
+  <li>s59 Blood Pool. No story lines. Replays ch3<em>s34a/b/c.repal. Shots shots/s34</em>*.png (s34_eastbridge_hd = east row raised by plate 1040; s34_j = flat row to plate 993; s34_k = lone pillar 994).</li>
+  <li>Fair-play check (main agent asked): s33 reached the plate-1019 strip only with <code class="language-plaintext highlighter-rouge">goto 1019</code>. First idea, trail.py (poll <code class="language-plaintext highlighter-rouge">look</code> while goto walks), failed: goto lands instantly
+(<code class="language-plaintext highlighter-rouge">reached: true, dist 0</code> in the same reply), so there is no path to watch. Funny side effect: the probe <code class="language-plaintext highlighter-rouge">goto 1264 1288</code> "teleported" us from the zombie ledge to the strip.</li>
+  <li>Real answer: dfs.py only stepped where walkable_dist &gt; 0, and stairs read 0 (s32 lesson). Added TRYALL=1 (try every direction for real). The sweep started on the strip
+and walked off it on foot, through the west region and round to the SE in 6 minutes: the strip is reachable, 202 steps (s33's goto said 201). Link (BFS over the sweep's cells):
+(752,1240) -&gt; se 7 -&gt; (864,1296) -&gt; strip (800,1344).</li>
+  <li>Second catch: s33 got onto the upper pillar row with <code class="language-plaintext highlighter-rouge">goto 1015</code> from the plate-1024 block; by steps that block does NOT reach 1015 (height edge). The legit way: plate-1029 block
+(992,1152) <code class="language-plaintext highlighter-rouge">ne</code>, then <code class="language-plaintext highlighter-rouge">se</code> x7 onto the zombie ledge (1120,1200).</li>
+  <li>The ledge sweep (first try ran off west for 4 min: added BOX=…) found a path N and E above the ledge, chest 1085 (Soul-Ransom Lantern, revive 30%), and walked over plate 1040 by accident.
+Plate 1040 -&gt; east row 1037/1038 tall: five tall pillars, a full bridge to the east ridge (walked by steps). The "plate raises a few ids below" guess held a fourth time.</li>
+  <li>Dead ends: north tip (1232,984). Plate 993 behind a flat stone row; pillar 994 alone (sunk row?). Red tiles unchanged.</li>
+  <li>Fights: White Impermanence pack dies in one round to Samadhi Fire 328 + Sword-Qi Finger 337; 3 Bloodmaw Worms hurt (Ling'er to 97). Ling'er L16 (MP refilled).</li>
+</ul>
+
   </div>
 
 </article>
