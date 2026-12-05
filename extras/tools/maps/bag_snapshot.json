@@ -5,7 +5,7 @@
 ],
 "67": [
 "Wind Spirit Talisman",
-2
+8
 ],
 "77": [
 "Sea Salt",
@@ -37,15 +37,15 @@
 ],
 "100": [
 "Marching Pill",
-10
+11
 ],
 "105": [
 "Spirit-Restoring Pill",
-31
+19
 ],
 "116": [
 "Putrid Flesh",
-2
+12
 ],
 "127": [
 "Soul-Forgetting Flower",
@@ -55,12 +55,20 @@
 "Ghost Wither Vine",
 1
 ],
+"130": [
+"Pit Viper Venom",
+1
+],
 "131": [
 "Royal Jelly",
 1
 ],
 "153": [
 "Plum Blossom Dart",
+2
+],
+"158": [
+"Star-Draining Claw",
 2
 ],
 "170": [
