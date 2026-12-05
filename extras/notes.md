@@ -520,3 +520,16 @@
 - Li reached L18 in a White Impermanence fight: MP refilled (274), learned Vital Restoration 299 (+500 HP, 40 MP). Field heals now come from Li (Spirit Renewal 298, 18 MP).
 - Red tiles 1120-1125 ring the start island (one sits on the stair head at (1616,1768), shot s36_1125). Static, not interactable, talk/search nothing. Next puzzle.
 - Saves ch3_s36a/b, replays ch3_s36a/b.repal.
+
+## Session 37 (2026-12-05, Sat, s59 Blood Pool) - the north sector
+- No story lines this session. Replays ch3_s37a..c.repal, saves ch3_s37a..c. Shots shots/s37_*.png.
+- Lead 1 (red tiles): 1125 at the start-island stair head floats in the blood beside the edge (s37_island_a). `ne` into it: blocked; `search` facing it: nothing.
+  Its cell is '.' on the minimap (the tile sits on "floor" but blocks). No change after all plates.
+- Lead 3 paid off instead: comparing the stitched minimap with all dfs-seen cells showed a 17-cell '.' strip west of the north tip that no sweep had touched.
+  From (1184,1008) `sw 3` -> (1136,1032), then a lane NW past red tiles 1100/1101 (s37_lane1100) to a new ledge (832,880). The old sweeps' BOX had cut it off.
+- My own sweeps then made the same mistake twice (BOX x0=360 cut the west lane; BOX y0=720 cut the north). Walked past each edge by hand: (368,1048) `nw 5` -> wooden boardwalks
+  over the blood (s37_west_a) -> a huge north region with more boardwalks and blocks (s37_north_a).
+- North sector (dfs37d/f, TRYALL): pillar row 1041/1043/1044/1045 standing tall (s37_north_b), plate 1047 (1472,608, walked over by the sweep),
+  pillars 1048/1050/1051 near a "white human skull" 1053 (1424,216), chest 1086 (1680,856), red tiles 1089-1099, zombies 1072-1074/1078/1079, flames 1075-1077.
+- Fights: many (White Impermanence packs, Blood Mist x2-3, Bloodmaw Worm, Ripper Ghost = the zombies). Yueru L18. Ling'er's MP drained to 17 by in-battle heals.
+- Tool note: dfs.py has no resume. A second run with the same seen file stops at once (all neighbours "seen"), so seed new runs only with cells from before the area.

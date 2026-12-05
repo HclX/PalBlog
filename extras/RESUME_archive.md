@@ -574,3 +574,30 @@ Older session states (1–18): blog/RESUME_archive.md. Read only when a lead the
   The scratchpad is shared between sessions: dfs.py seen_<scene>.json from older runs make it stop at once; run dfs in a fresh subfolder.
 - Standing instructions (main agent): weekday nights nobody watches -> play fast; supplies first; restock at A-Bao if pills drop to ~4 or a boss is expected; frugal mode (PAL_FRUGAL=1);
   before a boss everyone full, save, plan by hand (bt.py). On every level-up record level, exp before/after, stat changes in notes.md. CHAPTER_END on a story beat. PR against main, scrub.py first.
+
+## Session 35 state (2026-12-05, Sat morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (816,1832)** on chest 1084's block (SW). Not paused.
+  Save: `agent_play_ch3_s35c.json` (here, latest, party full HP; s35b = before one more fight; the s35a save FAILED: `save` now needs a RELATIVE name, it lands in ~/.local/share/RePal/agent_out/, copy it here).
+  Launch it with `--save ~/Projects/test/blog/agent_play_ch3_s35c.json`. Replays ch3_s35a/b/c.repal. Shots shots/s35_*.png.
+- FOUND (已验证 by single steps, no goto): plate 1011's block (848,1720) walks `se` x12 down a path (walk read 9, old sweeps just never went there) -> (1040,1816),
+  then `sw` x7 -> plate 1014 (928,1872), pressed. Pillar 1012 rose (shot s35_row1012: 1006/1009/1012 all tall; rule "plate raises a few ids below" held a 5th time).
+  Walked over the pillar tops from the south strip (688,1880) `ne` x7 -> (800,1824), `se` -> (816,1832) = chest 1084 block. Chest 1084: Guanyin Talisman #61 (HP+150).
+- Pillar tops (已验证 on 1006/1009/1012): the walk cell of a TALL pillar is its event (x, y-32), e.g. 1006 (688,1912) -> walked at (688,1880). So lone pillar 994 (1296,1544)
+  is just the ridge-edge cell (1296,1512), not a bridge (all steps round it fail, dfs35d).
+- Closed (已验证 TRYALL dfs): the plate-1014 block + path (x880-1088, y1720-1888) has no other exit; east of x1730 at y1400-1520 is open blood; SE block next to the flat stones
+  986-991 (dfs35a) does not step onto them. Chest 1081 sits on an ISLAND block whose wooden stairs only reach the flat stones (shot s35_chestblock).
+  Plate 993's block + a "lower block" (x~1000-1280, y~1580-1690, shots s35_ridgew/s35_1005e/s35_1011e) are cliff-walled on the N, W and SW sides; the 993 block's wooden ramp
+  climbs NW to it. No way in found yet. Only unpressed plate left: 993. Red tiles (Object·Mechanism) float in blood beside paths: 1114 (beside the east column), 1115 (stair foot),
+  1116/1119 (channel N of chest 1084); unchanged after 1014.
+- Next ideas: (1) did 1014 change anything else? (re-look at the flat stones 986-991 and red tiles); (2) TRYALL sweeps of areas only swept WITHOUT TRYALL in s31-s33
+  (whole west region, south strip): a stair link may hide there like today's path; (3) where the lower block meets the ridge junction (1104,1544) / 1005 block.
+- Tools: `save`/`replay-export` take relative names only. bfs over all dfs seen files: scratchpad bfs59.py (`python3 bfs59.py x0 y0 x1 y1` -> route.py args); cells keep (x/16+y/8) parity.
+  dfs seen files s35: scratchpad dfs35a..f. route.py honours PAL_FRUGAL=1 (pass it: Li's MP drained in trash fights before I set it).
+- Supplies: Li 362/362 (100%) 23/266 MP (9%!), Ling'er 382/382 (100%) 154/362 MP (43%), Yueru 409/409 (100%) 78/225 MP (35%). Field heals: Ling'er `magic 300 0 1`
+  (Five-Qi Harmony, whole party, 40 MP, 已验证 s35), 297; Yueru `magic 299 <t> 2`; consider 1-2 Spirit-Restoring Pills on Li before the boss.
+  Bag: Guanyin Talisman x1 (new, HP+150), Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Ransom Lantern x1, Soul-Reviving Incense x1, Cleansing Talisman x3,
+  Realgar x5, Nine-Node Calamus x3, Wind Spirit Talisman x2, Bone-Piercing Nail x1 (boss), Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $11509. No restock reachable.
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; NO goto for travel (it teleports; only to enter a target <=3 steps away);
+  single steps / route.py / dfs.py TRYALL=1 BOX=...; a time-limited BOXed DFS once per new area before calling a dead end; supplies first; Bone-Piercing Nail saved for the
+  Crimson Demon King. Before the boss: everyone full, save, plan by hand (bt.py); if he appears while we're weak, stop and report.
+  CHAPTER_END if the Demon King falls or we leave the Blood Pool. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
