@@ -1,7 +1,7 @@
 # goalwalk.py X Y SCENE: goal-directed walk (unvisited cell nearest the goal first, backtrack via stack), single steps only, 105 s cap; stops on battle/dialog/scene change.
 # Why (s39): mmpath had no stitched path on the s55 zigzag trail and the s70 cave; this got through with plain steps.
 import json,socket,time,sys
-sys.path.insert(0,"/home/xuan/Projects/test/blog/tools"); import pauseguard
+import os as _o; sys.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard
 tx,ty,SC=int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3])
 s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("rw");f.readline()
 def q(c): f.write(c+"\n");f.flush();return json.loads(f.readline())
