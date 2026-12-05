@@ -2117,3 +2117,19 @@
 {"t": 1796474050, "en": ["Azure Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
 {"t": 1796474050, "en": ["Azure Ghost"], "who": 1, "act": "attack 1", "log": [], "err": null}
 {"t": 1796474051, "en": ["Azure Ghost"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796474190, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796474190, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796474191, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796474194, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796474194, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796474194, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796474194, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796474198, "en": ["Blood Mist", "Crimson Ghost"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796474198, "en": ["Blood Mist", "Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796474198, "en": ["Blood Mist", "Crimson Ghost"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796474200, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796474201, "en": ["Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796474201, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796474203, "en": ["Crimson Ghost"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796474204, "en": ["Crimson Ghost"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796474204, "en": ["Crimson Ghost"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
