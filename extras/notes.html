@@ -585,6 +585,23 @@ Plate 1032 shares a cell with pillar 1026 at the lower row's far end. Guess: id 
   <li>Tools: seenwalk.py (walk over dfs-seen cells, replan on blocks). <code class="language-plaintext highlighter-rouge">save</code> needs a relative name over TCP. pal.py without PAL_NOFIGHT auto-fought several encounters (Ling'er MP 311 -&gt; 157).</li>
 </ul>
 
+<h2 id="session-33-2026-12-05-sat-morning---blood-pool-plates-1008101110191032">Session 33 (2026-12-05, Sat morning) - Blood Pool, plates 1008/1011/1019/1032</h2>
+<ul>
+  <li>s59 Blood Pool. No new story lines. Replays ch3<em>s33a/b.repal. Shots shots/s33</em>*.png (s33_row_hd = south row after 1011, s33_bridge2_hd = full upper west row after 1019).</li>
+  <li>Tool fix first: pal.py no longer auto-fights unless PAL_FIGHT=1 (forgetting PAL_NOFIGHT made it fight on its own in s22, s24, s32). Walkers built to fight pass auto=True.</li>
+  <li>Idea from event ids: plates sit among numbered pillar runs. Wrong first guess (plate raises the NEXT ids: 1005 did not raise a bridge to 1011).</li>
+  <li><code class="language-plaintext highlighter-rouge">goto 1011</code> from plate 1005's block walked WEST: a path existed. Followed it: wooden ramp (560,1480) -&gt; lower block; a 4-minute dfs found a long south strip (to y 1912).
+At its south end: plate 1008 (624,1896) and a row 1006 (tall) / 1009 / 1012 (flat) toward chest 1084. Pressed 1008: nothing visible. Flat stones don't carry us (se blocked).</li>
+  <li>Plate 1011 (848,1656): reached on foot along the strip (its block joins at (768,1760)). Pressed. Back at the south row: 1009 now TALL (s33_j). So 1011 raised 1009.</li>
+  <li>Yueru L17: learned Vital Restoration (299, 40 MP, +500 HP one ally). Cast in the field: "Lin Yueru cast Vital Restoration -&gt; Li Xiaoyao" (s33_u).</li>
+  <li>East ridge: 1037/1038 still blocked, red tile 1115 unchanged; red tiles are "Object·Mechanism" (same kind as plates), pillars are "Object·Obstacle".</li>
+  <li><code class="language-plaintext highlighter-rouge">goto 1019</code> from the ridge walked 201 steps and put Li on plate 1019 (s33_l). My own steps and a dfs from the strip did not find how the strip joins the west region (caveat for the blog: engine path, not re-walked).</li>
+  <li>After 1019: both west rows are full bridges (s33_q, s33_bridge2_hd; 1030 is drawn now). Crossed the lower row to plate 1032 (pressed, s33_s), then the upper row to the zombie ledge (1120,1200) (s33_t/u).</li>
+  <li>Rule guess: a plate raises pillars a few ids below it (1011-&gt;1009, 1019-&gt;1015/1016, 1024-&gt;1020/1021). Sunk pillars aren't listed at all.</li>
+  <li>Fights: very frequent (White Impermanence x2 + Ghost Lantern, Blood Mist, Crimson/Azure Ghost). Wind Spirit Talisman 10 -&gt; 2.</li>
+  <li>Saves s33a..e. Field heals: <code class="language-plaintext highlighter-rouge">magic 296 &lt;target&gt; 0</code> (Li), <code class="language-plaintext highlighter-rouge">magic 299 &lt;target&gt; 2</code> (Yueru).</li>
+</ul>
+
   </div>
 
 </article>
