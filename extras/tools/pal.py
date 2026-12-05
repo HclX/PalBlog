@@ -229,8 +229,15 @@ def rec(b, act, r2):  # append one battle action + result to maps/battles.jsonl
 NOITEM = set()  # item ids the engine refused (none left); s21: choose() kept sending Meng Po's Soup with 0 in the bag
 POISON_ITEM = {552: 75}  # s26: Glutinous Rice cures Corpse (552); Cleansing Talisman (64) cures Crimson/Corpse/Miasma
 POISON_TICK = {551: 7, 552: 12, 553: 20}  # s25: HP lost per hero per BATTLE round (no drain in the field)
-def frugal():  # s27: PAL_FRUGAL=1 far from restock. s26's choose() spent all MP on group spells in 4 trash fights.
-    import os; return os.environ.get("PAL_FRUGAL", "") not in ("", "0")
+def frugal():  # s27: frugal far from restock. s26's choose() spent all MP on group spells in 4 trash fights.
+    # s36: frugal is the DEFAULT (PAL_FRUGAL=0 turns it off). Forgetting PAL_FRUGAL=1 burned Li's MP on trash twice (s26, s35).
+    import os; return os.environ.get("PAL_FRUGAL", "1") != "0"
+def aoe_ok(heroes, ens):  # s36: frugal still clears a DANGEROUS pack in one round (Samadhi Fire 328 / Sword-Qi Finger 337, s25/s34):
+    # one round of group spells is cheaper than a long poison fight or a flee that costs 100-290 HP (s24).
+    if len(ens) < 3: return False
+    danger = len(ens) >= 4 or any(v.get("danger") and sum(k in (e.get("name") or "") for e in ens) >= v["danger"] for k, v in ENEMY.items())
+    can = any(not x.get("ko") and ((x.get("role_id") == 1 and x["mp"] >= 26) or (x.get("role_id") == 2 and x["mp"] >= 25)) for x in heroes)
+    return danger and can
 def choose(b, party=None):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
     pz = {p.get("idx"): p.get("poisons") or [] for p in party or []}
@@ -250,7 +257,8 @@ def choose(b, party=None):
     if ko and rev: return f"item {rev} {ko[0]['idx']}"
     if any(tactic(e).get("avoid") for e in ens) and not any(k in (e.get("name") or "") for e in ens for k in BOSS): return "flee"  # all three flee
     isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
-    if frugal() and not isboss:
+    aoe = frugal() and not isboss and aoe_ok(heroes, ens)
+    if frugal() and not isboss and not aoe:
         for k, v in ENEMY.items():
             if v.get("danger") and sum(k in (e.get("name") or "") for e in ens) >= v["danger"]: return "flee"
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or isboss
@@ -259,6 +267,7 @@ def choose(b, party=None):
         if len(hurt) >= 2 and h["mp"] >= 40: return "magic 300"
         if low and h["mp"] >= 10: return f"magic 297 {low[0]['idx']}"
         if pois and len(ens) <= 2 and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
+        if aoe and h["mp"] >= 26: return "magic 328"
         if frugal() and not isboss:  # heals and cures only
             if pois and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
             return f"attack {tgt}"
@@ -268,6 +277,7 @@ def choose(b, party=None):
         return f"attack {tgt}"
     if h.get("role_id") == 2:
         if low and h["mp"] >= 18 and low[0]["hp"] < low[0]["max_hp"] * 0.4: return f"magic 298 {low[0]['idx']}"
+        if aoe and h["mp"] >= 25: return "magic 337"
         if frugal() and not isboss: return f"attack {tgt}"
         if h["mp"] >= 18 and isboss: return f"magic 340 {tgt}"
         if len(ens) >= 3 and h["mp"] >= 7 + 18: return "magic 337"  # s25: Sword-Qi Finger 7 MP hits all; old >=180 gate never fired
