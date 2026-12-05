@@ -427,3 +427,22 @@
 - So all eleven stair pairs (1F 1127-1137 <-> 2F 1288-1298) are walked. Still closed: 2F doors 1317/1319/1325 (plates 1344 seen but not connected, 1345/1348 unseen). No story beat yet.
 - Tool lesson: dfs.py from the scratchpad (seen file per run) + `ORDER=` explored 4 new areas in ~3 min each, fights included. Ling'er's heals ate MP (Spirit-Restoring Pills 19 -> 8).
 - Saves s29a/b/c/e, replays ch3_s29a..d.repal, shots shots/s29_*.png (HD: s29_1146room_hd.png).
+
+## Session 30 (2026-12-04/05, Fri night, nobody watching; fast play)
+- Start 1F (1712,472). `goto 1130` wandered west through the 1F north band (fights). Took 1130 -> 2F 1291 pocket by accident (dfs with exits); its lane ends at a dead end near flame 1375. Back to 1F, `goto 1131` -> 2F N band (1152,416).
+- Map analysis (scratchpad comp.py on mm_65): plate 1344's pocket (x672-800, y384-480) is walled on NE/SE by the V-shaped lane and only opens WEST (unseen), where door 1317 (592,440) stands.
+- Walking the V-lane: from (784,488) `goto 1344` started an engine path WEST through the 1404 region to (528,616) (interrupted by a fight); further west (240,632)/(448,528) new zombies 1367/1368/1386.
+  mmpath explore toward (620,430) ended at (752,376) on the upper arm; from there `goto 1344` walked onto the plate (752,424). Door 1317 then open (stood on its cell).
+- West of 1317: (464,504) `nw 8` -> (336,440): plate **1345 (256,384)** found -> stepped -> door **1319** (336,392) open -> `ne 9` -> (480,320): object 1353 "armored skeleton in open coffin" in a sunken pit (shot s30_e.png, HD s30_coffin_hd.png). New chest seen: 1405 (1248,256).
+- `goto 1353`: s65 "Whooo... dares... to wake... this... General...?" -> **BOSS Zombie King** (enemy 75). By hand (bt.py), ~16 rounds:
+  R1-7 Li 349 Exorcist Talisman + Yueru 340 Solitary Sun Finger every round, Ling'er Samadhi 328 / Flame 327, Five-Qi 300 when hurt. It hits ~135 to all three, some rounds twice.
+  R7 Li KO'd (77 HP left after a double hit), Royal Jelly -> Ling'er (+150 HP/MP), Soul Revival 301 + Spirit Renewal 298 on Li; then Yueru KO'd -> Meng Po's Soup. Li out of MP -> plain attacks; won with Li 187, Ling'er 267, Yueru 327, MP ~0 for all.
+  No level-up. $7110 -> $8363. (Victory lines were skipped by tk.py: get them from the replay.)
+- Cutscene -> "General's Tomb - Lower Passage" -> **s59 Blood Pool** (t~2226000; lines partly skipped, recover from replay ch3_s30c):
+  "Ling'er! Yueru!" / Lin Yueru: "What a stench! What kind of hellhole is this?" / Zhao Ling'er: "This huge red pool must be the Blood Pool where the Crimson Demon King lives." /
+  Lin Yueru: "Oh gods, that's disgusting... where did all this blood come from?!" / Li Xiaoyao: "Ugh... it reeks! I can't stand this bloody stench!" / Zhao Ling'er: "So much blood... who knows how many lives this demon has destroyed."
+- Blood Pool: party on a small island (1760,1792); "dark red interlocking" objects 1120-1125 around it. Shot s30_f.png, HD s30_bloodpool_hd.png.
+- Levels (已验证 by `status`): Li L16 exp 2231 (346 HP/255 MP, atk137 def99 dex64 flee81 mag106); Ling'er L14 exp 2043 (360/340, atk83 def86 dex83 flee36 mag191);
+  Yueru L16 exp 1375 (393/217, atk118 def106 dex88 flee63 mag88). Yueru was L15 exp 2322 before s29, so she levelled; exp seems to count inside a level (guess).
+- Tool: pal.py field heals use Li's Qi Heal first (commit 86729ae). mmpath `--go` keeps walking after a scene change (bug, not fixed).
+- Saves s30a (door 1317), s30b (before the coffin), s30c (Blood Pool). Replays ch3_s30a..c.repal. Shots shots/s30_*.png.

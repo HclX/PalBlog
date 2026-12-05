@@ -347,7 +347,9 @@ def fight(send, r):
         if not low: break
         ling = next((p for p in pt if p.get("role_id") == 1 and p["hp"] > 0), None)
         yue = next((p for p in pt if p.get("role_id") == 2 and p["hp"] > 0), None)
-        if len(low) >= 2 and ling and ling["mp"] >= 40: c = f"magic 300 {low[0]['idx']} {ling['idx']}"
+        li = next((p for p in pt if p.get("role_id") == 0 and p["hp"] > 0), None)
+        if li and li["mp"] >= 60: c = f"magic 296 {low[0]['idx']} {li['idx']}"  # s30: Li has MP now; spare Ling'er (the MP bottleneck)
+        elif len(low) >= 2 and ling and ling["mp"] >= 40: c = f"magic 300 {low[0]['idx']} {ling['idx']}"
         elif ling and ling["mp"] >= 10 + 7: c = f"magic 297 {low[0]['idx']} {ling['idx']}"
         elif yue and yue["mp"] >= 18: c = f"magic 298 {low[0]['idx']} {yue['idx']}"
         else: break
