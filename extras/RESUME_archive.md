@@ -1,5 +1,31 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 31 state (2026-12-05, Sat early morning, weekend pacing)
+- Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (1024,1136)**, NW part of the pool, on the ledge with plate 1029. Not paused.
+  Saves: `agent_play_ch3_s31c.json` (here, latest), s31b (same area, right after the DFS sweep), s31a (east, (1344,1520)). Replays ch3_s31a/b.repal.
+- NO EXIT FOUND YET (verified only for the areas walked; the pool is big: event ids 986..1125, many never seen). Don't fight the Crimson Demon King before it shows up anyway.
+- Blood Pool layout (verified by walking / engine goto):
+  * Start island (1760,1792) -> stairs at its W end (engine `goto 1552 1760`, single steps from (1584,1768) were blocked) -> ledge (1488,1720) -> `ne 9` -> bridge `nw 8` -> plateau.
+  * East: plate 996 (1296,1432) pressed; pillar row 1033/1035/1036 walkable, 1037/1038 not; red tile 1115 (1584,1320) blocks the foot of stairs going NE (talk/search on it = nothing).
+    Stairs SE from (1632,1408) loop back to the bridge plateau. Stone row 986-991 (987 missing) + chest 1081 (1424,1640) on a block: not connected from the ledge.
+  * West/North (found by dfs.py: 262 cells, x192..1344, y1024..1584, done=True): from (1344,1520) a long way W and N. Plates 1029 (992,1136) and 1024 (976,1224) pressed.
+    Two pillar rows lead E to other ledges: upper 1015/1020/1025/1030 (toward zombie NPC 1065 + blue flame 1064), lower 1016/1021 (toward a ledge with an UNPRESSED plate).
+    Each row now shows 1 low stone + 2 tall pillars (shots s31_r1/r2, s31_pillars2_hd); after plates the count of tall ones went up, so plates RAISE pillars (猜测: tall = bridge at ledge height).
+    Re-stepping a pressed plate changed nothing visible (one-shot, like the tomb; 猜测).
+  * Red "interlocking" tiles 1114/1115/1120-1125: same region per engine ("could not reach", not "different region") but blocked; trigger unknown.
+  * Plates not reached: 993 (W of the first ledge, ~(1376,1720)?), 1019 (1344,1280), 1040 (1552,1256, behind red tile 1115), the one on the lower-row ledge. Lead: id blocks of 5 (1015..1034) look like row/plate groups.
+- Random encounters here: White Impermanence x2 + Ghost Lantern. Won in ONE round twice: Li Wind Spirit Talisman (item 67), Ling'er Samadhi Fire 328 (16 MP), Yueru item 67.
+- Supplies: Li 327/346 (95%) 0/255 MP, Ling'er 372/372 (100%) 311/353 MP (88%, L15 level-up refilled her), Yueru 372/393 (95%) 16/217 MP (7%).
+  Bag: Spirit-Restoring Pill x5, Marching Pill x12, Meng Po's Soup x6, Soul-Reviving Incense x1, Realgar x5, Nine-Node Calamus x3, Cleansing Talisman x2, Ghost Wither Vine x2,
+  Wind Spirit Talisman x10, Star-Draining Claw x2, Plum Blossom Dart x2, Soul-Forgetting Flower x2, Silver Needle x4. $8531. Nearest restock: A-Bao (s52), no way back found.
+- Level-up: Ling'er L14 exp 2043 -> L15 exp 9 (exp counts inside the level: verified). HP 360->372, MP 340->353; stats now atk87 def88 dex85 flee38 mag195.
+- Lessons: single steps and `walk=` miss diagonal ledges here; dfs.py found the whole west part in 5 min. `goto <plate>` re-steps a plate if its path crosses it.
+  Chinese names for items/skills are now in tools/maps/items.md and skills.md (lang hans).
+- Standing instructions (main agent): weekends GUI + watchable pacing (tk.py), weekdays fast; supplies first; restock at A-Bao if there is a way out; do NOT start the Crimson Demon King
+  underpowered: before any boss everyone full HP/MP, save, plan by hand (bt.py), use the throwables (Star-Draining Claw 180 drain, Plum Blossom Dart 90, Wind Spirit Talisman).
+  If there's no way out and supplies are low, stop and report instead of forcing the boss. PR against main, scrub.py first. Don't touch the PalBlog-blog worktree or _posts.
+
+
 ## Session 28 state (2026-12-04, Fri night, nobody watching)
 - Game RUNNING on 9999 (GUI, muted), explore, s60 tomb 1F (288,864), NW dead end by the 1133 stairs landing. Not paused.
   Saves: `agent_play_ch3_s28b.json` (1F (288,864), same spot, latest), s28a (2F (720,920), west region). Replays ch3_s28a..c.repal.
