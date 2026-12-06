@@ -1,5 +1,32 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 42 state (2026-12-05, Sat evening, weekend pacing) -- LING'ER L18 = FULL MP AGAIN; CAVE 2 IS A TUNNEL LOOP; PUSHING INTO GHOSTSHADOW CAVE 1
+- Game RUNNING on 9999 (GUI, muted), explore, **s71 Ghostshadow Mt. - Cave 1 (864,832)** (a ridge dead end west of the cave's middle). Not paused.
+  Saves: `agent_play_ch3_s43g.json` (here, latest); s42d (s68 by tree 1436), s42c (Cave 2 by exit 1474), s42b (s68 by tree 1436, before Cave 2), s42a (= s41b spot).
+  Launch with `--save ~/Projects/test/blog/agent_play_ch3_s43g.json`. Replays ch3_s42a/b.repal. Shots shots/s42_*.png.
+- Gear (已验证 by equip + status): Ling'er now wields Maiden's Twin Swords (ATK 96->82, strikes twice, DEF+5; damage gain is a GUESS, check hit numbers).
+  Chainmail is worse than Li's Arhat Robe (+3 DEF, -10 AGI/MAG/LUK); Long Whip (ATK+20 AGI+20) beats the Yue Maiden Sword for Yueru. Nothing else in the bag is an upgrade. items.md updated.
+- Tools: scan-time fights (fight(auto=True) from dfs/nav/go/path) are plain attacks now (Li 296 on a low hero; Ling'er only Five-Qi on 2+ low or Purify; PAL_SCANFULL=1 = old).
+  goalwalk.py AVOID="x,y;..." keeps it off exit cells (1 cell). goalwalk still walks into exits whose trigger is a neighbour cell: list the exit cell AND the cell you arrive on.
+  `goto` was refused by the permission classifier even for a 2-step exit entry: enter exits with single steps.
+- Map (已验证 by walking): Earth Spirit Pearl (use 267) in s70 -> s68 ledge (1696,1728). Ledge -> path west along its foot to (1344,1536) -> north to the fork (1488,1256) (dfs seen file is scratch only).
+  1436 (1664,1216) -> **s72 Guiyin Mountain - Cave 2** (1568,1712): ridges, monsters 1475-1479 (Honeybees, soldier packs, 3 Spearmen = ~200 HP on Ling'er), chest **1480 (912,1320) on an upper ridge, not reached**.
+  Cave 2 exit **1474 (384,1328)** -> s68 (992,672): a NEW small raised pocket NW of the trail, tree door 1437 (944,648) back into Cave 2, and new exit **1441 tree hole (848,872) on the ground BELOW the pocket** (not reachable from the pocket; dead end at (1024,832)).
+  1441 probably joins the lower trail near 1440 (1376,900): a boxed goalwalk west from the fork walked into 1434 instead (s71).
+  s71 Ghostshadow Cave 1: entry (1120,1056) exit 1464 (1168,1080); ridges NW; soldier packs + Green Viper/Chrysalis respawn and chase (5 fights in a row); chest **1472 (1184,656)** not reachable from (1296,728);
+  west of x=900 at (880,824) is a dead end (screen shows a lower ridge SW, steps blocked). Unexplored: the north/upper ridges.
+- Fights s42: 11 won, none lost. Ling'er reached L18 (full refill).
+- Supplies: Li L19 328/396 (83%) 106/282 MP (38%), Ling'er L18 267/410 (65%) **342/382 MP (90%)**, Yueru L19 363/440 (83%) 212/248 MP (85%). HP ~78%, healer MP fine.
+  Bag unchanged: Spirit-Restoring Pill x2, Royal Jelly x1 (KEEP for right before a boss), Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Cleansing Talisman x3, Realgar x5,
+  Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4, Puppet Bug x2, Beehive x1. $19464. Restock: none known (field heals: Ling'er 300 = 300 HP all for 40 MP; Yueru 298).
+- Next: (a) s71: explore the north/upper ridges for its other exits (ids 1465-1471: 1465/1467/1471 unseen = exits or monsters); (b) or reach 1441 from the lower trail (west of 1440); (c) Cave 3 via 1440 (s74) also unexplored past the entrance.
+- Standing instructions (main agent, s42, carry on): 老邢 chose PUSH FORWARD into the Guiyin caves (main story), don't hunt for the way back to s55 for now. Follow whichever cave leads on in the story.
+  Keep the 2 Spirit-Restoring Pills + the Royal Jelly for right before a boss. Before a suspected boss (Baiyue elder / Mengci area): top up with them, SAVE, fight by hand. Max 3 losses.
+  Retreat rule: if the party gets into real trouble (healers dry and HP falling), stop pushing, save in a safe spot, and report; fallback = scan Cave 1 (s70) west/south for exit 1456 back to s55 and look for a shop in Black Water town.
+  Scan fights: plain attacks only (pal.py does this now); Ling'er's MP only for Five-Qi or curing poison. Weekends GUI + watchable pacing (think captions, tk.py for dialogue), weekdays headless + fast; mute GUI (mute.sh).
+  NO goto for travel (single steps / route.py / dfs.py TRYALL=1 BOX=... / goalwalk.py with BOX+AVOID / seenwalk.py). One load at session start only. No walkthrough lookups. Never load the release's shipped saves.
+  save/replay-export relative names. Wrap up with scrub.py; PR against main.
+
 ## Session 41 state (2026-12-05, Sat, weekend pacing) -- NO RESTOCK FOUND; s68 IS A HUB OF CAVES; CAVE 1 ENTRANCE STILL CUT OFF
 - NEW RELEASE v0.6.10 (installed at ~/Projects/test/repal-linux-x86_64; old build in repal-linux-x86_64-v0.6.9). Fixes the s68 off-map walk (RePal#57) and the pause/resume hangs (#53/#54).
   Collision changed: s68 cliff edges now block correctly (verified s41: `se`/`ne` at the ledge edge (1792,1776) read 0 and are blocked).
@@ -743,4 +770,3 @@ Older session states (1–18): blog/RESUME_archive.md. Read only when a lead the
   single steps / route.py / dfs.py TRYALL=1 BOX=...; supplies first; Bone-Piercing Nail + Spirit-Restoring Pills saved for the Crimson Demon King. Before the boss: everyone full,
   save, plan by hand (bt.py); if he appears while weak, stop and report. save/replay-export relative names. CHAPTER_END if the Demon King falls or we leave the Blood Pool.
   PR against main; scrub.py first. 老邢 approved s37 as ONE session on the red-tile leads; s37 found new ground, so the main agent decides with him what next.
-
