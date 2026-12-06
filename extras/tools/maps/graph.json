@@ -497,6 +497,76 @@
 "to_name": "Ghostshadow Mt. - Cave 2",
 "x": 1152,
 "y": 1184
+},
+"74:@480,1184": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 896,
+"y": 896,
+"note": "s74 SW exit -> s68 lower ground by tree hole 1441 (s43 goalwalk; exit id not logged, position approx)"
+},
+"68:1441": {
+"to": 74,
+"to_name": "Ghostshadow Mt. - Cave 3",
+"x": 480,
+"y": 1184,
+"note": "tree hole 1441 -> s74 SW exit area (reverse of the s43 link; arrival approx, not walked)"
+},
+"73:@far": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 352,
+"y": 816,
+"note": "s73 Cave 2 far (NW) exit -> s68 far west by tree 1439 (s43 goalwalk; exit id/position not logged)"
+},
+"68:1439": {
+"to": 73,
+"to_name": "Ghostshadow Mt. - Cave 2",
+"x": 0,
+"y": 0,
+"note": "tree 1439 -> s73 far exit (reverse, not walked; arrival unknown)"
+},
+"68:@352,816>69": {
+"to": 69,
+"to_name": "Guiyin Altar - Outer Courtyard",
+"x": 544,
+"y": 1840,
+"note": "s68 far west grass path NE -> s69 courtyard (s43 goalwalk, walked)"
+},
+"69:1446": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 352,
+"y": 816,
+"note": "s69 courtyard exit 1446 (496,1880) = way back to s68 far west (approx)"
+},
+"69:1448": {
+"to": 76,
+"to_name": "Guiyin Altar - Main Hall",
+"x": 768,
+"y": 1776,
+"note": "s69 courtyard exit 1448 (1232,712) -> s76 Main Hall entrance (s43 walked; id seen s44)"
+},
+"76:@1072,1856": {
+"to": 69,
+"to_name": "Guiyin Altar - Outer Courtyard",
+"x": 1344,
+"y": 848,
+"note": "s76 Main Hall south-east lane exit (~(1072,1856), cf.py sw from (1152,1808)) -> s69 by exit 1447 (s44, walked)"
+},
+"69:1447": {
+"to": 76,
+"to_name": "Guiyin Altar - Main Hall",
+"x": 1072,
+"y": 1840,
+"note": "s69 exit 1447 (1424,808) -> probably the Main Hall south-east lane (reverse of the s44 link, GUESS, not walked)"
+},
+"76:1502": {
+"to": 69,
+"to_name": "Guiyin Altar - Outer Courtyard",
+"x": 1232,
+"y": 736,
+"note": "Main Hall entrance exit 1502 (720,1800) -> s69 courtyard (approx)"
 }
 },
 "exits": {
@@ -878,6 +948,10 @@
 "1446": [
 496,
 1880
+],
+"1447": [
+1424,
+808
 ]
 },
 "76": {
