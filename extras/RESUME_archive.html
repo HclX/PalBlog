@@ -46,6 +46,35 @@
   <div class="post-content">
     <h1 id="resume-archive-session-states-122-moved-out-of-resumemd-on-2026-12-04-to-keep-agent-spawns-cheap">RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)</h1>
 
+<h2 id="session-41-state-2026-12-05-sat-weekend-pacing--no-restock-found-s68-is-a-hub-of-caves-cave-1-entrance-still-cut-off">Session 41 state (2026-12-05, Sat, weekend pacing) – NO RESTOCK FOUND; s68 IS A HUB OF CAVES; CAVE 1 ENTRANCE STILL CUT OFF</h2>
+<ul>
+  <li>NEW RELEASE v0.6.10 (installed at ~/Projects/test/repal-linux-x86_64; old build in repal-linux-x86_64-v0.6.9). Fixes the s68 off-map walk (RePal#57) and the pause/resume hangs (#53/#54).
+Collision changed: s68 cliff edges now block correctly (verified s41: <code class="language-plaintext highlighter-rouge">se</code>/<code class="language-plaintext highlighter-rouge">ne</code> at the ledge edge (1792,1776) read 0 and are blocked).
+<strong>NEVER load the ready-made saves shipped in the release folder (saves/ch3, ch4 …): they skip play.</strong>
+S40's end position (off-map in s68) is ABANDONED (老邢: can't get back on the new build). S41 started from s39e (the session's one load, done by the main agent); S40's 3 fights are lost.</li>
+  <li>Game RUNNING on 9999 (GUI, muted), explore, <strong>s70 Guiyin Mountain - Cave 1 (1200,408)</strong> (north pocket). Not paused.
+Saves: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s41b.json</code> (here, latest), s41a (= s39e position, Cave 1 (1296,888), before the pearl). Launch with <code class="language-plaintext highlighter-rouge">--save ~/Projects/test/blog/agent_play_ch3_s41b.json</code>.
+Replays ch3<em>s41a/b.repal. Shots shots/s41</em><em>.png (outer1-16 = the s68 trail, c3</em> = Ghostshadow Cave 3, gc1 = Ghostshadow Cave 1 ambush, c1* = Guiyin Cave 1).</li>
+  <li>s68 Guiyin Mountain - Outer Path (已验证, walked with single steps + boxed goalwalk): ledge by the cave tree (1696,1728) -&gt; sw/nw down a stone path -&gt; north through tall grass -&gt; fork (1520,1224).
+Exits: 1433 cave tree -&gt; s70 Cave 1 (1536,992); 1434 (1360,1144) -&gt; s71 Ghostshadow Mt. - Cave 1 (1120,1056) (soldier ambush at the door);
+1440 (hollow tree, ~(1376,900)) -&gt; s74 Ghostshadow Mt. - Cave 3 (608,1584) (chest-like boxes there are scenery: walk-through, search = nothing);
+1436 (1664,1216) hollow tree, NOT entered (another cave, guess). East edge of the trail = map edge. No village, no NPCs, no shop: the Outer Path is a hub of caves.</li>
+  <li>s70 Cave 1: the s55 side exit is <strong>1456 (1680,744)</strong>, still UNEXPLORED (graph: 1455 (1584,1032) is the one to s68; S40's "1455/1456" lumped them). Getting to 1456 failed:
+goalwalk boxed x900-1820 y600-1010 exhausted; dfs TRYALL sweep 1 (BOX 500,350,1900,1100) covered 229 cells, nearest to 1456 = (1488,856) (ravine below a ledge);
+sweep 2 (BOX 900,60,1950,820) = a closed pocket x896-1296 y328-544 that opens only WEST (x&lt;900). The entrance ledge must connect from the far west (x&lt;500) or the south (y&gt;1100): next sweep there (sweep 1's BOX CLIP list: (496,600..664) sw/nw open).
+Soldiers respawn when you re-enter the scene (Bandit/Blademan/Arhat ~10 HP lost total; Miao Brawler x2+Burly ~80 HP each). Wasp 1457 = Honeybee x3 (trivial).</li>
+  <li>Fights s41: 7 won, none lost. Yueru reached L19 (full refill). dfs auto-fights cost Ling'er 40 MP (frugal mode still cast something): next time sweep with PAL_FIGHT unset? (dfs passes auto=True).</li>
+  <li>Supplies: Li L19 296/396 (75%) 106/282 MP (38%), Ling'er L17 351/398 (88%) <strong>29/372 MP (8%)</strong>, Yueru L19 439/440 (100%) 248/248 MP (100%). HP ~88%, Ling'er's MP far under 40%.
+Bag: Spirit-Restoring Pill x2, Royal Jelly x1, Guanyin Talisman x1, Marching Pill x0, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Beehive x1, Cleansing Talisman x3, Realgar x5,
+Nine-Node Calamus x3, Garlic x1, Sea Salt x1, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4, Puppet Bug x2, Putrid Flesh x20, Soul-Forgetting Flower x2. Unequipped gear in the bag
+(Maiden's Twin Swords, Azure Silk Ribbon, Chainmail, Iron Bracers …): check with <code class="language-plaintext highlighter-rouge">status</code> whether any is an upgrade (not done). $18038.
+Restock: NONE reachable so far. Leads (unchanged): s61 Black Water exits 1203 (912,664) / 1204 (528,520), s49 White River exits 805 (624,1304) / 806 (1072,1256): all behind Cave 1 exit 1456 -&gt; s55.</li>
+  <li>Standing instructions (main agent, s41, carry on): supplies first. Find a rest/shop by LOOKING (screenshots); don't push deep below the 40% line; small packs: plain attacks; before a suspected boss: top up, SAVE, fight by hand.
+If no rest or shop is reachable, stop and report NEED_LAOXING. Weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh). NO goto for travel (only to enter a target &lt;=3 steps away);
+single steps / route.py / dfs.py TRYALL=1 BOX=… / goalwalk.py with BOX (goalwalk walks into exits: keep exits out of the box). One load at session start only; max 3 losses then stop. No walkthrough lookups.
+Never load the release's shipped saves. save/replay-export relative names. Wrap up with scrub.py; PR against main.</li>
+</ul>
+
 <h2 id="session-40-state-2026-12-05-sat-weekend-pacing--stopped-early-老邢-said-stop-stuck-on-a-cliff-face-in-s68-position-abandoned-in-s41-v0610-cant-return-there-s40-save-is-history-only">Session 40 state (2026-12-05, Sat, weekend pacing) – STOPPED EARLY (老邢 said stop), STUCK ON A CLIFF FACE IN s68 [POSITION ABANDONED in s41: v0.6.10 can't return there; s40 save is history only]</h2>
 <ul>
   <li>Game RUNNING on 9999 (GUI, muted), explore, <strong>s68 Guiyin Mountain - Outer Path (2032,1768)</strong>. Not paused.
