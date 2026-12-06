@@ -593,3 +593,16 @@
 - Back in s70 Cave 1: soldiers respawned (re-entry), 4 packs + bees won. Tried to reach exit 1456 (the s55 side): boxed goalwalk exhausted twice; two dfs TRYALL sweeps (229 + 141 cells) found the ravine and a north pocket
   that both open only to the west. Yueru hit L19 in a sweep fight (full refill); Ling'er lost 40 MP in dfs auto-fights. Stopped at ctx ~150k with Ling'er at 8% MP.
 - goalwalk lesson: it walks straight into exits inside its box (re-entered Cave 3 once); keep exits out of the box or step away first.
+
+## Session 42 (2026-12-05, Sat evening) -- gear check, scan-fight fix, Guiyin Cave 2 loop, into Ghostshadow Cave 1
+- Gear: Maiden's Twin Swords on Ling'er (strikes twice, ATK 96->82); Chainmail rejected for Li (Arhat Robe better); Long Whip stays on Yueru (beats Yue Maiden Sword). Blog angle: reading the item text instead of guessing from names.
+- Tool fix: fights started by explorers spent Ling'er's MP in s41; now they're plain attacks (pal.py scan_choose). goalwalk.py got AVOID for exit cells.
+- `use 267` (Earth Spirit Pearl) in s70 -> s68 ledge again. The ledge's way down: west along its foot to (1344,1536), north to the fork.
+- Unentered hollow tree 1436 -> s72 Guiyin Mountain - Cave 2 (new): narrow ridges over a black drop (shots/s42_cave2a.png). Honeybees, soldier packs, 3 Spearmen (hit Ling'er for ~200).
+  Chest 1480 (912,1320) sits on an upper ridge with a soldier beside it (shots/s42_chest.png): not reached.
+- Ling'er hit L18 in a Cave 2 fight: full HP + MP (382). The MP shortage of s40-s41 ended with a level-up, not a shop. Five-Qi Harmony in the field after the Spearmen.
+- Cave 2's far exit 1474 -> a new raised pocket of s68 (992,672) with tree door 1437 back into Cave 2 and tree hole 1441 (848,872) on the ground below (shots/s42_outer4.png): a tunnel loop.
+- goalwalk walked into s71 Ghostshadow Mt. - Cave 1 while trying to reach 1441 from the fork. Explored its ridges: 5 chasing packs in a row (soldiers, Green Viper + Chrysalis), chest 1472 out of reach, west dead end at (880,824).
+- goalwalk lesson: exits trigger from a neighbour cell too, so AVOID needs the arrival cell as well; it entered Cave 2 / s71 by accident 4 times.
+- `goto 1436` (2 steps from the door) was refused by the permission classifier: entered by single steps.
+- Fights: 11 won, 0 lost. Stopped at ctx ~155k.

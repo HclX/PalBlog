@@ -1,5 +1,29 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 40 state (2026-12-05, Sat, weekend pacing) -- STOPPED EARLY (老邢 said stop), STUCK ON A CLIFF FACE IN s68 [POSITION ABANDONED in s41: v0.6.10 can't return there; s40 save is history only]
+- Game RUNNING on 9999 (GUI, muted), explore, **s68 Guiyin Mountain - Outer Path (2032,1768)**. Not paused.
+  Save: `agent_play_ch3_s40_stop.json` (here, latest). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s40_stop.json`. Replay ch3_s40a.repal. Shots shots/s40_outer*.png.
+  **Position is NOT fair ground**: goalwalk.py (unboxed) walked the party onto the cliff face below the ledge (map collision marks the cliff walkable, like RePal#47).
+  First job: get back to the grass ledge by the cave tree (exit 1433 at (1648,1704); the ledge runs (1696,1728) -> se to (1792,1776) -> sw). Here only `sw` is open.
+  Option: the session-start `load` of s39e (Cave 1, (1296,888)) is cleaner but loses s40's 3 fights (only EXP/$; nothing story).
+- DONE (已验证): Cave 1 exit 1456/1455 (by the tree trunk) leads ONWARD to s68 Outer Path (1696,1728), not back to s55 (s39's note was wrong).
+  `use 267` (Earth Spirit Pearl) inside Cave 1 puts you at s68 (1696,1728) = the "dungeon exit" is the Outer Path. On the cliff it did nothing (dialog only).
+  So the way back to s55/s54 from Cave 1 is still unknown: the s55 entry point (1632,720) area; look for its exit there (not 1456).
+- Fights (已验证): Miao Brawler x2 + Burly Miao = ~165 HP lost per hero with plain attacks; Twin-Hook Bandit + Blademan + Iron-Leg Arhat; Honeybee x3 (Beehive drop).
+  Flee failed 2/2 vs the Bandit pack. Li's Qi Heal 296 heals ~75 in battle but ~225 in the field on Ling'er (scales?).
+  New tool tools/hb.py PRI [LOW] (turn-aware: focus fire, Li 296 / Ling'er 297 heals). bt.py replies show the OLD state: commands landed on other heroes.
+- Supplies: Li L19 284/396 (72%) 70/282 MP (25%), Ling'er L17 395/398 (99%) **49/372 MP (13%)**, Yueru L18 360/426 (85%) **20/235 MP (9%)**. HP ~85%, healer MP far under 40%.
+  Bag: Spirit-Restoring Pill x2, Royal Jelly x1, Guanyin Talisman x1, Marching Pill x0, Beehive x2, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Puppet Bug x2,
+  Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $17449.
+  Restock: STILL NONE FOUND. Unchecked leads: Blackwater Town s61 exits 1203 (912,664) / 1204 (528,520) UNEXPLORED; White River s49 exits 805 (624,1304) / 806 (1072,1256) UNEXPLORED.
+- Standing instructions (main agent, s40, carry on): supplies are the problem. 1) Don't push deep into the cave below the 40% line. First find a rest (inn, MP refill counts) or shop by LOOKING
+  (screenshots, map): Blackwater Town (s61 exits 1203/1204) and White River (805/806). If far, still go: walking back is cheap, a wipe isn't (retro: s18-s24 supply death spiral).
+  2) Restock Spirit-Restoring/Marching Pills, antidotes, herbs; write a real Supplies line. 3) Then back through the Guiyin pass into the cave, follow the story (Baiyue elder, Mengci).
+  Before a suspected boss: top up, SAVE, fight by hand. Small packs of 2-3: normal attacks, no Ten Thousand Swords (~125 MP). If no rest/shop exists anywhere reachable: stop, report NEED_LAOXING.
+  Weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away); single steps / route.py /
+  dfs.py TRYALL=1 BOX=... / goalwalk.py ONLY with BOX=x0,y0,x1,y1 (and check shots: cliffs can read walkable). Max 3 losses then stop. No walkthrough lookups. save/replay-export relative names.
+  Wrap up with scrub.py (also checks .py: no hardcoded home paths, import pauseguard relative to __file__); PR against main.
+
 ## Session 39 state (2026-12-05, Sat, weekend pacing) -- OUT OF THE BLOOD POOL, INTO GUIYIN CAVE 1
 - Game RUNNING on 9999 (GUI, muted), explore, **s70 Guiyin Mountain - Cave 1 (1296,888)** (new dungeon). Not paused.
   Saves: `agent_play_ch3_s39e.json` (here, latest), s39d (s55 by the Miao gate, after the gate fight), s39c (White River rice shop), s39b (clinic, after Han's lines), s39a (Blood Pool, before the pearl).

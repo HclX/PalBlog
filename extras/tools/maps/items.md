@@ -26,11 +26,11 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 152 | Puppet Bug | 2 | battle/field | ally | Used by western shamans to animate corpses. Lets a fallen ally keep attacking for 9 turns. | s59 skull 1053 (s38) | boss: KO'd ally keeps attacking 9 turns |
 | 153 | Plum Blossom Dart | 2 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
 | 158 | Star-Draining Claw | 2 | battle/throw | enemy | An iron claw strung with Spirit Gu silk. Drains 180 HP from an enemy. | ? |  |
-| 170 | Maiden's Twin Swords | 1 | equip s3 by [1] | enemy | Foot-long twin swords suited for women. Strikes twice. ATK +8, DEF +5. | ? |  |
+| 173 | Yue Maiden Sword | 1 | equip s3 by [1, 2] | enemy | A slender blade just two fingers wide, crafted for women. ATK +22, AGI +8. | ? | Ling'er's old weapon (ATK+22 AGI+8); s42 swapped for Twin Swords (single hit) |
 | 197 | Azure Silk Ribbon | 1 | equip s0 by [1, 2, 4] | none | A hair ribbon woven from pale azure silk. DEF+2 | ? |  |
 | 199 | Silver Hairpin | 1 | equip s0 by [1, 2, 4] | none | A hairpin crafted from pure silver. DEF+5 | ? |  |
 | 210 | Silk Garment | 2 | equip s2 by [1, 2, 3, 4] | none | Spun from fine silkworm thread—light, soft, and airy. DEF+3 AGI+4 | ? |  |
-| 211 | Chainmail | 1 | equip s2 by [0] | none | Protective armor linked together from iron rings. DEF+13 AGI-10 | ? |  |
+| 211 | Chainmail | 1 | equip s2 by [0] | none | Protective armor linked together from iron rings. DEF+13 AGI-10 | ? | s42: tried on Li: DEF+3 net vs Arhat Robe but AGI/MAG/LUK -10: kept the Robe |
 | 225 | Cloak | 2 | equip s1 by [0, 2] | none | A simple sleeveless, collarless traveling cloak. DEF+2 | ? |  |
 | 237 | Cloth Boots | 1 | equip s4 by [0, 1, 2] | none | High boots sewn from sturdy coarse cloth. DEF+3 AGI+2 | ? |  |
 | 238 | Embroidered Shoes | 2 | equip s4 by [1, 2] | none | Silk satin slippers embroidered with dragon-and-phoenix blossoms. DEF+4 | ? |  |
@@ -45,12 +45,13 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 99 | Hemostatic Herb | 0 | battle/field | ally | Chew and press onto a wound to stop bleeding quickly. HP +50. | ? |  |
 | 100 | Marching Pill | 0 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
 | 155 | Bone-Piercing Nail | 0 | battle/throw | enemy | A razor-sharp three-inch iron needle. Enemy HP -250. | s59 chest 1083 (s32) | boss throw: 250 dmg |
+| 170 | Maiden's Twin Swords | 0 | equip s3 by [1] | enemy | Foot-long twin swords suited for women. Strikes twice. ATK +8, DEF +5. | ? | s42: equipped on Ling'er (ATK 96->82 but strikes twice; DEF+5). Guess: better for her plain swings in frugal mode; check damage |
 | 239 | Iron-Soled Boots | 0 | equip s4 by [0, 1, 2] | none | Heavier than cloth boots, reinforced with iron plates in the soles. DEF+6 | ? |  |
 | 248 | Scented Sachet | 0 | equip s5 by [0, 1, 2, 4] | none | A fragrant pouch of wood shavings and incense, worn to ward off evil. MAG+8 LUK+9 Poison Res+20% | ? | Poison Res +20%, slot 5. Tomb zombies poison every hit |
 
 Equipped:
 - Li Xiaoyao: s0 Leather Cap#201, s1 Pauldrons#226, s2 Arhat Robe#214, s3 Red-Tassel Saber#172, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
-- Zhao Ling'er: s0 Silver Hairpin#199, s2 Rattan Armor#209, s3 Yue Maiden Sword#173, s4 Embroidered Shoes#238, s5 Jade Buddha Pearl#274
+- Zhao Ling'er: s0 Silver Hairpin#199, s2 Rattan Armor#209, s3 Maiden's Twin Swords#170, s4 Embroidered Shoes#238, s5 Jade Buddha Pearl#274
 - Lin Yueru: s0 Silver Hairpin#199, s1 Heartguard Mirror#228, s2 Rattan Armor#209, s3 Long Whip#163, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
 
 <!-- hand-written below: kept by kb.py -->

@@ -443,6 +443,36 @@
 "to_name": "Guiyin Mountain - Cave 1",
 "x": 1536,
 "y": 992
+},
+"70:@1200,408": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 1696,
+"y": 1728
+},
+"68:1436": {
+"to": 72,
+"to_name": "Guiyin Mountain - Cave 2",
+"x": 1568,
+"y": 1712
+},
+"72:1474": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 992,
+"y": 672
+},
+"68:1437": {
+"to": 72,
+"to_name": "Guiyin Mountain - Cave 2",
+"x": 320,
+"y": 1296
+},
+"72:1473": {
+"to": 68,
+"to_name": "Guiyin Mountain - Outer Path",
+"x": 1696,
+"y": 1232
 }
 },
 "exits": {
@@ -766,6 +796,14 @@
 "1440": [
 1328,
 904
+],
+"1437": [
+944,
+648
+],
+"1441": [
+848,
+872
 ]
 },
 "74": {
@@ -778,6 +816,16 @@
 "1464": [
 1168,
 1080
+]
+},
+"72": {
+"1473": [
+1616,
+1736
+],
+"1474": [
+384,
+1328
 ]
 }
 },
@@ -806,7 +854,8 @@
 "70": "Guiyin Mountain - Cave 1",
 "68": "Guiyin Mountain - Outer Path",
 "74": "Ghostshadow Mt. - Cave 3",
-"71": "Ghostshadow Mt. - Cave 1"
+"71": "Ghostshadow Mt. - Cave 1",
+"72": "Guiyin Mountain - Cave 2"
 },
 "notes": {
 "41": [
