@@ -1,5 +1,5 @@
 # goalwalk.py X Y SCENE: goal-directed walk (unvisited cell nearest the goal first, backtrack via stack), single steps only, 105 s cap; stops on battle/dialog/scene change.
-# BOX=x0,y0,x1,y1 keeps it inside a box, AVOID="x,y;x,y" keeps it 2 cells off those exits, CAP=seconds (s40: unboxed, it wandered over a cliff face the map marks walkable).
+# BOX=x0,y0,x1,y1 keeps it inside a box, AVOID="x,y;x,y" keeps it off those exit cells (1 cell), CAP=seconds (s40: unboxed, it wandered over a cliff face the map marks walkable).
 # Why (s39): mmpath had no stitched path on the s55 zigzag trail and the s70 cave; this got through with plain steps.
 import json,socket,time,sys
 import os as _o; sys.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard
@@ -12,7 +12,7 @@ BOX=[int(v) for v in _o.environ["BOX"].split(",")] if _o.environ.get("BOX") else
 CAP=float(_o.environ.get("CAP","105"))
 AV=[tuple(int(v) for v in c.split(",")) for c in _o.environ.get("AVOID","").split(";") if c]  # s42: exit spots to keep away from
 def inbox(n):
-    if any(abs(n[0]-a[0])<=32 and abs(n[1]-a[1])<=16 for a in AV): return False
+    if any(abs(n[0]-a[0])<=16 and abs(n[1]-a[1])<=8 for a in AV): return False
     return not BOX or (BOX[0]<=n[0]<=BOX[2] and BOX[1]<=n[1]<=BOX[3])
 def pos():
     r=q("look"); return r,(r["party"][0]["x"],r["party"][0]["y"])
