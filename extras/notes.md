@@ -616,3 +616,18 @@
   Banners reading 鬼阴坛 at the gate (shot s43_u, s69 ~t488000). Courtyard: SE branch = cliff edge; N branch -> s76 Guiyin Altar - Main Hall (brick wall maze, shots s43_hall1/2).
 - Lesson: goalwalk BOX edges again: a box at x>=900 said "exhausted" while the lane to the north ledge started at x 864-896. Same as s36/s37: set the box 2+ cells beyond the area.
 - Lesson: goalwalk doesn't log exits to graph.json, so the s74/s73/s68->s69/s69->s76 links are only in RESUME/notes.
+
+## Session 44 (2026-12-05, Sat night, PLAYER-S44, weekend pacing, GUI muted)
+- Start: reused the running game, s76 Guiyin Altar - Main Hall (928,1696), save ch3_s43g.
+- The Main Hall minimap draws walls, but mmpath explore said "no frontier left" after one short corridor (its stitched windows are too small here). Switched to cf.py by hand, then bounded dfs.py TRYALL sweeps (said so in a think caption).
+- Fights in the hall: Miao Brawler x2, Spearman x3 (Ling'er Samadhi Fire 328 + Yueru Sword-Qi Finger 337 cleared it in 2 rounds), then in sweeps: Twin-Hook Bandit/Blademan/Iron-Leg Arhat, Burly Miao/Miao Spearman, Sword/Hammer Bodyguards, Dart Assassin packs. None lost.
+- Lesson: scan-time auto-fights spent Li's last 60 MP on Qi Heal (64 -> 4). Set PAL_FRUGAL or keep sweeps short when a hero's MP must be saved.
+- Hall objects (dfs events): chests 1554 (336,1128), 1555 (1152,960), 1556 (1088,1088), 1557 (1664,1040), 1558 (1696,1024); open chest 1553 (1584,1256); sword on ground 1561 (1152,1104); soldiers 1505-1512 (wandering packs); ~30 torches.
+- Level-ups from the hall's respawning soldier packs: Li L20 (learned #311 Celestial Battle Qi = 天罡战气, buffs weapon ATK 7 turns; full MP refill), Ling'er L19 and Yueru L20 (full refill). Shot shots/levelup_Zhao_Lin_223324.png.
+- Hall soldiers (bearded soldier NPCs 1504-1513) RESPAWN and chase: ~25 fights this session, all won. Packs: Bodyguards (Sword/Hammer) + Dart Assassin are the tankiest; Li Myriad Swords 346 + Yueru Sword-Qi Finger 337 kills a 3-pack in 2 rounds.
+- Chests: 1555 Wound Salve, 1556 (Spirit-Restoring Pill), sword on the floor 1561 = Monk's Precept Blade (Li ATK 155->172), 1557 Plum-Blossom Dart, 1558 Star-Draining Lock, 1553 "open chest overflowing" = Warrior Cloak (Li DEF 109->119). 1556/1553 were guarded/ambushed by Spearmen. Not opened: 1554 (336,1128) west, 1559 (1760,624) NE.
+- Hall map (dfs seen cells, ~1030): x 208..1808, y 208..1800. Lanes: entrance (720,1800) -> N corridor -> NE; a SE lane from (1280,1424) se to (1600,1584), then sw/se down to (1152,1808) -> sw -> EXIT at ~(1072,1856) -> s69 courtyard (1344,848), right by exit 1447. So the hall has two doors, both to the courtyard (1448 = main door, 1447 = side door). No third exit found. No story event, no boss.
+- Courtyard s69: exits 1446 (496,1880) back to s68, 1447 (1424,808), 1448 (1232,712); bush 1454. Unseen s69 ids 1442-1445, 1449-1453 (could be exits/objects in the NW part).
+- Unseen s76 ids: 1503 (right after entrance exit 1502: likely another exit, GUESS), 1514/1515, 1528, 1532-1534, 1539, 1560. Unexplored hall parts: far north (torch 1519 at (1296,168)), NE corner (chest 1559), west end (chest 1554).
+- No story dialogue this session (nothing to quote).
+- STOP: the coordinator stopped the session mid-courtyard because 老邢 wants to play himself. Saved agent_play_ch3_s44_stop.json at s69 (1344,944).
