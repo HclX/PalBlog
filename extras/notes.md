@@ -583,3 +583,13 @@
   Verdict: the engine's walkable map lets plain steps go over cliff faces and past the map's right edge (walkable_dist reported those steps open) = likely a map/collision bug like RePal#47
   (verified: only single steps were sent, each reply from the engine's own step command; guess: that it is the same bug class as #47). The tool's fault: goalwalk follows walkable_dist blindly,
   so it found the gap; it now has BOX/CAP options.
+
+## Session 41 (2026-12-05, Sat) -- v0.6.10; S40 lost; s68 mapped; no restock yet
+- New release v0.6.10 (老邢 fixed the s68 off-map walk RePal#57 and pause hangs #53/#54). The S40 end spot (off-map) can't be reached on the new build, so the main agent restarted from s39e.
+  **S40's progress is lost** (3 fights, EXP/$ only, nothing story); its findings stand (1455 -> s68, pearl -> s68). The release's shipped saves (saves/ch3, ch4) are never to be loaded.
+- `use 267` (Earth Spirit Pearl) in Cave 1 again -> s68 (1696,1728). New collision: the ledge edge east of the cave tree is now blocked (se/ne read 0 at (1792,1776)), correct.
+- s68 Outer Path walked by single steps: stone path sw/nw, tall-grass trail north, fork at (1520,1224). Exits: 1434 -> s71 Ghostshadow Mt. - Cave 1 (soldier ambush: Twin-Hook Bandit + Hammer Bodyguard + Dart Assassin, ~1 HP lost);
+  hollow tree 1440 -> s74 Ghostshadow Mt. - Cave 3 (rows of chest-like boxes at the entrance = scenery, walk-through); 1436 hollow tree not entered. No village. Blog angle: "the road down the mountain" turned out to be a ring of cave doors.
+- Back in s70 Cave 1: soldiers respawned (re-entry), 4 packs + bees won. Tried to reach exit 1456 (the s55 side): boxed goalwalk exhausted twice; two dfs TRYALL sweeps (229 + 141 cells) found the ravine and a north pocket
+  that both open only to the west. Yueru hit L19 in a sweep fight (full refill); Ling'er lost 40 MP in dfs auto-fights. Stopped at ctx ~150k with Ling'er at 8% MP.
+- goalwalk lesson: it walks straight into exits inside its box (re-entered Cave 3 once); keep exits out of the box or step away first.
