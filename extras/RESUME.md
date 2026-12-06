@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s42e.json
+   ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s43g.json
    ```
    Must be `--obs fair`. GUI: then `sh blog/tools/mute.sh` (no sound, 老邢's rule). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,10 +46,35 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 43 state (2026-12-05, Sat night, weekend pacing) -- WAY FOUND: CAVES JOIN UP, REACHED GUIYIN ALTAR (s69) AND ITS MAIN HALL (s76)
+- Game RUNNING on 9999 (GUI, muted), explore, **s76 Guiyin Altar - Main Hall (928,1696)**, just inside (entrance exit 1502 (720,1800) behind). Not paused.
+  Saves: `agent_play_ch3_s43g.json` (here, latest = Main Hall); s43f (Main Hall entrance (768,1776)), s43e (s69 courtyard gate, before the heal), s43d (s68 west by tree 1439),
+  s43c (s68 by tree hole 1441), s43b (s68 by 1440), s43a (s71 east ridge end by 1465). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s43g.json`.
+  Replays ch3_s43a-d.repal. Shots shots/s43_*.png (s43_u = the Guiyintan banners, s43_hall1/2 = Main Hall, s43_r = Ghostshadow Cave 2 lotus pond).
+- Route (已验证, walked by single steps / goalwalk, no goto): s71 Cave 1 is done: exits 1464 -> s68 (1408,1168) and 1465 (1744,1128, east ridge tip) -> s68 closed pocket (1440,592), whose tree 1435 just loops back to 1465.
+  s68 1440 -> **s74 Ghostshadow Cave 3**: long ridge NE to a corner (944,824), SE arm to chest 1491 (Red Scorpion Powder); its SW exit (~(480,1184)) -> **s68 (896,896) at tree hole 1441** (the lower ground).
+  That lower ground runs SW/W to tree **1438 (576,1056) -> s73 Ghostshadow Mt. - Cave 2** (1152,1184; lotus pond, walkway zigzags NW, soldier/bee packs). Its far exit (id not logged, goalwalk) -> **s68 far west (352,816) by tree 1439**.
+  From 1439 a grass path NE -> **s69 Guiyin Altar - Outer Courtyard** (544,1840; banners 鬼阴坛; exit 1446 (496,1880) = way back). Courtyard path NE/N; SE branch = cliff dead end (1680,1128);
+  N branch -> exit near (1216,720) -> **s76 Main Hall** (768,1776). Main Hall = brick WALL MAZE (walls hide corridors; torches 1522/1529/1530). Not explored yet.
+- Chests: s71 1471 (Sleeve Dart) + 1472 (Trance Incense) taken; s74 1491 Red Scorpion Powder. Bag shows Sleeve Dagger #154 (throw, -170 HP) and Sleeping Incense #135 (sleep 5 turns):
+  probably the chest items under their bag names (GUESS). Royal Jelly now x2 (wasp/viper drop). s72 chest 1480 still not taken (skip it).
+- Fights s43: ~14 won, none lost (chasing soldier/viper packs in s71, ambush at the s73 door). No story event yet; no boss met.
+- Supplies: Li L19 396/396 (100%) **64/282 MP (23%)**, Ling'er L18 410/410 (100%) 262/382 MP (69%), Yueru L19 440/440 (100%) 205/248 MP (83%). HP 100%, healer MP fine.
+  Bag: Spirit-Restoring Pill x2 (MP+50), Royal Jelly x2 (HP&MP+150), Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
+  Red Scorpion Powder x1, Sleeping Incense x1, Sleeve Dagger x1, Soul-Forgetting Flower x2, darts/needles as before. $21389. Restock: none known (field heals: Ling'er 300 = all HP for 40 MP).
+- Next: map the s76 Main Hall wall maze (cf.py/cfmap.py or mmpath.py; per memory: walls hide corridors, check every doorway cell). Expect the story (Baiyue elder / Mengci) and a boss in here.
+  Unexplored ids: s73 exit 1482 (1216,1216) = probably its entry side; s69 courtyard NW parts; s70 exit 1456 (old fallback to s55).
+- Standing instructions (main agent, s42/s43, carry on): 老邢 chose PUSH FORWARD (main story). Priority = finding the way and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
+  Keep the 2 Spirit-Restoring Pills + Royal Jelly for right before a boss. Before a suspected boss: top up with them, SAVE, fight by hand, max 3 losses.
+  Retreat rule: if healers run dry and HP falls, stop pushing, save in a safe spot, report (fallback: s70 exit 1456 back to s55, look for a shop in Black Water town).
+  Scan fights: plain attacks (PAL_FIGHT=1 pal.py look after a goalwalk STOP battle); Ling'er's MP for heals/cures. Weekends/when told he's watching: GUI + watchable pacing (think captions, tk.py for dialogue); weekdays headless + fast; mute GUI (mute.sh).
+  NO goto for travel (single steps / route.py / dfs.py TRYALL=1 BOX=... / goalwalk.py with BOX+AVOID). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. Build v0.6.10.
+  save/replay-export relative names. Wrap up with scrub.py; PR against main.
+
 ## Session 42 state (2026-12-05, Sat evening, weekend pacing) -- LING'ER L18 = FULL MP AGAIN; CAVE 2 IS A TUNNEL LOOP; PUSHING INTO GHOSTSHADOW CAVE 1
 - Game RUNNING on 9999 (GUI, muted), explore, **s71 Ghostshadow Mt. - Cave 1 (864,832)** (a ridge dead end west of the cave's middle). Not paused.
-  Saves: `agent_play_ch3_s42e.json` (here, latest); s42d (s68 by tree 1436), s42c (Cave 2 by exit 1474), s42b (s68 by tree 1436, before Cave 2), s42a (= s41b spot).
-  Launch with `--save ~/Projects/test/blog/agent_play_ch3_s42e.json`. Replays ch3_s42a/b.repal. Shots shots/s42_*.png.
+  Saves: `agent_play_ch3_s43g.json` (here, latest); s42d (s68 by tree 1436), s42c (Cave 2 by exit 1474), s42b (s68 by tree 1436, before Cave 2), s42a (= s41b spot).
+  Launch with `--save ~/Projects/test/blog/agent_play_ch3_s43g.json`. Replays ch3_s42a/b.repal. Shots shots/s42_*.png.
 - Gear (已验证 by equip + status): Ling'er now wields Maiden's Twin Swords (ATK 96->82, strikes twice, DEF+5; damage gain is a GUESS, check hit numbers).
   Chainmail is worse than Li's Arhat Robe (+3 DEF, -10 AGI/MAG/LUK); Long Whip (ATK+20 AGI+20) beats the Yue Maiden Sword for Yueru. Nothing else in the bag is an upgrade. items.md updated.
 - Tools: scan-time fights (fight(auto=True) from dfs/nav/go/path) are plain attacks now (Li 296 on a low hero; Ling'er only Five-Qi on 2+ low or Purify; PAL_SCANFULL=1 = old).
@@ -73,29 +98,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   NO goto for travel (single steps / route.py / dfs.py TRYALL=1 BOX=... / goalwalk.py with BOX+AVOID / seenwalk.py). One load at session start only. No walkthrough lookups. Never load the release's shipped saves.
   save/replay-export relative names. Wrap up with scrub.py; PR against main.
 
-## Session 41 state (2026-12-05, Sat, weekend pacing) -- NO RESTOCK FOUND; s68 IS A HUB OF CAVES; CAVE 1 ENTRANCE STILL CUT OFF
-- NEW RELEASE v0.6.10 (installed at ~/Projects/test/repal-linux-x86_64; old build in repal-linux-x86_64-v0.6.9). Fixes the s68 off-map walk (RePal#57) and the pause/resume hangs (#53/#54).
-  Collision changed: s68 cliff edges now block correctly (verified s41: `se`/`ne` at the ledge edge (1792,1776) read 0 and are blocked).
-  **NEVER load the ready-made saves shipped in the release folder (saves/ch3, ch4 ...): they skip play.**
-  S40's end position (off-map in s68) is ABANDONED (老邢: can't get back on the new build). S41 started from s39e (the session's one load, done by the main agent); S40's 3 fights are lost.
-- Game RUNNING on 9999 (GUI, muted), explore, **s70 Guiyin Mountain - Cave 1 (1200,408)** (north pocket). Not paused.
-  Saves: `agent_play_ch3_s41b.json` (here, latest), s41a (= s39e position, Cave 1 (1296,888), before the pearl). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s41b.json`.
-  Replays ch3_s41a/b.repal. Shots shots/s41_*.png (outer1-16 = the s68 trail, c3* = Ghostshadow Cave 3, gc1 = Ghostshadow Cave 1 ambush, c1* = Guiyin Cave 1).
-- s68 Guiyin Mountain - Outer Path (已验证, walked with single steps + boxed goalwalk): ledge by the cave tree (1696,1728) -> sw/nw down a stone path -> north through tall grass -> fork (1520,1224).
-  Exits: 1433 cave tree -> s70 Cave 1 (1536,992); 1434 (1360,1144) -> s71 Ghostshadow Mt. - Cave 1 (1120,1056) (soldier ambush at the door);
-  1440 (hollow tree, ~(1376,900)) -> s74 Ghostshadow Mt. - Cave 3 (608,1584) (chest-like boxes there are scenery: walk-through, search = nothing);
-  1436 (1664,1216) hollow tree, NOT entered (another cave, guess). East edge of the trail = map edge. No village, no NPCs, no shop: the Outer Path is a hub of caves.
-- s70 Cave 1: the s55 side exit is **1456 (1680,744)**, still UNEXPLORED (graph: 1455 (1584,1032) is the one to s68; S40's "1455/1456" lumped them). Getting to 1456 failed:
-  goalwalk boxed x900-1820 y600-1010 exhausted; dfs TRYALL sweep 1 (BOX 500,350,1900,1100) covered 229 cells, nearest to 1456 = (1488,856) (ravine below a ledge);
-  sweep 2 (BOX 900,60,1950,820) = a closed pocket x896-1296 y328-544 that opens only WEST (x<900). The entrance ledge must connect from the far west (x<500) or the south (y>1100): next sweep there (sweep 1's BOX CLIP list: (496,600..664) sw/nw open).
-  Soldiers respawn when you re-enter the scene (Bandit/Blademan/Arhat ~10 HP lost total; Miao Brawler x2+Burly ~80 HP each). Wasp 1457 = Honeybee x3 (trivial).
-- Fights s41: 7 won, none lost. Yueru reached L19 (full refill). dfs auto-fights cost Ling'er 40 MP (frugal mode still cast something): next time sweep with PAL_FIGHT unset? (dfs passes auto=True).
-- Supplies: Li L19 296/396 (75%) 106/282 MP (38%), Ling'er L17 351/398 (88%) **29/372 MP (8%)**, Yueru L19 439/440 (100%) 248/248 MP (100%). HP ~88%, Ling'er's MP far under 40%.
-  Bag: Spirit-Restoring Pill x2, Royal Jelly x1, Guanyin Talisman x1, Marching Pill x0, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Beehive x1, Cleansing Talisman x3, Realgar x5,
-  Nine-Node Calamus x3, Garlic x1, Sea Salt x1, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4, Puppet Bug x2, Putrid Flesh x20, Soul-Forgetting Flower x2. Unequipped gear in the bag
-  (Maiden's Twin Swords, Azure Silk Ribbon, Chainmail, Iron Bracers ...): check with `status` whether any is an upgrade (not done). $18038.
-  Restock: NONE reachable so far. Leads (unchanged): s61 Black Water exits 1203 (912,664) / 1204 (528,520), s49 White River exits 805 (624,1304) / 806 (1072,1256): all behind Cave 1 exit 1456 -> s55.
-- Standing instructions (main agent, s41, carry on): supplies first. Find a rest/shop by LOOKING (screenshots); don't push deep below the 40% line; small packs: plain attacks; before a suspected boss: top up, SAVE, fight by hand.
-  If no rest or shop is reachable, stop and report NEED_LAOXING. Weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh). NO goto for travel (only to enter a target <=3 steps away);
-  single steps / route.py / dfs.py TRYALL=1 BOX=... / goalwalk.py with BOX (goalwalk walks into exits: keep exits out of the box). One load at session start only; max 3 losses then stop. No walkthrough lookups.
-  Never load the release's shipped saves. save/replay-export relative names. Wrap up with scrub.py; PR against main.
