@@ -53,7 +53,7 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 248 | Scented Sachet | 0 | equip s5 by [0, 1, 2, 4] | none | A fragrant pouch of wood shavings and incense, worn to ward off evil. MAG+8 LUK+9 Poison Res+20% | ? | Poison Res +20%, slot 5. Tomb zombies poison every hit |
 
 Equipped:
-- Li Xiaoyao: s0 Leather Cap#201, s1 Pauldrons#226, s2 Arhat Robe#214, s3 Red-Tassel Saber#172, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
+- Li Xiaoyao: s0 Leather Cap#201, s1 Warrior Cloak#227 (s44, DEF+12; was Pauldrons#226, DEF 109->119), s2 Arhat Robe#214, s3 Monk's Precept Blade#174 (s44, ATK+55 DEF+5 MAG+10; ATK 155->172, was Red-Tassel Saber#172), s4 Iron-Soled Boots#239, s5 Scented Sachet#248
 - Zhao Ling'er: s0 Silver Hairpin#199, s2 Rattan Armor#209, s3 Maiden's Twin Swords#170, s4 Embroidered Shoes#238, s5 Jade Buddha Pearl#274
 - Lin Yueru: s0 Silver Hairpin#199, s1 Heartguard Mirror#228, s2 Rattan Armor#209, s3 Long Whip#163, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
 
@@ -79,3 +79,6 @@ Equipped:
 ## Chinese names (lang hans, read in-game s31; English -> 中文)
 #64 Cleansing Talisman = 净衣符; #67 Wind Spirit Talisman = 风灵符; #77 Sea Salt = 盐巴; #84 Garlic = 大蒜; #87 Realgar = 雄黄; #89 Nine-Node Calamus = 九节菖蒲; #95 Soul-Reviving Incense = 还魂香; #97 Meng Po's Soup = 孟婆汤; #99 Hemostatic Herb = 止血草; #100 Marching Pill = 行军丹; #105 Spirit-Restoring Pill = 还神丹; #116 Putrid Flesh = 尸腐肉; #127 Soul-Forgetting Flower = 忘魂花; #129 Ghost Wither Vine = 鬼枯籐; #130 Pit Viper Venom = 腹蛇涎; #153 Plum Blossom Dart = 梅花镖; #158 Star-Draining Claw = 吸星锁; #163 Long Whip = 长鞭; #170 Maiden's Twin Swords = 仙女剑; #172 Red-Tassel Saber = 红缨刀; #173 Yue Maiden Sword = 越女剑; #197 Azure Silk Ribbon = 青丝巾; #199 Silver Hairpin = 银钗; #201 Leather Cap = 皮帽; #209 Rattan Armor = 籐甲; #210 Silk Garment = 丝衣; #211 Chainmail = 铁锁衣; #214 Arhat Robe = 罗汉袍; #225 Cloak = 披风; #226 Pauldrons = 护肩; #228 Heartguard Mirror = 护心镜; #237 Cloth Boots = 布靴; #238 Embroidered Shoes = 绣花鞋; #239 Iron-Soled Boots = 铁履; #248 Scented Sachet = 香袋; #249 Cloth Bracers = 护腕; #250 Iron Bracers = 铁护腕; #252 Pearl = 珍珠; #253 Jade Bangle = 玉镯; #255 Silver Needle = 银针; #256 Bronze Mirror = 铜镜; #274 Jade Buddha Pearl = 玉佛珠
 - Royal Jelly #131: none left in the bag in s31, zh name not read in-game.
+
+s44 finds (s76 Guiyin Altar Main Hall chests, hand-noted, kb.py not re-run): #174 Monk's Precept Blade (throw/equip, ATK+55 DEF+5 MAG+10, Li only tested) from the sword on the ground 1561; #227 Warrior Cloak (DEF+12, shoulder; Ling'er can't wear it) from 1553;
+#101 Wound Salve (HP+200) from 1555; +1 Spirit-Restoring Pill (now x3); Plum-Blossom Dart (1557); Star-Draining Lock (1558, read its description next session). Chests 1554 (west) and 1559 (NE) not opened.

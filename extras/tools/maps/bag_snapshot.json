@@ -43,9 +43,13 @@
 "Meng Po's Soup",
 6
 ],
+"101": [
+"Wound Salve",
+1
+],
 "105": [
 "Spirit-Restoring Pill",
-2
+3
 ],
 "115": [
 "Beehive",
@@ -85,7 +89,7 @@
 ],
 "153": [
 "Plum Blossom Dart",
-2
+3
 ],
 "154": [
 "Sleeve Dagger",
@@ -93,7 +97,11 @@
 ],
 "158": [
 "Star-Draining Claw",
-2
+3
+],
+"172": [
+"Red-Tassel Saber",
+1
 ],
 "173": [
 "Yue Maiden Sword",
@@ -118,6 +126,10 @@
 "225": [
 "Cloak",
 2
+],
+"227": [
+"Warrior Cloak",
+1
 ],
 "237": [
 "Cloth Boots",

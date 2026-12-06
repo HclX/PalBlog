@@ -3171,3 +3171,625 @@
 {"t": 1796535945, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
 {"t": 1796535945, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
 {"t": 1796535947, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536573, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536573, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536576, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536576, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536576, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536579, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536579, "en": ["Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536579, "en": ["Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536582, "en": ["Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536582, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536582, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536585, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536585, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536585, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536587, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536587, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536587, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536588, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536640, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536640, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536644, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536644, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536644, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536647, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536647, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1796536647, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796536652, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536652, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536652, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536655, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536655, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536655, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536658, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536658, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536658, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536660, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536660, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536660, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536663, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536663, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536663, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536665, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536666, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536666, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536668, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536668, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536668, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536670, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536749, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536750, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536753, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536753, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536753, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536756, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536756, "en": ["Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536756, "en": ["Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536759, "en": ["Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536759, "en": ["Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536759, "en": ["Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536762, "en": ["Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536762, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536762, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536764, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536794, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536794, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536797, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536797, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536797, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536801, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536801, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536801, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536805, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536805, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536805, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536808, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536808, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536808, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536811, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536811, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536811, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536813, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536813, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1796536814, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536817, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536817, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1796536817, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536820, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536820, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536820, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536823, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536823, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536823, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536825, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536825, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1796536825, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536829, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536829, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1796536829, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536832, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536832, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536832, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536835, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536835, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1796536835, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536838, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536838, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1796536838, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536840, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536908, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536909, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536912, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536912, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536912, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536915, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536915, "en": ["Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536915, "en": ["Blademan", "Iron-Leg Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536918, "en": ["Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536920, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536920, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536923, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536923, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536923, "en": ["Iron-Leg Arhat"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536924, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796536963, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536963, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536967, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536967, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536967, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536970, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536970, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536970, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536974, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536974, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536974, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796536977, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796536977, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536977, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536980, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536980, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536980, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536982, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536982, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536983, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536985, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536985, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536985, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536988, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536988, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536988, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536990, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536990, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536990, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536993, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536993, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536993, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796536994, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537069, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537069, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537071, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537072, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537072, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537074, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537074, "en": ["Sword Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537074, "en": ["Sword Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537075, "en": ["Sword Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537081, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537081, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537084, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537084, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537084, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537087, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537087, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537087, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537089, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537089, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537089, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537091, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537103, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537104, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537106, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537106, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537106, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537108, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537108, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537108, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537109, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537115, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537115, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537118, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537118, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537118, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537121, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537121, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537121, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537123, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537123, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537124, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537126, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537126, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537126, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537127, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537227, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537227, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537230, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537230, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537230, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537233, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537233, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537233, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537235, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537235, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537235, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537236, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537498, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537498, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537501, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537501, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537501, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537504, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537504, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537504, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537506, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537506, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537506, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537508, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537508, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537508, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537510, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537620, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537621, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537624, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537624, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537624, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537626, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537626, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537626, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537628, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537628, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537628, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537630, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537631, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537631, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537632, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537732, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537732, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537735, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537735, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537735, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537738, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537738, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537738, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537740, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537740, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537740, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537742, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537742, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537742, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537744, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537845, "en": ["Burly Miao", "Burly Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537845, "en": ["Burly Miao", "Burly Miao"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537848, "en": ["Burly Miao", "Burly Miao"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537849, "en": ["Burly Miao", "Burly Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537849, "en": ["Burly Miao", "Burly Miao"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537852, "en": ["Burly Miao", "Burly Miao"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537852, "en": ["Burly Miao", "Burly Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537852, "en": ["Burly Miao", "Burly Miao"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537855, "en": ["Burly Miao", "Burly Miao"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537855, "en": ["Burly Miao"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537855, "en": ["Burly Miao"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537857, "en": ["Burly Miao"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537857, "en": ["Burly Miao"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537857, "en": ["Burly Miao"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796537861, "en": ["Burly Miao"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537861, "en": ["Burly Miao"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537861, "en": ["Burly Miao"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537863, "en": ["Burly Miao"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537863, "en": ["Burly Miao"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537863, "en": ["Burly Miao"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537864, "en": ["Burly Miao"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537913, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537914, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537914, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537916, "en": ["Sword Bodyguard", "Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537917, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537917, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537919, "en": ["Hammer Bodyguard", "Dart Assassin"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537919, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537920, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537922, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537922, "en": ["Dart Assassin"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537922, "en": ["Dart Assassin"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537923, "en": ["Dart Assassin"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537931, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537931, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537932, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537935, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537935, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537935, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537938, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537938, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537938, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537941, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537941, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537941, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537943, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537944, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537944, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537945, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796537947, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537947, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537947, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537950, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537950, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537950, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537952, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537953, "en": ["Sword Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537953, "en": ["Sword Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537954, "en": ["Sword Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537960, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537961, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537961, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537964, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537965, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537965, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796537965, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796537969, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796537969, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796537970, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796537972, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537973, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796537973, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796537976, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537976, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796537976, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796537979, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1796537979, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1796537982, "en": ["Miao Spearman"], "who": 2, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1796537983, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537983, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537986, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537986, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537987, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537989, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537989, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537990, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537992, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537992, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537993, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796537994, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538088, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538088, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538090, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538090, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538090, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538092, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538092, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538092, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538094, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538094, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538095, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538095, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538158, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538158, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538161, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538161, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538162, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538164, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538164, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538164, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538167, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538167, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538167, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538169, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538169, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538169, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538170, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538181, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538181, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538183, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538183, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538183, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538185, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538186, "en": ["Sword Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538186, "en": ["Sword Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538188, "en": ["Sword Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538188, "en": ["Sword Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538188, "en": ["Sword Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538189, "en": ["Sword Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538291, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538291, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538294, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538294, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538294, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538297, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538297, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538297, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538299, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538299, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538299, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538301, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538301, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538301, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538302, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538305, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538305, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538308, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538308, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538308, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538309, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538735, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538735, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538738, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538738, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538738, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796538743, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1796538743, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538743, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538747, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538747, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538747, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538749, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538749, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538750, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538752, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538752, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538752, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538755, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538755, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538755, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538757, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538757, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538757, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538760, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538760, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538760, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538763, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538763, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538763, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538765, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538765, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538765, "en": ["Miao Spearman"], "who": 1, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1796538768, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538797, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538797, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538800, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538800, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538800, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538802, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538802, "en": ["Sword Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538802, "en": ["Sword Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538804, "en": ["Sword Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538828, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538828, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538831, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538831, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538831, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538834, "en": ["Hammer Bodyguard", "Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538834, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538834, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538837, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538837, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538837, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538839, "en": ["Dart Assassin", "Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538839, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538839, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538840, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796538886, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538886, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538889, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538889, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538889, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538891, "en": ["Sword Bodyguard", "Hammer Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538891, "en": ["Hammer Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538891, "en": ["Hammer Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538893, "en": ["Hammer Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538921, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538921, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538924, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538924, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538924, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538926, "en": ["Sword Bodyguard", "Sword Bodyguard"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538926, "en": ["Sword Bodyguard"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538926, "en": ["Sword Bodyguard"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538927, "en": ["Sword Bodyguard"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538954, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538954, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538954, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538958, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538958, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538958, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538962, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538962, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538962, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538966, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538966, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1796538966, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 297 0", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1796538969, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1796538970, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538970, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538973, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538973, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538974, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538976, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538977, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538977, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538979, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538980, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538980, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538982, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538983, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538983, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796538983, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796538986, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538986, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796538987, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796538989, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538990, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796538990, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796538993, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538993, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796538994, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796538994, "en": ["Twin-Hook Bandit", "Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796538997, "en": ["Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796538998, "en": ["Blademan", "Iron-Leg Arhat"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796538998, "en": ["Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796539001, "en": ["Blademan", "Iron-Leg Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539001, "en": ["Blademan", "Iron-Leg Arhat"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796539002, "en": ["Blademan", "Iron-Leg Arhat"], "who": 2, "act": "attack 1", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796539004, "en": ["Iron-Leg Arhat"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539005, "en": ["Iron-Leg Arhat"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796539005, "en": ["Iron-Leg Arhat"], "who": 2, "act": "attack 2", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796539021, "en": ["Miao Brawler", "Miao Brawler"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539021, "en": ["Miao Brawler", "Miao Brawler"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796539024, "en": ["Miao Brawler", "Miao Brawler"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539024, "en": ["Miao Brawler", "Miao Brawler"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539024, "en": ["Miao Brawler", "Miao Brawler"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539026, "en": ["Miao Brawler", "Miao Brawler"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539026, "en": ["Miao Brawler"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539026, "en": ["Miao Brawler"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539027, "en": ["Miao Brawler"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539045, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539045, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539048, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539048, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539048, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539052, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539052, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539052, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539055, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539055, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539055, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539057, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539057, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539057, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539060, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539060, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539060, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539062, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539063, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539063, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539065, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539065, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539065, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539066, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539147, "en": ["Spearman", "Spearman", "Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539147, "en": ["Spearman", "Spearman", "Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539152, "en": ["Spearman", "Spearman", "Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539152, "en": ["Spearman", "Spearman", "Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539152, "en": ["Spearman", "Spearman", "Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539155, "en": ["Spearman", "Spearman", "Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539155, "en": ["Spearman", "Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539155, "en": ["Spearman", "Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539159, "en": ["Spearman", "Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539159, "en": ["Spearman", "Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539159, "en": ["Spearman", "Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539161, "en": ["Spearman", "Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539162, "en": ["Spearman"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539162, "en": ["Spearman"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539164, "en": ["Spearman"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539164, "en": ["Spearman"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539164, "en": ["Spearman"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539167, "en": ["Spearman"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539167, "en": ["Spearman"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539167, "en": ["Spearman"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539167, "en": ["Spearman"], "who": 2, "act": "attack 2", "log": [], "err": null}
+{"t": 1796539212, "en": ["Miao Brawler", "Miao Brawler"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539212, "en": ["Miao Brawler", "Miao Brawler"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539214, "en": ["Miao Brawler", "Miao Brawler"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539214, "en": ["Miao Brawler"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539215, "en": ["Miao Brawler"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539216, "en": ["Miao Brawler"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539332, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539332, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539333, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539336, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539336, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539337, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539340, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539340, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539341, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539344, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539344, "en": ["Burly Miao", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1796539345, "en": ["Burly Miao", "Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": null}
+{"t": 1796539345, "en": ["Burly Miao", "Miao Spearman"], "who": 2, "act": "attack 0", "log": [], "err": "active hero has not learned magic #300"}
+{"t": 1796539348, "en": ["Miao Spearman"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1796539348, "en": ["Miao Spearman"], "who": 1, "act": "magic 300", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1796539351, "en": ["Miao Spearman"], "who": 2, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1796539352, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539352, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539355, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539355, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539356, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539358, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539358, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539359, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539361, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539361, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539362, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539364, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539364, "en": ["Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539365, "en": ["Miao Spearman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1796539366, "en": ["Miao Spearman"], "who": 2, "act": "attack 1", "log": [], "err": null}
