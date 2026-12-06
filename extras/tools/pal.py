@@ -238,6 +238,18 @@ def aoe_ok(heroes, ens):  # s36: frugal still clears a DANGEROUS pack in one rou
     danger = len(ens) >= 4 or any(v.get("danger") and sum(k in (e.get("name") or "") for e in ens) >= v["danger"] for k, v in ENEMY.items())
     can = any(not x.get("ko") and ((x.get("role_id") == 1 and x["mp"] >= 26) or (x.get("role_id") == 2 and x["mp"] >= 25)) for x in heroes)
     return danger and can
+SCAN = [False]  # s42: set by fight(auto=True) = a fight started inside a dfs/nav/go/path scan
+def scan_choose(h, heroes, low, hurt, pois, tgt):
+    # s42 (main agent / 老邢): scan-time fights in s41 still burned 40 of Ling'er's MP in frugal mode (Guanyin 297 on one
+    # low hero, Samadhi Fire on 3-packs, post-fight 297). Ling'er's MP is the party bottleneck far from a shop, so a fight
+    # met by an explorer gets plain attacks only; Li's cheap Qi Heal 296 (6 MP) covers a low hero; Ling'er spends MP only
+    # on Five-Qi (2+ heroes low) or Purify. Everything else (bosses, real packs) is played by hand with bt.py/hb.py.
+    rid = h.get("role_id")
+    if rid == 1:
+        if len(low) >= 2 and h["mp"] >= 40: return "magic 300"
+        if pois and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
+    if rid == 0 and low and h["mp"] >= 6: return f"magic 296 {low[0]['idx']}"
+    return f"attack {tgt}"
 def choose(b, party=None):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
     pz = {p.get("idx"): p.get("poisons") or [] for p in party or []}
@@ -257,11 +269,12 @@ def choose(b, party=None):
     if ko and rev: return f"item {rev} {ko[0]['idx']}"
     if any(tactic(e).get("avoid") for e in ens) and not any(k in (e.get("name") or "") for e in ens for k in BOSS): return "flee"  # all three flee
     isboss = any(k in (e.get("name") or "") for e in ens for k in BOSS)
-    aoe = frugal() and not isboss and aoe_ok(heroes, ens)
+    aoe = frugal() and not isboss and aoe_ok(heroes, ens) and not SCAN[0]
     if frugal() and not isboss and not aoe:
         for k, v in ENEMY.items():
             if v.get("danger") and sum(k in (e.get("name") or "") for e in ens) >= v["danger"]: return "flee"
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or isboss
+    if SCAN[0] and not isboss: return scan_choose(h, heroes, low, hurt, pois, tgt)
     if h.get("role_id") == 1:
         # s25: poison ticks were 80% of tomb damage and her heals/fire are the party's real weapons (s24 "heals only" rule was wrong)
         if len(hurt) >= 2 and h["mp"] >= 40: return "magic 300"
@@ -311,6 +324,7 @@ def fight(send, r, auto=False):
     if os.environ.get("PAL_NOFIGHT") or not (auto or os.environ.get("PAL_FIGHT")):
         print("  [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]"); return r
     names = [e.get("name") for e in (r.get("battle") or {}).get("enemies", [])]
+    SCAN[0] = bool(auto) and frugal() and not os.environ.get("PAL_SCANFULL")  # s42: scan fights = plain attacks (scan_choose)
     import track; track.enemies(names)
     STOLE.clear(); LV0.clear(); LV0.update({p["name"]: p.get("level") for p in r.get("party") or []})
     msgs = []
@@ -364,7 +378,12 @@ def fight(send, r, auto=False):
         ling = next((p for p in pt if p.get("role_id") == 1 and p["hp"] > 0), None)
         yue = next((p for p in pt if p.get("role_id") == 2 and p["hp"] > 0), None)
         li = next((p for p in pt if p.get("role_id") == 0 and p["hp"] > 0), None)
-        if li and li["mp"] >= 60: c = f"magic 296 {low[0]['idx']} {li['idx']}"  # s30: Li has MP now; spare Ling'er (the MP bottleneck)
+        if SCAN[0]:  # s42: after a scan fight, Li's 296 (6 MP) or Yueru's 298; Ling'er only for Five-Qi on 2+ low heroes
+            if li and li["mp"] >= 6: c = f"magic 296 {low[0]['idx']} {li['idx']}"
+            elif yue and yue["mp"] >= 18: c = f"magic 298 {low[0]['idx']} {yue['idx']}"
+            elif len(low) >= 2 and ling and ling["mp"] >= 40: c = f"magic 300 {low[0]['idx']} {ling['idx']}"
+            else: break
+        elif li and li["mp"] >= 60: c = f"magic 296 {low[0]['idx']} {li['idx']}"  # s30: Li has MP now; spare Ling'er (the MP bottleneck)
         elif len(low) >= 2 and ling and ling["mp"] >= 40: c = f"magic 300 {low[0]['idx']} {ling['idx']}"
         elif ling and ling["mp"] >= 10 + 7: c = f"magic 297 {low[0]['idx']} {ling['idx']}"
         elif yue and yue["mp"] >= 18: c = f"magic 298 {low[0]['idx']} {yue['idx']}"
