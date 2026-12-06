@@ -1,5 +1,29 @@
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
+## Session 39 state (2026-12-05, Sat, weekend pacing) -- OUT OF THE BLOOD POOL, INTO GUIYIN CAVE 1
+- Game RUNNING on 9999 (GUI, muted), explore, **s70 Guiyin Mountain - Cave 1 (1296,888)** (new dungeon). Not paused.
+  Saves: `agent_play_ch3_s39e.json` (here, latest), s39d (s55 by the Miao gate, after the gate fight), s39c (White River rice shop), s39b (clinic, after Han's lines), s39a (Blood Pool, before the pearl).
+  Launch with `--save ~/Projects/test/blog/agent_play_ch3_s39e.json`. Replays ch3_s39a..d.repal. Shots shots/s39_*.png.
+- DONE (已验证): `use 267` (Earth Spirit Pearl, field-usable) took us out of the Blood Pool to the s64 tomb gate (608,240). Walked s64 -> s63 -> s61 -> s54 -> s49 -> s52/s53.
+  Healer Han (907, kneeling bound in the clinic (1248,656)): "Mengci's been kidnapped!" by a Moon Cult elder; Ling'er must come alone to Guiyin Mountain (s53 t~4307000).
+  Miao gate s55 (exit 934): clansmen let only Ling'er pass, Li refuses -> fight Miao Spearman + Blademan (won; Li burned ~125 MP on Myriad Swords, wasteful). Exit 934 -> s70 Cave 1 (1632,720); its exit 1456 (1680,744) leads back out.
+- NO SHOP (已验证): A-Bao (898) is gone from the courtyard (`talk 898` = nothing), the clinic ward and courtyard are empty, Squire Luo only grumbles, s51 townsfolk just thank us. No inn found.
+  Bees (s54 wasps 929/930, also wasp 1457 in Cave 1) can drop **Royal Jelly** (131, HP&MP +150): got 1 from a Chrysalis/Honeybee pack. s54 has no random encounters (grind.py 170 s: 0 fights).
+- Cave 1 so far: visible soldiers are fights. Miao Spearman+Blademan pair costs ~150 HP with plain attacks (Blademan dies first); Iron-Leg Arhat x2 are weak; honeybees trivial.
+  Unexplored: most of Cave 1 (went W/NW to (688,728) and (896,496)). Exit search: the walker heads W/NW.
+- Tools: mmpath.py `MM_AVOID="x,y;..."` (s64 tomb door triggers one cell off its event spot; `--go` ping-ponged through it). mmpath `explore` walked OUT through cave exit 1456 once: don't run explore right next to an exit.
+  tools/goalwalk.py X Y SCENE (goal-directed single-step walker with backtracking) got through the s55 zigzag trail and Cave 1 where mmpath had no path.
+- Supplies: Li L19 298/396 (75%) 112/282 MP (40%), Ling'er L17 290/398 (73%) **69/372 MP (19%)**, Yueru L18 315/426 (74%) **20/235 MP (9%)**.
+  Bag: Spirit-Restoring Pill x2, Royal Jelly x1, Guanyin Talisman x1, Marching Pill x0, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Puppet Bug x2, Beehive x1 (thrown, all enemies),
+  Earth/Wind Spirit Talismans 1/2, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3, Star-Draining Claw x2, Plum Blossom Dart x2, Silver Needle x4. $16971.
+  Restock: NONE known (White River shop gone). Field heals: Li 296 (6 MP, +75), Ling'er 297 (10 MP, +150). Earth Spirit Pearl (267) = emergency exit from dungeons (and back out = long walk).
+- Next: explore Cave 1 frugally (attacks, no AoE on pairs), look for the Moon Cult elder / Mengci. A boss is likely (the elder): before it, Ling'er gets the 2 pills + Royal Jelly, SAVE, fight by hand.
+  If supplies fall under ~40% HP with no drops, consider level-ups (refill) on the weak Arhat/bee fights.
+- Standing instructions (main agent, s39): weekends GUI + watchable pacing (tk.py, think captions), weekdays headless + fast; mute GUI (mute.sh); NO goto for travel (only to enter a target <=3 steps away);
+  single steps / route.py / mmpath --go / dfs.py TRYALL=1 BOX=... (read BOX CLIP warnings); supplies first, frugal far from restock; save before trying anything risky; before any suspected boss:
+  top up, SAVE, fight by hand with real tactics, kill adds first; max 3 losses then stop and report. No walkthrough lookups. save/replay-export relative names. Follow the main story. PR against main; scrub.py first.
+
+
 ## Session 38 state (2026-12-05, Sat, weekend pacing) -- CRIMSON DEMON KING DEFEATED
 - Game RUNNING on 9999 (GUI, muted), explore, **s59 Blood Pool (832,128)** right after the boss (NW sector, near vortex 1054 (752,104)). Not paused.
   Saves: `agent_play_ch3_s38d.json` (here, after the win, latest), s38c (beside skull 1053, before talking), s38b (boardwalk end, full HP), s38a. Launch with `--save ~/Projects/test/blog/agent_play_ch3_s38d.json`.
