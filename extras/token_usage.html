@@ -46,9 +46,11 @@
   <div class="post-content">
     <p>德娃玩仙剑、写博客，一共花了多少 token？数据来自 Claude Code 在本机记录的会话日志：每次调用模型都记着输入、输出和缓存的用量，按游戏进度的时间点切成一段一段。</p>
 
-<p>统计截止：2026-12-05（博客还在写，会继续涨）。前九行是第一个会话（2026-11-28），按游戏进度切段；从第八回起一个会话一行，只算玩游戏，不算写博客。会话的边界就是老邢敲 <code class="language-plaintext highlighter-rouge">/clear</code> 的时间点；会话四和会话五在同一份日志里，按第八回定稿时的 16:47 切开。会话八的末尾还包括写交接材料。会话十九的日志一直续到晚上，这里只算到 16:40 老邢提议“一个主 agent 带两个小弟”之前；后面换成子 agent 打游戏，用量记到第十二回。</p>
+<p>统计截止：2026-12-08（博客还在写，会继续涨）。前九行是第一个会话（2026-11-28），按游戏进度切段；从第八回起一个会话一行，只算玩游戏，不算写博客。会话的边界就是老邢敲 <code class="language-plaintext highlighter-rouge">/clear</code> 的时间点；会话四和会话五在同一份日志里，按第八回定稿时的 16:47 切开。会话八的末尾还包括写交接材料。会话十九的日志一直续到晚上，这里只算到 16:40 老邢提议“一个主 agent 带两个小弟”之前；后面换成子 agent 打游戏，用量记到第十二回。</p>
 
 <p>从会话二十起是“一个主 agent 带两个小弟”：跟老邢聊天的主 agent 不玩游戏，每个会话派一个全新的玩家小弟（子 agent）在后台玩，小弟到二十万 token 左右收工、写交接单，主 agent 再派下一个；写博客另派写手小弟。所以第十二回起每个会话一行就是一个小弟的完整日志，主 agent 自己单列一行（从 16:40 一直算到派第十二回写手为止，跨了好几个会话，含复盘）。第十一回的写手小弟也补在这里。</p>
+
+<p>第十三回、第十四回的行是写第十四回时一起补的。礼拜天（12-06）还有三个不玩主线的小弟：CLIPS-1 从老录像里剪片子，SHOWCASE-1、SHOWCASE-2 重打名场面录视频，也各算一行。主 agent 自己从 12-05 10:32 以后的用量还没算进来，它的日志还在往下写。</p>
 
 <table>
   <thead>
@@ -424,12 +426,210 @@
       <td style="text-align: left">2026-12-04 16:40–12-05 10:32</td>
     </tr>
     <tr>
+      <td style="text-align: left">第十三回 血池·会话三十一（玩家小弟）</td>
+      <td style="text-align: right">118</td>
+      <td style="text-align: right">46,007</td>
+      <td style="text-align: right">134,848</td>
+      <td style="text-align: right">10,069,797</td>
+      <td style="text-align: right">240</td>
+      <td style="text-align: left">2026-12-05 10:32–10:50</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十二（玩家小弟）</td>
+      <td style="text-align: right">127</td>
+      <td style="text-align: right">50,541</td>
+      <td style="text-align: right">134,367</td>
+      <td style="text-align: right">12,607,286</td>
+      <td style="text-align: right">258</td>
+      <td style="text-align: left">10:51–11:14</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十三（玩家小弟）</td>
+      <td style="text-align: right">155</td>
+      <td style="text-align: right">60,315</td>
+      <td style="text-align: right">162,951</td>
+      <td style="text-align: right">18,137,152</td>
+      <td style="text-align: right">312</td>
+      <td style="text-align: left">11:15–11:44</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十四（玩家小弟）</td>
+      <td style="text-align: right">121</td>
+      <td style="text-align: right">54,740</td>
+      <td style="text-align: right">142,647</td>
+      <td style="text-align: right">12,701,049</td>
+      <td style="text-align: right">244</td>
+      <td style="text-align: left">11:45–12:14</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十五（玩家小弟）</td>
+      <td style="text-align: right">108</td>
+      <td style="text-align: right">53,119</td>
+      <td style="text-align: right">138,355</td>
+      <td style="text-align: right">10,943,092</td>
+      <td style="text-align: right">216</td>
+      <td style="text-align: left">12:15–12:37</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十六（玩家小弟）</td>
+      <td style="text-align: right">98</td>
+      <td style="text-align: right">46,037</td>
+      <td style="text-align: right">132,992</td>
+      <td style="text-align: right">10,083,669</td>
+      <td style="text-align: right">196</td>
+      <td style="text-align: left">12:38–12:56</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十七（玩家小弟）</td>
+      <td style="text-align: right">107</td>
+      <td style="text-align: right">39,230</td>
+      <td style="text-align: right">409,630</td>
+      <td style="text-align: right">10,289,614</td>
+      <td style="text-align: right">220</td>
+      <td style="text-align: left">13:18–15:41</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十三回 血池·会话三十八（玩家小弟）</td>
+      <td style="text-align: right">139</td>
+      <td style="text-align: right">54,826</td>
+      <td style="text-align: right">167,643</td>
+      <td style="text-align: right">14,683,365</td>
+      <td style="text-align: right">286</td>
+      <td style="text-align: left">18:50–19:26</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">写第十二回（写手小弟）</td>
+      <td style="text-align: right">48</td>
+      <td style="text-align: right">30,765</td>
+      <td style="text-align: right">147,811</td>
+      <td style="text-align: right">4,784,989</td>
+      <td style="text-align: right">96</td>
+      <td style="text-align: left">10:32–10:39</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 鬼阴山·会话三十九（玩家小弟）</td>
+      <td style="text-align: right">164</td>
+      <td style="text-align: right">46,051</td>
+      <td style="text-align: right">270,296</td>
+      <td style="text-align: right">16,609,703</td>
+      <td style="text-align: right">334</td>
+      <td style="text-align: left">19:26–20:14</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 鬼阴山·会话四十（玩家小弟）</td>
+      <td style="text-align: right">68</td>
+      <td style="text-align: right">23,282</td>
+      <td style="text-align: right">78,844</td>
+      <td style="text-align: right">4,752,101</td>
+      <td style="text-align: right">140</td>
+      <td style="text-align: left">20:01–20:15</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">写第十三回（写手小弟）</td>
+      <td style="text-align: right">42</td>
+      <td style="text-align: right">27,019</td>
+      <td style="text-align: right">118,601</td>
+      <td style="text-align: right">3,728,833</td>
+      <td style="text-align: right">86</td>
+      <td style="text-align: left">19:26–19:35</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 鬼阴山·会话四十一（玩家小弟）</td>
+      <td style="text-align: right">118</td>
+      <td style="text-align: right">40,832</td>
+      <td style="text-align: right">153,218</td>
+      <td style="text-align: right">11,753,394</td>
+      <td style="text-align: right">240</td>
+      <td style="text-align: left">2026-12-06 03:04–03:32</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 鬼阴坛·会话四十二（玩家小弟）</td>
+      <td style="text-align: right">142</td>
+      <td style="text-align: right">44,221</td>
+      <td style="text-align: right">147,075</td>
+      <td style="text-align: right">15,318,397</td>
+      <td style="text-align: right">284</td>
+      <td style="text-align: left">04:34–05:08</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 鬼阴坛·会话四十三（玩家小弟）</td>
+      <td style="text-align: right">138</td>
+      <td style="text-align: right">45,002</td>
+      <td style="text-align: right">148,260</td>
+      <td style="text-align: right">14,619,793</td>
+      <td style="text-align: right">280</td>
+      <td style="text-align: left">05:09–05:52</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 鬼阴坛·会话四十四（玩家小弟）</td>
+      <td style="text-align: right">165</td>
+      <td style="text-align: right">45,998</td>
+      <td style="text-align: right">130,450</td>
+      <td style="text-align: right">15,919,299</td>
+      <td style="text-align: right">332</td>
+      <td style="text-align: left">05:52–06:55</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">剪片子 CLIPS-1（小弟）</td>
+      <td style="text-align: right">33</td>
+      <td style="text-align: right">18,376</td>
+      <td style="text-align: right">96,593</td>
+      <td style="text-align: right">2,135,615</td>
+      <td style="text-align: right">68</td>
+      <td style="text-align: left">22:44–22:49</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">录名场面 SHOWCASE-1（小弟）</td>
+      <td style="text-align: right">87</td>
+      <td style="text-align: right">19,327</td>
+      <td style="text-align: right">92,343</td>
+      <td style="text-align: right">6,073,622</td>
+      <td style="text-align: right">180</td>
+      <td style="text-align: left">23:28–23:37</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">录名场面 SHOWCASE-2（小弟）</td>
+      <td style="text-align: right">142</td>
+      <td style="text-align: right">46,643</td>
+      <td style="text-align: right">140,493</td>
+      <td style="text-align: right">12,851,887</td>
+      <td style="text-align: right">284</td>
+      <td style="text-align: left">23:44–12-07 00:06</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 内殿·会话四十五（玩家小弟）</td>
+      <td style="text-align: right">148</td>
+      <td style="text-align: right">50,952</td>
+      <td style="text-align: right">174,426</td>
+      <td style="text-align: right">16,844,308</td>
+      <td style="text-align: right">298</td>
+      <td style="text-align: left">2026-12-08 16:50–17:35</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">第十四回 扬州·会话四十六（玩家小弟）</td>
+      <td style="text-align: right">128</td>
+      <td style="text-align: right">43,049</td>
+      <td style="text-align: right">140,729</td>
+      <td style="text-align: right">13,362,848</td>
+      <td style="text-align: right">258</td>
+      <td style="text-align: left">17:35–18:02</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">写第十四回（写手小弟，算到提交前）</td>
+      <td style="text-align: right">67</td>
+      <td style="text-align: right">35,706</td>
+      <td style="text-align: right">149,760</td>
+      <td style="text-align: right">7,191,257</td>
+      <td style="text-align: right">134</td>
+      <td style="text-align: left">18:09–18:31</td>
+    </tr>
+    <tr>
       <td style="text-align: left"><strong>合计</strong></td>
-      <td style="text-align: right">4881</td>
-      <td style="text-align: right">2,198,223</td>
-      <td style="text-align: right">7,253,139</td>
-      <td style="text-align: right">668,429,957</td>
-      <td style="text-align: right">10,042</td>
+      <td style="text-align: right">7344</td>
+      <td style="text-align: right">3,120,261</td>
+      <td style="text-align: right">10,665,471</td>
+      <td style="text-align: right">913,891,027</td>
+      <td style="text-align: right">15,028</td>
       <td style="text-align: left"> </td>
     </tr>
   </tbody>
