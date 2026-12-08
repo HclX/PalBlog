@@ -694,3 +694,15 @@
 - Back in the inn: Innkeeper 1817: "Hurry, catch the thief! Don't let her get away!" (s93 t546683). Antique Dealer 1858 (room 1804): "My gold ingots... my antiques... *sob*... I'm ruined!" (s97 t557008). Room 1805 = empty bedroom (screens, bookshelf, canopy bed).
 - Stopped for 老邢 (suspected map bug on s85, not filed). Untried leads: inn exits 1801, 1807, 1843, 1844 (s93) and 1855 (s97).
 - Blog angle: the AI walks happily through the night sky over Yangzhou, but can't climb onto the one wall path where the cat sits. Shots: s48_b, s48_c, s48_k, s48_l, s48_map85_top, s48_ov_nw, s48_ov_ne. Replays ch3_s48a/b.repal.
+
+## Session 49 (2026-12-08, Tue, headless, fast) -- every other inn door checked: the inn is sealed tonight, s85's window is the only way out
+- Plan from the main agent: try the untried exits before calling s85 a map bug (filed by 老邢 as HclX/RePal#77). Result: none leads anywhere new.
+- 已验证 by walking in (one by one, screen looked at in each):
+  - s93 **1801** (560,696, dark passage right of the brick pillar under the gallery, 1F) -> s94 "Inn Stairwell" = a storeroom (tables, jars, firewood, barred window, no stairs). Its only other exit **1836** (432,520) = back door to South Street: **shut tonight** (no event listed, the cell is blocked). Shots s49_storeroom.png.
+  - s93 **1807** (416,656) = the TOP of the staircase: steps you down to the 1F stair foot (528,744). (1806 at the stair foot takes you up to (400,632) on 2F.)
+  - s97 **1855** (352,528) = the doorstep of our own room 1803; steps you back to the 2F corridor (1168,728). Shot s49_room1803.png.
+  - s93 front door **1799** (768,928): **shut tonight** (no event, cell blocked; shot s49_frontdoor_shut.png). Kitchen s95 back door **1838** (496,728): **shut tonight** too.
+  - 1843 / 1844 are NOT inn exits: graph.json puts them in s96 (Shop Interior, the general store/weapon shop building), near the arrival cells from 1625/1624, so probably those shops' street doors (猜测). Unreachable tonight since the inn's street doors are all shut.
+- So the night script seals the inn: the only way out is Liu Meiniang's room 1800 -> s85, and on s85 the way on (wall-top walkway, cat 1698, exit 1697) can't be stepped on. Fits RePal#77 as filed.
+- Blog angle: the AI tries every door in the inn like a guest locked in at night; the innkeeper said it on day one: "ordinary folk aren't allowed out at night."
+- Stop: agent_play_ch3_s49_stop.json at s85 (896,336). Replay ch3_s49a.repal (v0.6.12).
