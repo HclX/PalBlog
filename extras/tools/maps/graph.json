@@ -681,6 +681,12 @@
 "to_name": "Yangzhou - North Street",
 "x": 320,
 "y": 384
+},
+"84:1656": {
+"to": 99,
+"to_name": "Yangzhou - Residence",
+"x": 544,
+"y": 464
 }
 },
 "exits": {
@@ -1242,12 +1248,22 @@
 "1656": [
 608,
 432
+],
+"1657": [
+784,
+456
 ]
 },
 "96": {
 "1846": [
 1184,
 1024
+]
+},
+"99": {
+"1870": [
+592,
+488
 ]
 }
 },
@@ -1296,7 +1312,8 @@
 "79": "Yangzhou Outskirts - South Gate Bridge",
 "82": "Yangzhou - South Street",
 "84": "Yangzhou - North Street",
-"96": "Yangzhou - Shop Interior"
+"96": "Yangzhou - Shop Interior",
+"99": "Yangzhou - Residence"
 },
 "notes": {
 "41": [

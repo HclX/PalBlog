@@ -7,5 +7,5 @@ r=raw("look")
 for i in range(int(sys.argv[1])):
     p=r.get('prompt') or {}
     if r.get('mode')!='dialog': print('mode',r.get('mode'), p.get('choices')); break
-    print(f"{p.get('speaker') or ''}: {p.get('text')}", flush=True)
-    time.sleep(1.5); r=raw("next")
+    print(f"s{r['scene']['id']} t{r.get('tick')} {p.get('speaker') or ''}: {p.get('text')}", flush=True)
+    time.sleep(float(_o.environ.get("CONT_SLEEP","1.5"))); r=raw("next")
