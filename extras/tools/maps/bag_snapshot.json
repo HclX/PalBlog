@@ -15,6 +15,10 @@
 "Earth Spirit Talisman",
 1
 ],
+"76": [
+"Sweet Rice Cake",
+1
+],
 "77": [
 "Sea Salt",
 1
@@ -23,13 +27,33 @@
 "Garlic",
 1
 ],
+"86": [
+"Rice Wine",
+1
+],
 "87": [
 "Realgar",
 5
 ],
+"88": [
+"Realgar Wine",
+3
+],
 "89": [
 "Nine-Node Calamus",
 3
+],
+"92": [
+"Fresh Fruit",
+1
+],
+"93": [
+"Roast Pork",
+10
+],
+"94": [
+"Salted Pork",
+1
 ],
 "95": [
 "Soul-Reviving Incense",
@@ -91,6 +115,10 @@
 "Star-Draining Claw",
 3
 ],
+"163": [
+"Long Whip",
+1
+],
 "172": [
 "Red-Tassel Saber",
 1
@@ -105,6 +133,10 @@
 ],
 "199": [
 "Silver Hairpin",
+2
+],
+"209": [
+"Rattan Armor",
 1
 ],
 "210": [
@@ -149,7 +181,7 @@
 ],
 "255": [
 "Silver Needle",
-4
+5
 ],
 "256": [
 "Bronze Mirror",
