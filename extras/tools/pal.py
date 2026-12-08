@@ -301,6 +301,9 @@ def choose(b, party=None):
     if boss and h["mp"] >= 28 and not low: return f"magic 349 {tgt}"
     if len(ens) >= 4 and not low and BEE[0] > 0: BEE[0] -= 1; return "item 115"
     if low and h["mp"] >= 40 and low[0]["hp"] < low[0]["max_hp"] * 0.35: return f"magic 296 {low[0]['idx']}"
+    # s45: Ling'er left the party (story); Li knows Spirit Renewal 298 (220 HP, 18 MP) now. Without this line Li fell
+    # through to ITEMHEAL and burned the last Wound Salve and a Royal Jelly on trash fights in s80.
+    if low and h["mp"] >= 18: return f"magic 298 {low[0]['idx']}"
     if low and not any(x.get("role_id") == 1 and x["mp"] >= 10 and not x.get("ko") for x in heroes):
         return "ITEMHEAL"
     # s26: Li has ~3 MP; with no Ling'er MP to Purify, he spends cure items on heavy poison (>=19 HP/round on one hero)
