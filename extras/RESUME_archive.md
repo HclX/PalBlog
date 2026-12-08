@@ -1,3 +1,26 @@
+## Session 46 state (2026-12-08, Tue, headless, fast) -- OUT OF THE FOREST: REACHED YANGZHOU (inside the city, North Street); NO SHOP FOUND YET
+- Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s84 Yangzhou - North Street (1152,800)**. Not paused.
+  Saves: `agent_play_ch3_s46_stop.json` (here). Older: s46e (s82 South Street just inside the gate), s46d (s79 South Gate Bridge), s46c (s83 east part), s46b (s83 arrival), s46a (s80 lower meadow road).
+  Launch if the game is gone: `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s46_stop.json`
+  (GUI when 老邢 watches: same without `--text`; AI-profile config is silent; never mute.sh/pactl.) Replays ch3_s46a-d.repal (v0.6.12).
+- Route (已验证 by walking, single steps/seenwalk, no goto): s80 SW cliff path -> at ~(608-672,1632) hug the SE edge going ne (`ne 1, se 1, se 1` repeated) and you drop onto a LOWER MEADOW with a paved road
+  -> road ne (cobra 1583 blocks it at ~(1264,1376): fight = 5 Green Vipers, then it is gone) -> log bridge -> exit 1582 (1728,1136) -> **s83 Yangzhou Outskirts - Post Road** (224,848) (1646 = back).
+  s83: west plateau with a stone tea table (no event); the way east is a 1-cell-wide line: from the north tip (688,536) walk `se` 24 to (1072,728), then sw 13 / se 9, zigzag down to (896,1056), se 14, then ne along the river to the stone bridge -> exit 1647 (1760,720)
+  -> **s79 South Gate Bridge** (416,1456) -> ne over the bridge -> gate at (432,1208) (patrol: "You can go in, but nobody leaves the city") -> **s82 Yangzhou - South Street** -> exit 1621 (1744,424) -> **s84 North Street** (192,368).
+- Leads: (1) a **girl in a silver crown (Miao dress), NPC 1648 at s83 (1344,720)**, on a raised ledge by the river next to the stone bridge; NOT reached (her ledge isn't joined to the bridge path; goalwalk wandered off). Probably story (GUESS).
+  (2) Yangzhou: find a medicine shop/inn. s82 exits 1623 (768,512), 1624 (784,904), 1625 (1136,728), 1627 (880,584), 1628 (624,456); NPCs 1631-1645 (seated man 1640 (1376,624), seated girl 1639 (656,984), drinkers 1644/1645, 3 youths). s84 exits 1649 (back), 1651 (-> s96 empty shop yard), 1656 (~ne of (464,456)); North Street's SE end at (1152,800) (se blocked, ne 6).
+  (3) s79 poster on the wall + passerby 1580 ("thefts, whole families murdered"), official 1576 with constables at the gate.
+- Supplies: Li L21 402/439 (92%) 307/307 MP (100%), Yueru L20 446/466 (96%) 256/257 MP (99%). Bag as s45 (Meng Po x4, Spirit-Restoring Pill x3, Soul-Reviving Incense x2, no herbs/jelly). $30466. Restock: Yangzhou (shop not found yet; BUY HEALING ITEMS FIRST).
+- v0.6.12 facts (已验证 s46): cobra NPCs on s80's road stood still and blocked it; walking next to one starts a fight, and after the win it is gone (cell opens). The +50% victory refill lands only after the victory screen is dismissed (`next`).
+  dfs.py with step 2 MISSED the s83 east link (a 1-cell line); a step-1 sweep (`dfs.py 280 1`, TRYALL) found it. Use step 1 when a step-2 sweep says done but the screen shows more ground.
+  Still not verified: monster alert range, sleep vs hits, ally cover (no chance this session).
+- Standing instructions (main agent, s42-s46, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
+  LOOK AT THE SCREEN first (HD shot, find the painted road), then single steps; dfs only as last resort with BOX margins >=2 (step 1 if step 2 finds nothing).
+  Weekdays: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
+  Buy healing items at the first Yangzhou shop. Verify on v0.6.12 and record in memory: monster alert range, sleep woken by hits?, ally cover.
+  Before a suspected boss: top up, SAVE, fight by hand (bt.py) with real tactics; max 3 losses (a scripted-loss fight continues the story by itself).
+  NO goto (classifier blocks it; chests: stand next to it, step toward it to face, then search). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
+
 ## Session 43 state (2026-12-05, Sat night, weekend pacing) -- WAY FOUND: CAVES JOIN UP, REACHED GUIYIN ALTAR (s69) AND ITS MAIN HALL (s76)
 - Game RUNNING on 9999 (GUI, muted), explore, **s76 Guiyin Altar - Main Hall (928,1696)**, just inside (entrance exit 1502 (720,1800) behind). Not paused.
   Saves: `agent_play_ch3_s43g.json` (here, latest = Main Hall); s43f (Main Hall entrance (768,1776)), s43e (s69 courtyard gate, before the heal), s43d (s68 west by tree 1439),
