@@ -639,6 +639,48 @@
 "to_name": "盛渔村",
 "x": 1248,
 "y": 896
+},
+"80:1582": {
+"to": 83,
+"to_name": "Yangzhou Outskirts - Post Road",
+"x": 224,
+"y": 848
+},
+"83:1646": {
+"to": 80,
+"to_name": "Yangzhou Suburbs - Forest Path",
+"x": 1600,
+"y": 1200
+},
+"80:@1648,1192": {
+"to": 83,
+"to_name": "Yangzhou Outskirts - Post Road",
+"x": 224,
+"y": 848
+},
+"80:@1600,1200": {
+"to": 83,
+"to_name": "Yangzhou Outskirts - Post Road",
+"x": 224,
+"y": 848
+},
+"83:1647": {
+"to": 79,
+"to_name": "Yangzhou Outskirts - South Gate Bridge",
+"x": 416,
+"y": 1456
+},
+"82:1621": {
+"to": 84,
+"to_name": "Yangzhou - North Street",
+"x": 192,
+"y": 368
+},
+"96:1846": {
+"to": 84,
+"to_name": "Yangzhou - North Street",
+"x": 320,
+"y": 384
 }
 },
 "exits": {
@@ -1160,6 +1202,52 @@
 "1581": [
 256,
 432
+],
+"1582": [
+1728,
+1136
+]
+},
+"83": {
+"1646": [
+176,
+872
+],
+"1647": [
+1760,
+720
+]
+},
+"79": {
+"1573": [
+352,
+1488
+]
+},
+"82": {
+"1621": [
+1744,
+424
+]
+},
+"84": {
+"1649": [
+176,
+360
+],
+"1651": [
+368,
+360
+],
+"1656": [
+608,
+432
+]
+},
+"96": {
+"1846": [
+1184,
+1024
 ]
 }
 },
@@ -1203,7 +1291,12 @@
 "67": "Guiyin Altar - Inner Sanctum",
 "77": "Guiyin Altar - Rear Chamber",
 "78": "Guiyin Mountain - Back Tunnel",
-"80": "Yangzhou Suburbs - Forest Path"
+"80": "Yangzhou Suburbs - Forest Path",
+"83": "Yangzhou Outskirts - Post Road",
+"79": "Yangzhou Outskirts - South Gate Bridge",
+"82": "Yangzhou - South Street",
+"84": "Yangzhou - North Street",
+"96": "Yangzhou - Shop Interior"
 },
 "notes": {
 "41": [

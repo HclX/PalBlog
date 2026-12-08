@@ -652,3 +652,13 @@
   s80 north part (dfs done, 254 cells) only links to the south via the zombie corridor (992,912)->(1088,976); south: cliff path SW to a dead-end tip (400,1704).
 - s78 Back Tunnel = 29 cells, two exits only (1571 (368,1080) <-> s77, 1572 (1104,1320) <-> s80). s80 left-overs: lower SE grass ledge below (1232,1016) not reached; unseen ids 1582/1583. Stop save agent_play_ch3_s45_stop.json at s80 (320,464).
 - Shots: shots/s45_sanctum1.png (Inner Sanctum entrance), s45_woman.png (Han Mengci in the cage), s45_after.png (Rear Chamber after the story), s45_yangzhou1.png (s80 cave mouth, cobra). Replays ch3_s45a-c.repal (v0.6.12).
+
+## Session 46 (2026-12-08, Tue, headless) -- the way out of the s80 forest, Yangzhou reached
+- Looked at the screen first: HD shots of the s80 ledges (s46_c/d E ledge, s46_e grey gorge, s46_f/g cliff foot) showed a paved road on a LOWER meadow SE of the cliff path, behind a row of tall grass (s46_g).
+- The meadow joins the SW cliff path near (608-672,1632): hugging the SE edge going ne drops you onto it. The road runs ne; coiled cobra 1583 blocked it at ~(1264,1376) -> fight (5 Green Vipers), then the cell opened. Log bridge -> exit 1582 -> s83.
+- s83 Yangzhou Outskirts - Post Road: west plateau, stone tea table (search: nothing). A step-2 dfs said done (234 cells); a step-1 TRYALL dfs found the 1-cell line from the north tip (688,536) `se` x24 down to the east part (875 cells).
+  East part: river, stone bridge, exit 1647 (1760,720) -> s79. **Girl in silver crown / Miao dress, NPC 1648 at (1344,720)**, on a ledge by the river (shot s46_girl.png), not reached.
+- s79 South Gate Bridge: boats 1574/1575, poster on the city wall, passerby 1580: "Things haven't been peaceful in Yangzhou lately. Thefts, whole families murdered, robberies everywhere. If you're here to sightsee, you might want to reconsider." (s79)
+  Gate (揚州 sign) at (432,1208): official 1576 + constables 1577/1578. Constable: "What are you staring at? Never seen a constable before?!" Patrolman: "I'm a patrolman of Yangzhou Prefecture. We're screening for suspects. You can go in, but nobody leaves the city." (s79 -> s82)
+- s82 Yangzhou - South Street (exits 1621/1623/1624/1625/1627/1628, NPCs 1631-1645), 1621 -> s84 North Street; 1651 -> s96 Shop Interior (an empty yard). No shop found yet.
+- Li reached L21 (s80 fight). Shots: shots/s46_c, s46_e, s46_g (road seen from above), s46_j (on the lower road), s46_postroad, s46_s (tea table), s46_girl, s46_southgate, s46_t (poster), s46_yangzhou_gate. Replays ch3_s46a-d.repal.
