@@ -6,56 +6,65 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | id | name | x | use | target | effect (game text) | found | notes |
 |---|---|---|---|---|---|---|---|
 | 61 | Guanyin Talisman | 1 | battle/field | ally | A sacred talisman inscribed with Guanyin's holy water. HP +150. | ? |  |
-| 64 | C Cleansing Talisman | 3 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
+| 64 | C Cleansing Talisman | 1 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
 | 67 | Wind Spirit Talisman | 2 | battle/throw | all_enemies | A talisman that unleashes a wind-element spell. | ? |  |
 | 71 | Earth Spirit Talisman | 1 | battle/throw | all_enemies | A talisman that unleashes an earth-element spell. | ? |  |
+| 76 | Sweet Rice Cake | 1 | battle/field | ally | Glutinous rice steamed with malt and sweet beans. Cures Corpse Poison. HP +25. | ? |  |
 | 77 | Sea Salt | 1 | battle/field/throw | all_allies | Evaporated from seawater. Used for seasoning and mild detoxification. | ? |  |
 | 84 | Garlic | 1 | battle/field/throw | ally | Wards off evil and illness. In battle, raises poison resistance by 30%. | ? | Battle buff +30% poison res |
+| 86 | Rice Wine | 1 | battle/field | ally | Brewed from rice and starter yeast. Cures Crimson Poison. HP & MP +15. | ? |  |
 | 87 | C Realgar | 5 | battle/field | ally | A natural yellow mineral lump that cures Crimson Poison. | ? | C. Crimson only (551? unverified) |
+| 88 | Realgar Wine | 3 | battle/field/throw | ally | Wine dusted with realgar, traditionally drunk at Dragon Boat Festival. Cures Crimson and Miasma Poison. | ? |  |
 | 89 | Nine-Node Calamus | 3 | battle/field | ally | A sword-leafed water herb. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. | ? |  |
+| 92 | Fresh Fruit | 1 | battle/field | ally | Aids digestion and keeps the complexion radiant. HP & MP +20. | ? |  |
+| 93 | Roast Pork | 10 | battle/field/throw | ally | Savory glazed pork roasted over glowing charcoal. HP & MP +30. | ? |  |
+| 94 | Salted Pork | 1 | battle/field/throw | ally | Pork cured thoroughly in sea salt. HP +85. | ? |  |
 | 95 | C Soul-Reviving Incense | 2 | battle/field | ally | Its mystic smoke guides a departed soul back to its body. Revives with 10% HP. | ? | C |
 | 96 | C Soul-Ransom Lantern | 1 | battle/field | ally | A lotus lantern used to bargain with underworld wardens for a soul. Revives with 30% HP. | s59 chest 1085 (1488,1128), s34 | C. Revive 30% (between Incense 10% and Meng Po 50%) |
-| 97 | C Meng Po's Soup | 6 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
-| 105 | Spirit-Restoring Pill | 2 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |
+| 97 | C Meng Po's Soup | 4 | battle/field | ally | Washes away mortal karma to call the dead back to life. Revives with 50% HP. | tomb chests/drops | C. Revive 50%. s20 burned 9 in one maze walk |
+| 105 | Spirit-Restoring Pill | 3 | battle/field | ally | A soothing pill that calms the spirit and clears the mind. MP +50. | ? |  |
 | 115 | Beehive | 2 | battle/throw | all_enemies | A buzzing hive of bees that can be hurled at enemies. | ? |  |
 | 116 | Putrid Flesh | 20 | battle/field/throw | ally | Rotting meat tainted with corpse venom. Inflicts Corpse Poison. | ? |  |
 | 127 | Soul-Forgetting Flower | 2 | battle/field/throw | ally | A pale blue blossom whose faint fragrance lulls victims into a trance. Sleep for 3 turns. | ? | Tag says '1 ally'; thrown at a zombie in s25: no visible effect. Don't rely on it |
 | 129 | Ghost Wither Vine | 2 | battle/field | ally | A toxic dark-brown wild vine. Cures Crimson, Corpse, Miasma Poison, and Venom Silk. HP -30. | ? |  |
 | 130 | Pit Viper Venom | 1 | battle/field/throw | ally | Venomous spittle from a pit viper. Inflicts Miasma Poison. | ? |  |
-| 131 | Royal Jelly | 2 | battle/field | ally | The finest honey produced by bees. HP & MP +150. | ? |  |
-| 133 | Red Scorpion Powder | 1 | battle/throw | all_enemies | Ground from a whole red-tailed scorpion. Inflicts Crimson Poison on all enemies. | ? |  |
+| 133 | Red Scorpion Powder | 2 | battle/throw | all_enemies | Ground from a whole red-tailed scorpion. Inflicts Crimson Poison on all enemies. | ? |  |
 | 135 | Sleeping Incense | 1 | battle/throw | enemy | Burned knock-out powder that releases a drowsy haze. Puts enemies to sleep for 5 turns. | ? |  |
 | 152 | Puppet Bug | 2 | battle/field | ally | Used by western shamans to animate corpses. Lets a fallen ally keep attacking for 9 turns. | s59 skull 1053 (s38) | boss: KO'd ally keeps attacking 9 turns |
-| 153 | Plum Blossom Dart | 2 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
+| 153 | Plum Blossom Dart | 3 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
 | 154 | Sleeve Dagger | 1 | battle/throw | enemy | A throwing blade concealed up one's sleeve. Enemy HP -170. | ? |  |
-| 158 | Star-Draining Claw | 2 | battle/throw | enemy | An iron claw strung with Spirit Gu silk. Drains 180 HP from an enemy. | ? |  |
+| 158 | Star-Draining Claw | 3 | battle/throw | enemy | An iron claw strung with Spirit Gu silk. Drains 180 HP from an enemy. | ? |  |
+| 163 | Long Whip | 1 | equip s3 by [2] | enemy | A seven-foot supple whip braided from rawhide. ATK +20, AGI +20. | ? |  |
+| 172 | Red-Tassel Saber | 1 | equip s3 by [0, 2] | enemy | Forged of fine steel with a thick spine, keen edge, and red hilt tassel. ATK +38. | ? |  |
 | 173 | Yue Maiden Sword | 1 | equip s3 by [1, 2] | enemy | A slender blade just two fingers wide, crafted for women. ATK +22, AGI +8. | ? | Ling'er's old weapon (ATK+22 AGI+8); s42 swapped for Twin Swords (single hit) |
 | 197 | Azure Silk Ribbon | 1 | equip s0 by [1, 2, 4] | none | A hair ribbon woven from pale azure silk. DEF+2 | ? |  |
-| 199 | Silver Hairpin | 1 | equip s0 by [1, 2, 4] | none | A hairpin crafted from pure silver. DEF+5 | ? |  |
+| 199 | Silver Hairpin | 2 | equip s0 by [1, 2, 4] | none | A hairpin crafted from pure silver. DEF+5 | ? |  |
+| 209 | Rattan Armor | 1 | equip s2 by [0, 1, 2, 4] | none | Light armor woven from tough thorny rattan. DEF+7 | ? |  |
 | 210 | Silk Garment | 2 | equip s2 by [1, 2, 3, 4] | none | Spun from fine silkworm thread—light, soft, and airy. DEF+3 AGI+4 | ? |  |
-| 211 | Chainmail | 1 | equip s2 by [0] | none | Protective armor linked together from iron rings. DEF+13 AGI-10 | ? | s42: tried on Li: DEF+3 net vs Arhat Robe but AGI/MAG/LUK -10: kept the Robe |
+| 211 | Chainmail | 2 | equip s2 by [0] | none | Protective armor linked together from iron rings. DEF+13 AGI-10 | ? | s42: tried on Li: DEF+3 net vs Arhat Robe but AGI/MAG/LUK -10: kept the Robe |
 | 225 | Cloak | 2 | equip s1 by [0, 2] | none | A simple sleeveless, collarless traveling cloak. DEF+2 | ? |  |
+| 226 | Pauldrons | 1 | equip s1 by [0, 1, 2, 4] | none | Armored guards worn over the shoulders and upper arms. DEF+6 | ? |  |
 | 237 | Cloth Boots | 1 | equip s4 by [0, 1, 2] | none | High boots sewn from sturdy coarse cloth. DEF+3 AGI+2 | ? |  |
 | 238 | Embroidered Shoes | 2 | equip s4 by [1, 2] | none | Silk satin slippers embroidered with dragon-and-phoenix blossoms. DEF+4 | ? |  |
 | 249 | Cloth Bracers | 1 | equip s5 by [0, 1, 2, 4] | none | Simple wrist wraps sewn from coarse cloth. DEF+2 | ? |  |
 | 250 | Iron Bracers | 1 | equip s5 by [0, 1, 2, 4] | none | Sturdy wrist guards forged from refined steel. DEF+5 | ? |  |
 | 252 | Pearl | 1 | equip s5 by [1, 2, 4] | none | A lustrous gem formed within a clam, prized as an ornament. LUK+20 | ? |  |
 | 253 | Jade Bangle | 3 | equip s5 by [1, 2, 4] | none | A smooth ring of carved jade worn around the wrist. DEF+5 LUK+9 | ? |  |
-| 255 | Silver Needle | 4 | battle/field/throw | ally | Pricks the skin to snap one's mind awake; cures Bind, Sleep, and Frenzy. HP-9 | ? |  |
+| 255 | Silver Needle | 5 | battle/field/throw | ally | Pricks the skin to snap one's mind awake; cures Bind, Sleep, and Frenzy. HP-9 | ? |  |
 | 256 | Bronze Mirror | 2 | equip s5 by [1, 2, 4] | none | A polished bronze looking glass. DEF+6 | ? |  |
 | 267 | Earth Spirit Pearl | 1 | equip s5 by [0, 1, 2, 4] | all_allies | Seals the Mountain God subdued by Nuwa. Combo: Mount Tai Crush. Earth Res+50%. Escapes dungeons. | ? |  |
 | 75 | C Glutinous Rice | 0 | battle/field/throw | ally | Sticky rice known to draw out and cure Corpse Poison. | ? | C. Corpse 552 only. s26: used the last 2 in the field |
 | 99 | Hemostatic Herb | 0 | battle/field | ally | Chew and press onto a wound to stop bleeding quickly. HP +50. | ? |  |
 | 100 | Marching Pill | 0 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
+| 131 | Royal Jelly | 0 | battle/field | ally | The finest honey produced by bees. HP & MP +150. | ? |  |
 | 155 | Bone-Piercing Nail | 0 | battle/throw | enemy | A razor-sharp three-inch iron needle. Enemy HP -250. | s59 chest 1083 (s32) | boss throw: 250 dmg |
 | 170 | Maiden's Twin Swords | 0 | equip s3 by [1] | enemy | Foot-long twin swords suited for women. Strikes twice. ATK +8, DEF +5. | ? | s42: equipped on Ling'er (ATK 96->82 but strikes twice; DEF+5). Guess: better for her plain swings in frugal mode; check damage |
 | 239 | Iron-Soled Boots | 0 | equip s4 by [0, 1, 2] | none | Heavier than cloth boots, reinforced with iron plates in the soles. DEF+6 | ? |  |
 | 248 | Scented Sachet | 0 | equip s5 by [0, 1, 2, 4] | none | A fragrant pouch of wood shavings and incense, worn to ward off evil. MAG+8 LUK+9 Poison Res+20% | ? | Poison Res +20%, slot 5. Tomb zombies poison every hit |
 
 Equipped:
-- Li Xiaoyao: s0 Leather Cap#201, s1 Warrior Cloak#227 (s44, DEF+12; was Pauldrons#226, DEF 109->119), s2 Arhat Robe#214, s3 Monk's Precept Blade#174 (s44, ATK+55 DEF+5 MAG+10; ATK 155->172, was Red-Tassel Saber#172), s4 Iron-Soled Boots#239, s5 Scented Sachet#248
-- Zhao Ling'er: s0 Silver Hairpin#199, s2 Rattan Armor#209, s3 Maiden's Twin Swords#170, s4 Embroidered Shoes#238, s5 Jade Buddha Pearl#274
-- Lin Yueru: s0 Silver Hairpin#199, s1 Heartguard Mirror#228, s2 Rattan Armor#209, s3 Long Whip#163, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
+- Lin Yueru: s0 Jade-Gold Hairpin#200, s1 Heartguard Mirror#228, s2 Iron Scale Armor#215, s3 Nine-Section Whip#164, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
+- Li Xiaoyao: s0 Leather Cap#201, s1 Warrior Cloak#227, s2 Arhat Robe#214, s3 Monk's Precept Blade#174, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
 
 <!-- hand-written below: kept by kb.py -->
 
