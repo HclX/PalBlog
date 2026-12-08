@@ -3,9 +3,9 @@
 with every cell of a dfs seen file drawn as a green dot.
 Why (s48): on s85 single HD shots never showed how the walkable set related to the painted map; the stitched overlay showed at once that
 void and wall faces were walkable while the painted wall-top walkway (cat + NE exit) was not. Walks only over seen cells (seenwalk.py)."""
-import json, subprocess, sys
+import json, os, subprocess, sys
 from PIL import Image, ImageDraw
-T = "/home/xuan/Projects/test/blog/tools"; O = "/home/xuan/Projects/test/repal_profile/RePal/agent_out"
+T = os.path.dirname(os.path.abspath(__file__)); O = os.path.expanduser("~/Projects/test/repal_profile/RePal/agent_out")  # scrub-safe (no home path)
 SF, OUT = sys.argv[1], sys.argv[2]; SX = int(sys.argv[3]) if len(sys.argv) > 3 else 320; SY = int(sys.argv[4]) if len(sys.argv) > 4 else 200
 seen = [tuple(p) for p in json.load(open(SF))]
 xs = [p[0] for p in seen]; ys = [p[1] for p in seen]
