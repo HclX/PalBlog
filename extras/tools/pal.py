@@ -373,7 +373,9 @@ def fight(send, r, auto=False):
     for _ in range(4):  # s26 field heal: Li has no MP; ask Ling'er (300 all / 297) and Yueru (298). Never Li.
         if r.get("mode") != "explore": break
         pt = r.get("party") or []
-        low = sorted([p for p in pt if p["hp"] < p["max_hp"] * 0.6], key=lambda p: p["hp"] / p["max_hp"])
+        # s45 (v0.6.12): every victory now restores 50% of missing HP/MP (verified: Li MP 128->211/294), so the next
+        # win tops the party up for free; field-heal only a hero below 45% (was 60%) and keep MP for real emergencies.
+        low = sorted([p for p in pt if p["hp"] < p["max_hp"] * 0.45], key=lambda p: p["hp"] / p["max_hp"])
         if not low: break
         ling = next((p for p in pt if p.get("role_id") == 1 and p["hp"] > 0), None)
         yue = next((p for p in pt if p.get("role_id") == 2 and p["hp"] > 0), None)
