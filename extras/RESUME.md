@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s47_stop.json
+   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s48_stop.json
    ```
    Must be `--obs fair`. Weekdays add `--text` (headless). Never mute.sh/pactl (AI-profile config is silent). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,6 +46,30 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 48 state (2026-12-08, Tue, headless, fast) -- STUCK ON s85: THE WALL-TOP WALKWAY (BLACK CAT, NE EXIT 1697) CAN'T BE STEPPED ON; NEED_LAOXING
+- Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s85 Yangzhou - West City Wall (896,352)** = arrival cell from Liu Meiniang's room (exit 1694 is 1 step sw of (896,400)). Not paused.
+  Saves: `agent_play_ch3_s48_stop.json` (here), s48a (s85 by exit 1694). Replays ch3_s48a/b.repal (v0.6.12).
+  Launch if the game is gone: `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s48_stop.json`
+- s85 facts (已验证 s48): the painted scene is only a strip at the top (y ~250-700): the inn (its roofs), its yard + flower terrace, a low wall round the yard, and the CITY WALL along the top with a paved
+  wall-top walkway that runs NE past a **crouching black cat 1698 (752,248)**, behind the terrace, over a stone-railed bridge, to a gate tower; **exit 1697 (1840,296)** sits at that tower (shot shots/s48_map85_top.png).
+  Walkable set (two step-1 TRYALL dfs, 6569 cells, seen file tools/maps/seen_85_s48.json): EVERYTHING below the walkway, incl. roofs, wall faces and the black void down to y=1800 (shot s48_l = walking in void);
+  the walkway band itself, the terrace and the cat are NOT walkable (overlays shots/s48_ov_nw.png, s48_ov_ne.png). Party x is clamped to 160..1840: at the NE tip (1840,344) `ne` reads walk 9 but moves 0, `nw` is blocked.
+  `talk 1698`/`search` from the nearest cells (768,320),(800,304),(896,288) do nothing. No other event anywhere in s85.
+  Inn after the theft: Innkeeper 1817 (2F corridor): "Hurry, catch the thief! Don't let her get away!" (s93 t546683); Antique Dealer 1858 (room 1804): "My gold ingots... my antiques... *sob*... I'm ruined!" (s97 t557008). Room 1805 (doors 1829/1830) = empty bedroom.
+- GUESS: a map/collision bug on s85 (Map 92), same class as the closed void-leak issues (#47/#49/#57): void walkable, painted walkway blocked, NE exit out of reach. NOT filed (only when 老邢 asks). Unchecked leads before calling it a bug:
+  inn exits never taken: s93 1801 (560,696), 1807 (416,656), 1843 (720,680), 1844 (1504,704) (probably 1F); s97 1855 (352,528). One of them might open onto the terrace/wall-top (a different arrival on s85).
+  Older leads: silver-crowned Miao girl NPC 1648 at s83 (1344,720), s79 exit 1573.
+- Supplies: Li L21 311/439 (71%) 220/316 MP (70%), Yueru L20 446/466 (96%) 256/257 MP (99%) (no fights in s48). Bag: Meng Po x4, Spirit-Restoring Pill x3, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Roast Pork x10 (HP&MP+30),
+  Salted Pork x1, Realgar Wine x3, Rice Wine x1, Fresh Fruit x1, Sweet Rice Cake x1, Guanyin Talisman x1, Silver Needle x5; no herbs. $19891. Restock: Yangzhou food stall (girl 1639, s82 (656,984)); no pharmacy in Yangzhou.
+- Tools: new tools/mosaic.py SEEN.json OUT.png = stitched whole-scene image (small shots via seenwalk) with dfs cells as green dots; it is what showed the s85 walkway problem. dfs step 1 over s85 needs >1200 s (whole map is "walkable").
+- Standing instructions (main agent, s42-s48, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
+  LOOK AT THE SCREEN first (HD shots, find the painted road/figure), then single steps; dfs only as last resort with BOX margins >=2, step 1 (`dfs.py <budget> 1`), save its output to a file and read the exits/events + !!! lines (never cut it with tail).
+  Walk only painted ground (void is walkable on s85 = leak, not a route). Record story dialogue with ticks in notes (the blogger quotes it). Weekdays: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing.
+  Never mute.sh/pactl. think captions + replay exports always. Shops: with a shop menu open, talk/next BUYS the highlighted item: close shops with `ui back`.
+  Verify on v0.6.12 and record in memory: monster alert range, sleep woken by hits?, ally cover. The post-victory 50% recovery applies after pressing through the victory screen (`next`).
+  Before a suspected boss: top up, SAVE, fight by hand (bt.py) with real tactics; max 3 losses. If a pharmacy/inn shop appears, restock herbs.
+  NO goto (chests/doors: stand next to it, blocked step toward it to face, then `search`). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
+
 ## Session 47 state (2026-12-08, Tue, headless, fast) -- YANGZHOU: SHOPPED, INN NIGHT, "THIEF IN BLACK" CHASE ON THE WEST CITY WALL ROOFTOPS
 - Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s85 Yangzhou - West City Wall (464,664)** (night rooftops), party leader = Yueru. Not paused.
   Saves: `agent_play_ch3_s47_stop.json` (here). Older: s47c (inn 2F right after the Lady Thief win), s47b (inn room right after the "Thief!" shout, Li alone), s47a (s82 by exit 1621, after shopping).
@@ -68,27 +92,3 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   Verify on v0.6.12 and record in memory: monster alert range, sleep woken by hits?, ally cover. The post-victory 50% recovery applies after pressing through the victory screen (`next`).
   Before a suspected boss: top up, SAVE, fight by hand (bt.py) with real tactics; max 3 losses (a scripted-loss fight continues the story by itself). Leads still open: silver-crowned Miao girl NPC 1648 at s83 (1344,720) (not reached), s79 exit 1573.
   NO goto (chests/doors: stand next to it, blocked step toward it to face, then `search`). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
-
-## Session 46 state (2026-12-08, Tue, headless, fast) -- OUT OF THE FOREST: REACHED YANGZHOU (inside the city, North Street); NO SHOP FOUND YET
-- Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s84 Yangzhou - North Street (1152,800)**. Not paused.
-  Saves: `agent_play_ch3_s46_stop.json` (here). Older: s46e (s82 South Street just inside the gate), s46d (s79 South Gate Bridge), s46c (s83 east part), s46b (s83 arrival), s46a (s80 lower meadow road).
-  Launch if the game is gone: `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s46_stop.json`
-  (GUI when 老邢 watches: same without `--text`; AI-profile config is silent; never mute.sh/pactl.) Replays ch3_s46a-d.repal (v0.6.12).
-- Route (已验证 by walking, single steps/seenwalk, no goto): s80 SW cliff path -> at ~(608-672,1632) hug the SE edge going ne (`ne 1, se 1, se 1` repeated) and you drop onto a LOWER MEADOW with a paved road
-  -> road ne (cobra 1583 blocks it at ~(1264,1376): fight = 5 Green Vipers, then it is gone) -> log bridge -> exit 1582 (1728,1136) -> **s83 Yangzhou Outskirts - Post Road** (224,848) (1646 = back).
-  s83: west plateau with a stone tea table (no event); the way east is a 1-cell-wide line: from the north tip (688,536) walk `se` 24 to (1072,728), then sw 13 / se 9, zigzag down to (896,1056), se 14, then ne along the river to the stone bridge -> exit 1647 (1760,720)
-  -> **s79 South Gate Bridge** (416,1456) -> ne over the bridge -> gate at (432,1208) (patrol: "You can go in, but nobody leaves the city") -> **s82 Yangzhou - South Street** -> exit 1621 (1744,424) -> **s84 North Street** (192,368).
-- Leads: (1) a **girl in a silver crown (Miao dress), NPC 1648 at s83 (1344,720)**, on a raised ledge by the river next to the stone bridge; NOT reached (her ledge isn't joined to the bridge path; goalwalk wandered off). Probably story (GUESS).
-  (2) Yangzhou: find a medicine shop/inn. s82 exits 1623 (768,512), 1624 (784,904), 1625 (1136,728), 1627 (880,584), 1628 (624,456); NPCs 1631-1645 (seated man 1640 (1376,624), seated girl 1639 (656,984), drinkers 1644/1645, 3 youths). s84 exits 1649 (back), 1651 (-> s96 empty shop yard), 1656 (~ne of (464,456)); North Street's SE end at (1152,800) (se blocked, ne 6).
-  (3) s79 poster on the wall + passerby 1580 ("thefts, whole families murdered"), official 1576 with constables at the gate.
-- Supplies: Li L21 402/439 (92%) 307/307 MP (100%), Yueru L20 446/466 (96%) 256/257 MP (99%). Bag as s45 (Meng Po x4, Spirit-Restoring Pill x3, Soul-Reviving Incense x2, no herbs/jelly). $30466. Restock: Yangzhou (shop not found yet; BUY HEALING ITEMS FIRST).
-- v0.6.12 facts (已验证 s46): cobra NPCs on s80's road stood still and blocked it; walking next to one starts a fight, and after the win it is gone (cell opens). The +50% victory refill lands only after the victory screen is dismissed (`next`).
-  dfs.py with step 2 MISSED the s83 east link (a 1-cell line); a step-1 sweep (`dfs.py 280 1`, TRYALL) found it. Use step 1 when a step-2 sweep says done but the screen shows more ground.
-  Still not verified: monster alert range, sleep vs hits, ally cover (no chance this session).
-- Standing instructions (main agent, s42-s46, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
-  LOOK AT THE SCREEN first (HD shot, find the painted road), then single steps; dfs only as last resort with BOX margins >=2 (step 1 if step 2 finds nothing).
-  Weekdays: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
-  Buy healing items at the first Yangzhou shop. Verify on v0.6.12 and record in memory: monster alert range, sleep woken by hits?, ally cover.
-  Before a suspected boss: top up, SAVE, fight by hand (bt.py) with real tactics; max 3 losses (a scripted-loss fight continues the story by itself).
-  NO goto (classifier blocks it; chests: stand next to it, step toward it to face, then search). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
-

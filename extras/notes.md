@@ -684,3 +684,13 @@
   Li: "Yueru! Stop chasing her!" (t316084) Yueru: "how did you get here so fast just now?!" Li: "Someone tucked a blanket over me and whispered strange things in my ear. How could I not notice?" Yueru: "So... you heard everything! You... you're awful." (t316093)
   Yueru: "Come on, let's go catch that thief in black!" (t316099). The way on: room 1800 (Liu Meiniang's, doors 1831/1832) -> **s85 Yangzhou - West City Wall** (rooftops at night). Shots s47_thief_night.png, s47_rooftop.png.
 - s85 West City Wall: night rooftops + wall top; arrival (896,352), exit 1694 back. A step-2 TRYALL dfs covered 687 cells with no new event; the thief's trail is not found yet. Stop save agent_play_ch3_s47_stop.json at (464,664). Shots: s47_general_store, s47_weapon_shop, s47_inn_ruffians, s47_thief_night, s47_rooftop, s47_westwall. Replays ch3_s47a-c.repal (v0.6.12).
+
+## Session 48 (2026-12-08, Tue, headless, fast) -- s85 rooftops: the thief's trail runs along a wall-top walkway we can't step on
+- Looked first: HD shots of s85 (s48_b gate tower + arch at the NE tip, s48_c/s48_k the yard under the flower terrace with a **crouching black cat** on the wall top, s48_e on the inn's roof ridge).
+- Two step-1 TRYALL dfs runs (500 s + 1200 s, output saved to files): 6569 walkable cells, x 160..1840, y 288..1800. Events seen: only exit 1694 (back to the inn), exit 1697 (1840,296) and the cat 1698 (752,248). No thief, no trigger.
+- Stitched the whole scene from small shots (new tools/mosaic.py; shots/s48_map85_top.png) with the dfs cells over it (s48_ov_nw.png, s48_ov_ne.png): the painted scene is only the top strip (inn, yard, terrace, city wall);
+  everything below it is black void, and the void is walkable (s48_l: the pair standing in the dark). The paved wall-top walkway that runs NE past the cat, behind the terrace, over a stone-railed bridge to the gate tower
+  (where exit 1697 sits) is the one painted path the party can NOT step on. At the NE tip (1840,344) `ne` reads walk 9 but doesn't move (x clamp at 1840), `nw` blocked. `talk 1698` / `search` near the cat: nothing.
+- Back in the inn: Innkeeper 1817: "Hurry, catch the thief! Don't let her get away!" (s93 t546683). Antique Dealer 1858 (room 1804): "My gold ingots... my antiques... *sob*... I'm ruined!" (s97 t557008). Room 1805 = empty bedroom (screens, bookshelf, canopy bed).
+- Stopped for 老邢 (suspected map bug on s85, not filed). Untried leads: inn exits 1801, 1807, 1843, 1844 (s93) and 1855 (s97).
+- Blog angle: the AI walks happily through the night sky over Yangzhou, but can't climb onto the one wall path where the cat sits. Shots: s48_b, s48_c, s48_k, s48_l, s48_map85_top, s48_ov_nw, s48_ov_ne. Replays ch3_s48a/b.repal.
