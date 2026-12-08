@@ -787,8 +787,8 @@
 "93:1803": {
 "to": 97,
 "to_name": "Yangzhou - Inn 2F Rooms",
-"x": 480,
-"y": 400
+"x": 384,
+"y": 496
 },
 "97:1856": {
 "to": 93,
@@ -819,6 +819,18 @@
 "to_name": "Yangzhou - Inn 2F Rooms",
 "x": 320,
 "y": 1264
+},
+"93:1801": {
+"to": 94,
+"to_name": "Yangzhou - Inn Stairwell",
+"x": 640,
+"y": 480
+},
+"97:1855": {
+"to": 93,
+"to_name": "Yangzhou - Inn",
+"x": 1184,
+"y": 720
 }
 },
 "exits": {
