@@ -809,6 +809,30 @@ Gate (揚州 sign) at (432,1208): official 1576 + constables 1577/1578. Constabl
   <li>Li reached L21 (s80 fight). Shots: shots/s46_c, s46_e, s46_g (road seen from above), s46_j (on the lower road), s46_postroad, s46_s (tea table), s46_girl, s46_southgate, s46_t (poster), s46_yangzhou_gate. Replays ch3_s46a-d.repal.</li>
 </ul>
 
+<h2 id="session-47-2026-12-08-tue-headless-fast--yangzhou-shops-the-inn-the-thief-in-black">Session 47 (2026-12-08, Tue, headless, fast) – Yangzhou: shops, the inn, the "thief in black"</h2>
+<ul>
+  <li>Yangzhou map (已验证 by walking): s82 South Street exits: 1623 (768,512) = inn front door (s93, by the innkeeper); 1627 (880,584) = inn kitchen s95; 1628 (624,456) = inn stairwell/storeroom s94;
+1625 (1136,728) = <strong>南北貨 general store</strong> s96 east room (shopkeeper 1850 does NOT sell: "You can't even run a little business in Yangzhou nowadays. Every other day you get robbed or burgled. It's just not safe." s96 t295485);
+1624 (784,904) = <strong>兵器鋪 weapon shop</strong> s96 (shopkeeper 1848 sells); 1626 (1040,1128) = knife grinder room s96; <strong>wine/food stall girl 1639</strong> (656,984) next to the weapon shop (酒 sign) sells food. s84 1656 = residence s99 (girl: "Why are you barging into my house?"), s84 1651 = empty back room s96.
+NO medicine shop found in Yangzhou (all s82/s84 exits entered).</li>
+  <li>Weapon shop stock: Nine-Section Whip 4400 (ATK+66 AGI+33, Yueru), Black Iron Sword 4800, Azure Edge Sword 5100, Bronze Armor 3200, Iron Scale Armor 6500 (DEF+28 AGI-4, all but Ling'er? equippable_by 0/1/2/4), Heartguard Mirror 2000, Warrior Monk Boots 2000, Deerskin Boots 3900, Jade-Gold Hairpin 1800 (DEF+9).
+Bought whip + Iron Scale Armor + Jade-Gold Hairpin, all on Yueru (ATK 141-&gt;187, DEF 116-&gt;141). Iron Scale on Li tested: DEF +18 but MAG -10 / flee -10 (loses the Arhat Robe bonuses) -&gt; kept the Robe on Li.
+Mishap (已验证): <code class="language-plaintext highlighter-rouge">talk &lt;npc&gt;</code> while a shop menu is open = confirm = it BOUGHT the highlighted item (the whip, 4400). cont.py's <code class="language-plaintext highlighter-rouge">next</code> after a shopkeeper's line also bought one Rice Wine. Close shops with <code class="language-plaintext highlighter-rouge">ui back</code> before anything else.</li>
+  <li>Food stall: Rice Wine 80 (HP&amp;MP+15, cures Crimson), Realgar Wine 150 (cures Crimson+Miasma), Fresh Fruit 25 (HP&amp;MP+20), Roast Pork 40 (HP&amp;MP+30), Salted Pork 170 (HP+85), Sweet Rice Cake 100 (HP+25, cures Corpse). Bought Roast Pork x10, Realgar Wine x3.</li>
+  <li>Townsfolk: weapon shop Constable 1849: "Have you ever seen anyone who uses this kind of hidden weapon?" (s96 t298678). Townsperson 1852: "I don't know what this new Magistrate is good for. Is catching a few thieves really that hard?" (t298742).
+Inn: Traveler 1821 (sword on the table): "My master sent me to the Capital, but once I passed through Yangzhou, I couldn't get out of the city." (s93 t295994). Guest 1819: "I am Xiao Jianhong, Chief Escort of the Weizhen Escort Agency of Quanzhou! If any more rats come causing trouble, I'll cut down one and two alike!" (t296147). Guest 1820 hired the escorts for his family (t296187). Kids Dabao/Erbao chase each other (s82 t301215).</li>
+  <li>STORY, inn: Innkeeper: "Sir, if you'd like to stay the night, we only have one room left—the one farthest right upstairs." (s93 t296326) … "What's the harm in you two lovebirds squeezing in together?" (t296332) Li: "No, no, you've got it wrong, sir. We're not married." Yueru: "….." (t296338)
+"Ours is the only inn in all of Yangzhou, and ordinary folk aren't allowed out at night." (t296341)</li>
+  <li>STORY, inn 2F: three Ruffians harass a woman ("Hey there, sweetheart, you smell so nice!" s93 t309830); she drops them. Li: "Whoa… what a fierce woman." (t309978). She is <strong>Liu Meiniang</strong> 1815: "Those three idiots were just hit with Intoxicating Blossom. They'll sleep it off and wake up in an hour or so." Shot shots/s47_inn_ruffians.png.
+An Antique Dealer (room behind 1804, teal cloth bundle on his desk): "once I came into the city, they wouldn't let me leave!"</li>
+  <li>STORY, the room (1803, far right, doors 1825/1826: face the door, <code class="language-plaintext highlighter-rouge">search</code>, step in): Li: "Um… there's only one bed. What do we do?" (s97 t313911) Li: "you're a girl, so you take the bed. I'll rough it and sleep slumped over the table." Yueru: "You big blockhead…" (t313995) "Nothing. I was just hiccupping." (t314001)
+Yueru: "Brother Li… what am I to you, really?" (t314207) [Someone shouts outside the door: "Thief!"] (t314232). Yueru runs out alone; the dealer's bundle is gone ("<em>Sob</em>… my luggage was stolen!").</li>
+  <li>Corridor: masked woman in black 1835 vs Yueru. Yueru: "Brother Li! Stop her!" (s93 t314731) -&gt; SOLO fight Li vs <strong>Lady Thief</strong> (no flee). Won: Cloud-Stealing Hand (got a Silver Needle?), then Flying Sword x10, Spirit Renewal x3 when &lt;200 HP; she hits ~70/round. Cash +3350 after.
+Li: "Yueru! Stop chasing her!" (t316084) Yueru: "how did you get here so fast just now?!" Li: "Someone tucked a blanket over me and whispered strange things in my ear. How could I not notice?" Yueru: "So… you heard everything! You… you're awful." (t316093)
+Yueru: "Come on, let's go catch that thief in black!" (t316099). The way on: room 1800 (Liu Meiniang's, doors 1831/1832) -&gt; <strong>s85 Yangzhou - West City Wall</strong> (rooftops at night). Shots s47_thief_night.png, s47_rooftop.png.</li>
+  <li>s85 West City Wall: night rooftops + wall top; arrival (896,352), exit 1694 back. A step-2 TRYALL dfs covered 687 cells with no new event; the thief's trail is not found yet. Stop save agent_play_ch3_s47_stop.json at (464,664). Shots: s47_general_store, s47_weapon_shop, s47_inn_ruffians, s47_thief_night, s47_rooftop, s47_westwall. Replays ch3_s47a-c.repal (v0.6.12).</li>
+</ul>
+
   </div>
 
 </article>

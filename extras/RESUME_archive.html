@@ -955,6 +955,35 @@ Weekends/when told he's watching: GUI + watchable pacing (think captions, tk.py)
 NO goto for travel. One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. Build v0.6.10. save/replay-export relative names. Wrap up with scrub.py; PR against main.</li>
 </ul>
 
+<h2 id="session-45-state-2026-12-08-tue-headless-fast--story-elder-shi-took-linger-scripted-loss-out-through-the-back-tunnel-to-the-yangzhou-suburbs-s80-way-on-not-found-yet">Session 45 state (2026-12-08, Tue, headless, fast) – STORY: ELDER SHI TOOK LING'ER (scripted loss). OUT THROUGH THE BACK TUNNEL TO THE YANGZHOU SUBURBS (s80); WAY ON NOT FOUND YET</h2>
+<ul>
+  <li>Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, <strong>s80 Yangzhou Suburbs - Forest Path (320,464)</strong> just outside the back-tunnel cave mouth (exit 1581 (256,432) nw = back to s78). Not paused.
+Saves: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s45_stop.json</code> (here). Older: s45d (s80 arrival), s45c (s77 Rear Chamber right after the story), s45b (s67 Inner Sanctum entrance, BEFORE the Elder Shi scene), s45a (s76 north end).
+Launch if the game is gone (v0.6.12 build, headless on weekdays):
+<code class="language-plaintext highlighter-rouge">cd ~/Projects/test/repal-linux-x86_64 &amp;&amp; XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s45_stop.json</code>
+(GUI when 老邢 watches: same without <code class="language-plaintext highlighter-rouge">--text</code>; AI-profile config is silent; never mute.sh/pactl.) Replays ch3_s45a-c.repal (v0.6.12; old &lt;=v0.6.11 replays render only with ~/Projects/test/repal-linux-x86_64-v0.6.11).</li>
+  <li>Story (已验证, notes.md s45): s76 hall has a HIDDEN exit near its north part (goalwalk from (1024,672) toward the entrance walked into it; exact cell not logged) -&gt; s67 Inner Sanctum (stairs up; Han Mengci caged over a blood pool, 1414).
+<code class="language-plaintext highlighter-rouge">talk 1414</code> -&gt; ambush -&gt; Elder Shi + 2 Miao Spearmen = SCRIPTED LOSS (the game goes on after the wipe, no retry prompt). Ling'er leaves with Elder Shi (and the Jade Buddha Pearl) to see her dying father King Wu; Healer Han heals Li in s77 Rear Chamber.
+<strong>Party is now Li L20 + Yueru L20</strong> (Ling'er gone). Goal: follow Ling'er (Miao lands? Yangzhou first?).</li>
+  <li>Route (single steps/goalwalk, no goto): s77 nw 7, ne 4 -&gt; exit 1562 -&gt; s78 Back Tunnel (short; 1571 (368,1080) &lt;-&gt; s77, 1572 (1104,1320) &lt;-&gt; s80; dfs done, 29 cells) -&gt; s80 (288,448).</li>
+  <li>s80 Forest Path (dfs TRYALL done=True in both halves, ~480 cells): north part (cave mouth, snakes) joins the south part only via the zombie corridor (1008,904)-&gt;(1088,976). Every edge seen ends in a cliff/water dead end:
+NE ledge (704,464) over water, E ledge (1232,1016) above a LOWER grass ledge to the SE (shot s45_n: lower grass + slope, not reached), grey stone gorge (896,1280) (ne blocked), SW cliff tip (400,1704). No '&gt;' on <code class="language-plaintext highlighter-rouge">map</code> anywhere. Only exit seen: 1581.
+Unseen ids 1582/1583 (probably the exits on). Leads: (a) the lower SE ledge below (1232,1016) / beside the gorge (896,1280) (try every direction at the cliff-top cells, slopes read walk 0); (b) cells under the cobra NPCs (1584-1590 stand on path cells, dfs treats them as walls; fight/lure them off);
+(c) search/talk at the cliff tips; (d) the north part's west side x~240 near the cave.</li>
+  <li>Supplies: Li L20 389/426 (91%) 295/296 MP (100%), Yueru L20 447/465 (96%) 252/257 MP (98%). Victories refill 50% of missing HP/MP, so trash fights cost nothing.
+Bag: Meng Po's Soup x4, Soul-Reviving Incense x2, Spirit-Restoring Pill x3, Royal Jelly x0, Wound Salve x0, Guanyin Talisman x1, Cleansing Talisman x1, Realgar x5, Nine-Node Calamus x3, Red Scorpion Powder x2, Sleeping Incense x1,
+Star-Draining Claw x3 (-180 HP drain), Plum Blossom Dart x3 (90), Sleeve Dagger x1, Beehive x2, Chainmail x2 (DEF+13 AGI-10, Li; not equipped, Li wears Arhat Robe). $30336. Heals: Li 296 (75)/298 (220)/299 (500), Yueru 298. Restock: Yangzhou (not reached).</li>
+  <li>v0.6.12 facts (已验证 s45): victory = +50% of missing HP/MP (Li MP 128-&gt;211/294); ONE <code class="language-plaintext highlighter-rouge">flee</code> from the first hero ends the battle for all (1/1); text mode has no repeat/force (R/F are GUI keys); headless steps are instant (5 ticks/step);
+after a scene change the followers stand on the leader's cell (shots show one sprite). The permission classifier now DENIES <code class="language-plaintext highlighter-rouge">goto &lt;id&gt;</code> even for a 3-step chest: open chests by stepping next to them, a blocked step toward them to face, then <code class="language-plaintext highlighter-rouge">search</code>.
+Not yet verified: monster alert range / Exorcism Fragrance, border band, sleep vs hits, ally cover.</li>
+  <li>Tools: pal.py post-fight heal only below 45% HP; Li casts 298 before ITEMHEAL (with Ling'er gone Li burned the last Wound Salve + Royal Jelly). goalwalk is greedy and often loops back in open maps; dfs.py TRYALL + seenwalk.py <x> <y> seen.json (seen file in the dfs folder) worked best.</y></x></li>
+  <li>Standing instructions (main agent, s42-s45, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
+Weekdays: headless + fast (老邢 asked for headless on Tuesday); weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
+Before a suspected boss: top up (3 Spirit-Restoring Pills; no jelly left), SAVE, fight by hand (bt.py) with real tactics; max 3 losses (a scripted-loss fight continues the story by itself).
+NO goto for travel. One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile (XDG_DATA_HOME=…/repal_profile) always. save/replay-export relative names. Wrap up with scrub.py; PR against main.</li>
+</ul>
+
+
   </div>
 
 </article>
