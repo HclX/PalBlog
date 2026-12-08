@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s45_stop.json
+   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s46_stop.json
    ```
    Must be `--obs fair`. Weekdays add `--text` (headless). Never mute.sh/pactl (AI-profile config is silent). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,6 +46,29 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 46 state (2026-12-08, Tue, headless, fast) -- OUT OF THE FOREST: REACHED YANGZHOU (inside the city, North Street); NO SHOP FOUND YET
+- Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s84 Yangzhou - North Street (1152,800)**. Not paused.
+  Saves: `agent_play_ch3_s46_stop.json` (here). Older: s46e (s82 South Street just inside the gate), s46d (s79 South Gate Bridge), s46c (s83 east part), s46b (s83 arrival), s46a (s80 lower meadow road).
+  Launch if the game is gone: `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s46_stop.json`
+  (GUI when 老邢 watches: same without `--text`; AI-profile config is silent; never mute.sh/pactl.) Replays ch3_s46a-d.repal (v0.6.12).
+- Route (已验证 by walking, single steps/seenwalk, no goto): s80 SW cliff path -> at ~(608-672,1632) hug the SE edge going ne (`ne 1, se 1, se 1` repeated) and you drop onto a LOWER MEADOW with a paved road
+  -> road ne (cobra 1583 blocks it at ~(1264,1376): fight = 5 Green Vipers, then it is gone) -> log bridge -> exit 1582 (1728,1136) -> **s83 Yangzhou Outskirts - Post Road** (224,848) (1646 = back).
+  s83: west plateau with a stone tea table (no event); the way east is a 1-cell-wide line: from the north tip (688,536) walk `se` 24 to (1072,728), then sw 13 / se 9, zigzag down to (896,1056), se 14, then ne along the river to the stone bridge -> exit 1647 (1760,720)
+  -> **s79 South Gate Bridge** (416,1456) -> ne over the bridge -> gate at (432,1208) (patrol: "You can go in, but nobody leaves the city") -> **s82 Yangzhou - South Street** -> exit 1621 (1744,424) -> **s84 North Street** (192,368).
+- Leads: (1) a **girl in a silver crown (Miao dress), NPC 1648 at s83 (1344,720)**, on a raised ledge by the river next to the stone bridge; NOT reached (her ledge isn't joined to the bridge path; goalwalk wandered off). Probably story (GUESS).
+  (2) Yangzhou: find a medicine shop/inn. s82 exits 1623 (768,512), 1624 (784,904), 1625 (1136,728), 1627 (880,584), 1628 (624,456); NPCs 1631-1645 (seated man 1640 (1376,624), seated girl 1639 (656,984), drinkers 1644/1645, 3 youths). s84 exits 1649 (back), 1651 (-> s96 empty shop yard), 1656 (~ne of (464,456)); North Street's SE end at (1152,800) (se blocked, ne 6).
+  (3) s79 poster on the wall + passerby 1580 ("thefts, whole families murdered"), official 1576 with constables at the gate.
+- Supplies: Li L21 402/439 (92%) 307/307 MP (100%), Yueru L20 446/466 (96%) 256/257 MP (99%). Bag as s45 (Meng Po x4, Spirit-Restoring Pill x3, Soul-Reviving Incense x2, no herbs/jelly). $30466. Restock: Yangzhou (shop not found yet; BUY HEALING ITEMS FIRST).
+- v0.6.12 facts (已验证 s46): cobra NPCs on s80's road stood still and blocked it; walking next to one starts a fight, and after the win it is gone (cell opens). The +50% victory refill lands only after the victory screen is dismissed (`next`).
+  dfs.py with step 2 MISSED the s83 east link (a 1-cell line); a step-1 sweep (`dfs.py 280 1`, TRYALL) found it. Use step 1 when a step-2 sweep says done but the screen shows more ground.
+  Still not verified: monster alert range, sleep vs hits, ally cover (no chance this session).
+- Standing instructions (main agent, s42-s46, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
+  LOOK AT THE SCREEN first (HD shot, find the painted road), then single steps; dfs only as last resort with BOX margins >=2 (step 1 if step 2 finds nothing).
+  Weekdays: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
+  Buy healing items at the first Yangzhou shop. Verify on v0.6.12 and record in memory: monster alert range, sleep woken by hits?, ally cover.
+  Before a suspected boss: top up, SAVE, fight by hand (bt.py) with real tactics; max 3 losses (a scripted-loss fight continues the story by itself).
+  NO goto (classifier blocks it; chests: stand next to it, step toward it to face, then search). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
+
 ## Session 45 state (2026-12-08, Tue, headless, fast) -- STORY: ELDER SHI TOOK LING'ER (scripted loss). OUT THROUGH THE BACK TUNNEL TO THE YANGZHOU SUBURBS (s80); WAY ON NOT FOUND YET
 - Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s80 Yangzhou Suburbs - Forest Path (320,464)** just outside the back-tunnel cave mouth (exit 1581 (256,432) nw = back to s78). Not paused.
   Saves: `agent_play_ch3_s45_stop.json` (here). Older: s45d (s80 arrival), s45c (s77 Rear Chamber right after the story), s45b (s67 Inner Sanctum entrance, BEFORE the Elder Shi scene), s45a (s76 north end).
@@ -71,25 +94,4 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   Weekdays: headless + fast (老邢 asked for headless on Tuesday); weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
   Before a suspected boss: top up (3 Spirit-Restoring Pills; no jelly left), SAVE, fight by hand (bt.py) with real tactics; max 3 losses (a scripted-loss fight continues the story by itself).
   NO goto for travel. One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile (XDG_DATA_HOME=.../repal_profile) always. save/replay-export relative names. Wrap up with scrub.py; PR against main.
-
-## Session 44 state (2026-12-05, Sat night) -- STOPPED EARLY: 老邢 TOOK OVER THE GAME. MAIN HALL MAPPED: BOTH DOORS LEAD BACK TO THE COURTYARD
-- 老邢 is playing the game himself now (he unmuted it: do NOT run mute.sh on his game, don't send commands to a game he is playing; ask the main agent first).
-  Last agent save: `agent_play_ch3_s44_stop.json` (s69 Guiyin Altar - Outer Courtyard (1344,944), explore). Older: s44e (courtyard (1344,848)), s44d (hall SE by chest 1553), s44c, s44b (hall center), s44a.
-  Launch with `--save ~/Projects/test/blog/agent_play_ch3_s44_stop.json` (GUI `--obs fair`) if the 9999 game is gone. Replays ch3_s44a-d.repal. Shots shots/s44_*.png, shots/levelup_Zhao_Lin_223324.png.
-- s76 Main Hall (已验证 by dfs TRYALL sweeps + cf.py; ~1030 cells, x 208..1808, y 208..1800): no story event, no boss. Two exits, both to s69: 1502 (720,1800) <-> 1448 (1232,712), and a SE lane
-  (from (1280,1424) se -> (1600,1584) -> sw/se -> (1152,1808) -> sw) whose exit ~(1072,1856) lands at s69 (1344,848) next to exit 1447. Soldier NPCs 1504-1513 RESPAWN and chase (~25 fights, all won).
-  Unexplored hall parts: far north (torch 1519 (1296,168)), NE corner (chest 1559 (1760,624)), west end (chest 1554 (336,1128)). Unseen hall ids 1503 (likely an exit, GUESS), 1514/1515, 1528, 1532-1534, 1539, 1560.
-- s69 courtyard: exits 1446 (496,1880), 1447 (1424,808), 1448 (1232,712). NW part still unmapped; unseen ids 1442-1445, 1449-1453. Next: (a) courtyard NW, (b) hall far north / NE / west for id 1503.
-- Gear/levels (已验证 by status): Li L20 (learned #311 Celestial Battle Qi), Monk's Precept Blade (ATK 155->172) + Warrior Cloak (DEF 109->119). Ling'er L19, Yueru L20.
-- graph.json now has the s43/s44 links (s74->s68, s73->s68, s68->s69, s69<->s76 both doors; positions approx, see each edge's note).
-- Supplies: Li L20 365/410 (89%) 128/294 MP (44%), Ling'er L19 391/424 (92%) 231/393 MP (59%), Yueru L20 410/455 (90%) 243/257 MP (95%). (at the stop save)
-  Bag: Spirit-Restoring Pill x3, Royal Jelly x2, Wound Salve x1, Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
-  Red Scorpion Powder x1 (Crimson Poison on all enemies), Sleeping Incense x1 (sleep 5 turns, 1 enemy), Sleeve Dagger x1 (-170 HP), Star-Draining Lock (new, unread), darts. $27591. Restock: none known; hall fights level the party up (refills).
-- Lessons: scan-time auto-fights (dfs/goalwalk + PAL_FIGHT) spend Li's and Ling'er's MP on heals even with PAL_FRUGAL (Li 64->4, Ling'er 70->20). mmpath explore says "no frontier" in s76 after one corridor: use cf.py/dfs there.
-- Standing instructions (main agent, s42-s44, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
-  Keep 2 Spirit-Restoring Pills + at least 1 Royal Jelly for the boss (Li may use one jelly only if needed for healing). Before a suspected boss: everyone full (pills, Five-Qi 300), SAVE, fight by hand (bt.py) with real tactics; max 3 losses.
-  Read Sleeping Incense / Red Scorpion Powder descriptions before a boss (done: see Bag). Record story dialogue with ticks in notes. Map mazes with cf.py/mmpath/dfs TRYALL, BOX margins 2+ cells beyond the area, trust BOX CLIP warnings.
-  Retreat rule: if healers run dry and HP falls, stop pushing, save safely, report (fallback: s70 exit 1456 back to s55, Black Water town).
-  Weekends/when told he's watching: GUI + watchable pacing (think captions, tk.py); weekdays headless + fast; mute a GUI game we launch (mute.sh) but never re-mute a game 老邢 unmuted.
-  NO goto for travel. One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. Build v0.6.10. save/replay-export relative names. Wrap up with scrub.py; PR against main.
 
