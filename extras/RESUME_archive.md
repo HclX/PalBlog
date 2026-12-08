@@ -1,3 +1,28 @@
+## Session 43 state (2026-12-05, Sat night, weekend pacing) -- WAY FOUND: CAVES JOIN UP, REACHED GUIYIN ALTAR (s69) AND ITS MAIN HALL (s76)
+- Game RUNNING on 9999 (GUI, muted), explore, **s76 Guiyin Altar - Main Hall (928,1696)**, just inside (entrance exit 1502 (720,1800) behind). Not paused.
+  Saves: `agent_play_ch3_s43g.json` (here, latest = Main Hall); s43f (Main Hall entrance (768,1776)), s43e (s69 courtyard gate, before the heal), s43d (s68 west by tree 1439),
+  s43c (s68 by tree hole 1441), s43b (s68 by 1440), s43a (s71 east ridge end by 1465). Launch with `--save ~/Projects/test/blog/agent_play_ch3_s43g.json`.
+  Replays ch3_s43a-d.repal. Shots shots/s43_*.png (s43_u = the Guiyintan banners, s43_hall1/2 = Main Hall, s43_r = Ghostshadow Cave 2 lotus pond).
+- Route (已验证, walked by single steps / goalwalk, no goto): s71 Cave 1 is done: exits 1464 -> s68 (1408,1168) and 1465 (1744,1128, east ridge tip) -> s68 closed pocket (1440,592), whose tree 1435 just loops back to 1465.
+  s68 1440 -> **s74 Ghostshadow Cave 3**: long ridge NE to a corner (944,824), SE arm to chest 1491 (Red Scorpion Powder); its SW exit (~(480,1184)) -> **s68 (896,896) at tree hole 1441** (the lower ground).
+  That lower ground runs SW/W to tree **1438 (576,1056) -> s73 Ghostshadow Mt. - Cave 2** (1152,1184; lotus pond, walkway zigzags NW, soldier/bee packs). Its far exit (id not logged, goalwalk) -> **s68 far west (352,816) by tree 1439**.
+  From 1439 a grass path NE -> **s69 Guiyin Altar - Outer Courtyard** (544,1840; banners 鬼阴坛; exit 1446 (496,1880) = way back). Courtyard path NE/N; SE branch = cliff dead end (1680,1128);
+  N branch -> exit near (1216,720) -> **s76 Main Hall** (768,1776). Main Hall = brick WALL MAZE (walls hide corridors; torches 1522/1529/1530). Not explored yet.
+- Chests: s71 1471 (Sleeve Dart) + 1472 (Trance Incense) taken; s74 1491 Red Scorpion Powder. Bag shows Sleeve Dagger #154 (throw, -170 HP) and Sleeping Incense #135 (sleep 5 turns):
+  probably the chest items under their bag names (GUESS). Royal Jelly now x2 (wasp/viper drop). s72 chest 1480 still not taken (skip it).
+- Fights s43: ~14 won, none lost (chasing soldier/viper packs in s71, ambush at the s73 door). No story event yet; no boss met.
+- Supplies: Li L19 396/396 (100%) **64/282 MP (23%)**, Ling'er L18 410/410 (100%) 262/382 MP (69%), Yueru L19 440/440 (100%) 205/248 MP (83%). HP 100%, healer MP fine.
+  Bag: Spirit-Restoring Pill x2 (MP+50), Royal Jelly x2 (HP&MP+150), Guanyin Talisman x1, Meng Po's Soup x6, Soul-Reviving Incense x2, Soul-Ransom Lantern x1, Cleansing Talisman x3, Realgar x5, Nine-Node Calamus x3,
+  Red Scorpion Powder x1, Sleeping Incense x1, Sleeve Dagger x1, Soul-Forgetting Flower x2, darts/needles as before. $21389. Restock: none known (field heals: Ling'er 300 = all HP for 40 MP).
+- Next: map the s76 Main Hall wall maze (cf.py/cfmap.py or mmpath.py; per memory: walls hide corridors, check every doorway cell). Expect the story (Baiyue elder / Mengci) and a boss in here.
+  Unexplored ids: s73 exit 1482 (1216,1216) = probably its entry side; s69 courtyard NW parts; s70 exit 1456 (old fallback to s55).
+- Standing instructions (main agent, s42/s43, carry on): 老邢 chose PUSH FORWARD (main story). Priority = finding the way and story events, not side chests or grinding; if out of leads, stop early and list unexplored ids/areas.
+  Keep the 2 Spirit-Restoring Pills + Royal Jelly for right before a boss. Before a suspected boss: top up with them, SAVE, fight by hand, max 3 losses.
+  Retreat rule: if healers run dry and HP falls, stop pushing, save in a safe spot, report (fallback: s70 exit 1456 back to s55, look for a shop in Black Water town).
+  Scan fights: plain attacks (PAL_FIGHT=1 pal.py look after a goalwalk STOP battle); Ling'er's MP for heals/cures. Weekends/when told he's watching: GUI + watchable pacing (think captions, tk.py for dialogue); weekdays headless + fast; mute GUI (mute.sh).
+  NO goto for travel (single steps / route.py / dfs.py TRYALL=1 BOX=... / goalwalk.py with BOX+AVOID). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. Build v0.6.10.
+  save/replay-export relative names. Wrap up with scrub.py; PR against main.
+
 # RESUME archive: session states 1–22 (moved out of RESUME.md on 2026-12-04 to keep agent spawns cheap)
 
 ## Session 42 state (2026-12-05, Sat evening, weekend pacing) -- LING'ER L18 = FULL MP AGAIN; CAVE 2 IS A TUNNEL LOOP; PUSHING INTO GHOSTSHADOW CAVE 1

@@ -631,3 +631,24 @@
 - Unseen s76 ids: 1503 (right after entrance exit 1502: likely another exit, GUESS), 1514/1515, 1528, 1532-1534, 1539, 1560. Unexplored hall parts: far north (torch 1519 at (1296,168)), NE corner (chest 1559), west end (chest 1554).
 - No story dialogue this session (nothing to quote).
 - STOP: the coordinator stopped the session mid-courtyard because 老邢 wants to play himself. Saved agent_play_ch3_s44_stop.json at s69 (1344,944).
+
+## Session 45 (2026-12-08, Tue, headless, nobody watching; RePal v0.6.12 = SDLPAL-parity build)
+- Engine checks (已验证 in play): victory restores 50% of MISSING HP/MP (Li MP 128->211/294, Ling'er 231->312/393 after one hall fight); one `flee` from the first hero escapes for the whole party (1/1, s76 Burly Miao pack);
+  text mode has NO `repeat`/`force` command (`unknown command 'repeat'`; R/F are GUI keys only, see USER_MANUAL). Headless steps are instant (5 ticks per single step); `goto` is denied by the permission classifier now (also for a 3-step chest), so chests are opened by stepping next to them, facing them with a blocked step, then `search`.
+  After a scene change the followers stand on the leader's cell, so shots show only one sprite (Yueru) until the party walks a few steps.
+- s69 courtyard: north part is just the path to hall door 1448; nothing new in the NW (greedy walk went straight into 1448).
+- s76 Main Hall: chest 1554 (west, (336,1128)) = Chainmail ("Chainmail Vest", #211, DEF+13 AGI-10, Li only; now x2). Chest 1559 (NE, (1760,624)) = Red Scorpion Powder (now x2). Far north (torch 1519) = dead-end corner.
+  **Hidden exit**: goalwalk from the north part ((1024,672), new torches 1516/1533 at (912,680)/(880,680)) toward the entrance walked into **s67 Guiyin Altar - Inner Sanctum** (arrive (800,1696); exit 1411 (880,1736) = way back). Exact s76 door cell not logged (somewhere between (1024,672) and the south). Item names: Star-Draining Lock = #158 Star-Draining Claw (throw, drains 180 HP); Plum-Blossom Dart #153 = 90 dmg.
+- s67 Inner Sanctum (dfs TRYALL done=True, 376 cells): corridor NW, braziers 1420-1428, wide stairs up NW to a platform; carved dragon stone wall 1412 (1168,904); **Han Mengci 1414 (1344,1040) in a cage hanging over a blood pool** (shot s45_woman.png).
+- STORY (s67, `talk 1414`): Han Mengci: "Look out! It's an ambush!" (s67 t92919). Elder Shi: "Rest assured, Your Highness, we're not after Miss Han. As long as you come with us, we won't harm anyone else." (t93013)
+  "For a great cause, a little trickery was needed." (t93019) Li: "Forget it! Ling'er's not going with you!" (t93022) -> battle Elder Shi + 2 Miao Spearmen.
+- Elder Shi fight = SCRIPTED LOSS: round 1 (Myriad Swords 346 / Samadhi Fire 328 / Sword-Qi Finger 337) left Ling'er KO, Yueru 75, Li 217; Meng Po's Soup x2 and Sleeping Incense used; wiped in 4 rounds, then the story went on (no retry prompt).
+  Elder Shi: "Your Highness, forgive this old servant's offense." / "His Majesty has been longing to see the daughter he lost ten years ago, one last time!" (t94155) "King Wu has fallen gravely ill." (t94161)
+  Ling'er: "And what if I'm the same as my mother? Would you treat me the way you treated her?" (t94173) "All right... let them go, and I'll come with you..." (t94185). Little Shitou: "Mistress! Wait for me!" (t94191). [The Jade Buddha Pearl leaves with Zhao Ling'er] (t94194).
+  s77 Rear Chamber: Healer Han treats Li; Li: "I won't let her leave me!" (s77 t94474). Healer Han: "Chin up! I believe you and Miss Zhao are still fated to be together." (t94477). Party now Li + Yueru.
+- Route out: s77 (arrive (1216,976)) -> nw 7, ne 4 -> exit 1562 (by the dragon wall) -> **s78 Guiyin Mountain - Back Tunnel** (416,1056) (exit 1571 back) -> goalwalk NE -> **s80 Yangzhou Suburbs - Forest Path** (288,448) (cave mouth, exit 1581 back).
+- s80: chasing cobras/zombie = fights (Green Fire Toad, Venom Serpent, Bloodmaw Worm x3, Earth Imp, Green Viper, Lizard, Red Viper): easy, all won; the 50% victory refill keeps the party near full with no MP spent.
+  pal.choose bug: with Ling'er gone Li fell through to ITEMHEAL and used the last Wound Salve + a Royal Jelly (fixed: Li casts 298 first).
+  s80 north part (dfs done, 254 cells) only links to the south via the zombie corridor (992,912)->(1088,976); south: cliff path SW to a dead-end tip (400,1704).
+- s78 Back Tunnel = 29 cells, two exits only (1571 (368,1080) <-> s77, 1572 (1104,1320) <-> s80). s80 left-overs: lower SE grass ledge below (1232,1016) not reached; unseen ids 1582/1583. Stop save agent_play_ch3_s45_stop.json at s80 (320,464).
+- Shots: shots/s45_sanctum1.png (Inner Sanctum entrance), s45_woman.png (Han Mengci in the cage), s45_after.png (Rear Chamber after the story), s45_yangzhou1.png (s80 cave mouth, cobra). Replays ch3_s45a-c.repal (v0.6.12).
