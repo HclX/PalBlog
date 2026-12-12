@@ -833,10 +833,10 @@
 "y": 720
 },
 "98:1866": {
-"to": 85,
-"to_name": "Yangzhou - West City Wall",
-"x": 448,
-"y": 144
+"to": 87,
+"to_name": "Yangzhou - Night Rooftops & Wall Maze",
+"x": 320,
+"y": 1680
 },
 "85:1695": {
 "to": 98,
@@ -863,10 +863,10 @@
 "y": 224
 },
 "98:1865": {
-"to": 87,
-"to_name": "Yangzhou - Night Rooftops & Wall Maze",
-"x": 1376,
-"y": 1760
+"to": 85,
+"to_name": "Yangzhou - West City Wall",
+"x": 1280,
+"y": 224
 },
 "87:1711": {
 "to": 98,
@@ -889,8 +889,8 @@
 "86:1701": {
 "to": 84,
 "to_name": "Yangzhou - North Street",
-"x": 1616,
-"y": 712
+"x": 1632,
+"y": 704
 },
 "84:1655": {
 "to": 86,
@@ -945,6 +945,30 @@
 "to_name": "Yangzhou - Inn Stairwell",
 "x": 480,
 "y": 496
+},
+"94:@576,448": {
+"to": 93,
+"to_name": "Yangzhou - Inn",
+"x": 576,
+"y": 704
+},
+"98:1868": {
+"to": 86,
+"to_name": "Yangzhou - East City Wall",
+"x": 352,
+"y": 224
+},
+"84:@528,296": {
+"to": 92,
+"to_name": "Yangzhou - Ancient Well Passage & Vault",
+"x": 512,
+"y": 304
+},
+"90:1739": {
+"to": 92,
+"to_name": "Yangzhou - Ancient Well Passage & Vault",
+"x": 512,
+"y": 1360
 }
 },
 "exits": {
@@ -1713,6 +1737,22 @@
 768,
 1248
 ]
+},
+"92": {
+"1764": [
+1536,
+1168
+],
+"1765": [
+512,
+1712
+]
+},
+"90": {
+"1739": [
+960,
+1008
+]
 }
 },
 "names": {
@@ -1770,7 +1810,9 @@
 "98": "Yangzhou - Watchtower Interior",
 "87": "Yangzhou - Night Rooftops & Wall Maze",
 "86": "Yangzhou - East City Wall",
-"89": "Yangzhou - Ji Sanniang's Manor"
+"89": "Yangzhou - Ji Sanniang's Manor",
+"92": "Yangzhou - Ancient Well Passage & Vault",
+"90": "Yangzhou - Ji Sanniang's Manor (Secret Door)"
 },
 "notes": {
 "41": [

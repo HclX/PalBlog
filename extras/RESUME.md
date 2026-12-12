@@ -10,7 +10,7 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 2. Launch (RePal v0.6.13 in repal-linux-x86_64, since s50; v0.6.12 kept in repal-linux-x86_64-v0.6.12. GUI window so 老邢 can watch; run in background):
    ```
    cd ~/Projects/test/repal-linux-x86_64
-   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s51_stop.json
+   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s52k.json
    ```
    Must be `--obs fair`. Weekdays add `--text` (headless). Never mute.sh/pactl (AI-profile config is silent). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
    Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
@@ -46,6 +46,25 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 52 state (2026-12-11, Fri night, headless, fast, RePal v0.6.13) -- YUERU FOUND ON THE EAST WALL; WELL -> VAULT; ARRESTED; LADY THIEF = JI SANNIANG BEATEN; TRIAL; YUERU FREED
+- Game RUNNING on 9999 (HEADLESS, v0.6.13, AI profile), explore, **s81 Yangzhou - Magistrate Hall (1536,1008)** right after the trial. Not paused. **Party = Li + Yueru** (she is back).
+  Saves: `agent_play_ch3_s52k.json` = `agent_play_ch3_s52_stop.json` (here, after the trial; the _stop copy is in PalBlog/extras); s52j (before the Ji Sanniang boss), s52f (s84 after the arrest), s52d (vault before the gourd), s52a-c. Replays ch3_s52a-d.repal (v0.6.13, cumulative: d = whole session).
+  Launch if the game is gone: `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s52k.json`
+- s52 facts (已验证 by walking, notes s52): Yueru sulked on the **s86 east wall** (near tower exit 1700, (416,176)); talking to her -> both see a masked woman drop a thing into a WELL. The well = s84 yard behind the North Street houses (from outside residence door 1656 (656,456) walk to (512,320)); step next to it + `search` -> **s92 well passage** -> stairs 1764 -> VAULT (all 11 chests looted, Violet Gold Gourd 1766) -> yamen arrest -> s81 trial: answer **Yes** to "Will you confess?" (No loops forever) -> 2 days to catch the thief, Yueru hostage.
+  Ji's manor s89 (Ji absent) -> "[A secret door appears behind the screen]" (scene s90, exit 1739) -> vault. Thieves (masked sprites 1783-1786) in the well passage; boss **Ji Sanniang** at the well end (s92 (544,304)); won by hand (Heaven's Blade on the adds, Shadowless Needle, Sleeve Daggers). Trial: Ji confesses, Yueru freed.
+- NEXT: talk to people in the s81 hall (magistrate 1594?, advisor, innkeeper, antique dealer; maybe a reward or the gourd), then the town again: the north gate (patrolman said nobody may leave Yangzhou: should open now), inn, s83 Miao girl 1648, s79 exit 1573. Find where the story goes after Yangzhou.
+- Supplies: Li L23 428/493 (87%) 299/354 MP (84%); Yueru L22 431/511 (84%) 234/283 MP (83%). Bag: Meng Po Soup x4, Spirit-Restoring Pill x3, Heavenly Jade Dew x1 (MP +700), Soul-Ransom Lantern x2, Soul-Reviving Incense x2, Roast Pork x9, Salted Pork x1, Guanyin Talisman x1, Jade Lotus Balm x1, Trance Incense x1 (both unresearched),
+  cures: Realgar Wine x3, Realgar x5, Nine-Node Calamus x3, Silver Needle x5; boss throwables: Sleeve Dagger x2, Star-Draining Claw x3, Plum Blossom Dart x3, Stealth Gu x1. $53074. Rainbow Feather Cloak (try `equip 229 1` on Yueru).
+  Restock: Yangzhou food stall (girl 1639, s82 (656,984)); no pharmacy in Yangzhou. Li solo AoE: Heaven's Blade 348 (44 MP) kills a 2x Masked Lady Thief pack in one cast.
+- Tools: dlgrec.py N (speaker/text + tick). Replay frames: `XDG_DATA_HOME=.../repal_profile ./repal --replay-export-video <repal> <scratch dir> --stride 30 --start-tick A --end-tick B --no-audio` showed the well cutscene. `talk <id>` from afar walks up to 7 steps (goto-like): walk next to the NPC first.
+- Standing instructions (main agent, s42-s52, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if after a solid try you're stuck with no leads left, stop early (NEED_LAOXING) and report the list of what you tried.
+  Talk to people; follow the story; record ALL story dialogue with ticks (tools/dlgrec.py). Use story items on people (`use <id> <target>`) when talking doesn't work. Look at where things happen by rendering replay frames. Read item descriptions (items.md) and use what helps. If a pharmacy/inn shop appears, restock herbs.
+  LOOK AT THE SCREEN first (HD shots), then single steps; dfs only 1-cell steps, TRYALL, BOX margins >=2, output to a file (read exits/events + !!! lines).
+  Weekdays/Friday night: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
+  Shops: close menus with `ui back` (talk/next BUYS the highlighted item). goalwalk AVOID: several cells around each exit, never the start cell. gh is 老邢's account: never comment on issues/PRs; bug findings go in the report.
+  Before a suspected boss: top up (Meng Po Soup, Spirit-Restoring Pills, roast meat), SAVE, fight by hand (bt.py); max 3 losses; keep throwables (Star-Draining Claw, Sleeve Dagger) for bosses. NO goto (chests/doors: stand next to it, blocked step toward it to face, then `search`). One load at session start only (reusing a running game counts as it).
+  No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
+
 ## Session 51 state (2026-12-09..11, headless, fast, RePal v0.6.13) -- BUNDLE RETURNED (DECOY: Violet Gold Gourd missing); JI SANNIANG'S MANOR FOUND; YUERU STORMED OFF
 - Game RUNNING on 9999 (HEADLESS, v0.6.13, AI profile), explore, **s94 Yangzhou - Inn Stairwell (512,480)** (storeroom, just in from s82 back door 1628). Not paused. **Party = Li ALONE** (Yueru left in a huff, story).
   Saves: `agent_play_ch3_s51_stop.json` (here); s51c (s84 before the manor), s51b (after returning the bundle), s51a. Replays ch3_s51a-c.repal (v0.6.13, cumulative: c = whole session).
@@ -66,25 +85,4 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
   Shops: close menus with `ui back` (talk/next BUYS the highlighted item). goalwalk AVOID: several cells around each exit, never the start cell. gh is 老邢's account: never comment on issues/PRs; bug findings go in the report.
   Before a suspected boss: top up, SAVE, fight by hand (bt.py); max 3 losses. NO goto (chests/doors: stand next to it, blocked step toward it to face, then `search`). One load at session start only (reusing a running game counts as it).
   No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
-
-## Session 50 state (2026-12-09, Wed, headless, fast, RePal v0.6.13) -- #77 FIXED; THIEF BEATEN ON THE EAST WALL, BUNDLE RECOVERED; NOW ON NORTH STREET
-- Game RUNNING on 9999 (HEADLESS, v0.6.13, AI profile), explore, **s84 Yangzhou - North Street (1632,704)** (foot of the wall stairs, just out of s86 exit 1701). Not paused.
-  Saves: `agent_play_ch3_s50_stop.json` (here); s50e (s86, bundle in hand), s50d (s86 after boss), s50c (s85 east before the V-lane). Replays ch3_s50a-e.repal (v0.6.13, cumulative: e = whole session).
-  Launch if the game is gone: `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s50_stop.json`
-  (v0.6.13 is installed in repal-linux-x86_64; v0.6.12 kept in repal-linux-x86_64-v0.6.12 for old replays.)
-- s50 route (已验证 by walking, notes s50): s85 landing (896,352) `se 1`,`ne 7`,`nw 10` = wall-top walkway. West -> door 1695 -> s98 west room (1864 -> s87 rooftop MAZE: a decoy, its 2 exits 1711/1712 only loop back to tower rooms; masked-woman sprites respawn).
-  The real way: s85 east tower area (1264,232) -> narrow V-lane SE to (1520,480) then NE to (1808,312) -> exit 1697 -> s98 third room -> 1869 -> **s86 East City Wall** -> Lady Thief boss (won by hand, 6 rounds) -> Cloth Bundle picked up (1706) -> exit 1701 -> s84.
-- NEXT: the story after the bundle. Leads: man in red robe 1702 + constables 1703/1704 on the GROUND at the s86 wall foot (~(1296,648)): find the ground route to them from s84 (s84 exit 1655 at sw4 of the arrival, untried) and talk; or take the bundle back to the antique dealer (inn room 1804) / innkeeper.
-  The post-boss dialogue (s86 t265037-t265152) was lost from notes (recorder bug, fixed): the blogger should read it from ch3_s50e.repal.
-- Supplies: Li L23 437/493 (89%) 306/351 MP (87%), Yueru L22 431/511 (84%) 234/283 MP (83%). Bag: Meng Po Soup x4, Spirit-Restoring Pill x3, Soul-Reviving (Revival) Incense x2, Soul-Ransom Lantern x1, Roast Pork x10 (HP&MP+30), Salted Pork x1, Guanyin Talisman x1,
-  Realgar Wine x3, Realgar x5, Nine-Node Calamus x3, Silver Needle x5 + many thief drops (Star-Draining Claw x3, Sleeve Dagger, Plum Blossom Dart x3, Red-Tassel Saber, Yue Maiden Sword, Long Whip, Earth Spirit Pearl...: research them, update items.md). No herbs. $43734.
-  Restock: Yangzhou food stall (girl 1639, s82 (656,984)); no pharmacy found in Yangzhou yet. Post-victory 50% recovery (press through the victory screen with `next`).
-- Tools: dialogue recorder for fast mode = tools/dlgrec.py N (read r["prompt"] speaker/text, NOT ui_view); tk.py prints lines but not ticks. goalwalk without a BOX drops off s85's wall into exit 1694 (inn); always BOX it.
-- Standing instructions (main agent, s42-s50, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early (NEED_LAOXING) and list unexplored ids/areas; don't burn sessions scanning void.
-  LOOK AT THE SCREEN first (HD shots), then single steps; dfs only with BOX margins >=2, step 1, TRYALL, output to a file (read exits/events + !!! lines). Record story dialogue with ticks in notes (for the blogger).
-  Weekdays: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing. Never mute.sh/pactl. think captions + replay exports always.
-  Shops: close menus with `ui back` (talk/next BUYS the highlighted item). goalwalk AVOID: several cells around each exit, never the start cell. gh is 老邢's account: never comment on issues/PRs; bug findings go in the report.
-  Before a suspected boss: top up, SAVE, fight by hand (bt.py); max 3 losses. If a pharmacy/inn shop appears, restock herbs.
-  NO goto (chests/doors: stand next to it, blocked step toward it to face, then `search`). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
-  Older leads: silver-crowned Miao girl NPC 1648 at s83 (1344,720), s79 exit 1573.
 
