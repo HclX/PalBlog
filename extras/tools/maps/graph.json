@@ -2186,6 +2186,10 @@
 "1886": [
 1008,
 568
+],
+"1898": [
+1264,
+1192
 ]
 },
 "114": {
@@ -2337,6 +2341,18 @@
 848,
 728
 ]
+},
+"119": {
+"2249": [
+672,
+528
+]
+},
+"136": {
+"2403": [
+752,
+648
+]
 }
 },
 "names": {
@@ -2425,7 +2441,9 @@
 "128": "Capital - Inn 2F Rooms",
 "130": "Capital - Yihong Pavilion",
 "117": "Black Spider Forest - Entrance",
-"125": "Minister's Manor - Jinyuan's Room (Event 1)"
+"125": "Minister's Manor - Jinyuan's Room (Event 1)",
+"119": "Minister's Manor - West Wing Storehouse",
+"136": "Capital - Residence"
 },
 "notes": {
 "41": [
