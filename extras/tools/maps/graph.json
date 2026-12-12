@@ -1075,8 +1075,8 @@
 "114:2198": {
 "to": 118,
 "to_name": "Minister's Manor - Main Hall",
-"x": 1152,
-"y": 512
+"x": 1120,
+"y": 608
 },
 "115:2210": {
 "to": 116,
@@ -1185,6 +1185,12 @@
 "to_name": "Capital - Main Street & Minister's Manor Gate",
 "x": 960,
 "y": 1024
+},
+"100:1885": {
+"to": 114,
+"to_name": "Minister's Manor - Front Courtyard",
+"x": 1568,
+"y": 1216
 }
 },
 "exits": {
