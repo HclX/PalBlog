@@ -1138,6 +1138,19 @@ So: she knocked him out with some magic (or the drug as a mist), not killed him;
   <li>Stop: agent_play_ch3_s61_stop.json, s114 Front Courtyard (1328,1080), explore. Saves s61a (s108 after the Lady Liu scene), s61b (s127 inn before the Taoist "Yes"). Replays ch3_s61a/b.repal (b = whole session). Shots s61_caiyi_mist(.png/_crop), s61_caiyi_leaves, s61_party_emerges, s61_inn.</li>
 </ul>
 
+<h2 id="session-62-2026-12-12-sat-headless-fast-v0613--money-hunt-talisman-paper-a-hidden-weapon-shop-still-1017-short">Session 62 (2026-12-12 Sat, headless, fast, v0.6.13) – MONEY HUNT: TALISMAN PAPER, A HIDDEN-WEAPON SHOP, STILL 1017 SHORT</h2>
+<ul>
+  <li>s118 Main Hall has two strips: the FRONT strip (front door side, chairs + painting wall; dead-ends sw at (864,512) and ne at (1120,384)) and the BACK strip behind the painting wall (reached from the s115 side, arrival (704,512); also connected to the front via goalwalk). Exit 2237 = staircase UP behind the wall: along the back strip ne, from (896,432) ne to (976,392), next <code class="language-plaintext highlighter-rouge">ne</code> fired it -&gt; <strong>s119 Minister's Manor - West Wing Storehouse</strong> (704,512). Stairs back down 2249 (672,528): from (704,512) <code class="language-plaintext highlighter-rouge">sw</code>.</li>
+  <li>s119: chest 2263 (560,552) -&gt; <strong>[Obtained Talisman Paper]</strong> (#82 key item, "A sheet of yellowed, blank talisman paper.") + Heavenly Jade Dew. Jinyuan asleep in bed 2250 (no talk). Maid A-Ping: "Madam's orders… no one is to disturb the young master." (s119 t43320); Maid A-Xiang: "I don't know what happened, but the young master suddenly fell into a deep sleep again." (s119 t43345).</li>
+  <li>s118 exit 2236 (672,496) -&gt; s115 (1024,928) (twin of 2211).</li>
+  <li>s100 -&gt; <strong>s136 Capital - Residence</strong> (family; Woman "Dear, come eat! The food's getting cold." t49243; Child "Yay! Dinner time at last!" t49244). s136 door 2403 -&gt; s100 (1312,1216) = exit 1898 (1264,1192) on the lower street.</li>
+  <li>s100 lower street (below the SW wall, a closed diamond x272..896, y960..1272 plus the lane to s136 and a walkway to the south canal): <strong>seated girl 1916 (352,1008) = hidden-weapon shop</strong> (Silver Needle 500, Bone-Piercing Nail 1100, Sleeve Dagger 600, Thunderfire Orb 1500, Venom Dragon Sand 1200, Star-Draining Claw 1500, Shadowless Needle 2000, …). Not a pawnshop: <code class="language-plaintext highlighter-rouge">help sell</code> = pawnshop only. Rowboat 1880 (1616,1560) seen, not reached. Shot s62_s100d.png (shop list).</li>
+  <li>s108 Jinyuan's parlor door 2072 now refuses entry (steps nw blocked at (832..848,1112..1120)). Lady Liu not in the south garden.</li>
+  <li>s128 Taoist again (t123361): "Fifteen thousand—and not a coin less!" Yes/No; <code class="language-plaintext highlighter-rouge">use 82</code> (Talisman Paper) -&gt; "cannot use item #82"; answered <code class="language-plaintext highlighter-rouge">no</code> -&gt; nothing, $13983 kept. Inn 2F: sword on the ground 2319 = nothing on search; man 2320 no talk.</li>
+  <li>Tool lessons s62: <code class="language-plaintext highlighter-rouge">choose 1</code> does not answer a Yes/No prompt: send <code class="language-plaintext highlighter-rouge">yes</code>/<code class="language-plaintext highlighter-rouge">no</code>. goalwalk said "exhausted" at once on the s100 lower street and twice led onto wall tops/ledges (s116 cloister wall top, (608,1152) pond rim): for long walks a scripted greedy walk with a seen-set and a y/x fence worked better. A 4x goalwalk loop overran the 120 s Bash timeout (keep loops under it).</li>
+  <li>Stop: agent_play_ch3_s62_stop.json, s128 Inn 2F (944,1432) by the Taoist. Saves s62a (s108), s62b (s128 before the talk). Replays ch3_s62a/b/c.repal (c = whole session). Shots s62_s119 (storehouse), s62_s100d (weapon shop), s62_hall3 (hall stair wall).</li>
+</ul>
+
   </div>
 
 </article>
