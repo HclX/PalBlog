@@ -1005,6 +1005,36 @@
 "to_name": "Toad Mountain - Path",
 "x": 576,
 "y": 1376
+},
+"101:1919": {
+"to": 103,
+"to_name": "Toad Valley - Cave",
+"x": 544,
+"y": 1808
+},
+"103:1980": {
+"to": 101,
+"to_name": "Toad Valley",
+"x": 864,
+"y": 912
+},
+"103:1982": {
+"to": 104,
+"to_name": "Toad Mountain - Back Cave Passage",
+"x": 1504,
+"y": 1696
+},
+"104:2002": {
+"to": 103,
+"to_name": "Toad Valley - Cave",
+"x": 832,
+"y": 784
+},
+"103:1981": {
+"to": 104,
+"to_name": "Toad Mountain - Back Cave Passage",
+"x": 1344,
+"y": 1760
 }
 },
 "exits": {
@@ -1838,6 +1868,34 @@
 "1918": [
 1856,
 1776
+],
+"1919": [
+928,
+864
+]
+},
+"103": {
+"1980": [
+480,
+1840
+],
+"1982": [
+800,
+768
+],
+"1981": [
+688,
+824
+]
+},
+"104": {
+"2002": [
+1552,
+1720
+],
+"2001": [
+1408,
+1792
 ]
 }
 },
@@ -1903,7 +1961,9 @@
 "105": "Yangzhou - North Gate Stone Bridge",
 "113": "Toad Mountain - North Woods & Swan Pond",
 "102": "Toad Mountain - Path",
-"101": "Toad Valley"
+"101": "Toad Valley",
+"103": "Toad Valley - Cave",
+"104": "Toad Mountain - Back Cave Passage"
 },
 "notes": {
 "41": [

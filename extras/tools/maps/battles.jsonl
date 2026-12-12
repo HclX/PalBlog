@@ -5387,3 +5387,508 @@
 {"t": 1797059673, "en": ["Green Fire Toad", "Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
 {"t": 1797059673, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
 {"t": 1797059673, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059830, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "item 64 1", "log": [], "err": null}
+{"t": 1797059831, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "item 64 1", "log": [], "err": "no Cleansing Talisman (#64) in bag"}
+{"t": 1797059831, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059831, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059832, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059832, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059844, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059844, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059845, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059845, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059845, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059880, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059880, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059880, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059880, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059880, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059880, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059883, "en": ["Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059884, "en": ["Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059895, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059895, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059898, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059898, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059898, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059898, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797059938, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059944, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059944, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059945, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059945, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059945, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059945, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797059956, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059956, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059981, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059981, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059981, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059981, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059985, "en": ["Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059985, "en": ["Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059985, "en": ["Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797059985, "en": ["Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060002, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060002, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060002, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060002, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060002, "en": ["Blue Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060002, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060008, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060008, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060008, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060008, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060008, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060008, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060068, "en": ["Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060068, "en": ["Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060069, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060069, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060069, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060069, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060102, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060102, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060102, "en": ["Crimson Centipede"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060102, "en": ["Crimson Centipede"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060252, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060252, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060252, "en": ["Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060252, "en": ["Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060253, "en": ["Crimson Centipede"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060253, "en": ["Crimson Centipede"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060332, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060332, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060332, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060332, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060376, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060376, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060432, "en": ["Crimson Centipede"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060474, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060474, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060475, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060475, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060475, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797060490, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060503, "en": ["Bloodmaw Worm", "Lizard", "Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060503, "en": ["Bloodmaw Worm", "Lizard", "Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060503, "en": ["Bloodmaw Worm", "Lizard", "Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060503, "en": ["Bloodmaw Worm", "Lizard", "Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060511, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060511, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060511, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060511, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060529, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060530, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060530, "en": ["Blue Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060530, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060551, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060551, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060551, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060551, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060580, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060580, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060580, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060580, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060580, "en": ["Blue Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060580, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060615, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060615, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060615, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060615, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060615, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060615, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060643, "en": ["Bloodmaw Worm", "Lizard", "Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060643, "en": ["Bloodmaw Worm", "Lizard", "Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060643, "en": ["Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060643, "en": ["Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060694, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060694, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060740, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060740, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060740, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060740, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060756, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060756, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060756, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060756, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060801, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060801, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060802, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060802, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060802, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060802, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060803, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060804, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060804, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060804, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060804, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060804, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060854, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060854, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060854, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060854, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060854, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797060854, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797060896, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060897, "en": ["Bloodmaw Worm", "Bloodmaw Worm", "Bloodmaw Worm"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060897, "en": ["Bloodmaw Worm", "Bloodmaw Worm", "Bloodmaw Worm"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060897, "en": ["Bloodmaw Worm", "Bloodmaw Worm"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060897, "en": ["Bloodmaw Worm", "Bloodmaw Worm"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060905, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060905, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060905, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060905, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060906, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060906, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797060928, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060928, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060928, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060928, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797060991, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061584, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061584, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061584, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061584, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061586, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061586, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061586, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061586, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797061589, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061626, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061626, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061626, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061626, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061626, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061627, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061641, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061641, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061641, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061641, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061642, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061642, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061667, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061734, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061734, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061734, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061734, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061734, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061734, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797061764, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061771, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061771, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061772, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061772, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061780, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061780, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061780, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061780, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061803, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061803, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061803, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061803, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061803, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061803, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061814, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061815, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061832, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061832, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061832, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061833, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061833, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061833, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061834, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061850, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061850, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061850, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061850, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061850, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061850, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061872, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061872, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061872, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061872, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061872, "en": ["Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797061872, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061891, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061891, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061891, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061891, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061891, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061891, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061910, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061910, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061910, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061910, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061910, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061910, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061949, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061949, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061949, "en": ["Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061949, "en": ["Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061962, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061962, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061962, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061963, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061963, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061963, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061964, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061964, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061965, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061965, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061965, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061965, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797061966, "en": ["Blue Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797061966, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062012, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062012, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062012, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062012, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062012, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062012, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062021, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062021, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062021, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062021, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062021, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062021, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062022, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062022, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062023, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062023, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062023, "en": ["Earth Imp", "Green Fire Toad", "Chubby Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062023, "en": ["Earth Imp", "Green Fire Toad", "Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062074, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062074, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062074, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062074, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062076, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062076, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062076, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062076, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062076, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062076, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062077, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062077, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062077, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062077, "en": ["Earth Imp", "Green Fire Toad", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062077, "en": ["Chubby Fiend", "Green Fire Toad", "Chubby Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062077, "en": ["Chubby Fiend", "Green Fire Toad", "Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062155, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062155, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062155, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062156, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062156, "en": ["Blue Fire Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797062156, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062184, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062184, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062184, "en": ["Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062184, "en": ["Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062184, "en": ["Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062184, "en": ["Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062197, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062197, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062197, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062197, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062197, "en": ["Blue Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062197, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062205, "en": ["Green Fire Toad", "Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062205, "en": ["Green Fire Toad", "Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062205, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062205, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062236, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062236, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062236, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062236, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797062252, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062282, "en": ["Green Fire Toad", "Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062282, "en": ["Green Fire Toad", "Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062283, "en": ["Green Fire Toad", "Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062283, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062283, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062283, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062284, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062285, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062285, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062286, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062286, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062286, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062287, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "item 64 1", "log": [], "err": null}
+{"t": 1797062287, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": "no Cleansing Talisman (#64) in bag"}
+{"t": 1797062287, "en": ["Crimson Centipede"], "who": 0, "act": "item 64 1", "log": [], "err": null}
+{"t": 1797062288, "en": ["Crimson Centipede"], "who": 1, "act": "attack 1", "log": [], "err": "no Cleansing Talisman (#64) in bag"}
+{"t": 1797062328, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062328, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062328, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062328, "en": ["Green Fire Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062328, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062328, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062346, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062346, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062346, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062346, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062346, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062346, "en": ["Crimson Centipede", "Crimson Centipede", "Crimson Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062347, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062347, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062347, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062347, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062388, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062388, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062388, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062388, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062392, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062392, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062392, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797062392, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062392, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797062392, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062394, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062394, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062396, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062396, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062396, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062396, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062396, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062396, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062397, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062397, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062397, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062397, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062397, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062397, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062405, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062405, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062405, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062405, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062416, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062416, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062416, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062416, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062437, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062437, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062437, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062437, "en": ["Fire-Eating Toad", "Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062437, "en": ["Green Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062437, "en": ["Green Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062494, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062494, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062494, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062494, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062494, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062494, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062530, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062530, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062531, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062531, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062546, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062547, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062547, "en": ["Crimson Centipede", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062547, "en": ["Crimson Centipede", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062547, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062547, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062550, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062550, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062550, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062550, "en": ["Fire-Eating Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062553, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062553, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062556, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062556, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062556, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062556, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062556, "en": ["Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062556, "en": ["Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062557, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062557, "en": ["Small Scorpion", "Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062557, "en": ["Small Scorpion", "Small Scorpion"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062557, "en": ["Small Scorpion", "Small Scorpion"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062557, "en": ["Small Scorpion"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797062557, "en": ["Small Scorpion"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797062573, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062573, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062573, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062573, "en": ["Fire-Eating Toad", "Green Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062573, "en": ["Green Fire Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062573, "en": ["Green Fire Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797062577, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062578, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062578, "en": ["Blue Fire Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797062578, "en": ["Blue Fire Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}

@@ -61,7 +61,7 @@
 ],
 "97": [
 "Meng Po's Soup",
-4
+5
 ],
 "99": [
 "Hemostatic Herb",
@@ -87,6 +87,10 @@
 "Soul-Forgetting Flower",
 2
 ],
+"128": [
+"Purple Poppy",
+1
+],
 "129": [
 "Ghost Wither Vine",
 2
@@ -103,17 +107,29 @@
 "Sleeping Incense",
 2
 ],
-"141": [
-"Stealth Gu",
+"136": [
+"Nine-Yin Powder",
 1
 ],
-"142": [
-"Frost Silkworm Gu",
+"140": [
+"Illusion Gu",
+1
+],
+"141": [
+"Stealth Gu",
+2
+],
+"144": [
+"Demon-Eating Bug",
+1
+],
+"147": [
+"Jade Blood Silkworm",
 1
 ],
 "152": [
 "Puppet Bug",
-2
+5
 ],
 "153": [
 "Plum Blossom Dart",
@@ -122,10 +138,6 @@
 "154": [
 "Sleeve Dagger",
 2
-],
-"158": [
-"Star-Draining Claw",
-3
 ],
 "163": [
 "Long Whip",
@@ -213,6 +225,10 @@
 ],
 "267": [
 "Earth Spirit Pearl",
+1
+],
+"271": [
+"Cloth Bundle",
 1
 ]
 }
