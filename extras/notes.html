@@ -1029,6 +1029,22 @@ Fight (by hand, bt.py, WON first try): Toad Demon Mother + Golden Toad. Li Heave
   <li>Blog angle: the "elderly woman" on the road was the dead antique dealer from Yangzhou (whose gourd we recovered); the cold beauty in the cave ("men who come near me end up dead") is the Toad Demon Mother; her line "The human heart is far more poisonous" is the chapter's sting. The AI won the boss on the first try (Yueru confused, the Mother fell anyway).</li>
 </ul>
 
+<h2 id="session-55-2026-12-12-sat-after-midnight-headless-fast-repal-v0613">Session 55 (2026-12-12, Sat after midnight, headless, fast, RePal v0.6.13)</h2>
+<ul>
+  <li>s104 Back Cave Passage: the SW corner (272..368,1640) is a dead-end plateau (step-1 dfs, 153 cells). The SE ledge from (1072,1640) only returns to entry 2001.
+Unseen event ids 2003/2004 hinted at more exits. dfs.py got RESUME=1 (saves its stack at stop); a full sweep + one resume found exit <strong>2003 at (256,416)</strong>, the far NW corner of the passage (ledge end, reached from (304,392) with sw x3). Chest 2037 seen at (1440,432). Li L27, Yueru L26.</li>
+  <li>2003 -&gt; <strong>s106 Wilderness Inn - Exterior</strong> (mountain path zigzags SW down to a Miao-run inn; a boat moored on the river SE; exits 2045 (320,1008) W, 2046 inn door (864,1040)).</li>
+  <li>s110 inn interior (t1290627-t1291169): hostess <strong>Gai Luojiao</strong> ("A young couple out sightseeing? How enviable…" s110 t1290783), aged Maotai + honey-glazed ham; Yueru: "This inn seems new… it wasn't here" last year (t1290923). Gai Luojiao is from Dali; endless war in the Miao lands (t1290976). "Some important guests have arrived… Why don't you two… take a little nap!" (t1291063) -&gt; drugged. "Tell everyone: the big fish is in the net." (t1291169)</li>
+  <li>s106 cutscene (t1291505-t1291570): Gai Luojiao (White Miao) ambushes <strong>Elder Shi</strong> and the sedan: "Hand the princess over!"; Voice in the Sedan (Ling'er): "Is it… Brother Xiaoyao?!" (t1291560). Chieftain's order: take the princess to Dali.</li>
+  <li>Story battle, played as the Miao side (A-Nu x2 L28 + Gai Luojiao L40, 3600 HP) vs Elder Shi: he hits early, then stops acting; ~25,000 damage by hand (attacks + Inferno Seal/Blast Gu/Skybolt) -&gt; victory.
+After (t1326383-t1326416): Gai Luojiao: King Wu "practiced the Moon Cult's demonic arts", no son; Empress Wu was the White Miao High Priestess; Elder Shi: "Behold my final technique!" [Crimson Blood Venom Flame].
+s110 t1326529: "What fiend dares run riot here?! … Taste my flying sword!" / Ling'er: "No! I didn't kill them!" / Li: "Ling'er! That was Ling'er's voice!" (t1326617).</li>
+  <li>s109 Wilderness Inn - Exterior (Post-Battle): bodies everywhere. Gai Luojiao 2115 (t1326832): "The old Taoist called himself <strong>Sword Saint Dugu</strong>… all I could do was watch as Her Highness…" (lines before t1326832 not captured: in the replay). Yueru: the Sword Saint is upright, rest easy; Gai Luojiao goes back to Dali. Yueru: "we're not far from the Capital. I have an aunt who lives there" (t1326860). Yueru is now the party leader sprite.</li>
+  <li>s109 exit 2111 (320,1008, W) -&gt; <strong>s107 Capital Suburbs - Mountain Road</strong> (arrive (1728,1744), entry exit 2066). Exits 2068 (768,960) / 2069 (784,920) are on a stone stair up to a city-wall walkway; exit <strong>2067 (992,816)</strong> is two cells NW of the wall-top junction (1024,832) but <code class="language-plaintext highlighter-rouge">nw</code> is blocked from every wall-top cell I tried and from the dirt plain north of the parapet (shots s55_cap7/cap9). goto 2067 (2 steps) was denied by the permission classifier.
+WARNING: s107 has walkable off-map ground (plain brown, no texture: shot s55_cap11): dfs counted ~900 "cells" of it; the cobblestone road between railings east of the junction runs NE into that off-map brown. I walked through it unknowingly; the route from the wall-top to the dirt plain north of the wall may be off-map, not legit.</li>
+  <li>Stop: agent_play_ch3_s55_stop.json, s107 (944,872) on the wall top, explore. Saves s55a (s104 before exit 2003), s55b (s110 after the Elder Shi fight), s55c (s107 entry). Replays ch3_s55a-c.repal (c = whole session).</li>
+</ul>
+
   </div>
 
 </article>
