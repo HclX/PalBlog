@@ -889,8 +889,62 @@
 "86:1701": {
 "to": 84,
 "to_name": "Yangzhou - North Street",
-"x": 1632,
-"y": 704
+"x": 1616,
+"y": 712
+},
+"84:1655": {
+"to": 86,
+"to_name": "Yangzhou - East City Wall",
+"x": 1520,
+"y": 648
+},
+"97:@1392,392": {
+"to": 93,
+"to_name": "Yangzhou - Inn",
+"x": 1024,
+"y": 640
+},
+"82:1626": {
+"to": 96,
+"to_name": "Yangzhou - Shop Interior",
+"x": 544,
+"y": 1072
+},
+"96:@608,1040": {
+"to": 82,
+"to_name": "Yangzhou - South Street",
+"x": 992,
+"y": 1152
+},
+"84:1657": {
+"to": 99,
+"to_name": "Yangzhou - Residence",
+"x": 1216,
+"y": 384
+},
+"99:1871": {
+"to": 84,
+"to_name": "Yangzhou - North Street",
+"x": 736,
+"y": 480
+},
+"84:1654": {
+"to": 89,
+"to_name": "Yangzhou - Ji Sanniang's Manor",
+"x": 800,
+"y": 1216
+},
+"89:1724": {
+"to": 84,
+"to_name": "Yangzhou - North Street",
+"x": 1088,
+"y": 464
+},
+"82:1628": {
+"to": 94,
+"to_name": "Yangzhou - Inn Stairwell",
+"x": 480,
+"y": 496
 }
 },
 "exits": {
@@ -1484,6 +1538,10 @@
 "1655": [
 1568,
 704
+],
+"1654": [
+1152,
+432
 ]
 },
 "96": {
@@ -1508,6 +1566,10 @@
 "1870": [
 592,
 488
+],
+"1871": [
+1184,
+416
 ]
 },
 "95": {
@@ -1645,6 +1707,12 @@
 1568,
 656
 ]
+},
+"89": {
+"1724": [
+768,
+1248
+]
 }
 },
 "names": {
@@ -1701,7 +1769,8 @@
 "85": "Yangzhou - West City Wall",
 "98": "Yangzhou - Watchtower Interior",
 "87": "Yangzhou - Night Rooftops & Wall Maze",
-"86": "Yangzhou - East City Wall"
+"86": "Yangzhou - East City Wall",
+"89": "Yangzhou - Ji Sanniang's Manor"
 },
 "notes": {
 "41": [
