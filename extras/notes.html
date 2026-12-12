@@ -982,6 +982,33 @@ Magistrate: "There you go. Your names are cleared, and you're free to leave!" (t
 "Confess?" - saying No loops the beating forever, only "Yes" lets Li talk; Yueru held as hostage; the secret door opens in the empty manor; Li alone beats the lady thief with the thief's own Sleeve Daggers; the trial is pure comedy (the magistrate's affair).</li>
 </ul>
 
+<h2 id="session-53-2026-12-11-fri-night-headless-fast-v0613">Session 53 (2026-12-11, Fri night, headless, fast, v0.6.13)</h2>
+<ul>
+  <li>Start: reused the running game, s81 Magistrate Hall (1536,1008) after the trial. Yamen hall talk (fast):
+Innkeeper (1620, fur hat): "Little brother, your name's finally been cleared!" (s81 t493801). Antique Dealer (1619, red robe): "Thank you, little brother, for finding my Violet Gold Gourd." (t493802) (no reward item). Stern man 1596: "Ooorder… in the cooourt…!" (t493813). Magistrate 1594 sits on a raised dais (not reached).</li>
+  <li>Rainbow Feather Cloak #229 now on Yueru (<code class="language-plaintext highlighter-rouge">equip 229 1</code>, 已验证 in status: slot 1).</li>
+  <li>Hall exit: down the dais steps (sw), round the red fence (nw 4, then sw) -&gt; s84 (512,928) in front of the yamen. Bailiff at the yamen door: "This is the county office. No wandering in without business." (s84 t494319)</li>
+  <li>North gate (已验证): Patrolman 1675 (s84 ~(1296,648)): "By the Magistrate's orders, you two may leave the city." (s84 t495215). Walk ne from (1280,672) past the guards, along the moat -&gt; (1792,400) -&gt; <strong>s105 Yangzhou - North Gate Stone Bridge</strong> (224,1072). Bridge ne to (704,832), trail nw; exit <strong>2042</strong> (192,400) -&gt; <strong>s113 Toad Mountain - North Woods &amp; Swan Pond</strong> (480,1856) (s105 also has exit 2041 (160,1104), likely back to s84).</li>
+  <li>s113: woods with wandering Green Fire Toads (frogs) and Crimson Centipedes (easy, ~10 HP each), white swans 2189-2191, an empty farmhouse with a thatched shed (door not an exit), log bridge to a grass ledge on the north shore, pond to the east. Yueru reached L23.</li>
+  <li>s113 full sweep (step-1 TRYALL, 873 cells, done=True): only exits 2187 (entry, (544,1904)) and <strong>2188</strong> (1584,1912) -&gt; s105 north ledge (960,176) (exit 2043 there pairs with 2188). The ledge loops back to the s105 bridge area (dfs). The real way on: s105 east along the moat road, exit <strong>2040</strong> (1840,680) -&gt; <strong>s102 Toad Mountain - Path</strong> (576,1376) (exit 1955 (480,1344) unexplored, nw).</li>
+  <li>STORY s102, Scholar (1958, brown cap): "Are you crossing this mountain too?" / "I heard a toad demon has appeared on this mountain, big as an ox. It eats every person and animal that passes by. Several people died just yesterday!" (s102 t658714)
+Li: "What's scary about a toad? However big it gets, it's still just one mouth and four legs. One kick and—splash!—it's back in the water." (t658717)
+Scholar: "Y-yes, you're quite right, sir. I see you carry a fine sword—you must be a martial artist." / "I'm willing to pay you 2000 Wen to be my bodyguard and escort me across this mountain path. What do you say?" [Yes/No] (t658720) -&gt; Yes:
+Scholar: "Wonderful… I'll pay you half up front, and the other half once we reach the Capital." "[Received 1000 Wen]" (t658723). (Destination: the Capital.)</li>
+  <li>New enemies s102: Small Scorpion (pairs), scorpion/centipede/frog sprites wander. STORY s102 ~(1792,1200), <strong>Sword Saint</strong> (1960, white-bearded elder) (s102 t663482-t663635):
+Sword Saint: "This place is perilous. Do not linger!" Li: "Excuse me, but who are you…?" SS: "I read the stars last night and foresaw a terrible bloodshed here today. I urge you to leave at once!" (t663488)
+Li: "No can do. We've still got a long way to go." SS: "Heed me or not, as you wish. But if you value your lives, turn back and go down the mountain at once!" (t663491) [he flies off on his sword]
+Li: "Flying on his sword! Whoa… a true master!" (t663571) Yueru: "Now I remember—he's the Sword Saint! The greatest martial artist in the land! I met him once when I was little." (t663574)
+Li: "Aw, man… what a shame!" / "If I'd known, I would've begged him to take me as his disciple." (t663583) Yueru: "Dream on! Disciples of the Mount Shu Sect have to renounce the world and become Taoist priests. A two-timing playboy like you? They'd never take you." (t663586)
+Li: "Since when am I a playboy?!" Yueru: "Hmph! You tell me." Li: "Okay, okay… have mercy! Just call it a fool's daydream, all right?" Yueru: "It IS a fool's daydream." (t663595)
+Li: "Quit messing around, we've got to keep moving. If we don't get through this valley before sunset, we'll be stumbling down the mountain in the dark." (t663598)
+Scholar: "Y-you two… heroes… I… I think…" / "I think… I'd better head back…" Yueru: "Why? It's not like we haven't seen monsters before. … Don't you trust us?" Scholar: "Well… I… I think we should just call off our earlier deal." "Farewell…" "[The scholar bolts back the way he came in a flash.]" (t663632) Yueru: "Pfft! These bookworms are so useless." (t663635) (we keep the 1000 Wen)</li>
+  <li>s102 loot: chest 1964 (1760,624): "Obtained Ice Silkworm Gu!" (t678413); flowering bush 1965 (1024,672): "Picked Hemostatic Herb!" (t691155). More enemies: Lizard, Blue Fire Toad, Fire-Eating Toad, Earth Imp (all easy). Young man in yellow cap 1961 at a hut (1536,1136) not reached yet; archer 1962 (1408,1168).</li>
+  <li>s102 full sweep (box x&gt;=600, 1071 cells) walked into <strong>s101 Toad Valley</strong> (1792,1744) (exit back 1918 se8). Stopped there, full-ish HP, saved.</li>
+  <li>Lesson: goalwalk walked out of s113 through the entry exit 3 times (the exit fires next to the arrival cell); step 2-3 cells away first and box the entry side out. seenwalk.py over merged dfs seen files got me to the far exit at once.</li>
+  <li>Stop: agent_play_ch3_s53_stop.json in s101 Toad Valley (1792,1744). Replays ch3_s53a-c.repal (v0.6.13, cumulative). Shots s53_hall/gate/bridge/toad/t2/path/swordsaint/valley + s53_mosaic_s102.</li>
+</ul>
+
   </div>
 
 </article>
