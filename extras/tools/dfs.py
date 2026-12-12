@@ -20,6 +20,11 @@ pos = lambda r: (r["party"][0]["x"], r["party"][0]["y"])
 SF = f"seen_{scene0}.json"
 seen = set(map(tuple, json.load(open(SF)))) if os.path.exists(SF) else set()
 seen.add(pos(r)); stack = []; t0 = time.time(); evs = {}
+STF = f"dfs_state_{scene0}.json"  # s55: a timed-out run can be resumed (RESUME=1) from where it stopped; before, the frontier was lost
+if os.environ.get("RESUME") and os.path.exists(STF):
+    st = json.load(open(STF))
+    if tuple(st["at"]) == pos(r): stack = [(d, tuple(c)) for d, c in st["stack"]]; print(f"resumed: {len(stack)} stack entries", flush=True)
+    else: print(f"!!! RESUME refused: party at {pos(r)}, state saved at {st['at']}", flush=True)
 clip = {}  # s38: (cell, dir) -> walkable reading, for steps the BOX refused; BOX edges hid the way on 3 times (s36, s37 x2)
 def step(d):
     global r
@@ -60,6 +65,7 @@ while time.time() - t0 < T:
         if not stack: done = True; break
         d, back = stack.pop(); step(REV[d])
 json.dump(sorted(seen), open(SF, "w"))
+json.dump({"at": pos(r), "stack": stack}, open(STF, "w"))
 xs = [p[0] for p in seen]; ys = [p[1] for p in seen]
 print(f"dfs: {len(seen)} cells x{min(xs)}..{max(xs)} y{min(ys)}..{max(ys)} done={done} t={time.time()-t0:.0f}s scene={r['scene']} mode={r.get('mode')} at {pos(r)}")
 print("events:", "; ".join(f"{k}:{v[0]}@{v[1]},{v[2]}" for k, v in sorted(evs.items())))
