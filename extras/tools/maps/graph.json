@@ -969,6 +969,42 @@
 "to_name": "Yangzhou - Ancient Well Passage & Vault",
 "x": 512,
 "y": 1360
+},
+"81:1593": {
+"to": 84,
+"to_name": "Yangzhou - North Street",
+"x": 512,
+"y": 928
+},
+"84:1658": {
+"to": 105,
+"to_name": "Yangzhou - North Gate Stone Bridge",
+"x": 224,
+"y": 1072
+},
+"105:2042": {
+"to": 113,
+"to_name": "Toad Mountain - North Woods & Swan Pond",
+"x": 480,
+"y": 1856
+},
+"113:2188": {
+"to": 105,
+"to_name": "Yangzhou - North Gate Stone Bridge",
+"x": 960,
+"y": 176
+},
+"105:2043": {
+"to": 113,
+"to_name": "Toad Mountain - North Woods & Swan Pond",
+"x": 1632,
+"y": 1888
+},
+"105:2040": {
+"to": 102,
+"to_name": "Toad Mountain - Path",
+"x": 576,
+"y": 1376
 }
 },
 "exits": {
@@ -1566,6 +1602,10 @@
 "1654": [
 1152,
 432
+],
+"1658": [
+1824,
+384
 ]
 },
 "96": {
@@ -1753,6 +1793,52 @@
 960,
 1008
 ]
+},
+"81": {
+"1593": [
+848,
+1336
+]
+},
+"105": {
+"2041": [
+160,
+1104
+],
+"2042": [
+192,
+400
+],
+"2043": [
+1024,
+144
+],
+"2040": [
+1840,
+680
+]
+},
+"113": {
+"2187": [
+544,
+1904
+],
+"2188": [
+1584,
+1912
+]
+},
+"102": {
+"1955": [
+480,
+1344
+]
+},
+"101": {
+"1918": [
+1856,
+1776
+]
 }
 },
 "names": {
@@ -1812,7 +1898,12 @@
 "86": "Yangzhou - East City Wall",
 "89": "Yangzhou - Ji Sanniang's Manor",
 "92": "Yangzhou - Ancient Well Passage & Vault",
-"90": "Yangzhou - Ji Sanniang's Manor (Secret Door)"
+"90": "Yangzhou - Ji Sanniang's Manor (Secret Door)",
+"81": "Yangzhou - Magistrate Hall",
+"105": "Yangzhou - North Gate Stone Bridge",
+"113": "Toad Mountain - North Woods & Swan Pond",
+"102": "Toad Mountain - Path",
+"101": "Toad Valley"
 },
 "notes": {
 "41": [
