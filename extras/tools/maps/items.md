@@ -62,7 +62,7 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 255 | Silver Needle | 5 | battle/field/throw | ally | Pricks the skin to snap one's mind awake; cures Bind, Sleep, and Frenzy. HP-9 | ? |  |
 | 256 | Bronze Mirror | 2 | equip s5 by [1, 2, 4] | none | A polished bronze looking glass. DEF+6 | ? |  |
 | 267 | Earth Spirit Pearl | 1 | equip s5 by [0, 1, 2, 4] | all_allies | Seals the Mountain God subdued by Nuwa. Combo: Mount Tai Crush. Earth Res+50%. Escapes dungeons. | ? |  |
-| 271 | Cloth Bundle | 1 | battle/field | all_allies | Luggage belonging to a wealthy merchant from Chang'an. | ? |  |
+| 271 | Cloth Bundle | 0 | battle/field | all_allies | Luggage belonging to a wealthy merchant from Chang'an. | ? | GIVEN s57: `use 271 0` next to Madam Song (s137) -> Violet Gold Gourd 270 |
 | 64 | C Cleansing Talisman | 0 | battle/field | ally | Banishes illness and evil. Cures Crimson, Corpse, and Miasma Poison. | tomb chests? | C. Cures all three tomb poisons 551/552/553: best cure |
 | 75 | C Glutinous Rice | 0 | battle/field/throw | ally | Sticky rice known to draw out and cure Corpse Poison. | ? | C. Corpse 552 only. s26: used the last 2 in the field |
 | 100 | Marching Pill | 0 | battle/field | ally | A medicinal pill that invigorates blood and qi. HP +100. | ? |  |
@@ -104,3 +104,10 @@ s44 finds (s76 Guiyin Altar Main Hall chests, hand-noted, kb.py not re-run): #17
 - s52 vault loot (s92): Heavenly Jade Dew #109 (MP +700, 1 ally: save for a boss), Soul-Ransom Lantern #96 (now x2, revive 30%), Stealth Gu #141 (party Stealth 3 turns), Shadowless Needle #161 (throw, enemy HP -400: BOSS item),
   Rainbow Feather Cloak #229 (DEF+18 AGI+18 LUK+18; `equip 229 0` did nothing on Li: probably women only, try on Yueru), Bodhi Kasaya #230 + Gale Boots #242 (on Li).
 | 142 | Frost Silkworm Gu (chest 'Ice Silkworm Gu', s102) | 1 | throw | all enemies | A Gu bred from ice silkworms of the snowy caverns. Used as an attack item. | s53 | AoE throwable: keep for the toad demon / packs |
+| 270 | Violet Gold Gourd | 1 | key | all_allies | Captures demons and refines them into elixirs when paired with the Spirit Gourd Spell. | Madam Song s137 (s57) | KEY. Li's spell 384 Spirit Gourd Spell (24MP) captures a demon below 25% HP |
+| 63 | Vajra Talisman | 29 | battle | ally | Raises DEF for 7 turns. | Maoshan Taoist s128 (1300) | 28 bought by accident (s57): use them in boss fights |
+| 65 | Clear Mind Talisman | 1 | battle | ally | Cures Berserk, Bind, Sleep, Silence. | Maoshan Taoist (120) | |
+| 66 | Celestial Talisman | 1 | throw | 1 enemy | Maoshan talisman vs demons. | Maoshan Taoist (500) | |
+| 68 | Thunder Talisman | 1 | throw | all enemies | thunder spell | Maoshan Taoist (1200) | |
+| 69 | Water Spirit Talisman | 1 | throw | all enemies | ice spell | Maoshan Taoist (1400) | |
+| 70 | Fire Spirit Talisman | 1 | throw | all enemies | fire spell | Maoshan Taoist (1600) | flower spirit boss? |

@@ -1125,6 +1125,66 @@
 "to_name": "Minister's Manor - Peony Garden",
 "x": 864,
 "y": 1104
+},
+"121:2271": {
+"to": 118,
+"to_name": "Minister's Manor - Main Hall",
+"x": 832,
+"y": 448
+},
+"118:2238": {
+"to": 114,
+"to_name": "Minister's Manor - Front Courtyard",
+"x": 1280,
+"y": 1056
+},
+"114:2199": {
+"to": 100,
+"to_name": "Capital - Main Street & Minister's Manor Gate",
+"x": 416,
+"y": 304
+},
+"100:1896": {
+"to": 137,
+"to_name": "Capital - Homes & Shops",
+"x": 608,
+"y": 576
+},
+"137:2407": {
+"to": 100,
+"to_name": "Capital - Main Street & Minister's Manor Gate",
+"x": 704,
+"y": 464
+},
+"100:1886": {
+"to": 127,
+"to_name": "Capital - Inn & Pawnshop",
+"x": 736,
+"y": 672
+},
+"127:2298": {
+"to": 128,
+"to_name": "Capital - Inn 2F Rooms",
+"x": 704,
+"y": 1296
+},
+"128:2307": {
+"to": 127,
+"to_name": "Capital - Inn & Pawnshop",
+"x": 672,
+"y": 560
+},
+"127:2297": {
+"to": 100,
+"to_name": "Capital - Main Street & Minister's Manor Gate",
+"x": 928,
+"y": 592
+},
+"130:2336": {
+"to": 100,
+"to_name": "Capital - Main Street & Minister's Manor Gate",
+"x": 960,
+"y": 1024
 }
 },
 "exits": {
@@ -2064,6 +2124,14 @@
 "1885": [
 368,
 264
+],
+"1896": [
+736,
+432
+],
+"1886": [
+1008,
+568
 ]
 },
 "114": {
@@ -2138,6 +2206,62 @@
 "2281": [
 848,
 728
+]
+},
+"121": {
+"2271": [
+592,
+696
+]
+},
+"118": {
+"2239": [
+800,
+432
+],
+"2236": [
+672,
+496
+],
+"2237": [
+1024,
+384
+],
+"2238": [
+1152,
+672
+]
+},
+"137": {
+"2407": [
+560,
+600
+]
+},
+"127": {
+"2297": [
+704,
+704
+],
+"2298": [
+720,
+552
+]
+},
+"128": {
+"2307": [
+688,
+1320
+]
+},
+"130": {
+"2336": [
+688,
+1128
+],
+"2337": [
+736,
+1008
 ]
 }
 },
@@ -2220,7 +2344,12 @@
 "108": "Minister's Manor - Peony Garden",
 "122": "Minister's Manor - Liu Jinyuan's Parlor",
 "123": "Minister's Manor - Liu Jinyuan's Garden Corridor",
-"124": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber"
+"124": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
+"121": "Minister's Manor - Dining Hall",
+"137": "Capital - Homes & Shops",
+"127": "Capital - Inn & Pawnshop",
+"128": "Capital - Inn 2F Rooms",
+"130": "Capital - Yihong Pavilion"
 },
 "notes": {
 "41": [
