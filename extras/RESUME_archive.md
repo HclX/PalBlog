@@ -1,3 +1,21 @@
+## Session 49 state (2026-12-08, Tue, headless, fast) -- ALL OTHER INN EXITS CHECKED: INN SEALED AT NIGHT; WAITING FOR 老邢'S FIX OF RePal#77 (s85 walkway)
+- Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s85 Yangzhou - West City Wall (896,336)** (next to exit 1694 back to the inn). Not paused.
+  Saves: `agent_play_ch3_s49_stop.json` (here). Replay ch3_s49a.repal (v0.6.12). Older: s48_stop (s85 (896,352)).
+  Launch if the game is gone (or on a new RePal build with the #77 fix): `cd ~/Projects/test/repal-linux-x86_64 && XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s49_stop.json`
+- s49 facts (已验证 by walking, notes s49): inn 1801 -> s94 storeroom (dead end; its back door 1836 shut tonight); 1807 = stair top (down to 1F); s97 1855 = our room's door back to the corridor; front door 1799 and kitchen back door 1838 shut tonight.
+  1843/1844 are s96 (shop building) exits, not inn exits, unreachable tonight. => The only way out of the inn is room 1800 -> s85, whose way on (wall-top walkway past black cat 1698 to exit 1697 (1840,296)) is unwalkable = HclX/RePal#77 (filed by 老邢; do NOT comment on GitHub, report to the main agent).
+- NEXT: when 老邢 ships a fix, launch the new build on the s49 save (or s85 entry), walk the wall-top walkway NE past the cat to exit 1697 and follow the thief (record story lines with ticks). Untried non-bug idea: sleep/rest in our room 1803 (bed) or talk to the innkeeper again (猜测, low odds).
+- Supplies: unchanged from s48 (no fights): Li L21 311/439 (71%) 220/316 MP (70%), Yueru L20 446/466 (96%) 256/257 MP (99%). Bag: Meng Po Soup x4, Spirit-Restoring Pill x3, Soul-Reviving (Revival) Incense x2, Soul-Ransom Lantern x1, Roast Pork x10,
+  Salted Pork x1, Realgar Wine x3, Rice Wine x1, Fresh Fruit x1, Sweet Rice Cake x1, Guanyin Talisman x1, Silver Needle x5; no herbs. $19891. Restock: Yangzhou food stall (girl 1639, s82 (656,984)), unreachable tonight; no pharmacy in Yangzhou.
+- Tools note: goalwalk's AVOID is 1 cell but exit triggers are wider (it walked into 1801/1802/1839 from neighbouring cells): give AVOID 3-5 cells round each exit, and never your own start cell (=> "exhausted").
+- Standing instructions (main agent, s42-s49, carry on): 老邢 chose PUSH FORWARD (main story); priority = the way on and story events, not side chests or grinding; if out of leads, stop early (NEED_LAOXING) and list unexplored ids/areas; don't burn sessions scanning void.
+  LOOK AT THE SCREEN first (HD shots, find the painted road/figure), then single steps; dfs only as last resort with BOX margins >=2, step 1, output to a file (read exits/events + !!! lines, never cut with tail).
+  Walk only painted ground (void is walkable on s85 = leak, not a route). Record story dialogue with ticks in notes. Weekdays: headless + fast; weekends/when told he's watching: GUI (AI profile, silent by config) + watchable pacing.
+  Never mute.sh/pactl. think captions + replay exports always. Shops: close menus with `ui back` (talk/next BUYS the highlighted item). gh is 老邢's account: never comment on issues/PRs; bug findings go in the report.
+  Verify on v0.6.12 and record in memory: monster alert range, sleep woken by hits?, ally cover. Before a suspected boss: top up, SAVE, fight by hand (bt.py); max 3 losses. If a pharmacy/inn shop appears, restock herbs.
+  NO goto (chests/doors: stand next to it, blocked step toward it to face, then `search`). One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile always. Wrap up with scrub.py; PR against main. Mark CHAPTER_END at a chapter-like break.
+  Older leads: silver-crowned Miao girl NPC 1648 at s83 (1344,720), s79 exit 1573.
+
 ## Session 48 state (2026-12-08, Tue, headless, fast) -- STUCK ON s85: THE WALL-TOP WALKWAY (BLACK CAT, NE EXIT 1697) CAN'T BE STEPPED ON; NEED_LAOXING
 - Game RUNNING on 9999 (HEADLESS, v0.6.12, AI profile), explore, **s85 Yangzhou - West City Wall (896,352)** = arrival cell from Liu Meiniang's room (exit 1694 is 1 step sw of (896,400)). Not paused.
   Saves: `agent_play_ch3_s48_stop.json` (here), s48a (s85 by exit 1694). Replays ch3_s48a/b.repal (v0.6.12).
