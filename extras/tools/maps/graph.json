@@ -1035,6 +1035,30 @@
 "to_name": "Toad Mountain - Back Cave Passage",
 "x": 1344,
 "y": 1760
+},
+"104:2003": {
+"to": 106,
+"to_name": "Wilderness Inn - Exterior",
+"x": 1664,
+"y": 512
+},
+"106:2046": {
+"to": 110,
+"to_name": "Wilderness Inn - Interior",
+"x": 960,
+"y": 704
+},
+"110:2131": {
+"to": 109,
+"to_name": "Wilderness Inn - Exterior (Post-Battle)",
+"x": 896,
+"y": 1056
+},
+"109:2111": {
+"to": 107,
+"to_name": "Capital Suburbs - Mountain Road",
+"x": 1728,
+"y": 1744
 }
 },
 "exits": {
@@ -1896,6 +1920,54 @@
 "2001": [
 1408,
 1792
+],
+"2003": [
+256,
+416
+]
+},
+"106": {
+"2044": [
+1728,
+496
+],
+"2046": [
+864,
+1040
+]
+},
+"110": {
+"2131": [
+1024,
+736
+]
+},
+"109": {
+"2113": [
+864,
+1040
+],
+"2111": [
+320,
+1008
+]
+},
+"107": {
+"2066": [
+1792,
+1776
+],
+"2068": [
+768,
+960
+],
+"2069": [
+784,
+920
+],
+"2067": [
+992,
+816
 ]
 }
 },
@@ -1963,7 +2035,11 @@
 "102": "Toad Mountain - Path",
 "101": "Toad Valley",
 "103": "Toad Valley - Cave",
-"104": "Toad Mountain - Back Cave Passage"
+"104": "Toad Mountain - Back Cave Passage",
+"106": "Wilderness Inn - Exterior",
+"110": "Wilderness Inn - Interior",
+"109": "Wilderness Inn - Exterior (Post-Battle)",
+"107": "Capital Suburbs - Mountain Road"
 },
 "notes": {
 "41": [
