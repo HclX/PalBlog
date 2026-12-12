@@ -1276,6 +1276,18 @@ Before a suspected boss: top up (3 Spirit-Restoring Pills; no jelly left), SAVE,
 NO goto for travel. One load at session start only. No walkthrough lookups. Never load the release's shipped saves/. AI profile (XDG_DATA_HOME=…/repal_profile) always. save/replay-export relative names. Wrap up with scrub.py; PR against main.</li>
 </ul>
 
+<h2 id="session-59-state-2026-12-12-sat-headless-fast-repal-v0613--duel-6-lost-no-at-retry--title-screen-not-a-scripted-loss-reloaded">Session 59 state (2026-12-12, Sat, headless, fast, RePal v0.6.13) – DUEL #6 LOST; "NO" AT RETRY = TITLE SCREEN (NOT A SCRIPTED LOSS); RELOADED</h2>
+<ul>
+  <li>Game RUNNING on 9999 (HEADLESS, v0.6.13, AI profile), explore, <strong>s114 Minister's Manor - Front Courtyard (1184,1040)</strong> (same spot as s58 stop), not paused. Party = Yueru (leader) + Li, full HP/MP, bag unchanged.
+Saves: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s59_stop.json</code> (= s58_stop state, after the approved load); s59a (same spot, before the duel). Replay ch3_s59a.repal (up to t1739456, before the cutscene); the duel itself was lost from the replay (title screen before export).
+Launch if gone: <code class="language-plaintext highlighter-rouge">cd ~/Projects/test/repal-linux-x86_64 &amp;&amp; XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --text --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s59_stop.json</code></li>
+  <li>老邢's experiment (approved 2026-12-12): lost duel #6, answered <strong>No</strong> at "Retry from just before this battle?" -&gt; TITLE SCREEN (已验证). The Lin Tiannan duel must be WON; losing is game over. Then the one approved load of s58_stop.</li>
+  <li>Duel #6 data (notes s59): shield + DEFEND = 12-72 dmg/turn (cheapest stall); defend w/o shield 144; no shield/no defend ~290; shield w/o defend 96-144. Fight does not end after "Final move" or ~9 defended turns.</li>
+  <li>NEXT: <strong>do NOT fight the duel again without 老邢's OK</strong> (6 losses). Options for him: (a) prepare first (level Li, gear, MP items; Li solo so Yueru's gear could be moved to Li before the hall), (b) a long defend+shield stall with attacks only when shielded, (c) leave the manor door alone and explore elsewhere (Black Spider Forest, pharmacy, red-door house) – but the story may be gated on the duel. DOOR TRAP still applies: never step toward door 2198 (1248,1040) unless ready.</li>
+  <li>Supplies: same as s58 (Li L27 562/562 397/397; Yueru L26 581/581 326/326; Hemostatic Herb x1, Roast Pork x9, Meng Po Soup x5, Soul-Reviving Incense x2, Soul-Ransom Lantern x2, Spirit-Restoring Pill x3, Heavenly Jade Dew x1, Guanyin Talisman x1, Vajra Talisman x29, throwables, cures; $11483). Restock: none known (Maoshan Taoist s128 talismans only).</li>
+  <li>Standing instructions: as in s58 below (all still apply). Plus: after a Retry step off the door before moving; save before story doors; dlgrec in the same call as talk; no goto travel; max 3 losses per fight; render replay frames when unsure.</li>
+</ul>
+
 
   </div>
 
