@@ -1105,8 +1105,8 @@
 "123:2280": {
 "to": 124,
 "to_name": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
-"x": 800,
-"y": 704
+"x": 768,
+"y": 688
 },
 "124:2281": {
 "to": 123,
@@ -1191,6 +1191,18 @@
 "to_name": "Minister's Manor - Front Courtyard",
 "x": 1568,
 "y": 1216
+},
+"117:@336,1784": {
+"to": 114,
+"to_name": "Minister's Manor - Front Courtyard",
+"x": 1232,
+"y": 1048
+},
+"117:2228": {
+"to": 108,
+"to_name": "Minister's Manor - Peony Garden",
+"x": 1088,
+"y": 1072
 }
 },
 "exits": {
@@ -2178,6 +2190,10 @@
 "2072": [
 816,
 1080
+],
+"2071": [
+1168,
+1048
 ]
 },
 "122": {
@@ -2269,6 +2285,16 @@
 736,
 1008
 ]
+},
+"117": {
+"2227": [
+576,
+1664
+],
+"2228": [
+160,
+1920
+]
 }
 },
 "names": {
@@ -2355,7 +2381,8 @@
 "137": "Capital - Homes & Shops",
 "127": "Capital - Inn & Pawnshop",
 "128": "Capital - Inn 2F Rooms",
-"130": "Capital - Yihong Pavilion"
+"130": "Capital - Yihong Pavilion",
+"117": "Black Spider Forest - Entrance"
 },
 "notes": {
 "41": [

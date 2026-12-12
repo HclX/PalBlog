@@ -1,0 +1,458 @@
+{"act": "attack 0", "hp": 550, "mp": 397, "turn": 2, "try_": "7", "gtick": 11575, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-160", "tick": 51, "value": 160, "try_": "7", "turn": 2, "gtick": 11600}
+{"bark": "Good! Second strike!", "gtick": 11600, "turn": 2, "try_": "7"}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Sword-Qi Finger", "target": "", "text": "Sword-Qi Finger", "tick": 77, "value": null, "try_": "7", "turn": 2, "gtick": 11624}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#0", "text": "-19", "tick": 77, "value": 19, "try_": "7", "turn": 2, "gtick": 11624}
+{"act": "attack 0", "hp": 531, "mp": 397, "turn": 3, "try_": "7", "gtick": 11624, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-175", "tick": 102, "value": 175, "try_": "7", "turn": 3, "gtick": 11673}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Crescent Slash", "target": "", "text": "Crescent Slash", "tick": 128, "value": null, "try_": "7", "turn": 3, "gtick": 11673}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Crescent Slash", "target": "hero#0", "text": "-53", "tick": 128, "value": 53, "try_": "7", "turn": 3, "gtick": 11673}
+{"act": "magic 345 0", "hp": 478, "mp": 397, "turn": 4, "try_": "7", "gtick": 11673, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Flying Sword", "target": "", "text": "Flying Sword", "tick": 144, "value": null, "try_": "7", "turn": 4, "gtick": 11756}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "dmg", "name": "Flying Sword", "target": "enemy#0:林天南", "text": "-144", "tick": 186, "value": 144, "try_": "7", "turn": 4, "gtick": 11756}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Sword-Qi Slash", "target": "", "text": "Sword-Qi Slash", "tick": 213, "value": null, "try_": "7", "turn": 4, "gtick": 11756}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Sword-Qi Slash", "target": "hero#0", "text": "-40", "tick": 213, "value": 40, "try_": "7", "turn": 4, "gtick": 11756}
+{"bark": "Here it comes!", "gtick": 11756, "turn": 4, "try_": "7"}
+{"act": "magic 345 0", "hp": 438, "mp": 387, "turn": 5, "try_": "7", "gtick": 11756, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Flying Sword", "target": "", "text": "Flying Sword", "tick": 229, "value": null, "try_": "7", "turn": 5, "gtick": 11839}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "dmg", "name": "Flying Sword", "target": "enemy#0:林天南", "text": "-146", "tick": 271, "value": 146, "try_": "7", "turn": 5, "gtick": 11839}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Army Sweeper", "target": "", "text": "Army Sweeper", "tick": 299, "value": null, "try_": "7", "turn": 5, "gtick": 11839}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Army Sweeper", "target": "hero#0", "text": "-145", "tick": 299, "value": 145, "try_": "7", "turn": 5, "gtick": 11839}
+{"act": "magic 349 0", "hp": 293, "mp": 377, "turn": 6, "try_": "7", "gtick": 11839, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Exorcist Talisman", "target": "", "text": "Exorcist Talisman", "tick": 315, "value": null, "try_": "7", "turn": 6, "gtick": 11922}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "dmg", "name": "Exorcist Talisman", "target": "enemy#0:林天南", "text": "-210", "tick": 357, "value": 210, "try_": "7", "turn": 6, "gtick": 11922}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 384, "value": null, "try_": "7", "turn": 6, "gtick": 11922}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-98", "tick": 384, "value": 98, "try_": "7", "turn": 6, "gtick": 11922}
+{"act": "magic 349 0", "hp": 195, "mp": 359, "turn": 7, "try_": "7", "gtick": 11922, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Exorcist Talisman", "target": "", "text": "Exorcist Talisman", "tick": 400, "value": null, "try_": "7", "turn": 7, "gtick": 11981}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "dmg", "name": "Exorcist Talisman", "target": "enemy#0:林天南", "text": "-204", "tick": 442, "value": 204, "try_": "7", "turn": 7, "gtick": 11981}
+{"bark": "Final move\u2014watch closely!", "gtick": 11981, "turn": 7, "try_": "7"}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 470, "value": null, "try_": "7", "turn": 7, "gtick": 12005}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 470, "value": 96, "try_": "7", "turn": 7, "gtick": 12005}
+{"act": "magic 311 0", "hp": 99, "mp": 341, "turn": 8, "try_": "7", "gtick": 12005, "err": null}
+{"act": "item 63 0", "hp": 562, "mp": 397, "turn": 1, "try_": "8", "gtick": 12410, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 3, "value": null, "try_": "8", "turn": 1, "gtick": 12446}
+{"action": "attack", "actor": "enemy#0:林天南", "kind": "dmg", "name": "", "target": "hero#0", "text": "-12", "tick": 26, "value": 12, "try_": "8", "turn": 1, "gtick": 12446}
+{"act": "attack 0", "hp": 550, "mp": 397, "turn": 2, "try_": "8", "gtick": 12446, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-160", "tick": 51, "value": 160, "try_": "8", "turn": 2, "gtick": 12471}
+{"bark": "Good! Second strike!", "gtick": 12471, "turn": 2, "try_": "8"}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Sword-Qi Finger", "target": "", "text": "Sword-Qi Finger", "tick": 77, "value": null, "try_": "8", "turn": 2, "gtick": 12495}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#0", "text": "-19", "tick": 77, "value": 19, "try_": "8", "turn": 2, "gtick": 12495}
+{"act": "attack 0", "hp": 531, "mp": 397, "turn": 3, "try_": "8", "gtick": 12495, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-175", "tick": 102, "value": 175, "try_": "8", "turn": 3, "gtick": 12544}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Crescent Slash", "target": "", "text": "Crescent Slash", "tick": 128, "value": null, "try_": "8", "turn": 3, "gtick": 12544}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Crescent Slash", "target": "hero#0", "text": "-53", "tick": 128, "value": 53, "try_": "8", "turn": 3, "gtick": 12544}
+{"act": "attack 0", "hp": 478, "mp": 397, "turn": 4, "try_": "8", "gtick": 12544, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-163", "tick": 153, "value": 163, "try_": "8", "turn": 4, "gtick": 12593}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Sword-Qi Slash", "target": "", "text": "Sword-Qi Slash", "tick": 179, "value": null, "try_": "8", "turn": 4, "gtick": 12593}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Sword-Qi Slash", "target": "hero#0", "text": "-27", "tick": 179, "value": 27, "try_": "8", "turn": 4, "gtick": 12593}
+{"bark": "Here it comes!", "gtick": 12593, "turn": 4, "try_": "8"}
+{"act": "attack 0", "hp": 451, "mp": 397, "turn": 5, "try_": "8", "gtick": 12593, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-166", "tick": 204, "value": 166, "try_": "8", "turn": 5, "gtick": 12642}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Army Sweeper", "target": "", "text": "Army Sweeper", "tick": 231, "value": null, "try_": "8", "turn": 5, "gtick": 12642}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Army Sweeper", "target": "hero#0", "text": "-97", "tick": 231, "value": 97, "try_": "8", "turn": 5, "gtick": 12642}
+{"act": "attack 0", "hp": 354, "mp": 397, "turn": 6, "try_": "8", "gtick": 12642, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-513", "tick": 256, "value": 513, "try_": "8", "turn": 6, "gtick": 12691}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 282, "value": null, "try_": "8", "turn": 6, "gtick": 12691}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-65", "tick": 282, "value": 65, "try_": "8", "turn": 6, "gtick": 12691}
+{"act": "magic 299 0", "hp": 289, "mp": 397, "turn": 7, "try_": "8", "gtick": 12691, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 298, "value": null, "try_": "8", "turn": 7, "gtick": 12749}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+273", "tick": 340, "value": 273, "try_": "8", "turn": 7, "gtick": 12749}
+{"bark": "Final move\u2014watch closely!", "gtick": 12749, "turn": 7, "try_": "8"}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 368, "value": null, "try_": "8", "turn": 7, "gtick": 12773}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 368, "value": 144, "try_": "8", "turn": 7, "gtick": 12773}
+{"act": "item 63 0", "hp": 418, "mp": 357, "turn": 8, "try_": "8", "gtick": 12773, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 384, "value": null, "try_": "8", "turn": 8, "gtick": 12809}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 408, "value": null, "try_": "8", "turn": 8, "gtick": 12809}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 408, "value": 144, "try_": "8", "turn": 8, "gtick": 12809}
+{"act": "magic 299 0", "hp": 274, "mp": 357, "turn": 9, "try_": "8", "gtick": 12809, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 424, "value": null, "try_": "8", "turn": 9, "gtick": 12891}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+288", "tick": 466, "value": 288, "try_": "8", "turn": 9, "gtick": 12891}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 494, "value": null, "try_": "8", "turn": 9, "gtick": 12891}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 494, "value": 96, "try_": "8", "turn": 9, "gtick": 12891}
+{"act": "attack 0", "hp": 466, "mp": 317, "turn": 10, "try_": "8", "gtick": 12891, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-167", "tick": 519, "value": 167, "try_": "8", "turn": 10, "gtick": 12940}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 546, "value": null, "try_": "8", "turn": 10, "gtick": 12940}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 546, "value": 145, "try_": "8", "turn": 10, "gtick": 12940}
+{"act": "magic 299 0", "hp": 321, "mp": 317, "turn": 11, "try_": "8", "gtick": 12940, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 562, "value": null, "try_": "8", "turn": 11, "gtick": 13022}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+241", "tick": 604, "value": 241, "try_": "8", "turn": 11, "gtick": 13022}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 632, "value": null, "try_": "8", "turn": 11, "gtick": 13022}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 632, "value": 145, "try_": "8", "turn": 11, "gtick": 13022}
+{"act": "attack 0", "hp": 417, "mp": 277, "turn": 12, "try_": "8", "gtick": 13022, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-479", "tick": 657, "value": 479, "try_": "8", "turn": 12, "gtick": 13071}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 684, "value": null, "try_": "8", "turn": 12, "gtick": 13071}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 684, "value": 145, "try_": "8", "turn": 12, "gtick": 13071}
+{"act": "magic 299 0", "hp": 272, "mp": 277, "turn": 13, "try_": "8", "gtick": 13071, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 700, "value": null, "try_": "8", "turn": 13, "gtick": 13153}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+290", "tick": 742, "value": 290, "try_": "8", "turn": 13, "gtick": 13153}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 770, "value": null, "try_": "8", "turn": 13, "gtick": 13153}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 770, "value": 145, "try_": "8", "turn": 13, "gtick": 13153}
+{"act": "item 63 0", "hp": 417, "mp": 237, "turn": 14, "try_": "8", "gtick": 13153, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 786, "value": null, "try_": "8", "turn": 14, "gtick": 13189}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 810, "value": null, "try_": "8", "turn": 14, "gtick": 13189}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 810, "value": 97, "try_": "8", "turn": 14, "gtick": 13189}
+{"act": "magic 299 0", "hp": 320, "mp": 237, "turn": 15, "try_": "8", "gtick": 13189, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 826, "value": null, "try_": "8", "turn": 15, "gtick": 13271}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+242", "tick": 868, "value": 242, "try_": "8", "turn": 15, "gtick": 13271}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 896, "value": null, "try_": "8", "turn": 15, "gtick": 13271}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 896, "value": 145, "try_": "8", "turn": 15, "gtick": 13271}
+{"act": "attack 0", "hp": 417, "mp": 197, "turn": 16, "try_": "8", "gtick": 13271, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-344", "tick": 921, "value": 344, "try_": "8", "turn": 16, "gtick": 13320}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 948, "value": null, "try_": "8", "turn": 16, "gtick": 13320}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 948, "value": 144, "try_": "8", "turn": 16, "gtick": 13320}
+{"act": "magic 299 0", "hp": 273, "mp": 197, "turn": 17, "try_": "8", "gtick": 13320, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 964, "value": null, "try_": "8", "turn": 17, "gtick": 13402}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+289", "tick": 1006, "value": 289, "try_": "8", "turn": 17, "gtick": 13402}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1034, "value": null, "try_": "8", "turn": 17, "gtick": 13402}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1034, "value": 145, "try_": "8", "turn": 17, "gtick": 13402}
+{"act": "attack 0", "hp": 417, "mp": 157, "turn": 18, "try_": "8", "gtick": 13402, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-167", "tick": 1059, "value": 167, "try_": "8", "turn": 18, "gtick": 13451}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1086, "value": null, "try_": "8", "turn": 18, "gtick": 13451}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-146", "tick": 1086, "value": 146, "try_": "8", "turn": 18, "gtick": 13451}
+{"act": "magic 299 0", "hp": 271, "mp": 157, "turn": 19, "try_": "8", "gtick": 13451, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1102, "value": null, "try_": "8", "turn": 19, "gtick": 13533}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+291", "tick": 1144, "value": 291, "try_": "8", "turn": 19, "gtick": 13533}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1172, "value": null, "try_": "8", "turn": 19, "gtick": 13533}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1172, "value": 145, "try_": "8", "turn": 19, "gtick": 13533}
+{"act": "item 63 0", "hp": 417, "mp": 117, "turn": 20, "try_": "8", "gtick": 13533, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1188, "value": null, "try_": "8", "turn": 20, "gtick": 13569}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1212, "value": null, "try_": "8", "turn": 20, "gtick": 13569}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1212, "value": 145, "try_": "8", "turn": 20, "gtick": 13569}
+{"act": "magic 299 0", "hp": 272, "mp": 117, "turn": 21, "try_": "8", "gtick": 13569, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1228, "value": null, "try_": "8", "turn": 21, "gtick": 13651}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+290", "tick": 1270, "value": 290, "try_": "8", "turn": 21, "gtick": 13651}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1298, "value": null, "try_": "8", "turn": 21, "gtick": 13651}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 1298, "value": 97, "try_": "8", "turn": 21, "gtick": 13651}
+{"act": "attack 0", "hp": 465, "mp": 77, "turn": 22, "try_": "8", "gtick": 13651, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-177", "tick": 1323, "value": 177, "try_": "8", "turn": 22, "gtick": 13700}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1350, "value": null, "try_": "8", "turn": 22, "gtick": 13700}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1350, "value": 145, "try_": "8", "turn": 22, "gtick": 13700}
+{"act": "magic 299 0", "hp": 320, "mp": 77, "turn": 23, "try_": "8", "gtick": 13700, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1366, "value": null, "try_": "8", "turn": 23, "gtick": 13782}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+242", "tick": 1408, "value": 242, "try_": "8", "turn": 23, "gtick": 13782}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1436, "value": null, "try_": "8", "turn": 23, "gtick": 13782}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-146", "tick": 1436, "value": 146, "try_": "8", "turn": 23, "gtick": 13782}
+{"act": "item 109 0", "hp": 416, "mp": 37, "turn": 24, "try_": "8", "gtick": 13782, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Heavenly Jade Dew", "target": "", "text": "Heavenly Jade Dew", "tick": 1452, "value": null, "try_": "8", "turn": 24, "gtick": 13818}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1476, "value": null, "try_": "8", "turn": 24, "gtick": 13818}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 1476, "value": 96, "try_": "8", "turn": 24, "gtick": 13818}
+{"act": "magic 299 0", "hp": 320, "mp": 397, "turn": 25, "try_": "8", "gtick": 13818, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1492, "value": null, "try_": "8", "turn": 25, "gtick": 13900}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+242", "tick": 1534, "value": 242, "try_": "8", "turn": 25, "gtick": 13900}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1562, "value": null, "try_": "8", "turn": 25, "gtick": 13900}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 1562, "value": 144, "try_": "8", "turn": 25, "gtick": 13900}
+{"act": "item 63 0", "hp": 418, "mp": 357, "turn": 26, "try_": "8", "gtick": 13900, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1578, "value": null, "try_": "8", "turn": 26, "gtick": 13936}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1602, "value": null, "try_": "8", "turn": 26, "gtick": 13936}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1602, "value": 145, "try_": "8", "turn": 26, "gtick": 13936}
+{"act": "magic 299 0", "hp": 273, "mp": 357, "turn": 27, "try_": "8", "gtick": 13936, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1618, "value": null, "try_": "8", "turn": 27, "gtick": 14018}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+289", "tick": 1660, "value": 289, "try_": "8", "turn": 27, "gtick": 14018}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1688, "value": null, "try_": "8", "turn": 27, "gtick": 14018}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 1688, "value": 97, "try_": "8", "turn": 27, "gtick": 14018}
+{"act": "attack 0", "hp": 465, "mp": 317, "turn": 28, "try_": "8", "gtick": 14018, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-160", "tick": 1713, "value": 160, "try_": "8", "turn": 28, "gtick": 14067}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1740, "value": null, "try_": "8", "turn": 28, "gtick": 14067}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1740, "value": 145, "try_": "8", "turn": 28, "gtick": 14067}
+{"act": "magic 299 0", "hp": 320, "mp": 317, "turn": 29, "try_": "8", "gtick": 14067, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1756, "value": null, "try_": "8", "turn": 29, "gtick": 14149}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+242", "tick": 1798, "value": 242, "try_": "8", "turn": 29, "gtick": 14149}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1826, "value": null, "try_": "8", "turn": 29, "gtick": 14149}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 1826, "value": 144, "try_": "8", "turn": 29, "gtick": 14149}
+{"act": "attack 0", "hp": 418, "mp": 277, "turn": 30, "try_": "8", "gtick": 14149, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-534", "tick": 1851, "value": 534, "try_": "8", "turn": 30, "gtick": 14198}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1878, "value": null, "try_": "8", "turn": 30, "gtick": 14198}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 1878, "value": 96, "try_": "8", "turn": 30, "gtick": 14198}
+{"act": "magic 299 0", "hp": 322, "mp": 277, "turn": 31, "try_": "8", "gtick": 14198, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1894, "value": null, "try_": "8", "turn": 31, "gtick": 14280}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+240", "tick": 1936, "value": 240, "try_": "8", "turn": 31, "gtick": 14280}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1964, "value": null, "try_": "8", "turn": 31, "gtick": 14280}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 1964, "value": 144, "try_": "8", "turn": 31, "gtick": 14280}
+{"act": "item 63 0", "hp": 418, "mp": 237, "turn": 32, "try_": "8", "gtick": 14280, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1980, "value": null, "try_": "8", "turn": 32, "gtick": 14316}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2004, "value": null, "try_": "8", "turn": 32, "gtick": 14316}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 2004, "value": 97, "try_": "8", "turn": 32, "gtick": 14316}
+{"act": "magic 299 0", "hp": 321, "mp": 237, "turn": 33, "try_": "8", "gtick": 14316, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2020, "value": null, "try_": "8", "turn": 33, "gtick": 14398}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+241", "tick": 2062, "value": 241, "try_": "8", "turn": 33, "gtick": 14398}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2090, "value": null, "try_": "8", "turn": 33, "gtick": 14398}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 2090, "value": 144, "try_": "8", "turn": 33, "gtick": 14398}
+{"act": "attack 0", "hp": 418, "mp": 197, "turn": 34, "try_": "8", "gtick": 14398, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-497", "tick": 2115, "value": 497, "try_": "8", "turn": 34, "gtick": 14447}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2142, "value": null, "try_": "8", "turn": 34, "gtick": 14447}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2142, "value": 145, "try_": "8", "turn": 34, "gtick": 14447}
+{"act": "magic 299 0", "hp": 273, "mp": 197, "turn": 35, "try_": "8", "gtick": 14447, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2158, "value": null, "try_": "8", "turn": 35, "gtick": 14529}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+289", "tick": 2200, "value": 289, "try_": "8", "turn": 35, "gtick": 14529}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2228, "value": null, "try_": "8", "turn": 35, "gtick": 14529}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 2228, "value": 97, "try_": "8", "turn": 35, "gtick": 14529}
+{"act": "attack 0", "hp": 465, "mp": 157, "turn": 36, "try_": "8", "gtick": 14529, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-160", "tick": 2253, "value": 160, "try_": "8", "turn": 36, "gtick": 14578}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2280, "value": null, "try_": "8", "turn": 36, "gtick": 14578}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2280, "value": 145, "try_": "8", "turn": 36, "gtick": 14578}
+{"act": "magic 299 0", "hp": 320, "mp": 157, "turn": 37, "try_": "8", "gtick": 14578, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2296, "value": null, "try_": "8", "turn": 37, "gtick": 14660}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+242", "tick": 2338, "value": 242, "try_": "8", "turn": 37, "gtick": 14660}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2366, "value": null, "try_": "8", "turn": 37, "gtick": 14660}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 2366, "value": 97, "try_": "8", "turn": 37, "gtick": 14660}
+{"act": "item 63 0", "hp": 465, "mp": 117, "turn": 38, "try_": "8", "gtick": 14660, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 2382, "value": null, "try_": "8", "turn": 38, "gtick": 14696}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2406, "value": null, "try_": "8", "turn": 38, "gtick": 14696}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2406, "value": 145, "try_": "8", "turn": 38, "gtick": 14696}
+{"act": "magic 299 0", "hp": 320, "mp": 117, "turn": 39, "try_": "8", "gtick": 14696, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2422, "value": null, "try_": "8", "turn": 39, "gtick": 14778}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+242", "tick": 2464, "value": 242, "try_": "8", "turn": 39, "gtick": 14778}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2492, "value": null, "try_": "8", "turn": 39, "gtick": 14778}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2492, "value": 145, "try_": "8", "turn": 39, "gtick": 14778}
+{"act": "attack 0", "hp": 417, "mp": 77, "turn": 40, "try_": "8", "gtick": 14778, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-164", "tick": 2517, "value": 164, "try_": "8", "turn": 40, "gtick": 14827}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2544, "value": null, "try_": "8", "turn": 40, "gtick": 14827}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2544, "value": 145, "try_": "8", "turn": 40, "gtick": 14827}
+{"act": "magic 299 0", "hp": 272, "mp": 77, "turn": 41, "try_": "8", "gtick": 14827, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2560, "value": null, "try_": "8", "turn": 41, "gtick": 14909}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+290", "tick": 2602, "value": 290, "try_": "8", "turn": 41, "gtick": 14909}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2630, "value": null, "try_": "8", "turn": 41, "gtick": 14909}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 2630, "value": 144, "try_": "8", "turn": 41, "gtick": 14909}
+{"act": "attack 0", "hp": 418, "mp": 37, "turn": 42, "try_": "8", "gtick": 14909, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-161", "tick": 2655, "value": 161, "try_": "8", "turn": 42, "gtick": 14958}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2682, "value": null, "try_": "8", "turn": 42, "gtick": 14958}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2682, "value": 145, "try_": "8", "turn": 42, "gtick": 14958}
+{"act": "item 105 0", "hp": 273, "mp": 37, "turn": 43, "try_": "8", "gtick": 14958, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit-Restoring Pill", "target": "", "text": "Spirit-Restoring Pill", "tick": 2698, "value": null, "try_": "8", "turn": 43, "gtick": 14994}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2722, "value": null, "try_": "8", "turn": 43, "gtick": 14994}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2722, "value": 145, "try_": "8", "turn": 43, "gtick": 14994}
+{"act": "magic 299 0", "hp": 128, "mp": 87, "turn": 44, "try_": "8", "gtick": 14994, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2738, "value": null, "try_": "8", "turn": 44, "gtick": 15076}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+434", "tick": 2780, "value": 434, "try_": "8", "turn": 44, "gtick": 15076}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2808, "value": null, "try_": "8", "turn": 44, "gtick": 15076}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 2808, "value": 144, "try_": "8", "turn": 44, "gtick": 15076}
+{"act": "item 63 0", "hp": 418, "mp": 47, "turn": 45, "try_": "8", "gtick": 15076, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 2824, "value": null, "try_": "8", "turn": 45, "gtick": 15112}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2848, "value": null, "try_": "8", "turn": 45, "gtick": 15112}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 2848, "value": 97, "try_": "8", "turn": 45, "gtick": 15112}
+{"act": "magic 299 0", "hp": 321, "mp": 47, "turn": 46, "try_": "8", "gtick": 15112, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2864, "value": null, "try_": "8", "turn": 46, "gtick": 15194}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+241", "tick": 2906, "value": 241, "try_": "8", "turn": 46, "gtick": 15194}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2934, "value": null, "try_": "8", "turn": 46, "gtick": 15194}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2934, "value": 145, "try_": "8", "turn": 46, "gtick": 15194}
+{"act": "attack 0", "hp": 417, "mp": 7, "turn": 47, "try_": "8", "gtick": 15194, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-990", "tick": 2959, "value": 990, "try_": "8", "turn": 47, "gtick": 15243}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2986, "value": null, "try_": "8", "turn": 47, "gtick": 15243}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 2986, "value": 96, "try_": "8", "turn": 47, "gtick": 15243}
+{"act": "item 105 0", "hp": 321, "mp": 7, "turn": 48, "try_": "8", "gtick": 15243, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit-Restoring Pill", "target": "", "text": "Spirit-Restoring Pill", "tick": 3002, "value": null, "try_": "8", "turn": 48, "gtick": 15279}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3026, "value": null, "try_": "8", "turn": 48, "gtick": 15279}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 3026, "value": 96, "try_": "8", "turn": 48, "gtick": 15279}
+{"act": "magic 299 0", "hp": 225, "mp": 57, "turn": 49, "try_": "8", "gtick": 15279, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3042, "value": null, "try_": "8", "turn": 49, "gtick": 15361}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+337", "tick": 3084, "value": 337, "try_": "8", "turn": 49, "gtick": 15361}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3112, "value": null, "try_": "8", "turn": 49, "gtick": 15361}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 3112, "value": 145, "try_": "8", "turn": 49, "gtick": 15361}
+{"act": "attack 0", "hp": 417, "mp": 17, "turn": 50, "try_": "8", "gtick": 15361, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-161", "tick": 3137, "value": 161, "try_": "8", "turn": 50, "gtick": 15410}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3164, "value": null, "try_": "8", "turn": 50, "gtick": 15410}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 3164, "value": 97, "try_": "8", "turn": 50, "gtick": 15410}
+{"act": "item 105 0", "hp": 320, "mp": 17, "turn": 51, "try_": "8", "gtick": 15410, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit-Restoring Pill", "target": "", "text": "Spirit-Restoring Pill", "tick": 3180, "value": null, "try_": "8", "turn": 51, "gtick": 15446}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3204, "value": null, "try_": "8", "turn": 51, "gtick": 15446}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-146", "tick": 3204, "value": 146, "try_": "8", "turn": 51, "gtick": 15446}
+{"act": "magic 299 0", "hp": 174, "mp": 67, "turn": 52, "try_": "8", "gtick": 15446, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3220, "value": null, "try_": "8", "turn": 52, "gtick": 15528}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+388", "tick": 3262, "value": 388, "try_": "8", "turn": 52, "gtick": 15528}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3290, "value": null, "try_": "8", "turn": 52, "gtick": 15528}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-291", "tick": 3290, "value": 291, "try_": "8", "turn": 52, "gtick": 15528}
+{"act": "item 93 0", "hp": 271, "mp": 27, "turn": 53, "try_": "8", "gtick": 15528, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 3306, "value": null, "try_": "8", "turn": 53, "gtick": 15564}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#0", "text": "+30", "tick": 3306, "value": 30, "try_": "8", "turn": 53, "gtick": 15564}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3330, "value": null, "try_": "8", "turn": 53, "gtick": 15564}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-291", "tick": 3330, "value": 291, "try_": "8", "turn": 53, "gtick": 15564}
+{"act": "magic 299 0", "hp": 10, "mp": 57, "turn": 54, "try_": "8", "gtick": 15564, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3346, "value": null, "try_": "8", "turn": 54, "gtick": 15646}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 3388, "value": 500, "try_": "8", "turn": 54, "gtick": 15646}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 3416, "value": null, "try_": "8", "turn": 54, "gtick": 15646}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-289", "tick": 3416, "value": 289, "try_": "8", "turn": 54, "gtick": 15646}
+{"act": "item 93 0", "hp": 221, "mp": 17, "turn": 55, "try_": "8", "gtick": 15646, "err": null}
+{"act": "item 63 0", "hp": 562, "mp": 397, "turn": 1, "try_": "9", "gtick": 16005, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 3, "value": null, "try_": "9", "turn": 1, "gtick": 16041}
+{"action": "attack", "actor": "enemy#0:林天南", "kind": "dmg", "name": "", "target": "hero#0", "text": "-12", "tick": 26, "value": 12, "try_": "9", "turn": 1, "gtick": 16041}
+{"act": "magic 311 0", "hp": 550, "mp": 397, "turn": 2, "try_": "9", "gtick": 16041, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 42, "value": null, "try_": "9", "turn": 2, "gtick": 16099}
+{"bark": "Good! Second strike!", "gtick": 16099, "turn": 2, "try_": "9"}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Sword-Qi Finger", "target": "", "text": "Sword-Qi Finger", "tick": 111, "value": null, "try_": "9", "turn": 2, "gtick": 16123}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#0", "text": "-20", "tick": 111, "value": 20, "try_": "9", "turn": 2, "gtick": 16123}
+{"act": "attack 0", "hp": 530, "mp": 384, "turn": 3, "try_": "9", "gtick": 16123, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-514", "tick": 136, "value": 514, "try_": "9", "turn": 3, "gtick": 16172}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Crescent Slash", "target": "", "text": "Crescent Slash", "tick": 162, "value": null, "try_": "9", "turn": 3, "gtick": 16172}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Crescent Slash", "target": "hero#0", "text": "-81", "tick": 162, "value": 81, "try_": "9", "turn": 3, "gtick": 16172}
+{"act": "attack 0", "hp": 449, "mp": 384, "turn": 4, "try_": "9", "gtick": 16172, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-532", "tick": 187, "value": 532, "try_": "9", "turn": 4, "gtick": 16221}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Sword-Qi Slash", "target": "", "text": "Sword-Qi Slash", "tick": 213, "value": null, "try_": "9", "turn": 4, "gtick": 16221}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Sword-Qi Slash", "target": "hero#0", "text": "-27", "tick": 213, "value": 27, "try_": "9", "turn": 4, "gtick": 16221}
+{"bark": "Here it comes!", "gtick": 16221, "turn": 4, "try_": "9"}
+{"act": "attack 0", "hp": 422, "mp": 384, "turn": 5, "try_": "9", "gtick": 16221, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-494", "tick": 238, "value": 494, "try_": "9", "turn": 5, "gtick": 16270}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Army Sweeper", "target": "", "text": "Army Sweeper", "tick": 265, "value": null, "try_": "9", "turn": 5, "gtick": 16270}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Army Sweeper", "target": "hero#0", "text": "-145", "tick": 265, "value": 145, "try_": "9", "turn": 5, "gtick": 16270}
+{"act": "attack 0", "hp": 277, "mp": 384, "turn": 6, "try_": "9", "gtick": 16270, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-517", "tick": 290, "value": 517, "try_": "9", "turn": 6, "gtick": 16319}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 316, "value": null, "try_": "9", "turn": 6, "gtick": 16319}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-98", "tick": 316, "value": 98, "try_": "9", "turn": 6, "gtick": 16319}
+{"act": "attack 0", "hp": 179, "mp": 384, "turn": 7, "try_": "9", "gtick": 16319, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-519", "tick": 341, "value": 519, "try_": "9", "turn": 7, "gtick": 16344}
+{"bark": "Final move\u2014watch closely!", "gtick": 16344, "turn": 7, "try_": "9"}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 368, "value": null, "try_": "9", "turn": 7, "gtick": 16368}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 368, "value": 144, "try_": "9", "turn": 7, "gtick": 16368}
+{"act": "magic 299 0", "hp": 35, "mp": 384, "turn": 8, "try_": "9", "gtick": 16368, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 384, "value": null, "try_": "9", "turn": 8, "gtick": 16450}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 426, "value": 500, "try_": "9", "turn": 8, "gtick": 16450}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 454, "value": null, "try_": "9", "turn": 8, "gtick": 16450}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 454, "value": 145, "try_": "9", "turn": 8, "gtick": 16450}
+{"act": "item 63 0", "hp": 390, "mp": 344, "turn": 9, "try_": "9", "gtick": 16450, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 470, "value": null, "try_": "9", "turn": 9, "gtick": 16486}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 494, "value": null, "try_": "9", "turn": 9, "gtick": 16486}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 494, "value": 96, "try_": "9", "turn": 9, "gtick": 16486}
+{"act": "magic 311 0", "hp": 294, "mp": 344, "turn": 10, "try_": "9", "gtick": 16486, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 510, "value": null, "try_": "9", "turn": 10, "gtick": 16568}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 580, "value": null, "try_": "9", "turn": 10, "gtick": 16568}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 580, "value": 144, "try_": "9", "turn": 10, "gtick": 16568}
+{"act": "magic 299 0", "hp": 150, "mp": 331, "turn": 11, "try_": "9", "gtick": 16568, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 596, "value": null, "try_": "9", "turn": 11, "gtick": 16650}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+412", "tick": 638, "value": 412, "try_": "9", "turn": 11, "gtick": 16650}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 666, "value": null, "try_": "9", "turn": 11, "gtick": 16650}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 666, "value": 145, "try_": "9", "turn": 11, "gtick": 16650}
+{"act": "attack 0", "hp": 417, "mp": 291, "turn": 12, "try_": "9", "gtick": 16650, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-527", "tick": 691, "value": 527, "try_": "9", "turn": 12, "gtick": 16699}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 718, "value": null, "try_": "9", "turn": 12, "gtick": 16699}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 718, "value": 97, "try_": "9", "turn": 12, "gtick": 16699}
+{"act": "attack 0", "hp": 320, "mp": 291, "turn": 13, "try_": "9", "gtick": 16699, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-492", "tick": 743, "value": 492, "try_": "9", "turn": 13, "gtick": 16748}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 770, "value": null, "try_": "9", "turn": 13, "gtick": 16748}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 770, "value": 145, "try_": "9", "turn": 13, "gtick": 16748}
+{"act": "attack 0", "hp": 175, "mp": 291, "turn": 14, "try_": "9", "gtick": 16748, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-512", "tick": 795, "value": 512, "try_": "9", "turn": 14, "gtick": 16797}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 822, "value": null, "try_": "9", "turn": 14, "gtick": 16797}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 822, "value": 145, "try_": "9", "turn": 14, "gtick": 16797}
+{"act": "magic 299 0", "hp": 30, "mp": 291, "turn": 15, "try_": "9", "gtick": 16797, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 838, "value": null, "try_": "9", "turn": 15, "gtick": 16879}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 880, "value": 500, "try_": "9", "turn": 15, "gtick": 16879}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 908, "value": null, "try_": "9", "turn": 15, "gtick": 16879}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 908, "value": 144, "try_": "9", "turn": 15, "gtick": 16879}
+{"act": "item 63 0", "hp": 386, "mp": 251, "turn": 16, "try_": "9", "gtick": 16879, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 924, "value": null, "try_": "9", "turn": 16, "gtick": 16915}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 948, "value": null, "try_": "9", "turn": 16, "gtick": 16915}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 948, "value": 144, "try_": "9", "turn": 16, "gtick": 16915}
+{"act": "magic 311 0", "hp": 242, "mp": 251, "turn": 17, "try_": "9", "gtick": 16915, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 964, "value": null, "try_": "9", "turn": 17, "gtick": 16997}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1034, "value": null, "try_": "9", "turn": 17, "gtick": 16997}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1034, "value": 145, "try_": "9", "turn": 17, "gtick": 16997}
+{"act": "magic 299 0", "hp": 97, "mp": 238, "turn": 18, "try_": "9", "gtick": 16997, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1050, "value": null, "try_": "9", "turn": 18, "gtick": 17079}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+465", "tick": 1092, "value": 465, "try_": "9", "turn": 18, "gtick": 17079}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1120, "value": null, "try_": "9", "turn": 18, "gtick": 17079}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1120, "value": 145, "try_": "9", "turn": 18, "gtick": 17079}
+{"act": "attack 0", "hp": 417, "mp": 198, "turn": 19, "try_": "9", "gtick": 17079, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-511", "tick": 1145, "value": 511, "try_": "9", "turn": 19, "gtick": 17128}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1172, "value": null, "try_": "9", "turn": 19, "gtick": 17128}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1172, "value": 145, "try_": "9", "turn": 19, "gtick": 17128}
+{"act": "attack 0", "hp": 272, "mp": 198, "turn": 20, "try_": "9", "gtick": 17128, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-511", "tick": 1197, "value": 511, "try_": "9", "turn": 20, "gtick": 17177}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1224, "value": null, "try_": "9", "turn": 20, "gtick": 17177}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 1224, "value": 144, "try_": "9", "turn": 20, "gtick": 17177}
+{"act": "magic 299 0", "hp": 128, "mp": 198, "turn": 21, "try_": "9", "gtick": 17177, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1240, "value": null, "try_": "9", "turn": 21, "gtick": 17259}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+434", "tick": 1282, "value": 434, "try_": "9", "turn": 21, "gtick": 17259}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1310, "value": null, "try_": "9", "turn": 21, "gtick": 17259}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1310, "value": 145, "try_": "9", "turn": 21, "gtick": 17259}
+{"act": "attack 0", "hp": 417, "mp": 158, "turn": 22, "try_": "9", "gtick": 17259, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-495", "tick": 1335, "value": 495, "try_": "9", "turn": 22, "gtick": 17308}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1362, "value": null, "try_": "9", "turn": 22, "gtick": 17308}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1362, "value": 145, "try_": "9", "turn": 22, "gtick": 17308}
+{"act": "magic 299 0", "hp": 272, "mp": 158, "turn": 23, "try_": "9", "gtick": 17308, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1378, "value": null, "try_": "9", "turn": 23, "gtick": 17390}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+290", "tick": 1420, "value": 290, "try_": "9", "turn": 23, "gtick": 17390}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1448, "value": null, "try_": "9", "turn": 23, "gtick": 17390}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 1448, "value": 144, "try_": "9", "turn": 23, "gtick": 17390}
+{"act": "item 63 0", "hp": 418, "mp": 118, "turn": 24, "try_": "9", "gtick": 17390, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1464, "value": null, "try_": "9", "turn": 24, "gtick": 17426}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1488, "value": null, "try_": "9", "turn": 24, "gtick": 17426}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 1488, "value": 97, "try_": "9", "turn": 24, "gtick": 17426}
+{"act": "magic 311 0", "hp": 321, "mp": 118, "turn": 25, "try_": "9", "gtick": 17426, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1504, "value": null, "try_": "9", "turn": 25, "gtick": 17508}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1574, "value": null, "try_": "9", "turn": 25, "gtick": 17508}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 1574, "value": 97, "try_": "9", "turn": 25, "gtick": 17508}
+{"act": "attack 0", "hp": 224, "mp": 105, "turn": 26, "try_": "9", "gtick": 17508, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-485", "tick": 1599, "value": 485, "try_": "9", "turn": 26, "gtick": 17557}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1626, "value": null, "try_": "9", "turn": 26, "gtick": 17557}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1626, "value": 145, "try_": "9", "turn": 26, "gtick": 17557}
+{"act": "magic 299 0", "hp": 79, "mp": 105, "turn": 27, "try_": "9", "gtick": 17557, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1642, "value": null, "try_": "9", "turn": 27, "gtick": 17639}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+483", "tick": 1684, "value": 483, "try_": "9", "turn": 27, "gtick": 17639}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1712, "value": null, "try_": "9", "turn": 27, "gtick": 17639}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1712, "value": 145, "try_": "9", "turn": 27, "gtick": 17639}
+{"act": "attack 0", "hp": 417, "mp": 65, "turn": 28, "try_": "9", "gtick": 17639, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-522", "tick": 1737, "value": 522, "try_": "9", "turn": 28, "gtick": 17688}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1764, "value": null, "try_": "9", "turn": 28, "gtick": 17688}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1764, "value": 145, "try_": "9", "turn": 28, "gtick": 17688}
+{"act": "attack 0", "hp": 272, "mp": 65, "turn": 29, "try_": "9", "gtick": 17688, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-477", "tick": 1789, "value": 477, "try_": "9", "turn": 29, "gtick": 17737}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1816, "value": null, "try_": "9", "turn": 29, "gtick": 17737}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 1816, "value": 96, "try_": "9", "turn": 29, "gtick": 17737}
+{"act": "attack 0", "hp": 176, "mp": 65, "turn": 30, "try_": "9", "gtick": 17737, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-1028", "tick": 1841, "value": 1028, "try_": "9", "turn": 30, "gtick": 17786}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1868, "value": null, "try_": "9", "turn": 30, "gtick": 17786}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1868, "value": 145, "try_": "9", "turn": 30, "gtick": 17786}
+{"act": "magic 299 0", "hp": 31, "mp": 65, "turn": 31, "try_": "9", "gtick": 17786, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1884, "value": null, "try_": "9", "turn": 31, "gtick": 17868}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 1926, "value": 500, "try_": "9", "turn": 31, "gtick": 17868}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1954, "value": null, "try_": "9", "turn": 31, "gtick": 17868}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 1954, "value": 144, "try_": "9", "turn": 31, "gtick": 17868}
+{"act": "item 63 0", "hp": 387, "mp": 25, "turn": 32, "try_": "9", "gtick": 17868, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1970, "value": null, "try_": "9", "turn": 32, "gtick": 17904}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 1994, "value": null, "try_": "9", "turn": 32, "gtick": 17904}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 1994, "value": 145, "try_": "9", "turn": 32, "gtick": 17904}
+{"act": "item 109 0", "hp": 242, "mp": 25, "turn": 33, "try_": "9", "gtick": 17904, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Heavenly Jade Dew", "target": "", "text": "Heavenly Jade Dew", "tick": 2010, "value": null, "try_": "9", "turn": 33, "gtick": 17940}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2034, "value": null, "try_": "9", "turn": 33, "gtick": 17940}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2034, "value": 145, "try_": "9", "turn": 33, "gtick": 17940}
+{"act": "magic 299 0", "hp": 97, "mp": 397, "turn": 34, "try_": "9", "gtick": 17940, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2050, "value": null, "try_": "9", "turn": 34, "gtick": 18022}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+465", "tick": 2092, "value": 465, "try_": "9", "turn": 34, "gtick": 18022}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2120, "value": null, "try_": "9", "turn": 34, "gtick": 18022}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2120, "value": 145, "try_": "9", "turn": 34, "gtick": 18022}
+{"act": "magic 311 0", "hp": 417, "mp": 357, "turn": 35, "try_": "9", "gtick": 18022, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 2136, "value": null, "try_": "9", "turn": 35, "gtick": 18104}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2206, "value": null, "try_": "9", "turn": 35, "gtick": 18104}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-97", "tick": 2206, "value": 97, "try_": "9", "turn": 35, "gtick": 18104}
+{"act": "attack 0", "hp": 320, "mp": 344, "turn": 36, "try_": "9", "gtick": 18104, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-533", "tick": 2231, "value": 533, "try_": "9", "turn": 36, "gtick": 18153}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2258, "value": null, "try_": "9", "turn": 36, "gtick": 18153}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2258, "value": 145, "try_": "9", "turn": 36, "gtick": 18153}
+{"act": "attack 0", "hp": 175, "mp": 344, "turn": 37, "try_": "9", "gtick": 18153, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-529", "tick": 2283, "value": 529, "try_": "9", "turn": 37, "gtick": 18202}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2310, "value": null, "try_": "9", "turn": 37, "gtick": 18202}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2310, "value": 145, "try_": "9", "turn": 37, "gtick": 18202}
+{"act": "magic 299 0", "hp": 30, "mp": 344, "turn": 38, "try_": "9", "gtick": 18202, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2326, "value": null, "try_": "9", "turn": 38, "gtick": 18284}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 2368, "value": 500, "try_": "9", "turn": 38, "gtick": 18284}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2396, "value": null, "try_": "9", "turn": 38, "gtick": 18284}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-96", "tick": 2396, "value": 96, "try_": "9", "turn": 38, "gtick": 18284}
+{"act": "item 63 0", "hp": 434, "mp": 304, "turn": 39, "try_": "9", "gtick": 18284, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 2412, "value": null, "try_": "9", "turn": 39, "gtick": 18320}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2436, "value": null, "try_": "9", "turn": 39, "gtick": 18320}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2436, "value": 145, "try_": "9", "turn": 39, "gtick": 18320}
+{"act": "attack 0", "hp": 289, "mp": 304, "turn": 40, "try_": "9", "gtick": 18320, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-508", "tick": 2461, "value": 508, "try_": "9", "turn": 40, "gtick": 18369}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2488, "value": null, "try_": "9", "turn": 40, "gtick": 18369}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 2488, "value": 144, "try_": "9", "turn": 40, "gtick": 18369}
+{"act": "magic 299 0", "hp": 145, "mp": 304, "turn": 41, "try_": "9", "gtick": 18369, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2504, "value": null, "try_": "9", "turn": 41, "gtick": 18451}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+417", "tick": 2546, "value": 417, "try_": "9", "turn": 41, "gtick": 18451}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2574, "value": null, "try_": "9", "turn": 41, "gtick": 18451}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-144", "tick": 2574, "value": 144, "try_": "9", "turn": 41, "gtick": 18451}
+{"act": "magic 311 0", "hp": 418, "mp": 264, "turn": 42, "try_": "9", "gtick": 18451, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 2590, "value": null, "try_": "9", "turn": 42, "gtick": 18533}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "cast", "name": "Dragon Slayer", "target": "", "text": "Dragon Slayer", "tick": 2660, "value": null, "try_": "9", "turn": 42, "gtick": 18533}
+{"action": "magic", "actor": "enemy#0:Lin Tiannan", "kind": "dmg", "name": "Dragon Slayer", "target": "hero#0", "text": "-145", "tick": 2660, "value": 145, "try_": "9", "turn": 42, "gtick": 18533}
+{"act": "attack 0", "hp": 273, "mp": 251, "turn": 43, "try_": "9", "gtick": 18533, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:林天南", "text": "-517", "tick": 2685, "value": 517, "try_": "9", "turn": 43, "gtick": 18558}
