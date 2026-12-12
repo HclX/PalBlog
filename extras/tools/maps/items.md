@@ -64,7 +64,7 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 
 Equipped:
 - Lin Yueru: s0 Jade-Gold Hairpin#200, s1 Heartguard Mirror#228, s2 Iron Scale Armor#215, s3 Nine-Section Whip#164, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
-- Li Xiaoyao: s0 Leather Cap#201, s1 Warrior Cloak#227, s2 Arhat Robe#214, s3 Monk's Precept Blade#174, s4 Iron-Soled Boots#239, s5 Scented Sachet#248
+- Li Xiaoyao (s52): s0 Leather Cap#201, s1 Bodhi Kasaya#230 (DEF+31 MAG+16, s92 vault), s2 Arhat Robe#214, s3 Monk's Precept Blade#174, s4 Gale Boots#242 (DEF+14 AGI+17, vault), s5 Scented Sachet#248. Status DEF 127->154, AGI 82->99.
 
 <!-- hand-written below: kept by kb.py -->
 
@@ -91,3 +91,5 @@ Equipped:
 
 s44 finds (s76 Guiyin Altar Main Hall chests, hand-noted, kb.py not re-run): #174 Monk's Precept Blade (throw/equip, ATK+55 DEF+5 MAG+10, Li only tested) from the sword on the ground 1561; #227 Warrior Cloak (DEF+12, shoulder; Ling'er can't wear it) from 1553;
 #101 Wound Salve (HP+200) from 1555; +1 Spirit-Restoring Pill (now x3); Plum-Blossom Dart (1557); Star-Draining Lock (1558, read its description next session). Chests 1554 (west) and 1559 (NE) not opened.
+- s52 vault loot (s92): Heavenly Jade Dew #109 (MP +700, 1 ally: save for a boss), Soul-Ransom Lantern #96 (now x2, revive 30%), Stealth Gu #141 (party Stealth 3 turns), Shadowless Needle #161 (throw, enemy HP -400: BOSS item),
+  Rainbow Feather Cloak #229 (DEF+18 AGI+18 LUK+18; `equip 229 0` did nothing on Li: probably women only, try on Yueru), Bodhi Kasaya #230 + Gale Boots #242 (on Li).
