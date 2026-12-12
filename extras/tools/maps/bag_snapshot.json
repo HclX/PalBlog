@@ -3,9 +3,37 @@
 "Guanyin Talisman",
 1
 ],
+"63": [
+"Vajra Talisman",
+29
+],
+"64": [
+"Cleansing Talisman",
+1
+],
+"65": [
+"Clear Mind Talisman",
+1
+],
+"66": [
+"Celestial Talisman",
+1
+],
 "67": [
 "Wind Spirit Talisman",
 2
+],
+"68": [
+"Thunder Talisman",
+1
+],
+"69": [
+"Water Spirit Talisman",
+1
+],
+"70": [
+"Fire Spirit Talisman",
+1
 ],
 "71": [
 "Earth Spirit Talisman",
@@ -17,6 +45,10 @@
 ],
 "77": [
 "Sea Salt",
+1
+],
+"80": [
+"Candied Skewer",
 1
 ],
 "84": [
@@ -227,8 +259,8 @@
 "Earth Spirit Pearl",
 1
 ],
-"271": [
-"Cloth Bundle",
+"270": [
+"Violet Gold Gourd",
 1
 ]
 }

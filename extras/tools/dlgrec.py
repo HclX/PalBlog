@@ -1,4 +1,5 @@
 # Why (s50): in fast mode a script pressed through the post-boss dialogue printing ui_view (always "dialog") instead of prompt text, so the lines were lost. This prints speaker: text with scene + tick for notes.
+# Why (s57): a talk that opened a shop kept pressing `next` (= confirm = buy), so dlgrec bought 28 Vajra Talismans (36400 Wen). Stop on any non-dialog mode.
 # dlgrec.py N: press `next` up to N times, print each dialog line with scene + tick; stop on explore/battle/choice.
 import json,socket,sys,time
 s=socket.create_connection(("127.0.0.1",9999),timeout=30);f=s.makefile("r",encoding="utf-8");f.readline()
@@ -9,5 +10,6 @@ for i in range(int(sys.argv[1])):
     p=r.get("prompt") or {}; txt=(p.get("speaker") or "")+": "+(p.get("text") or "")+(" CHOICES "+str(p.get("choices")) if p.get("choices") else "")
     if txt!=last: print(m, "s%s t%s"%(r["scene"]["id"],r["tick"]), txt); last=txt
     if m in ("explore","battle") and i>0: break
+    if m not in ("dialog","explore","battle","choice"): print("STOP: mode", m, "(next would confirm/buy here)"); break
     if p.get("choices"): print("CHOICE", r.get("menu")); break
     raw("next"); time.sleep(0.3)
