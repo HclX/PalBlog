@@ -3,10 +3,6 @@
 "Guanyin Talisman",
 1
 ],
-"64": [
-"Cleansing Talisman",
-1
-],
 "67": [
 "Wind Spirit Talisman",
 2
@@ -49,7 +45,7 @@
 ],
 "93": [
 "Roast Pork",
-10
+9
 ],
 "94": [
 "Salted Pork",
@@ -66,6 +62,10 @@
 "97": [
 "Meng Po's Soup",
 4
+],
+"99": [
+"Hemostatic Herb",
+1
 ],
 "105": [
 "Spirit-Restoring Pill",
@@ -101,10 +101,14 @@
 ],
 "135": [
 "Sleeping Incense",
-1
+2
 ],
 "141": [
 "Stealth Gu",
+1
+],
+"142": [
+"Frost Silkworm Gu",
 1
 ],
 "152": [
@@ -117,15 +121,11 @@
 ],
 "154": [
 "Sleeve Dagger",
-1
+2
 ],
 "158": [
 "Star-Draining Claw",
 3
-],
-"161": [
-"Shadowless Needle",
-1
 ],
 "163": [
 "Long Whip",
@@ -167,12 +167,12 @@
 "Pauldrons",
 1
 ],
-"229": [
-"Rainbow Feather Cloak",
+"227": [
+"Warrior Cloak",
 1
 ],
-"230": [
-"Bodhi Kasaya",
+"228": [
+"Heartguard Mirror",
 1
 ],
 "237": [
@@ -183,8 +183,8 @@
 "Embroidered Shoes",
 2
 ],
-"242": [
-"Gale Boots",
+"239": [
+"Iron-Soled Boots",
 1
 ],
 "249": [

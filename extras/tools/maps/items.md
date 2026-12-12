@@ -93,3 +93,4 @@ s44 finds (s76 Guiyin Altar Main Hall chests, hand-noted, kb.py not re-run): #17
 #101 Wound Salve (HP+200) from 1555; +1 Spirit-Restoring Pill (now x3); Plum-Blossom Dart (1557); Star-Draining Lock (1558, read its description next session). Chests 1554 (west) and 1559 (NE) not opened.
 - s52 vault loot (s92): Heavenly Jade Dew #109 (MP +700, 1 ally: save for a boss), Soul-Ransom Lantern #96 (now x2, revive 30%), Stealth Gu #141 (party Stealth 3 turns), Shadowless Needle #161 (throw, enemy HP -400: BOSS item),
   Rainbow Feather Cloak #229 (DEF+18 AGI+18 LUK+18; `equip 229 0` did nothing on Li: probably women only, try on Yueru), Bodhi Kasaya #230 + Gale Boots #242 (on Li).
+| 142 | Frost Silkworm Gu (chest 'Ice Silkworm Gu', s102) | 1 | throw | all enemies | A Gu bred from ice silkworms of the snowy caverns. Used as an attack item. | s53 | AoE throwable: keep for the toad demon / packs |
