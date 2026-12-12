@@ -1239,6 +1239,60 @@
 "to_name": "Minister's Manor - Main Hall",
 "x": 704,
 "y": 512
+},
+"129:2322": {
+"to": 100,
+"to_name": "Capital - Main Street & Minister's Manor Gate",
+"x": 1184,
+"y": 1440
+},
+"100:1894": {
+"to": 129,
+"to_name": "Capital - Bathhouse",
+"x": 960,
+"y": 720
+},
+"118:2239": {
+"to": 121,
+"to_name": "Minister's Manor - Dining Hall",
+"x": 544,
+"y": 672
+},
+"100:@992,1024": {
+"to": 130,
+"to_name": "Capital - Yihong Pavilion",
+"x": 736,
+"y": 1104
+},
+"130:2337": {
+"to": 131,
+"to_name": "Capital - Yihong Pavilion Hall",
+"x": 816,
+"y": 920
+},
+"131:2361": {
+"to": 132,
+"to_name": "Capital - Yihong Pavilion Room 1",
+"x": 576,
+"y": 1440
+},
+"132:2373": {
+"to": 131,
+"to_name": "Capital - Yihong Pavilion Hall",
+"x": 704,
+"y": 864
+},
+"131:2362": {
+"to": 132,
+"to_name": "Capital - Yihong Pavilion Room 1",
+"x": 512,
+"y": 1808
+},
+"132:2374": {
+"to": 131,
+"to_name": "Capital - Yihong Pavilion Hall",
+"x": 832,
+"y": 816
 }
 },
 "exits": {
@@ -2190,6 +2244,14 @@
 "1898": [
 1264,
 1192
+],
+"1897": [
+1440,
+816
+],
+"1894": [
+1248,
+1424
 ]
 },
 "114": {
@@ -2353,6 +2415,46 @@
 752,
 648
 ]
+},
+"135": {
+"2398": [
+352,
+496
+]
+},
+"129": {
+"2322": [
+912,
+744
+]
+},
+"131": {
+"2357": [
+784,
+936
+],
+"2361": [
+688,
+856
+],
+"2362": [
+800,
+800
+],
+"2363": [
+992,
+768
+]
+},
+"132": {
+"2373": [
+624,
+1464
+],
+"2374": [
+576,
+1840
+]
 }
 },
 "names": {
@@ -2443,7 +2545,11 @@
 "117": "Black Spider Forest - Entrance",
 "125": "Minister's Manor - Jinyuan's Room (Event 1)",
 "119": "Minister's Manor - West Wing Storehouse",
-"136": "Capital - Residence"
+"136": "Capital - Residence",
+"135": "Capital - Blacksmith",
+"129": "Capital - Bathhouse",
+"131": "Capital - Yihong Pavilion Hall",
+"132": "Capital - Yihong Pavilion Room 1"
 },
 "notes": {
 "41": [
