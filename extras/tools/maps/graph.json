@@ -1059,6 +1059,72 @@
 "to_name": "Capital Suburbs - Mountain Road",
 "x": 1728,
 "y": 1744
+},
+"107:2067": {
+"to": 112,
+"to_name": "Capital - South Ferry Street & Stage",
+"x": 1216,
+"y": 1728
+},
+"112:2162": {
+"to": 111,
+"to_name": "Capital - Ferry & Water Immortal Temple",
+"x": 384,
+"y": 1344
+},
+"114:2198": {
+"to": 118,
+"to_name": "Minister's Manor - Main Hall",
+"x": 1152,
+"y": 512
+},
+"115:2210": {
+"to": 116,
+"to_name": "Minister's Manor - Back Cloister",
+"x": 1728,
+"y": 1776
+},
+"116:2224": {
+"to": 108,
+"to_name": "Minister's Manor - Peony Garden",
+"x": 608,
+"y": 1856
+},
+"108:2072": {
+"to": 122,
+"to_name": "Minister's Manor - Liu Jinyuan's Parlor",
+"x": 800,
+"y": 656
+},
+"122:2278": {
+"to": 123,
+"to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+"x": 736,
+"y": 448
+},
+"123:2280": {
+"to": 124,
+"to_name": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
+"x": 800,
+"y": 704
+},
+"124:2281": {
+"to": 123,
+"to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+"x": 400,
+"y": 648
+},
+"123:2279": {
+"to": 122,
+"to_name": "Minister's Manor - Liu Jinyuan's Parlor",
+"x": 608,
+"y": 544
+},
+"122:2275": {
+"to": 108,
+"to_name": "Minister's Manor - Peony Garden",
+"x": 864,
+"y": 1104
 }
 },
 "exits": {
@@ -1969,6 +2035,110 @@
 992,
 816
 ]
+},
+"112": {
+"2165": [
+1264,
+1704
+],
+"2164": [
+1296,
+1752
+],
+"2163": [
+1088,
+1792
+],
+"2162": [
+352,
+1344
+]
+},
+"111": {
+"2160": [
+448,
+1392
+]
+},
+"100": {
+"1885": [
+368,
+264
+]
+},
+"114": {
+"2199": [
+1648,
+1256
+],
+"2198": [
+1248,
+1040
+]
+},
+"115": {
+"2211": [
+1072,
+952
+],
+"2210": [
+192,
+736
+]
+},
+"116": {
+"2225": [
+1808,
+1800
+],
+"2224": [
+608,
+1424
+]
+},
+"108": {
+"2073": [
+672,
+1888
+],
+"2072": [
+816,
+1080
+]
+},
+"122": {
+"2275": [
+848,
+680
+],
+"2278": [
+656,
+536
+],
+"2276": [
+832,
+512
+],
+"2277": [
+1392,
+552
+]
+},
+"123": {
+"2279": [
+704,
+464
+],
+"2280": [
+320,
+608
+]
+},
+"124": {
+"2281": [
+848,
+728
+]
 }
 },
 "names": {
@@ -2039,7 +2209,18 @@
 "106": "Wilderness Inn - Exterior",
 "110": "Wilderness Inn - Interior",
 "109": "Wilderness Inn - Exterior (Post-Battle)",
-"107": "Capital Suburbs - Mountain Road"
+"107": "Capital Suburbs - Mountain Road",
+"112": "Capital - South Ferry Street & Stage",
+"111": "Capital - Ferry & Water Immortal Temple",
+"100": "Capital - Main Street & Minister's Manor Gate",
+"114": "Minister's Manor - Front Courtyard",
+"118": "Minister's Manor - Main Hall",
+"115": "Minister's Manor - Inner Corridor",
+"116": "Minister's Manor - Back Cloister",
+"108": "Minister's Manor - Peony Garden",
+"122": "Minister's Manor - Liu Jinyuan's Parlor",
+"123": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+"124": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber"
 },
 "notes": {
 "41": [
