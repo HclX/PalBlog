@@ -1074,19 +1074,19 @@
 },
 "114:2198": {
 "to": 118,
-"to_name": "Minister's Manor - Main Hall",
+"to_name": "尚书府·正厅",
 "x": 1088,
 "y": 640
 },
 "115:2210": {
 "to": 116,
-"to_name": "Minister's Manor - Back Cloister",
+"to_name": "尚书府·后院外廊",
 "x": 1728,
 "y": 1776
 },
 "116:2224": {
 "to": 108,
-"to_name": "Minister's Manor - Peony Garden",
+"to_name": "尚书府·牡丹园",
 "x": 608,
 "y": 1856
 },
@@ -1188,7 +1188,7 @@
 },
 "100:1885": {
 "to": 114,
-"to_name": "Minister's Manor - Front Courtyard",
+"to_name": "尚书府·前院",
 "x": 1568,
 "y": 1216
 },
@@ -1200,7 +1200,7 @@
 },
 "117:2228": {
 "to": 108,
-"to_name": "Minister's Manor - Peony Garden",
+"to_name": "尚书府·牡丹园",
 "x": 1088,
 "y": 1072
 },
@@ -1218,7 +1218,7 @@
 },
 "108:2071": {
 "to": 117,
-"to_name": "Black Spider Forest - Entrance",
+"to_name": "黑蜘蛛森林·入口",
 "x": 256,
 "y": 1872
 },
@@ -2528,12 +2528,12 @@
 "107": "Capital Suburbs - Mountain Road",
 "112": "Capital - South Ferry Street & Stage",
 "111": "Capital - Ferry & Water Immortal Temple",
-"100": "Capital - Main Street & Minister's Manor Gate",
-"114": "Minister's Manor - Front Courtyard",
-"118": "Minister's Manor - Main Hall",
-"115": "Minister's Manor - Inner Corridor",
-"116": "Minister's Manor - Back Cloister",
-"108": "Minister's Manor - Peony Garden",
+"100": "京城·主街与尚书府外",
+"114": "尚书府·前院",
+"118": "尚书府·正厅",
+"115": "尚书府·内院连廊",
+"116": "尚书府·后院外廊",
+"108": "尚书府·牡丹园",
 "122": "Minister's Manor - Liu Jinyuan's Parlor",
 "123": "Minister's Manor - Liu Jinyuan's Garden Corridor",
 "124": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
@@ -2542,7 +2542,7 @@
 "127": "Capital - Inn & Pawnshop",
 "128": "Capital - Inn 2F Rooms",
 "130": "Capital - Yihong Pavilion",
-"117": "Black Spider Forest - Entrance",
+"117": "黑蜘蛛森林·入口",
 "125": "Minister's Manor - Jinyuan's Room (Event 1)",
 "119": "Minister's Manor - West Wing Storehouse",
 "136": "Capital - Residence",

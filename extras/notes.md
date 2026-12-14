@@ -980,3 +980,7 @@
 - Routes: inn 1F stairs: arrival (672,560); `se`/`ne` both go back UP. Use goalwalk 736 672 127 with AVOID="688,552;704,552;720,552;704,544" to get off them. s100: from the inn door, `BOX=450,560,1120,1100` goalwalk 944 1010 reaches the Yihong front; then se x3, ne x3 enters s130. Lower street (1168,1272) -> goalwalk 1380 860 reached the smithy street directly.
 - Tool lessons s63: replay-export/save take RELATIVE names over TCP (absolute = path_forbidden). goalwalk without BOX walks into any door on the way (smithy, bathhouse x3, manor). Context: ~150k, mostly walking calls.
 - Stop: agent_play_ch3_s63_stop.json, s100 manor-gate boat landing (352,416). Save s63a (s132 Yihong room). Replays ch3_s63a/b.repal (b = whole session).
+
+## s64 (2026-12-13)
+- Walked s100 -> manor gate 1885 -> s114 -> hall door 2198 -> s118 -> s115 (via goalwalk to 2236) -> s116 -> s108 (no goto except the 1-step gate). s108 has NO Lady Liu; new exit 2071 (1168,1048) = back gate to s117 (arrive (240,1864)). s117 cobweb 2232: `use 82` "cannot use item #82"; search: "A giant spider web blocks the entrance to the woods." (s117, ticks ~118k). Saves s64a/s64_stop, replay ch3_s64.repal.
+- Lesson: s116 zigzag goes south past y=1800; box dfs (TRYALL, step 1, 100 s, BOX 100+ px beyond) chained with seenwalk found it in 5 hops. goalwalk with python -I misbehaves; "exhausted" = box explored.
