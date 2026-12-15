@@ -1080,13 +1080,13 @@
 },
 "115:2210": {
 "to": 116,
-"to_name": "尚书府·后院外廊",
+"to_name": "Minister's Manor - Back Cloister",
 "x": 1728,
 "y": 1776
 },
 "116:2224": {
 "to": 108,
-"to_name": "尚书府·牡丹园",
+"to_name": "Minister's Manor - Peony Garden",
 "x": 608,
 "y": 1856
 },
@@ -1105,14 +1105,14 @@
 "123:2280": {
 "to": 124,
 "to_name": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
-"x": 768,
-"y": 688
+"x": 800,
+"y": 704
 },
 "124:2281": {
 "to": 123,
 "to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
-"x": 400,
-"y": 648
+"x": 352,
+"y": 624
 },
 "123:2279": {
 "to": 122,
@@ -1123,8 +1123,8 @@
 "122:2275": {
 "to": 108,
 "to_name": "Minister's Manor - Peony Garden",
-"x": 896,
-"y": 1120
+"x": 864,
+"y": 1104
 },
 "121:2271": {
 "to": 118,
@@ -1218,7 +1218,7 @@
 },
 "108:2071": {
 "to": 117,
-"to_name": "黑蜘蛛森林·入口",
+"to_name": "Black Spider Forest - Entrance",
 "x": 256,
 "y": 1872
 },
@@ -1299,6 +1299,24 @@
 "to_name": "Minister's Manor - Liu Jinyuan's Parlor",
 "x": 608,
 "y": 544
+},
+"118:2237": {
+"to": 119,
+"to_name": "Minister's Manor - West Wing Storehouse",
+"x": 704,
+"y": 512
+},
+"119:2249": {
+"to": 118,
+"to_name": "Minister's Manor - Main Hall",
+"x": 992,
+"y": 400
+},
+"118:2236": {
+"to": 115,
+"to_name": "Minister's Manor - Inner Corridor",
+"x": 1024,
+"y": 928
 }
 },
 "exits": {
