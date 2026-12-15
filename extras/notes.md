@@ -984,3 +984,8 @@
 ## s64 (2026-12-13)
 - Walked s100 -> manor gate 1885 -> s114 -> hall door 2198 -> s118 -> s115 (via goalwalk to 2236) -> s116 -> s108 (no goto except the 1-step gate). s108 has NO Lady Liu; new exit 2071 (1168,1048) = back gate to s117 (arrive (240,1864)). s117 cobweb 2232: `use 82` "cannot use item #82"; search: "A giant spider web blocks the entrance to the woods." (s117, ticks ~118k). Saves s64a/s64_stop, replay ch3_s64.repal.
 - Lesson: s116 zigzag goes south past y=1800; box dfs (TRYALL, step 1, 100 s, BOX 100+ px beyond) chained with seenwalk found it in 5 hops. goalwalk with python -I misbehaves; "exhausted" = box explored.
+
+## s65 (2026-12-15)
+- Cobweb s117 2232: fire talisman #70 / other items "cannot use item" in the field; search = "A giant spider web blocks the entrance to the woods."
+- Lady Liu is the girl in pink-red dress 2078 in s108 (talk gave 30000 Wen, tick ~3268, line swallowed). Taoist 15000 "Deal!" (s128 t9643). s119/s126 t9662-10617: diagnosis "witch-poison, Gu + curse ... only the caster can lift it"; unknown second poison holds it; demon energy; spells fail; Taoist flees "Find yourself someone better!"; Yueru: "We paid a fortune in silver to hire THIS idiot?!" Li: "a truly powerful demon ... hiding right here in the Minister's Manor." (s126 t10614-10617)
+- s108 t11788-12012: Yueru "Did something just fly past?!"; strong peony scent; "Mm... why... I feel so drowsy"; Li "Hold your breath for now. We need to get out of here, fast!"
