@@ -992,3 +992,5 @@
 
 ## s66 (2026-12-15)
 - s119 after the scent: Yueru "Auntie Yun... Auntie Yun!" (s119 t22643); maids/Jinyuan/Auntie Yun all unconscious ("This person is fast asleep..."). s124 chamber empty, s121 empty, web s117 still shut (search: "A giant spider web blocks the entrance to the woods."). No story event fired.
+
+- s67 (2026-12-15): inn s127/s128 has no lodging/rest (keeper 2300 wine only); s108 garden fully walked, no Lady Liu 2078 (she gave 30000 once in s65); s100 Doctor Zhao 1906 (t59336) "Now my brother and I can't show our faces in the Capital anymore. We plan to leave for home tomorrow." Doctor Zhang 1905 (t59373) "All I can say is, it's beyond what any physician can do... we may have to find another way." Beggar 1900 yes = -10 Wen, nothing. s128 Young Girl 2317 "How scary... those people over there are all gangsters." (t57913). Web s117 still shut. Stop: agent_play_ch3_s67_stop.json, replay ch3_s67.repal. Tool: tools/npcsweep.py.
