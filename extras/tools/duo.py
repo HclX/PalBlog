@@ -24,7 +24,8 @@ def policy(hs, me):
     low = sorted([h for h in hs if not h["ko"]], key=lambda h: h["hp"] / h["max_hp"])
     if low and low[0]["hp"] / low[0]["max_hp"] < HEAL:
         t = low[0]["idx"]
-        if st.get("lh") == [t, T - 1]: low = []  # s73: partner just healed this target in the same round; don't double-heal
+        if st.get("lh") == [t, T - 1]: low = low[1:]  # s73: partner just healed this target this round: heal the next-lowest instead
+        t = low[0]["idx"] if low else t
     if low and low[0]["hp"] / low[0]["max_hp"] < HEAL:
         st["lh"] = [t, T]
         if mp >= 40 and low[0]["max_hp"] - low[0]["hp"] > 300: return f"magic 299 {t}"
