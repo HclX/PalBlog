@@ -11,7 +11,7 @@ HEAL = float(os.environ.get("HEAL_PCT", "0.55")); TRY = os.environ.get("TRY", "?
 ATK = {2: os.environ.get("ATK_Y", "attack 0"), 0: os.environ.get("ATK_L", "attack 0")}
 s = socket.create_connection(("127.0.0.1", 9999), timeout=30); f = s.makefile("r", encoding="utf-8")
 def q(c): s.sendall((c + "\n").encode()); return json.loads(f.readline())
-fresh = {"turn": 0, "dealt": 0, "taken": 0, "meng": 5, "cal": 3, "pork": 9, "vaj": {}, "cel": {}}
+fresh = {"turn": 0, "dealt": 0, "taken": 0, "meng": 5, "cal": int(os.environ.get("CAL", "3")), "vine": int(os.environ.get("VINE", "0")), "pork": 9, "vaj": {}, "cel": {}}
 st = json.load(open(ST)) if os.path.exists(ST) and not os.environ.get("RESET") else fresh
 acts = sys.argv[1:]; t0 = time.time(); seen = set()
 def policy(hs, me):
@@ -20,9 +20,13 @@ def policy(hs, me):
     if ko and st["meng"]: st["meng"] -= 1; return f"item 97 {ko[0]['idx']}"
     po = [h for h in hs if not h["ko"] and h.get("poisons")]
     if po and st["cal"]: st["cal"] -= 1; return f"item 89 {po[0]['idx']}"
+    if po and st.get("vine", 0): st["vine"] -= 1; return f"item 129 {po[0]['idx']}"  # Ghost Wither Vine, same cures, HP-30
     low = sorted([h for h in hs if not h["ko"]], key=lambda h: h["hp"] / h["max_hp"])
     if low and low[0]["hp"] / low[0]["max_hp"] < HEAL:
         t = low[0]["idx"]
+        if st.get("lh") == [t, T - 1]: low = []  # s73: partner just healed this target in the same round; don't double-heal
+    if low and low[0]["hp"] / low[0]["max_hp"] < HEAL:
+        st["lh"] = [t, T]
         if mp >= 40 and low[0]["max_hp"] - low[0]["hp"] > 300: return f"magic 299 {t}"
         if mp >= 18: return f"magic 298 {t}"
         if st["pork"]: st["pork"] -= 1; return f"item 93 {t}"
