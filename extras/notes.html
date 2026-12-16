@@ -1205,6 +1205,11 @@ So: she knocked him out with some magic (or the drug as a mist), not killed him;
   <li>Following Yueru: s115 west exit 2210 -&gt; s116 (1728,1776). goalwalk (BOX 600,1440,1850,1950) again went onto the wall top (1456,1544) (shot s69_s116). dfs (TRYALL, step 1) reached the zigzag bridge (736,1536) with exit 2224 "nw22", but nw is blocked on that bridge leg (800,1488); a second dfs (BOX 560,1380,1000,1700) walked OFF the bridge ONTO THE POND WATER (896,1424) (shot s69_s116c: Li standing among lily pads): s116 pond is walkable (map bug, 猜测 a collision bug worth a RePal issue). Stopped at (1024,1360) on the water for budget (ctx 127k). Saves s69b (s115 after the ritual, before following Yueru), s69_stop. Replays ch3_s69a (to the ritual), ch3_s69 (whole buffer).</li>
 </ul>
 
+<h2 id="session-70-2026-12-16-headless--s116-pond-detour-failed">Session 70 (2026-12-16, headless) – s116 pond detour failed</h2>
+<ul>
+  <li>Started on the s116 pond water (1024,1360). Manual single steps only. The water + railing-side cells + east corridor roof are one walkable layer; no step from it reaches the zigzag bridge deck or the ground (railings block sw/nw everywhere tried; east strip (1728..1840) is the corridor roof, sw 0). Shots s70_tmp1-4. s69's "bridge" cells (736,1536)/(800,1488) were water cells beside the railing. Map bug is HclX/RePal#97 (老邢 knows). Stopped for 老邢: collision fix or load s69b. Save agent_play_ch3_s70_stop.json, replay ch3_s70.repal.</li>
+</ul>
+
   </div>
 
 </article>
