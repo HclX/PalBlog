@@ -98,6 +98,17 @@ Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swa
   <li><code class="language-plaintext highlighter-rouge">ride.py &lt;pad|dir&gt;...</code> rides pads one at a time. Every command is logged to <code class="language-plaintext highlighter-rouge">play_log.jsonl</code> next to pal.py (session 1 log kept at <code class="language-plaintext highlighter-rouge">blog/play_log_session1.jsonl</code>).</li>
 </ul>
 
+<h2 id="session-72-state-2026-12-16-headless-fast-repal-v0613--black-spider-forest-boss-black-spider-fiend-battle-already-open-no-flee-stopped-need_laoxing">Session 72 state (2026-12-16, headless, fast, RePal v0.6.13) – BLACK SPIDER FOREST: BOSS "Black Spider Fiend" BATTLE ALREADY OPEN (no flee), STOPPED, NEED_LAOXING</h2>
+<ul>
+  <li>Game RUNNING on 9999 (HEADLESS, AI profile) <strong>in the battle</strong> vs Black Spider Fiend (enemy 99, can_flee false, 1 enemy, hp hidden), s139 (640,816), ATB 4%, nothing chosen yet. Party Yueru L27 444/607 338/338, Li L27 444/583 403/410. $32456.
+Saves: (save IN battle is refused: only explore mode, verified) <code class="language-plaintext highlighter-rouge">agent_play_ch3_s72_b.json</code> (s139 chest area (1344,432), full HP-ish, before the spider zone), s72_a. Replays ch3_s72a.repal (before the story dialog), ch3_s72b.repal (in battle).</li>
+  <li>Trigger (verified): dfs sweep sw/nw from (1200,700) walked to ~(608,800), event 2421 (nw 12-16) cutscene: "Yueru, look out!" / Black Spider: "Chk-chk! Trespassers die!" -&gt; battle. HP was only 444/607 (many trash fights before it); retry restores the exact pre-battle state.</li>
+  <li>Forest (verified): s139 is one long winding diagonal path from arrival (512,1792) NE to (1456,360). Trash: Small Spider, Rainbow Spider, Giant Flea, Sapling Fiend (flagged NEW ENEMY, ordinary pack). Chests (opened): 2439 Wasp Nest, 2438 empty, 2437 Soul-Binding Silk, 2441 Serenity Incense; NEW items: Beehive #115, Spider Egg #120 x9, Soul-Binding Silk #159, Intoxicating Blossom #126. Unexplored: south/west part below y~800 (spiders 2428-2430, bush 2436 at (1136,1224)), exit 2420 = back.</li>
+  <li>NEXT: main agent runs the Black Spider Fiend fight on the default model (open Vajra 63 + Celestial Battle Qi 311; heal early). After it: continue chasing Caiyi.</li>
+  <li>Supplies: HP 73% both (444/607, 444/583), MP full. Vajra ~20, Meng Po x5, Roast Pork x9, Spirit-Restoring Pill x3, Heavenly Jade Dew x1. Restock: apothecary s100 1915 (far).</li>
+  <li>Standing instructions: carry on s71 list (no goto travel, dlgrec with talk, relative save names, replay-export before boss/load, 3 loss max, headless fast, wrap up at ~120k, PalBlog branch agent-s<N>, scrub, PR, never comment on GitHub, 已验证/猜测). Walkthrough exception is OVER: blind. BOSS RULE this run: cheaper model must stop at bosses (main agent plays them).</N></li>
+</ul>
+
 <h2 id="session-71-state-2026-12-16-headless-fast-repal-v0613--off-the-pond-via-the-missing-railing-flag-caiyi-story-fight-done-entered-the-black-spider-forest-now-blind">Session 71 state (2026-12-16, headless, fast, RePal v0.6.13) – OFF THE POND (via the missing railing flag), CAIYI STORY FIGHT DONE, ENTERED THE BLACK SPIDER FOREST; NOW BLIND</h2>
 <ul>
   <li>Game RUNNING on 9999 (HEADLESS, AI profile), explore, <strong>s139 Black Spider Forest (512,1792)</strong> just inside from s117 exit 2227, not paused. Party = <strong>Yueru + Li</strong> (Yueru rejoined in the s108 garden). $31873.
