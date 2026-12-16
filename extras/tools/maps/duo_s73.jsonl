@@ -1,0 +1,90 @@
+{"act": "item 63 0", "who": "Lin Yueru", "hps": [[444, 338], [444, 403]], "turn": 1, "try_": "1", "gtick": 182084, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[444, 338], [444, 403]], "turn": 2, "try_": "1", "gtick": 182085, "err": null}
+{"action": "item", "actor": "hero#0:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 3, "value": null, "try_": "1", "turn": 2, "gtick": 182178}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 15, "value": null, "try_": "1", "turn": 2, "gtick": 182178}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "dmg", "name": "", "target": "hero#1", "text": "-18", "tick": 83, "value": 18, "try_": "1", "turn": 2, "gtick": 182178}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[444, 338], [426, 390]], "turn": 3, "try_": "1", "gtick": 182178, "err": null}
+{"act": "item 63 1", "who": "Li Xiaoyao", "hps": [[444, 338], [426, 390]], "turn": 4, "try_": "1", "gtick": 182179, "err": null}
+{"action": "item", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 99, "value": null, "try_": "1", "turn": 4, "gtick": 182239}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-79", "tick": 120, "value": 79, "try_": "1", "turn": 4, "gtick": 182239}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 145, "value": null, "try_": "1", "turn": 4, "gtick": 182239}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-62", "tick": 145, "value": 62, "try_": "1", "turn": 4, "gtick": 182239}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-61", "tick": 145, "value": 61, "try_": "1", "turn": 4, "gtick": 182239}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[382, 338], [365, 390]], "turn": 5, "try_": "1", "gtick": 182239, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[382, 338], [365, 390]], "turn": 6, "try_": "1", "gtick": 182240, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 161, "value": null, "try_": "1", "turn": 6, "gtick": 182346}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-79", "tick": 228, "value": 79, "try_": "1", "turn": 6, "gtick": 182346}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 253, "value": null, "try_": "1", "turn": 6, "gtick": 182346}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-62", "tick": 253, "value": 62, "try_": "1", "turn": 6, "gtick": 182346}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-41", "tick": 253, "value": 41, "try_": "1", "turn": 6, "gtick": 182346}
+{"act": "magic 298 0", "who": "Lin Yueru", "hps": [[320, 338], [324, 377]], "turn": 7, "try_": "1", "gtick": 182346, "err": null}
+{"act": "magic 298 0", "who": "Li Xiaoyao", "hps": [[320, 338], [324, 377]], "turn": 8, "try_": "1", "gtick": 182347, "err": null}
+{"action": "magic", "actor": "hero#0:Lin Yueru", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 269, "value": null, "try_": "1", "turn": 8, "gtick": 182486}
+{"action": "magic", "actor": "hero#0:Lin Yueru", "kind": "heal", "name": "Spirit Renewal", "target": "hero#0", "text": "+220", "tick": 311, "value": 220, "try_": "1", "turn": 8, "gtick": 182486}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 327, "value": null, "try_": "1", "turn": 8, "gtick": 182486}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#0", "text": "+67", "tick": 369, "value": 67, "try_": "1", "turn": 8, "gtick": 182486}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 395, "value": null, "try_": "1", "turn": 8, "gtick": 182486}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-64", "tick": 395, "value": 64, "try_": "1", "turn": 8, "gtick": 182486}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-41", "tick": 395, "value": 41, "try_": "1", "turn": 8, "gtick": 182486}
+{"act": "magic 298 1", "who": "Lin Yueru", "hps": [[543, 320], [283, 359]], "turn": 9, "try_": "1", "gtick": 182486, "err": null}
+{"act": "magic 298 1", "who": "Li Xiaoyao", "hps": [[543, 320], [283, 359]], "turn": 10, "try_": "1", "gtick": 182487, "err": null}
+{"action": "magic", "actor": "hero#0:Lin Yueru", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 411, "value": null, "try_": "1", "turn": 10, "gtick": 182626}
+{"action": "magic", "actor": "hero#0:Lin Yueru", "kind": "heal", "name": "Spirit Renewal", "target": "hero#1", "text": "+220", "tick": 453, "value": 220, "try_": "1", "turn": 10, "gtick": 182626}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 469, "value": null, "try_": "1", "turn": 10, "gtick": 182626}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#1", "text": "+80", "tick": 511, "value": 80, "try_": "1", "turn": 10, "gtick": 182626}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 537, "value": null, "try_": "1", "turn": 10, "gtick": 182626}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-62", "tick": 537, "value": 62, "try_": "1", "turn": 10, "gtick": 182626}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-62", "tick": 537, "value": 62, "try_": "1", "turn": 10, "gtick": 182626}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[481, 302], [521, 341]], "turn": 11, "try_": "1", "gtick": 182626, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[481, 302], [521, 341]], "turn": 12, "try_": "1", "gtick": 182627, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-79", "tick": 562, "value": 79, "try_": "1", "turn": 12, "gtick": 182700}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-269", "tick": 586, "value": 269, "try_": "1", "turn": 12, "gtick": 182700}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 611, "value": null, "try_": "1", "turn": 12, "gtick": 182700}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[481, 302], [521, 341]], "turn": 13, "try_": "1", "gtick": 182700, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[481, 302], [521, 341]], "turn": 14, "try_": "1", "gtick": 182701, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-79", "tick": 636, "value": 79, "try_": "1", "turn": 14, "gtick": 182773}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-501", "tick": 660, "value": 501, "try_": "1", "turn": 14, "gtick": 182773}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "dmg", "name": "", "target": "hero#0", "text": "-9", "tick": 685, "value": 9, "try_": "1", "turn": 14, "gtick": 182773}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "dmg", "name": "", "target": "hero#0", "text": "-32", "tick": 699, "value": 32, "try_": "1", "turn": 14, "gtick": 182773}
+{"act": "item 89 0", "who": "Lin Yueru", "hps": [[440, 302], [521, 341]], "turn": 15, "try_": "1", "gtick": 182773, "err": null}
+{"act": "item 89 0", "who": "Li Xiaoyao", "hps": [[440, 302], [521, 341]], "turn": 16, "try_": "1", "gtick": 182774, "err": null}
+{"action": "item", "actor": "hero#0:Lin Yueru", "kind": "cast", "name": "Nine-Node Calamus", "target": "", "text": "Nine-Node Calamus", "tick": 701, "value": null, "try_": "1", "turn": 16, "gtick": 182821}
+{"action": "item", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Nine-Node Calamus", "target": "", "text": "Nine-Node Calamus", "tick": 713, "value": null, "try_": "1", "turn": 16, "gtick": 182821}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "dmg", "name": "", "target": "hero#1", "text": "-9", "tick": 735, "value": 9, "try_": "1", "turn": 16, "gtick": 182821}
+{"act": "item 63 0", "who": "Lin Yueru", "hps": [[440, 302], [512, 341]], "turn": 17, "try_": "1", "gtick": 182821, "err": null}
+{"act": "item 63 1", "who": "Li Xiaoyao", "hps": [[440, 302], [512, 341]], "turn": 18, "try_": "1", "gtick": 182822, "err": null}
+{"action": "item", "actor": "hero#0:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 751, "value": null, "try_": "1", "turn": 18, "gtick": 182869}
+{"action": "item", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 763, "value": null, "try_": "1", "turn": 18, "gtick": 182869}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 785, "value": null, "try_": "1", "turn": 18, "gtick": 182869}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[440, 302], [512, 341]], "turn": 19, "try_": "1", "gtick": 182869, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[440, 302], [512, 341]], "turn": 20, "try_": "1", "gtick": 182870, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 801, "value": null, "try_": "1", "turn": 20, "gtick": 182976}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-237", "tick": 868, "value": 237, "try_": "1", "turn": 20, "gtick": 182976}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 893, "value": null, "try_": "1", "turn": 20, "gtick": 182976}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-62", "tick": 893, "value": 62, "try_": "1", "turn": 20, "gtick": 182976}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-41", "tick": 893, "value": 41, "try_": "1", "turn": 20, "gtick": 182976}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[378, 302], [471, 328]], "turn": 21, "try_": "1", "gtick": 182976, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[378, 302], [471, 328]], "turn": 22, "try_": "1", "gtick": 182977, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-79", "tick": 918, "value": 79, "try_": "1", "turn": 22, "gtick": 183050}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-255", "tick": 942, "value": 255, "try_": "1", "turn": 22, "gtick": 183050}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 967, "value": null, "try_": "1", "turn": 22, "gtick": 183050}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-65", "tick": 967, "value": 65, "try_": "1", "turn": 22, "gtick": 183050}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-62", "tick": 967, "value": 62, "try_": "1", "turn": 22, "gtick": 183050}
+{"act": "magic 298 0", "who": "Lin Yueru", "hps": [[313, 302], [409, 328]], "turn": 23, "try_": "1", "gtick": 183050, "err": null}
+{"act": "magic 298 0", "who": "Li Xiaoyao", "hps": [[313, 302], [409, 328]], "turn": 24, "try_": "1", "gtick": 183051, "err": null}
+{"action": "magic", "actor": "hero#0:Lin Yueru", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 983, "value": null, "try_": "1", "turn": 24, "gtick": 183190}
+{"action": "magic", "actor": "hero#0:Lin Yueru", "kind": "heal", "name": "Spirit Renewal", "target": "hero#0", "text": "+220", "tick": 1025, "value": 220, "try_": "1", "turn": 24, "gtick": 183190}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 1041, "value": null, "try_": "1", "turn": 24, "gtick": 183190}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#0", "text": "+74", "tick": 1083, "value": 74, "try_": "1", "turn": 24, "gtick": 183190}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 1109, "value": null, "try_": "1", "turn": 24, "gtick": 183190}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-64", "tick": 1109, "value": 64, "try_": "1", "turn": 24, "gtick": 183190}
+{"action": "magic", "actor": "enemy#0:Black Spider Fiend", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-41", "tick": 1109, "value": 41, "try_": "1", "turn": 24, "gtick": 183190}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[543, 284], [368, 310]], "turn": 25, "try_": "1", "gtick": 183190, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[543, 284], [368, 310]], "turn": 26, "try_": "1", "gtick": 183191, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-237", "tick": 1134, "value": 237, "try_": "1", "turn": 26, "gtick": 183264}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-264", "tick": 1158, "value": 264, "try_": "1", "turn": 26, "gtick": 183264}
+{"action": "attack", "actor": "enemy#0:黑蜘蛛精", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 1183, "value": null, "try_": "1", "turn": 26, "gtick": 183264}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[543, 284], [368, 310]], "turn": 27, "try_": "1", "gtick": 183264, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[543, 284], [368, 310]], "turn": 28, "try_": "1", "gtick": 183265, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-79", "tick": 1208, "value": 79, "try_": "1", "turn": 28, "gtick": 183314}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:黑蜘蛛精", "text": "-521", "tick": 1232, "value": 521, "try_": "1", "turn": 28, "gtick": 183314}

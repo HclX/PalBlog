@@ -2489,6 +2489,30 @@
 528,
 744
 ]
+},
+"138": {
+"2412": [
+1616,
+1464
+]
+},
+"155": {
+"2615": [
+1552,
+1336
+]
+},
+"157": {
+"2746": [
+432,
+1736
+]
+},
+"159": {
+"2760": [
+1008,
+1128
+]
 }
 },
 "names": {
@@ -2584,7 +2608,11 @@
 "129": "Capital - Bathhouse",
 "131": "Capital - Yihong Pavilion Hall",
 "132": "Capital - Yihong Pavilion Room 1",
-"139": "Black Spider Forest"
+"139": "Black Spider Forest",
+"138": "Black Spider Forest - Spider Demon Lair",
+"155": "Mount Shu - Mountain Gate & Snow Peak",
+"157": "Mount Shu - Front Hall Plaza",
+"159": "Mount Shu - Sword Sect Main Hall"
 },
 "notes": {
 "41": [
