@@ -37,7 +37,7 @@ Slots: 0 head, 1 shoulders, 2 body, 3 weapon, 4 feet, 5 accessory. Items no long
 | 141 | Stealth Gu | 2 | battle/field | all_allies | A spiky beetle; crushing it releases smoke that hides the party. Party Stealth for 3 turns. | ? |  |
 | 144 | Demon-Eating Bug | 1 | battle/throw | enemy | Feeds on a host's spiritual qi; matures into a Spirit Gu after 9 turns. | ? |  |
 | 147 | Jade Blood Silkworm | 1 | battle/throw | enemy | Feeds on a host's blood; matures into a Crimson Bloodworm after 9 turns. | ? |  |
-| 152 | Puppet Bug | 5 | battle/field | ally | Used by western shamans to animate corpses. Lets a fallen ally keep attacking for 9 turns. | s59 skull 1053 (s38) | boss: KO'd ally keeps attacking 9 turns |
+| 152 | Puppet Bug | 6 | battle/field | ally | Used by western shamans to animate corpses. Lets a fallen ally keep attacking for 9 turns. | s59 skull 1053 (s38) | boss: KO'd ally keeps attacking 9 turns |
 | 153 | Plum Blossom Dart | 3 | battle/throw | enemy | A hidden dart shaped like a plum blossom. Enemy HP -90. | ? | Fixed 90 dmg |
 | 154 | Sleeve Dagger | 2 | battle/throw | enemy | A throwing blade concealed up one's sleeve. Enemy HP -170. | ? |  |
 | 163 | Long Whip | 1 | equip s3 by [2] | enemy | A seven-foot supple whip braided from rawhide. ATK +20, AGI +20. | ? |  |

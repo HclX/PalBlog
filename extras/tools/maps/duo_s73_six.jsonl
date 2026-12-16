@@ -1,0 +1,149 @@
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[584, 362], [575, 294]], "turn": 1, "try_": "1", "gtick": 183815, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[584, 362], [575, 294]], "turn": 2, "try_": "1", "gtick": 183816, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 4, "value": null, "try_": "1", "turn": 2, "gtick": 183909}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 16, "value": null, "try_": "1", "turn": 2, "gtick": 183909}
+{"action": "attack", "actor": "enemy#0:六脚蜘蛛", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 84, "value": null, "try_": "1", "turn": 2, "gtick": 183909}
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[584, 349], [575, 294]], "turn": 3, "try_": "1", "gtick": 183909, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[584, 349], [575, 294]], "turn": 4, "try_": "1", "gtick": 183910, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 101, "value": null, "try_": "1", "turn": 4, "gtick": 183970}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-522", "tick": 122, "value": 522, "try_": "1", "turn": 4, "gtick": 183970}
+{"action": "attack", "actor": "enemy#0:六脚蜘蛛", "kind": "dmg", "name": "", "target": "hero#0", "text": "-10", "tick": 147, "value": 10, "try_": "1", "turn": 4, "gtick": 183970}
+{"bark": "Curses! I'll show you what I can really do!", "gtick": 183970, "try_": "1"}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[574, 349], [575, 294]], "turn": 5, "try_": "1", "gtick": 183970, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[574, 349], [575, 294]], "turn": 6, "try_": "1", "gtick": 183971, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 164, "value": null, "try_": "1", "turn": 6, "gtick": 184077}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 231, "value": 174, "try_": "1", "turn": 6, "gtick": 184077}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 256, "value": null, "try_": "1", "turn": 6, "gtick": 184077}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-60", "tick": 256, "value": 60, "try_": "1", "turn": 6, "gtick": 184077}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-40", "tick": 256, "value": 40, "try_": "1", "turn": 6, "gtick": 184077}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[514, 336], [535, 294]], "turn": 7, "try_": "1", "gtick": 184077, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[514, 336], [535, 294]], "turn": 8, "try_": "1", "gtick": 184078, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 282, "value": 174, "try_": "1", "turn": 8, "gtick": 184151}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-1128", "tick": 306, "value": 1128, "try_": "1", "turn": 8, "gtick": 184151}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Five Thunders", "target": "", "text": "Five Thunders", "tick": 331, "value": null, "try_": "1", "turn": 8, "gtick": 184151}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Five Thunders", "target": "hero#0", "text": "-40", "tick": 331, "value": 40, "try_": "1", "turn": 8, "gtick": 184151}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Five Thunders", "target": "hero#1", "text": "-61", "tick": 331, "value": 61, "try_": "1", "turn": 8, "gtick": 184151}
+{"bark": "Wahahaha! Can't take it anymore, huh? I've got even nastier tricks!", "gtick": 184151, "try_": "1"}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[474, 336], [474, 294]], "turn": 9, "try_": "1", "gtick": 184151, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[474, 336], [474, 294]], "turn": 10, "try_": "1", "gtick": 184152, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 357, "value": 174, "try_": "1", "turn": 10, "gtick": 184225}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-541", "tick": 381, "value": 541, "try_": "1", "turn": 10, "gtick": 184225}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 406, "value": null, "try_": "1", "turn": 10, "gtick": 184225}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#1", "text": "-131", "tick": 406, "value": 131, "try_": "1", "turn": 10, "gtick": 184225}
+{"act": "magic 298 1", "who": "Li Xiaoyao", "hps": [[474, 336], [343, 294]], "turn": 11, "try_": "1", "gtick": 184225, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[474, 336], [343, 294]], "turn": 12, "try_": "1", "gtick": 184226, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 423, "value": null, "try_": "1", "turn": 12, "gtick": 184332}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#1", "text": "+220", "tick": 465, "value": 220, "try_": "1", "turn": 12, "gtick": 184332}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 490, "value": 174, "try_": "1", "turn": 12, "gtick": 184332}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 515, "value": null, "try_": "1", "turn": 12, "gtick": 184332}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#0", "text": "-130", "tick": 515, "value": 130, "try_": "1", "turn": 12, "gtick": 184332}
+{"bark": "Die!", "gtick": 184332, "try_": "1"}
+{"act": "magic 298 0", "who": "Li Xiaoyao", "hps": [[344, 318], [563, 294]], "turn": 13, "try_": "1", "gtick": 184332, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[344, 318], [563, 294]], "turn": 14, "try_": "1", "gtick": 184333, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 532, "value": null, "try_": "1", "turn": 14, "gtick": 184439}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#0", "text": "+220", "tick": 574, "value": 220, "try_": "1", "turn": 14, "gtick": 184439}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 599, "value": 174, "try_": "1", "turn": 14, "gtick": 184439}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 624, "value": null, "try_": "1", "turn": 14, "gtick": 184439}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-103", "tick": 624, "value": 103, "try_": "1", "turn": 14, "gtick": 184439}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-155", "tick": 624, "value": 155, "try_": "1", "turn": 14, "gtick": 184439}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[461, 300], [408, 294]], "turn": 15, "try_": "1", "gtick": 184439, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[461, 300], [408, 294]], "turn": 16, "try_": "1", "gtick": 184440, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 641, "value": null, "try_": "1", "turn": 16, "gtick": 184500}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-577", "tick": 662, "value": 577, "try_": "1", "turn": 16, "gtick": 184500}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 687, "value": null, "try_": "1", "turn": 16, "gtick": 184500}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-103", "tick": 687, "value": 103, "try_": "1", "turn": 16, "gtick": 184500}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-154", "tick": 687, "value": 154, "try_": "1", "turn": 16, "gtick": 184500}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[358, 300], [254, 294]], "turn": 17, "try_": "1", "gtick": 184500, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[358, 300], [254, 294]], "turn": 18, "try_": "1", "gtick": 184501, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 704, "value": null, "try_": "1", "turn": 18, "gtick": 184607}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+354", "tick": 746, "value": 354, "try_": "1", "turn": 18, "gtick": 184607}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-522", "tick": 771, "value": 522, "try_": "1", "turn": 18, "gtick": 184607}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 796, "value": null, "try_": "1", "turn": 18, "gtick": 184607}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-309", "tick": 796, "value": 309, "try_": "1", "turn": 18, "gtick": 184607}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-103", "tick": 796, "value": 103, "try_": "1", "turn": 18, "gtick": 184607}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[49, 260], [505, 294]], "turn": 19, "try_": "1", "gtick": 184607, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[49, 260], [505, 294]], "turn": 20, "try_": "1", "gtick": 184608, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 813, "value": null, "try_": "1", "turn": 20, "gtick": 184714}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 855, "value": 500, "try_": "1", "turn": 20, "gtick": 184714}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 880, "value": 174, "try_": "1", "turn": 20, "gtick": 184714}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 905, "value": null, "try_": "1", "turn": 20, "gtick": 184714}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-311", "tick": 905, "value": 311, "try_": "1", "turn": 20, "gtick": 184714}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-103", "tick": 905, "value": 103, "try_": "1", "turn": 20, "gtick": 184714}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[238, 220], [402, 294]], "turn": 21, "try_": "1", "gtick": 184714, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[238, 220], [402, 294]], "turn": 22, "try_": "1", "gtick": 184715, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 922, "value": null, "try_": "1", "turn": 22, "gtick": 184821}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+346", "tick": 964, "value": 346, "try_": "1", "turn": 22, "gtick": 184821}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 989, "value": 174, "try_": "1", "turn": 22, "gtick": 184821}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1014, "value": null, "try_": "1", "turn": 22, "gtick": 184821}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-308", "tick": 1014, "value": 308, "try_": "1", "turn": 22, "gtick": 184821}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-155", "tick": 1014, "value": 155, "try_": "1", "turn": 22, "gtick": 184821}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[276, 180], [247, 294]], "turn": 23, "try_": "1", "gtick": 184821, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[276, 180], [247, 294]], "turn": 24, "try_": "1", "gtick": 184822, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1031, "value": null, "try_": "1", "turn": 24, "gtick": 184928}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+361", "tick": 1073, "value": 361, "try_": "1", "turn": 24, "gtick": 184928}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-522", "tick": 1098, "value": 522, "try_": "1", "turn": 24, "gtick": 184928}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1123, "value": null, "try_": "1", "turn": 24, "gtick": 184928}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-311", "tick": 1123, "value": 311, "try_": "1", "turn": 24, "gtick": 184928}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-156", "tick": 1123, "value": 156, "try_": "1", "turn": 24, "gtick": 184928}
+{"act": "item 97 0", "who": "Lin Yueru", "hps": [[0, 140], [452, 294]], "turn": 25, "try_": "1", "gtick": 184928, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Meng Po's Soup", "target": "", "text": "Meng Po's Soup", "tick": 1139, "value": null, "try_": "1", "turn": 25, "gtick": 184988}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1161, "value": null, "try_": "1", "turn": 25, "gtick": 184988}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-154", "tick": 1161, "value": 154, "try_": "1", "turn": 25, "gtick": 184988}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-156", "tick": 1161, "value": 156, "try_": "1", "turn": 25, "gtick": 184988}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-541", "tick": 1184, "value": 541, "try_": "1", "turn": 25, "gtick": 184988}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[138, 140], [296, 294]], "turn": 26, "try_": "1", "gtick": 184988, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[138, 140], [296, 294]], "turn": 27, "try_": "1", "gtick": 184989, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1202, "value": null, "try_": "1", "turn": 27, "gtick": 185095}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+446", "tick": 1244, "value": 446, "try_": "1", "turn": 27, "gtick": 185095}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-522", "tick": 1269, "value": 522, "try_": "1", "turn": 27, "gtick": 185095}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1294, "value": null, "try_": "1", "turn": 27, "gtick": 185095}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-155", "tick": 1294, "value": 155, "try_": "1", "turn": 27, "gtick": 185095}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-155", "tick": 1294, "value": 155, "try_": "1", "turn": 27, "gtick": 185095}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[429, 100], [141, 294]], "turn": 28, "try_": "1", "gtick": 185095, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[429, 100], [141, 294]], "turn": 29, "try_": "1", "gtick": 185096, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1311, "value": null, "try_": "1", "turn": 29, "gtick": 185189}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1323, "value": null, "try_": "1", "turn": 29, "gtick": 185189}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+467", "tick": 1365, "value": 467, "try_": "1", "turn": 29, "gtick": 185189}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1391, "value": null, "try_": "1", "turn": 29, "gtick": 185189}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-310", "tick": 1391, "value": 310, "try_": "1", "turn": 29, "gtick": 185189}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-155", "tick": 1391, "value": 155, "try_": "1", "turn": 29, "gtick": 185189}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[119, 60], [453, 294]], "turn": 30, "try_": "1", "gtick": 185189, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[119, 60], [453, 294]], "turn": 31, "try_": "1", "gtick": 185190, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1408, "value": null, "try_": "1", "turn": 31, "gtick": 185296}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+465", "tick": 1450, "value": 465, "try_": "1", "turn": 31, "gtick": 185296}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 1475, "value": 174, "try_": "1", "turn": 31, "gtick": 185296}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1500, "value": null, "try_": "1", "turn": 31, "gtick": 185296}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-154", "tick": 1500, "value": 154, "try_": "1", "turn": 31, "gtick": 185296}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-155", "tick": 1500, "value": 155, "try_": "1", "turn": 31, "gtick": 185296}
+{"act": "magic 298 1", "who": "Li Xiaoyao", "hps": [[430, 20], [298, 294]], "turn": 32, "try_": "1", "gtick": 185296, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[430, 20], [298, 294]], "turn": 33, "try_": "1", "gtick": 185297, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 1517, "value": null, "try_": "1", "turn": 33, "gtick": 185403}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#1", "text": "+220", "tick": 1559, "value": 220, "try_": "1", "turn": 33, "gtick": 185403}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 1584, "value": 174, "try_": "1", "turn": 33, "gtick": 185403}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1609, "value": null, "try_": "1", "turn": 33, "gtick": 185403}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-311", "tick": 1609, "value": 311, "try_": "1", "turn": 33, "gtick": 185403}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-104", "tick": 1609, "value": 104, "try_": "1", "turn": 33, "gtick": 185403}
+{"act": "item 93 0", "who": "Li Xiaoyao", "hps": [[119, 2], [414, 294]], "turn": 34, "try_": "1", "gtick": 185403, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[119, 2], [414, 294]], "turn": 35, "try_": "1", "gtick": 185404, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 1626, "value": null, "try_": "1", "turn": 35, "gtick": 185464}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#0", "text": "+30", "tick": 1626, "value": 30, "try_": "1", "turn": 35, "gtick": 185464}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 1647, "value": 174, "try_": "1", "turn": 35, "gtick": 185464}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1672, "value": null, "try_": "1", "turn": 35, "gtick": 185464}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-154", "tick": 1672, "value": 154, "try_": "1", "turn": 35, "gtick": 185464}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-103", "tick": 1672, "value": 103, "try_": "1", "turn": 35, "gtick": 185464}
+{"act": "item 97 0", "who": "Lin Yueru", "hps": [[0, 32], [311, 294]], "turn": 36, "try_": "1", "gtick": 185464, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Meng Po's Soup", "target": "", "text": "Meng Po's Soup", "tick": 1688, "value": null, "try_": "1", "turn": 36, "gtick": 185524}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1710, "value": null, "try_": "1", "turn": 36, "gtick": 185524}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-155", "tick": 1710, "value": 155, "try_": "1", "turn": 36, "gtick": 185524}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-104", "tick": 1710, "value": 104, "try_": "1", "turn": 36, "gtick": 185524}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-175", "tick": 1733, "value": 175, "try_": "1", "turn": 36, "gtick": 185524}
+{"act": "magic 298 0", "who": "Li Xiaoyao", "hps": [[137, 32], [207, 294]], "turn": 37, "try_": "1", "gtick": 185524, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[137, 32], [207, 294]], "turn": 38, "try_": "1", "gtick": 185525, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 1751, "value": null, "try_": "1", "turn": 38, "gtick": 185631}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#0", "text": "+220", "tick": 1793, "value": 220, "try_": "1", "turn": 38, "gtick": 185631}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:六脚蜘蛛", "text": "-174", "tick": 1818, "value": 174, "try_": "1", "turn": 38, "gtick": 185631}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 1843, "value": null, "try_": "1", "turn": 38, "gtick": 185631}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-311", "tick": 1843, "value": 311, "try_": "1", "turn": 38, "gtick": 185631}
+{"action": "magic", "actor": "enemy#0:Six-Legged Spider", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-156", "tick": 1843, "value": 156, "try_": "1", "turn": 38, "gtick": 185631}
+{"act": "item 93 0", "who": "Li Xiaoyao", "hps": [[46, 14], [51, 294]], "turn": 39, "try_": "1", "gtick": 185631, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[46, 14], [51, 294]], "turn": 40, "try_": "1", "gtick": 185632, "err": null}
