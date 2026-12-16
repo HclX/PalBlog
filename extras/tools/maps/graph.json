@@ -1074,7 +1074,7 @@
 },
 "114:2198": {
 "to": 118,
-"to_name": "尚书府·正厅",
+"to_name": "Minister's Manor - Main Hall",
 "x": 1088,
 "y": 640
 },
@@ -1188,7 +1188,7 @@
 },
 "100:1885": {
 "to": 114,
-"to_name": "尚书府·前院",
+"to_name": "Minister's Manor - Front Courtyard",
 "x": 1568,
 "y": 1216
 },
