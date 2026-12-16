@@ -994,3 +994,8 @@
 - s119 after the scent: Yueru "Auntie Yun... Auntie Yun!" (s119 t22643); maids/Jinyuan/Auntie Yun all unconscious ("This person is fast asleep..."). s124 chamber empty, s121 empty, web s117 still shut (search: "A giant spider web blocks the entrance to the woods."). No story event fired.
 
 - s67 (2026-12-15): inn s127/s128 has no lodging/rest (keeper 2300 wine only); s108 garden fully walked, no Lady Liu 2078 (she gave 30000 once in s65); s100 Doctor Zhao 1906 (t59336) "Now my brother and I can't show our faces in the Capital anymore. We plan to leave for home tomorrow." Doctor Zhang 1905 (t59373) "All I can say is, it's beyond what any physician can do... we may have to find another way." Beggar 1900 yes = -10 Wen, nothing. s128 Young Girl 2317 "How scary... those people over there are all gangsters." (t57913). Web s117 still shut. Stop: agent_play_ch3_s67_stop.json, replay ch3_s67.repal. Tool: tools/npcsweep.py.
+
+## s68 (2026-12-16)
+- s100 gate guard 1888: "That Maoshan Taoist who came in earlier just ran out in a panic." (s100 t64434); guard 1887: "Which way is the wind blowing today? You can smell the peonies from the courtyard all the way out at the front gate." / "I've worked here a long time, and this is the first time I've ever seen that." (s100 t64451).
+- s114 soldiers 2200-2203 are beyond exit 2199 (unreachable scenery). s114 sleepers 2208/2209 "unconscious girl in red-white dress" by hall door 2198: "This person is fast asleep...". s118 front: sleeper 2246 (purple-white). Nothing moved. Untried: s122 exits 2276/2277 (graph UNEXPLORED), s111 temple.
+- Stop: agent_play_ch3_s68_stop.json, s116 (1840,1656). Replay ch3_s68.repal.
