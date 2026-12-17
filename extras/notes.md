@@ -1055,3 +1055,6 @@
 - s146 t128316-128346 Hellwarden King dialog, no fight (full text: blog/dlg_s77a.txt). "I am one of the gods of heaven, sent down at the request of the human realm to help guard it..." / Li: "A friend of mine is trapped in the tower. It's because she'll only find death here that I have to save her." / "Only Mount Shu disciples are forbidden to enter... You may pass..."
 - s165 Demon Lock Tower 1F: walled maze, green barred doors everywhere, monsters walk as map sprites (Chubby Fiend, Fox Spirit, Boar-Head Fiend NEW). 7 chests: 2x Sarira Relic (Max MP +3), Guanyin, Thunder, Fire Spirit Talisman, Soul-Reviving Incense. No stairs found after two full dfs sweeps (~20 min). Shots: shots/s77_hall.png (Taiji hall), shots/s77_door.png (brown door by chest 2848).
 - Fail of the day: `talk` silently did nothing 3x (target hidden behind walls), and a stale seen_165.json made dfs say "done" in 0 s twice.
+
+## Session 78 (s165 Demon Lock Tower 1F)
+- Equipment: mirror/cloak no upgrade; Pearl #274 unequippable by Li/Yueru. Sarira x2, Trial Fruit used. Chests 2855 (Taoist Master Talisman), 2856 (Trial Fruit). Full dfs TRYALL done, no stairs; search-probe at ~350 wall cells found nothing (tick 402753 at stop).
