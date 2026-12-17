@@ -1,2631 +1,2748 @@
 {
-"edges": {
-"41:676": {
-"to": 46,
-"to_name": "Hidden Dragon Cave - Central Hall",
-"x": 640,
-"y": 1024
-},
-"46:766": {
-"to": 41,
-"to_name": "Hidden Dragon Cave - Snake Demon Chamber",
-"x": 1152,
-"y": 944
-},
-"41:673": {
-"to": 47,
-"to_name": "Hidden Dragon Cave - Back Chamber",
-"x": 1280,
-"y": 1328
-},
-"47:769": {
-"to": 48,
-"to_name": "White River Village - Forest Path",
-"x": 448,
-"y": 1664
-},
-"48:790": {
-"to": 49,
-"to_name": "White River Village",
-"x": 576,
-"y": 1632
-},
-"49:808": {
-"to": 51,
-"to_name": "White River Village - Fisherman Homes",
-"x": 1632,
-"y": 448
-},
-"51:875": {
-"to": 49,
-"to_name": "White River Village",
-"x": 1312,
-"y": 1424
-},
-"49:@1120,1280": {
-"to": 51,
-"to_name": "White River Village - Fisherman Homes",
-"x": 832,
-"y": 1664
-},
-"51:873": {
-"to": 49,
-"to_name": "White River Village",
-"x": 1088,
-"y": 1264
-},
-"49:807": {
-"to": 51,
-"to_name": "White River Village - Fisherman Homes",
-"x": 1600,
-"y": 992
-},
-"51:874": {
-"to": 49,
-"to_name": "White River Village",
-"x": 832,
-"y": 1408
-},
-"49:830": {
-"to": 50,
-"to_name": "White River Village - Rice Shop & Homes",
-"x": 800,
-"y": 912
-},
-"50:844": {
-"to": 49,
-"to_name": "White River Village",
-"x": 896,
-"y": 848
-},
-"49:804": {
-"to": 51,
-"to_name": "White River Village - Fisherman Homes",
-"x": 736,
-"y": 448
-},
-"51:871": {
-"to": 49,
-"to_name": "White River Village",
-"x": 928,
-"y": 1184
-},
-"49:809": {
-"to": 51,
-"to_name": "White River Village - Fisherman Homes",
-"x": 1536,
-"y": 1696
-},
-"51:876": {
-"to": 49,
-"to_name": "White River Village",
-"x": 1056,
-"y": 1552
-},
-"49:803": {
-"to": 52,
-"to_name": "White River Village - Doctor Han's Courtyard",
-"x": 416,
-"y": 1264
-},
-"52:886": {
-"to": 53,
-"to_name": "White River Village - Doctor Han's Clinic",
-"x": 1280,
-"y": 880
-},
-"53:904": {
-"to": 52,
-"to_name": "White River Village - Doctor Han's Courtyard",
-"x": 896,
-"y": 832
-},
-"53:@1440,576": {
-"to": 52,
-"to_name": "White River Village - Doctor Han's Courtyard",
-"x": 896,
-"y": 896
-},
-"52:885": {
-"to": 49,
-"to_name": "White River Village",
-"x": 1600,
-"y": 720
-},
-"49:801": {
-"to": 48,
-"to_name": "White River Village - Forest Path",
-"x": 1760,
-"y": 1520
-},
-"49:@832,560": {
-"to": 54,
-"to_name": "East White River - Crossroads",
-"x": 1056,
-"y": 1792
-},
-"54:927": {
-"to": 56,
-"to_name": "Jade Buddha Temple - Courtyard",
-"x": 1472,
-"y": 1824
-},
-"56:@1120,592": {
-"to": 58,
-"to_name": "Jade Buddha Temple - Main Hall",
-"x": 1376,
-"y": 1392
-},
-"57:945": {
-"to": 54,
-"to_name": "East White River - Crossroads",
-"x": 416,
-"y": 544
-},
-"54:925": {
-"to": 61,
-"to_name": "Blackwater Town",
-"x": 1312,
-"y": 1376
-},
-"61:1202": {
-"to": 62,
-"to_name": "Blackwater Town - Abandoned Homes",
-"x": 960,
-"y": 768
-},
-"62:1216": {
-"to": 61,
-"to_name": "Blackwater Town",
-"x": 1248,
-"y": 816
-},
-"61:1201": {
-"to": 63,
-"to_name": "Blackwater Town - Graveyard Path",
-"x": 1824,
-"y": 1888
-},
-"63:1231": {
-"to": 64,
-"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
-"x": 416,
-"y": 1840
-},
-"64:1251": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 1344,
-"y": 1520
-},
-"60:@1376,1496": {
-"to": 64,
-"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
-"x": 608,
-"y": 240
-},
-"65:1288": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 1408,
-"y": 992
-},
-"60:1127": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 1216,
-"y": 1152
-},
-"60:@1360,1528": {
-"to": 64,
-"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
-"x": 608,
-"y": 240
-},
-"60:@1344,1520": {
-"to": 64,
-"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
-"x": 608,
-"y": 240
-},
-"60:1136": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 640,
-"y": 1392
-},
-"65:1297": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 800,
-"y": 1216
-},
-"65:1296": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 960,
-"y": 1472
-},
-"60:1135": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 768,
-"y": 1632
-},
-"60:1134": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 480,
-"y": 1856
-},
-"65:1295": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 672,
-"y": 1696
-},
-"60:1133": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 288,
-"y": 1120
-},
-"64:1250": {
-"to": 63,
-"to_name": "Blackwater Town - Graveyard Path",
-"x": 1568,
-"y": 288
-},
-"63:1230": {
-"to": 61,
-"to_name": "Blackwater Town",
-"x": 192,
-"y": 464
-},
-"61:1200": {
-"to": 54,
-"to_name": "East White River - Crossroads",
-"x": 1376,
-"y": 320
-},
-"54:924": {
-"to": 49,
-"to_name": "White River Village",
-"x": 704,
-"y": 496
-},
-"49:802": {
-"to": 54,
-"to_name": "East White River - Crossroads",
-"x": 1056,
-"y": 1792
-},
-"62:1218": {
-"to": 61,
-"to_name": "Blackwater Town",
-"x": 480,
-"y": 528
-},
-"62:1217": {
-"to": 61,
-"to_name": "Blackwater Town",
-"x": 928,
-"y": 672
-},
-"54:926": {
-"to": 55,
-"to_name": "Guiyin Mountain - Entrance Path",
-"x": 1728,
-"y": 1488
-},
-"55:933": {
-"to": 54,
-"to_name": "East White River - Crossroads",
-"x": 256,
-"y": 1264
-},
-"54:@512,1392": {
-"to": 53,
-"to_name": "White River Village - Doctor Han's Clinic",
-"x": 1184,
-"y": 832
-},
-"65:1294": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 448,
-"y": 944
-},
-"60:1128": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 1376,
-"y": 896
-},
-"65:1293": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 576,
-"y": 672
-},
-"65:1290": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 1792,
-"y": 624
-},
-"60:1132": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 384,
-"y": 832
-},
-"65:1292": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 1344,
-"y": 256
-},
-"65:1291": {
-"to": 60,
-"to_name": "General's Tomb - 1F",
-"x": 1632,
-"y": 352
-},
-"60:1131": {
-"to": 65,
-"to_name": "General's Tomb - 2F",
-"x": 1152,
-"y": 416
-},
-"59:@832,128": {
-"to": 64,
-"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
-"x": 608,
-"y": 240
-},
-"60:@1296,1544": {
-"to": 64,
-"to_name": "Blackwater Town - Graveyard & Tomb Exterior",
-"x": 608,
-"y": 240
-},
-"55:934": {
-"to": 70,
-"to_name": "Guiyin Mountain - Cave 1",
-"x": 1632,
-"y": 720
-},
-"68:@1792,1776": {
-"to": 70,
-"to_name": "Guiyin Mountain - Cave 1",
-"x": 1536,
-"y": 992
-},
-"70:1455": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1696,
-"y": 1728
-},
-"70:@1296,888": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1696,
-"y": 1728
-},
-"74:@512,1536": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1376,
-"y": 928
-},
-"74:1489": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1376,
-"y": 928
-},
-"68:1434": {
-"to": 71,
-"to_name": "Ghostshadow Mt. - Cave 1",
-"x": 1120,
-"y": 1056
-},
-"71:1464": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1408,
-"y": 1168
-},
-"68:@1760,1760": {
-"to": 70,
-"to_name": "Guiyin Mountain - Cave 1",
-"x": 1536,
-"y": 992
-},
-"70:@1200,408": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1696,
-"y": 1728
-},
-"68:1436": {
-"to": 72,
-"to_name": "Guiyin Mountain - Cave 2",
-"x": 1568,
-"y": 1712
-},
-"72:1474": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 992,
-"y": 672
-},
-"68:1437": {
-"to": 72,
-"to_name": "Guiyin Mountain - Cave 2",
-"x": 320,
-"y": 1296
-},
-"72:1473": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1696,
-"y": 1232
-},
-"71:1465": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 1440,
-"y": 592
-},
-"68:1435": {
-"to": 71,
-"to_name": "Ghostshadow Mt. - Cave 1",
-"x": 1696,
-"y": 1104
-},
-"68:1440": {
-"to": 74,
-"to_name": "Ghostshadow Mt. - Cave 3",
-"x": 608,
-"y": 1584
-},
-"68:1438": {
-"to": 73,
-"to_name": "Ghostshadow Mt. - Cave 2",
-"x": 1152,
-"y": 1184
-},
-"74:@480,1184": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 896,
-"y": 896,
-"note": "s74 SW exit -> s68 lower ground by tree hole 1441 (s43 goalwalk; exit id not logged, position approx)"
-},
-"68:1441": {
-"to": 74,
-"to_name": "Ghostshadow Mt. - Cave 3",
-"x": 480,
-"y": 1184,
-"note": "tree hole 1441 -> s74 SW exit area (reverse of the s43 link; arrival approx, not walked)"
-},
-"73:@far": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 352,
-"y": 816,
-"note": "s73 Cave 2 far (NW) exit -> s68 far west by tree 1439 (s43 goalwalk; exit id/position not logged)"
-},
-"68:1439": {
-"to": 73,
-"to_name": "Ghostshadow Mt. - Cave 2",
-"x": 0,
-"y": 0,
-"note": "tree 1439 -> s73 far exit (reverse, not walked; arrival unknown)"
-},
-"68:@352,816>69": {
-"to": 69,
-"to_name": "Guiyin Altar - Outer Courtyard",
-"x": 544,
-"y": 1840,
-"note": "s68 far west grass path NE -> s69 courtyard (s43 goalwalk, walked)"
-},
-"69:1446": {
-"to": 68,
-"to_name": "Guiyin Mountain - Outer Path",
-"x": 352,
-"y": 816,
-"note": "s69 courtyard exit 1446 (496,1880) = way back to s68 far west (approx)"
-},
-"69:1448": {
-"to": 76,
-"to_name": "Guiyin Altar - Main Hall",
-"x": 768,
-"y": 1776,
-"note": "s69 courtyard exit 1448 (1232,712) -> s76 Main Hall entrance (s43 walked; id seen s44)"
-},
-"76:@1072,1856": {
-"to": 69,
-"to_name": "Guiyin Altar - Outer Courtyard",
-"x": 1344,
-"y": 848,
-"note": "s76 Main Hall south-east lane exit (~(1072,1856), cf.py sw from (1152,1808)) -> s69 by exit 1447 (s44, walked)"
-},
-"69:1447": {
-"to": 76,
-"to_name": "Guiyin Altar - Main Hall",
-"x": 1072,
-"y": 1840,
-"note": "s69 exit 1447 (1424,808) -> probably the Main Hall south-east lane (reverse of the s44 link, GUESS, not walked)"
-},
-"76:1502": {
-"to": 69,
-"to_name": "Guiyin Altar - Outer Courtyard",
-"x": 1232,
-"y": 736,
-"note": "Main Hall entrance exit 1502 (720,1800) -> s69 courtyard (approx)"
-},
-"1:@1264,344": {
-"to": 3,
-"to_name": "盛渔村·逍遥客栈大堂",
-"x": 1568,
-"y": 1504
-},
-"3:47": {
-"to": 2,
-"to_name": "盛渔村·李大娘卧室",
-"x": 1216,
-"y": 752
-},
-"2:33": {
-"to": 3,
-"to_name": "盛渔村·逍遥客栈大堂",
-"x": 1280,
-"y": 1456
-},
-"3:46": {
-"to": 1,
-"to_name": "盛渔村·客栈客房与厨房",
-"x": 544,
-"y": 784
-},
-"1:1": {
-"to": 3,
-"to_name": "盛渔村·逍遥客栈大堂",
-"x": 1440,
-"y": 1536
-},
-"1:19": {
-"to": 3,
-"to_name": "盛渔村·逍遥客栈大堂",
-"x": 1024,
-"y": 1488
-},
-"3:53": {
-"to": 1,
-"to_name": "盛渔村·客栈客房与厨房",
-"x": 448,
-"y": 368
-},
-"1:18": {
-"to": 3,
-"to_name": "盛渔村·逍遥客栈大堂",
-"x": 1248,
-"y": 1344
-},
-"3:52": {
-"to": 1,
-"to_name": "盛渔村·客栈客房与厨房",
-"x": 1248,
-"y": 1104
-},
-"1:@1312,1072": {
-"to": 3,
-"to_name": "盛渔村·逍遥客栈大堂",
-"x": 1408,
-"y": 1424
-},
-"3:@1088,1520": {
-"to": 1,
-"to_name": "盛渔村·客栈客房与厨房",
-"x": 640,
-"y": 1264
-},
-"3:@1136,1624": {
-"to": 4,
-"to_name": "盛渔村",
-"x": 1248,
-"y": 896
-},
-"80:1582": {
-"to": 83,
-"to_name": "Yangzhou Outskirts - Post Road",
-"x": 224,
-"y": 848
-},
-"83:1646": {
-"to": 80,
-"to_name": "Yangzhou Suburbs - Forest Path",
-"x": 1600,
-"y": 1200
-},
-"80:@1648,1192": {
-"to": 83,
-"to_name": "Yangzhou Outskirts - Post Road",
-"x": 224,
-"y": 848
-},
-"80:@1600,1200": {
-"to": 83,
-"to_name": "Yangzhou Outskirts - Post Road",
-"x": 224,
-"y": 848
-},
-"83:1647": {
-"to": 79,
-"to_name": "Yangzhou Outskirts - South Gate Bridge",
-"x": 416,
-"y": 1456
-},
-"82:1621": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 192,
-"y": 368
-},
-"96:1846": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 320,
-"y": 384
-},
-"84:1656": {
-"to": 99,
-"to_name": "Yangzhou - Residence",
-"x": 544,
-"y": 464
-},
-"99:1870": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 640,
-"y": 448
-},
-"84:1649": {
-"to": 82,
-"to_name": "Yangzhou - South Street",
-"x": 1696,
-"y": 400
-},
-"82:1625": {
-"to": 96,
-"to_name": "Yangzhou - Shop Interior",
-"x": 1440,
-"y": 672
-},
-"82:1627": {
-"to": 95,
-"to_name": "Yangzhou - Inn Kitchen",
-"x": 544,
-"y": 704
-},
-"95:1839": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 1216,
-"y": 848
-},
-"94:1837": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 576,
-"y": 704
-},
-"93:1802": {
-"to": 95,
-"to_name": "Yangzhou - Inn Kitchen",
-"x": 640,
-"y": 560
-},
-"95:1838": {
-"to": 82,
-"to_name": "Yangzhou - South Street",
-"x": 832,
-"y": 608
-},
-"82:1623": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 800,
-"y": 896
-},
-"93:1799": {
-"to": 82,
-"to_name": "Yangzhou - South Street",
-"x": 704,
-"y": 544
-},
-"82:@528,504": {
-"to": 94,
-"to_name": "Yangzhou - Inn Stairwell",
-"x": 480,
-"y": 496
-},
-"94:1836": {
-"to": 82,
-"to_name": "Yangzhou - South Street",
-"x": 576,
-"y": 480
-},
-"82:1624": {
-"to": 96,
-"to_name": "Yangzhou - Shop Interior",
-"x": 672,
-"y": 656
-},
-"96:1845": {
-"to": 82,
-"to_name": "Yangzhou - South Street",
-"x": 992,
-"y": 1152
-},
-"84:1651": {
-"to": 96,
-"to_name": "Yangzhou - Shop Interior",
-"x": 1216,
-"y": 992
-},
-"93:1804": {
-"to": 97,
-"to_name": "Yangzhou - Inn 2F Rooms",
-"x": 1344,
-"y": 432
-},
-"93:1803": {
-"to": 97,
-"to_name": "Yangzhou - Inn 2F Rooms",
-"x": 384,
-"y": 496
-},
-"97:1856": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 1024,
-"y": 640
-},
-"97:1857": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 864,
-"y": 560
-},
-"93:1800": {
-"to": 85,
-"to_name": "Yangzhou - West City Wall",
-"x": 896,
-"y": 352
-},
-"85:1694": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 736,
-"y": 496
-},
-"93:1805": {
-"to": 97,
-"to_name": "Yangzhou - Inn 2F Rooms",
-"x": 320,
-"y": 1264
-},
-"93:1801": {
-"to": 94,
-"to_name": "Yangzhou - Inn Stairwell",
-"x": 640,
-"y": 480
-},
-"97:1855": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 1184,
-"y": 720
-},
-"98:1866": {
-"to": 87,
-"to_name": "Yangzhou - Night Rooftops & Wall Maze",
-"x": 320,
-"y": 1680
-},
-"85:1695": {
-"to": 98,
-"to_name": "Yangzhou - Watchtower Interior",
-"x": 576,
-"y": 560
-},
-"98:1864": {
-"to": 87,
-"to_name": "Yangzhou - Night Rooftops & Wall Maze",
-"x": 320,
-"y": 1680
-},
-"87:1712": {
-"to": 98,
-"to_name": "Yangzhou - Watchtower Interior",
-"x": 1408,
-"y": 480
-},
-"98:1867": {
-"to": 85,
-"to_name": "Yangzhou - West City Wall",
-"x": 1280,
-"y": 224
-},
-"98:1865": {
-"to": 85,
-"to_name": "Yangzhou - West City Wall",
-"x": 1280,
-"y": 224
-},
-"87:1711": {
-"to": 98,
-"to_name": "Yangzhou - Watchtower Interior",
-"x": 448,
-"y": 496
-},
-"85:1697": {
-"to": 98,
-"to_name": "Yangzhou - Watchtower Interior",
-"x": 416,
-"y": 1088
-},
-"98:1869": {
-"to": 86,
-"to_name": "Yangzhou - East City Wall",
-"x": 352,
-"y": 224
-},
-"86:1701": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 1632,
-"y": 704
-},
-"84:1655": {
-"to": 86,
-"to_name": "Yangzhou - East City Wall",
-"x": 1520,
-"y": 648
-},
-"97:@1392,392": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 1024,
-"y": 640
-},
-"82:1626": {
-"to": 96,
-"to_name": "Yangzhou - Shop Interior",
-"x": 544,
-"y": 1072
-},
-"96:@608,1040": {
-"to": 82,
-"to_name": "Yangzhou - South Street",
-"x": 992,
-"y": 1152
-},
-"84:1657": {
-"to": 99,
-"to_name": "Yangzhou - Residence",
-"x": 1216,
-"y": 384
-},
-"99:1871": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 736,
-"y": 480
-},
-"84:1654": {
-"to": 89,
-"to_name": "Yangzhou - Ji Sanniang's Manor",
-"x": 800,
-"y": 1216
-},
-"89:1724": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 1088,
-"y": 464
-},
-"82:1628": {
-"to": 94,
-"to_name": "Yangzhou - Inn Stairwell",
-"x": 480,
-"y": 496
-},
-"94:@576,448": {
-"to": 93,
-"to_name": "Yangzhou - Inn",
-"x": 576,
-"y": 704
-},
-"98:1868": {
-"to": 86,
-"to_name": "Yangzhou - East City Wall",
-"x": 352,
-"y": 224
-},
-"84:@528,296": {
-"to": 92,
-"to_name": "Yangzhou - Ancient Well Passage & Vault",
-"x": 512,
-"y": 304
-},
-"90:1739": {
-"to": 92,
-"to_name": "Yangzhou - Ancient Well Passage & Vault",
-"x": 512,
-"y": 1360
-},
-"81:1593": {
-"to": 84,
-"to_name": "Yangzhou - North Street",
-"x": 512,
-"y": 928
-},
-"84:1658": {
-"to": 105,
-"to_name": "Yangzhou - North Gate Stone Bridge",
-"x": 224,
-"y": 1072
-},
-"105:2042": {
-"to": 113,
-"to_name": "Toad Mountain - North Woods & Swan Pond",
-"x": 480,
-"y": 1856
-},
-"113:2188": {
-"to": 105,
-"to_name": "Yangzhou - North Gate Stone Bridge",
-"x": 960,
-"y": 176
-},
-"105:2043": {
-"to": 113,
-"to_name": "Toad Mountain - North Woods & Swan Pond",
-"x": 1632,
-"y": 1888
-},
-"105:2040": {
-"to": 102,
-"to_name": "Toad Mountain - Path",
-"x": 576,
-"y": 1376
-},
-"101:1919": {
-"to": 103,
-"to_name": "Toad Valley - Cave",
-"x": 544,
-"y": 1808
-},
-"103:1980": {
-"to": 101,
-"to_name": "Toad Valley",
-"x": 864,
-"y": 912
-},
-"103:1982": {
-"to": 104,
-"to_name": "Toad Mountain - Back Cave Passage",
-"x": 1504,
-"y": 1696
-},
-"104:2002": {
-"to": 103,
-"to_name": "Toad Valley - Cave",
-"x": 832,
-"y": 784
-},
-"103:1981": {
-"to": 104,
-"to_name": "Toad Mountain - Back Cave Passage",
-"x": 1344,
-"y": 1760
-},
-"104:2003": {
-"to": 106,
-"to_name": "Wilderness Inn - Exterior",
-"x": 1664,
-"y": 512
-},
-"106:2046": {
-"to": 110,
-"to_name": "Wilderness Inn - Interior",
-"x": 960,
-"y": 704
-},
-"110:2131": {
-"to": 109,
-"to_name": "Wilderness Inn - Exterior (Post-Battle)",
-"x": 896,
-"y": 1056
-},
-"109:2111": {
-"to": 107,
-"to_name": "Capital Suburbs - Mountain Road",
-"x": 1728,
-"y": 1744
-},
-"107:2067": {
-"to": 112,
-"to_name": "Capital - South Ferry Street & Stage",
-"x": 1216,
-"y": 1728
-},
-"112:2162": {
-"to": 111,
-"to_name": "Capital - Ferry & Water Immortal Temple",
-"x": 384,
-"y": 1344
-},
-"114:2198": {
-"to": 118,
-"to_name": "Minister's Manor - Main Hall",
-"x": 1088,
-"y": 640
-},
-"115:2210": {
-"to": 116,
-"to_name": "Minister's Manor - Back Cloister",
-"x": 1728,
-"y": 1776
-},
-"116:2224": {
-"to": 108,
-"to_name": "Minister's Manor - Peony Garden",
-"x": 608,
-"y": 1856
-},
-"108:2072": {
-"to": 122,
-"to_name": "Minister's Manor - Liu Jinyuan's Parlor",
-"x": 800,
-"y": 656
-},
-"122:2278": {
-"to": 123,
-"to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
-"x": 736,
-"y": 448
-},
-"123:2280": {
-"to": 124,
-"to_name": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
-"x": 800,
-"y": 704
-},
-"124:2281": {
-"to": 123,
-"to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
-"x": 352,
-"y": 624
-},
-"123:2279": {
-"to": 122,
-"to_name": "Minister's Manor - Liu Jinyuan's Parlor",
-"x": 608,
-"y": 544
-},
-"122:2275": {
-"to": 108,
-"to_name": "Minister's Manor - Peony Garden",
-"x": 864,
-"y": 1104
-},
-"121:2271": {
-"to": 118,
-"to_name": "Minister's Manor - Main Hall",
-"x": 832,
-"y": 448
-},
-"118:2238": {
-"to": 114,
-"to_name": "Minister's Manor - Front Courtyard",
-"x": 1280,
-"y": 1056
-},
-"114:2199": {
-"to": 100,
-"to_name": "Capital - Main Street & Minister's Manor Gate",
-"x": 416,
-"y": 304
-},
-"100:1896": {
-"to": 137,
-"to_name": "Capital - Homes & Shops",
-"x": 608,
-"y": 576
-},
-"137:2407": {
-"to": 100,
-"to_name": "Capital - Main Street & Minister's Manor Gate",
-"x": 704,
-"y": 464
-},
-"100:1886": {
-"to": 127,
-"to_name": "Capital - Inn & Pawnshop",
-"x": 736,
-"y": 672
-},
-"127:2298": {
-"to": 128,
-"to_name": "Capital - Inn 2F Rooms",
-"x": 704,
-"y": 1296
-},
-"128:2307": {
-"to": 127,
-"to_name": "Capital - Inn & Pawnshop",
-"x": 672,
-"y": 560
-},
-"127:2297": {
-"to": 100,
-"to_name": "Capital - Main Street & Minister's Manor Gate",
-"x": 928,
-"y": 592
-},
-"130:2336": {
-"to": 100,
-"to_name": "Capital - Main Street & Minister's Manor Gate",
-"x": 960,
-"y": 1024
-},
-"100:1885": {
-"to": 114,
-"to_name": "Minister's Manor - Front Courtyard",
-"x": 1568,
-"y": 1216
-},
-"117:@336,1784": {
-"to": 114,
-"to_name": "Minister's Manor - Front Courtyard",
-"x": 1232,
-"y": 1048
-},
-"117:2228": {
-"to": 108,
-"to_name": "Minister's Manor - Peony Garden",
-"x": 1088,
-"y": 1072
-},
-"124:@896,560": {
-"to": 125,
-"to_name": "Minister's Manor - Jinyuan's Room (Event 1)",
-"x": 864,
-"y": 576
-},
-"125:2289": {
-"to": 123,
-"to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
-"x": 352,
-"y": 624
-},
-"108:2071": {
-"to": 117,
-"to_name": "Black Spider Forest - Entrance",
-"x": 256,
-"y": 1872
-},
-"108:2073": {
-"to": 116,
-"to_name": "Minister's Manor - Back Cloister",
-"x": 672,
-"y": 1456
-},
-"116:2225": {
-"to": 115,
-"to_name": "Minister's Manor - Inner Corridor",
-"x": 256,
-"y": 768
-},
-"115:2211": {
-"to": 118,
-"to_name": "Minister's Manor - Main Hall",
-"x": 704,
-"y": 512
-},
-"129:2322": {
-"to": 100,
-"to_name": "Capital - Main Street & Minister's Manor Gate",
-"x": 1184,
-"y": 1440
-},
-"100:1894": {
-"to": 129,
-"to_name": "Capital - Bathhouse",
-"x": 960,
-"y": 720
-},
-"118:2239": {
-"to": 121,
-"to_name": "Minister's Manor - Dining Hall",
-"x": 544,
-"y": 672
-},
-"100:@992,1024": {
-"to": 130,
-"to_name": "Capital - Yihong Pavilion",
-"x": 736,
-"y": 1104
-},
-"130:2337": {
-"to": 131,
-"to_name": "Capital - Yihong Pavilion Hall",
-"x": 816,
-"y": 920
-},
-"131:2361": {
-"to": 132,
-"to_name": "Capital - Yihong Pavilion Room 1",
-"x": 576,
-"y": 1440
-},
-"132:2373": {
-"to": 131,
-"to_name": "Capital - Yihong Pavilion Hall",
-"x": 704,
-"y": 864
-},
-"131:2362": {
-"to": 132,
-"to_name": "Capital - Yihong Pavilion Room 1",
-"x": 512,
-"y": 1808
-},
-"132:2374": {
-"to": 131,
-"to_name": "Capital - Yihong Pavilion Hall",
-"x": 832,
-"y": 816
-},
-"123:@800,416": {
-"to": 122,
-"to_name": "Minister's Manor - Liu Jinyuan's Parlor",
-"x": 608,
-"y": 544
-},
-"118:2237": {
-"to": 119,
-"to_name": "Minister's Manor - West Wing Storehouse",
-"x": 704,
-"y": 512
-},
-"119:2249": {
-"to": 118,
-"to_name": "Minister's Manor - Main Hall",
-"x": 992,
-"y": 400
-},
-"118:2236": {
-"to": 115,
-"to_name": "Minister's Manor - Inner Corridor",
-"x": 1024,
-"y": 928
-}
-},
-"exits": {
-"41": {
-"676": [
-1376,
-864
-],
-"677": [
-1200,
-968
-],
-"673": [
-768,
-672
-]
-},
-"46": {
-"765": [
-704,
-1056
-],
-"766": [
-176,
-1112
-]
-},
-"47": {
-"769": [
-448,
-976
-],
-"770": [
-1344,
-1360
-]
-},
-"48": {
-"790": [
-1824,
-1504
-]
-},
-"49": {
-"801": [
-528,
-1656
-],
-"807": [
-800,
-1392
-],
-"809": [
-1024,
-1536
-],
-"806": [
-1072,
-1256
-],
-"808": [
-1280,
-1408
-],
-"804": [
-896,
-1168
-],
-"830": [
-928,
-832
-],
-"803": [
-1632,
-704
-],
-"802": [
-672,
-480
-],
-"805": [
-624,
-1304
-]
-},
-"51": {
-"875": [
-1680,
-472
-],
-"873": [
-864,
-1680
-],
-"874": [
-1648,
-1016
-],
-"871": [
-800,
-480
-],
-"876": [
-1568,
-1712
-]
-},
-"50": {
-"844": [
-768,
-944
-]
-},
-"52": {
-"885": [
-384,
-1280
-],
-"886": [
-864,
-816
-]
-},
-"53": {
-"904": [
-1312,
-896
-]
-},
-"60": {
-"1135": [
-928,
-1488
-],
-"1127": [
-1376,
-1008
-],
-"1136": [
-784,
-1240
-],
-"1134": [
-640,
-1712
-],
-"1133": [
-432,
-968
-],
-"1137": [
-1152,
-896
-],
-"1128": [
-1536,
-752
-],
-"1132": [
-544,
-688
-],
-"1129": [
-1776,
-648
-],
-"1131": [
-1312,
-272
-],
-"1130": [
-1616,
-376
-]
-},
-"64": {
-"1251": [
-560,
-264
-],
-"1250": [
-352,
-1872
-]
-},
-"65": {
-"1288": [
-1264,
-1144
-],
-"1297": [
-672,
-1376
-],
-"1296": [
-816,
-1624
-],
-"1295": [
-528,
-1848
-],
-"1294": [
-320,
-1104
-],
-"1298": [
-1040,
-1032
-],
-"1289": [
-1424,
-888
-],
-"1293": [
-432,
-824
-],
-"1290": [
-1664,
-784
-],
-"1292": [
-1200,
-408
-],
-"1291": [
-1504,
-512
-]
-},
-"63": {
-"1231": [
-1600,
-272
-],
-"1230": [
-1872,
-1912
-]
-},
-"61": {
-"1201": [
-160,
-448
-],
-"1204": [
-528,
-520
-],
-"1203": [
-912,
-664
-],
-"1200": [
-1280,
-1392
-],
-"1202": [
-1280,
-800
-]
-},
-"54": {
-"925": [
-1488,
-248
-],
-"924": [
-1104,
-1816
-],
-"926": [
-192,
-1296
-]
-},
-"62": {
-"1218": [
-1216,
-1328
-],
-"1217": [
-960,
-1616
-]
-},
-"55": {
-"933": [
-1808,
-1464
-],
-"934": [
-192,
-1504
-]
-},
-"70": {
-"1456": [
-1680,
-744
-],
-"1455": [
-1584,
-1032
-]
-},
-"68": {
-"1433": [
-1648,
-1704
-],
-"1436": [
-1664,
-1216
-],
-"1434": [
-1360,
-1144
-],
-"1440": [
-1328,
-904
-],
-"1437": [
-944,
-648
-],
-"1441": [
-848,
-872
-],
-"1435": [
-1392,
-568
-],
-"1438": [
-576,
-1056
-],
-"1439": [
-320,
-800
-]
-},
-"74": {
-"1489": [
-672,
-1616
-]
-},
-"71": {
-"1464": [
-1168,
-1080
-],
-"1465": [
-1744,
-1128
-]
-},
-"72": {
-"1473": [
-1616,
-1736
-],
-"1474": [
-384,
-1328
-]
-},
-"73": {
-"1482": [
-1216,
-1216
-]
-},
-"69": {
-"1446": [
-496,
-1880
-],
-"1447": [
-1424,
-808
-]
-},
-"76": {
-"1502": [
-720,
-1800
-]
-},
-"1": {
-"4": [
-1152,
-384
-],
-"1": [
-512,
-800
-],
-"3": [
-720,
-664
-],
-"2": [
-672,
-624
-],
-"19": [
-688,
-1288
-],
-"18": [
-416,
-400
-],
-"13": [
-1200,
-1128
-]
-},
-"3": {
-"51": [
-1616,
-1480
-],
-"46": [
-1472,
-1520
-],
-"52": [
-1456,
-1400
-],
-"50": [
-1328,
-1448
-],
-"47": [
-1248,
-1456
-],
-"53": [
-1296,
-1320
-],
-"48": [
-1168,
-1368
-],
-"45": [
-976,
-1704
-],
-"54": [
-992,
-1472
-]
-},
-"2": {
-"33": [
-1184,
-784
-]
-},
-"4": {
-"95": [
-1296,
-872
-]
-},
-"14": {
-"202": [
-240,
-856
-]
-},
-"16": {
-"230": [
-352,
-1696
-]
-},
-"23": {
-"460": [
-800,
-1120
-],
-"455": [
-768,
-896
-]
-},
-"67": {
-"1411": [
-880,
-1736
-]
-},
-"77": {
-"1562": [
-1184,
-880
-]
-},
-"78": {
-"1571": [
-368,
-1080
-],
-"1572": [
-1104,
-1320
-]
-},
-"80": {
-"1581": [
-256,
-432
-],
-"1582": [
-1728,
-1136
-]
-},
-"83": {
-"1646": [
-176,
-872
-],
-"1647": [
-1760,
-720
-]
-},
-"79": {
-"1573": [
-352,
-1488
-]
-},
-"82": {
-"1621": [
-1744,
-424
-],
-"1625": [
-1136,
-728
-],
-"1627": [
-880,
-584
-],
-"1623": [
-768,
-512
-],
-"1628": [
-624,
-456
-],
-"1624": [
-784,
-904
-],
-"1626": [
-1040,
-1128
-]
-},
-"84": {
-"1649": [
-176,
-360
-],
-"1651": [
-368,
-360
-],
-"1656": [
-608,
-432
-],
-"1657": [
-784,
-456
-],
-"1655": [
-1568,
-704
-],
-"1654": [
-1152,
-432
-],
-"1658": [
-1824,
-384
-]
-},
-"96": {
-"1846": [
-1184,
-1024
-],
-"1844": [
-1504,
-704
-],
-"1843": [
-720,
-680
-],
-"1845": [
-496,
-1096
-]
-},
-"99": {
-"1870": [
-592,
-488
-],
-"1871": [
-1184,
-416
-]
-},
-"95": {
-"1838": [
-496,
-728
-],
-"1839": [
-608,
-544
-]
-},
-"93": {
-"1802": [
-1264,
-872
-],
-"1803": [
-1248,
-704
-],
-"1804": [
-1072,
-616
-],
-"1801": [
-560,
-696
-],
-"1799": [
-768,
-928
-],
-"1806": [
-496,
-728
-],
-"1807": [
-416,
-656
-],
-"1800": [
-768,
-464
-],
-"1805": [
-896,
-528
-]
-},
-"94": {
-"1837": [
-704,
-512
-],
-"1836": [
-432,
-520
-]
-},
-"97": {
-"1856": [
-1296,
-456
-],
-"1855": [
-352,
-528
-],
-"1857": [
-288,
-1280
-]
-},
-"85": {
-"1694": [
-880,
-376
-],
-"1697": [
-1840,
-296
-],
-"1695": [
-416,
-128
-],
-"1696": [
-1344,
-208
-]
-},
-"98": {
-"1866": [
-624,
-584
-],
-"1864": [
-400,
-472
-],
-"1865": [
-1456,
-456
-],
-"1867": [
-1248,
-560
-],
-"1868": [
-384,
-1120
-],
-"1869": [
-592,
-1016
-]
-},
-"87": {
-"1711": [
-400,
-1704
-],
-"1712": [
-1360,
-1784
-]
-},
-"86": {
-"1700": [
-320,
-240
-],
-"1701": [
-1568,
-656
-]
-},
-"89": {
-"1724": [
-768,
-1248
-]
-},
-"92": {
-"1764": [
-1536,
-1168
-],
-"1765": [
-512,
-1712
-]
-},
-"90": {
-"1739": [
-960,
-1008
-]
-},
-"81": {
-"1593": [
-848,
-1336
-]
-},
-"105": {
-"2041": [
-160,
-1104
-],
-"2042": [
-192,
-400
-],
-"2043": [
-1024,
-144
-],
-"2040": [
-1840,
-680
-]
-},
-"113": {
-"2187": [
-544,
-1904
-],
-"2188": [
-1584,
-1912
-]
-},
-"102": {
-"1955": [
-480,
-1344
-]
-},
-"101": {
-"1918": [
-1856,
-1776
-],
-"1919": [
-928,
-864
-]
-},
-"103": {
-"1980": [
-480,
-1840
-],
-"1982": [
-800,
-768
-],
-"1981": [
-688,
-824
-]
-},
-"104": {
-"2002": [
-1552,
-1720
-],
-"2001": [
-1408,
-1792
-],
-"2003": [
-256,
-416
-]
-},
-"106": {
-"2044": [
-1728,
-496
-],
-"2046": [
-864,
-1040
-]
-},
-"110": {
-"2131": [
-1024,
-736
-]
-},
-"109": {
-"2113": [
-864,
-1040
-],
-"2111": [
-320,
-1008
-]
-},
-"107": {
-"2066": [
-1792,
-1776
-],
-"2068": [
-768,
-960
-],
-"2069": [
-784,
-920
-],
-"2067": [
-992,
-816
-]
-},
-"112": {
-"2165": [
-1264,
-1704
-],
-"2164": [
-1296,
-1752
-],
-"2163": [
-1088,
-1792
-],
-"2162": [
-352,
-1344
-]
-},
-"111": {
-"2160": [
-448,
-1392
-]
-},
-"100": {
-"1885": [
-368,
-264
-],
-"1896": [
-736,
-432
-],
-"1886": [
-1008,
-568
-],
-"1898": [
-1264,
-1192
-],
-"1897": [
-1440,
-816
-],
-"1894": [
-1248,
-1424
-]
-},
-"114": {
-"2199": [
-1648,
-1256
-],
-"2198": [
-1248,
-1040
-]
-},
-"115": {
-"2211": [
-1072,
-952
-],
-"2210": [
-192,
-736
-]
-},
-"116": {
-"2225": [
-1808,
-1800
-],
-"2224": [
-608,
-1424
-]
-},
-"108": {
-"2073": [
-672,
-1888
-],
-"2072": [
-816,
-1080
-],
-"2071": [
-1168,
-1048
-]
-},
-"122": {
-"2275": [
-848,
-680
-],
-"2278": [
-656,
-536
-],
-"2276": [
-832,
-512
-],
-"2277": [
-1392,
-552
-]
-},
-"123": {
-"2279": [
-704,
-464
-],
-"2280": [
-320,
-608
-]
-},
-"124": {
-"2281": [
-848,
-728
-]
-},
-"121": {
-"2271": [
-592,
-696
-]
-},
-"118": {
-"2239": [
-800,
-432
-],
-"2236": [
-672,
-496
-],
-"2237": [
-1024,
-384
-],
-"2238": [
-1152,
-672
-]
-},
-"137": {
-"2407": [
-560,
-600
-]
-},
-"127": {
-"2297": [
-704,
-704
-],
-"2298": [
-720,
-552
-]
-},
-"128": {
-"2307": [
-688,
-1320
-]
-},
-"130": {
-"2336": [
-688,
-1128
-],
-"2337": [
-736,
-1008
-]
-},
-"117": {
-"2227": [
-576,
-1664
-],
-"2228": [
-160,
-1920
-]
-},
-"125": {
-"2289": [
-848,
-728
-]
-},
-"119": {
-"2249": [
-672,
-528
-]
-},
-"136": {
-"2403": [
-752,
-648
-]
-},
-"135": {
-"2398": [
-352,
-496
-]
-},
-"129": {
-"2322": [
-912,
-744
-]
-},
-"131": {
-"2357": [
-784,
-936
-],
-"2361": [
-688,
-856
-],
-"2362": [
-800,
-800
-],
-"2363": [
-992,
-768
-]
-},
-"132": {
-"2373": [
-624,
-1464
-],
-"2374": [
-576,
-1840
-]
-},
-"139": {
-"2420": [
-416,
-1856
-],
-"2421": [
-528,
-744
-]
-},
-"138": {
-"2412": [
-1616,
-1464
-]
-},
-"155": {
-"2615": [
-1552,
-1336
-]
-},
-"157": {
-"2746": [
-432,
-1736
-]
-},
-"159": {
-"2760": [
-1008,
-1128
-]
-}
-},
-"names": {
-"41": "Hidden Dragon Cave - Snake Demon Chamber",
-"46": "Hidden Dragon Cave - Central Hall",
-"47": "Hidden Dragon Cave - Back Chamber",
-"48": "White River Village - Forest Path",
-"49": "White River Village",
-"51": "White River Village - Fisherman Homes",
-"50": "White River Village - Rice Shop & Homes",
-"52": "White River Village - Doctor Han's Courtyard",
-"53": "White River Village - Doctor Han's Clinic",
-"54": "East White River - Crossroads",
-"56": "Jade Buddha Temple - Courtyard",
-"58": "Jade Buddha Temple - Main Hall",
-"61": "Blackwater Town",
-"62": "Blackwater Town - Abandoned Homes",
-"63": "Blackwater Town - Graveyard Path",
-"64": "Blackwater Town - Graveyard & Tomb Exterior",
-"60": "General's Tomb - 1F",
-"57": "Jade Buddha Temple - Forest Clearing",
-"65": "General's Tomb - 2F",
-"55": "Guiyin Mountain - Entrance Path",
-"59": "Blood Pool",
-"70": "Guiyin Mountain - Cave 1",
-"68": "Guiyin Mountain - Outer Path",
-"74": "Ghostshadow Mt. - Cave 3",
-"71": "Ghostshadow Mt. - Cave 1",
-"72": "Guiyin Mountain - Cave 2",
-"73": "Ghostshadow Mt. - Cave 2",
-"69": "Guiyin Altar - Outer Courtyard",
-"76": "Guiyin Altar - Main Hall",
-"1": "盛渔村·客栈客房与厨房",
-"3": "盛渔村·逍遥客栈大堂",
-"2": "盛渔村·李大娘卧室",
-"4": "盛渔村",
-"14": "仙灵岛·灵池",
-"16": "仙灵岛·山道草丛",
-"23": "苏州城",
-"67": "Guiyin Altar - Inner Sanctum",
-"77": "Guiyin Altar - Rear Chamber",
-"78": "Guiyin Mountain - Back Tunnel",
-"80": "Yangzhou Suburbs - Forest Path",
-"83": "Yangzhou Outskirts - Post Road",
-"79": "Yangzhou Outskirts - South Gate Bridge",
-"82": "Yangzhou - South Street",
-"84": "Yangzhou - North Street",
-"96": "Yangzhou - Shop Interior",
-"99": "Yangzhou - Residence",
-"95": "Yangzhou - Inn Kitchen",
-"93": "Yangzhou - Inn",
-"94": "Yangzhou - Inn Stairwell",
-"97": "Yangzhou - Inn 2F Rooms",
-"85": "Yangzhou - West City Wall",
-"98": "Yangzhou - Watchtower Interior",
-"87": "Yangzhou - Night Rooftops & Wall Maze",
-"86": "Yangzhou - East City Wall",
-"89": "Yangzhou - Ji Sanniang's Manor",
-"92": "Yangzhou - Ancient Well Passage & Vault",
-"90": "Yangzhou - Ji Sanniang's Manor (Secret Door)",
-"81": "Yangzhou - Magistrate Hall",
-"105": "Yangzhou - North Gate Stone Bridge",
-"113": "Toad Mountain - North Woods & Swan Pond",
-"102": "Toad Mountain - Path",
-"101": "Toad Valley",
-"103": "Toad Valley - Cave",
-"104": "Toad Mountain - Back Cave Passage",
-"106": "Wilderness Inn - Exterior",
-"110": "Wilderness Inn - Interior",
-"109": "Wilderness Inn - Exterior (Post-Battle)",
-"107": "Capital Suburbs - Mountain Road",
-"112": "Capital - South Ferry Street & Stage",
-"111": "Capital - Ferry & Water Immortal Temple",
-"100": "Capital - Main Street & Minister's Manor Gate",
-"114": "Minister's Manor - Front Courtyard",
-"118": "Minister's Manor - Main Hall",
-"115": "Minister's Manor - Inner Corridor",
-"116": "Minister's Manor - Back Cloister",
-"108": "Minister's Manor - Peony Garden",
-"122": "Minister's Manor - Liu Jinyuan's Parlor",
-"123": "Minister's Manor - Liu Jinyuan's Garden Corridor",
-"124": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
-"121": "Minister's Manor - Dining Hall",
-"137": "Capital - Homes & Shops",
-"127": "Capital - Inn & Pawnshop",
-"128": "Capital - Inn 2F Rooms",
-"130": "Capital - Yihong Pavilion",
-"117": "Black Spider Forest - Entrance",
-"125": "Minister's Manor - Jinyuan's Room (Event 1)",
-"119": "Minister's Manor - West Wing Storehouse",
-"136": "Capital - Residence",
-"135": "Capital - Blacksmith",
-"129": "Capital - Bathhouse",
-"131": "Capital - Yihong Pavilion Hall",
-"132": "Capital - Yihong Pavilion Room 1",
-"139": "Black Spider Forest",
-"138": "Black Spider Forest - Spider Demon Lair",
-"155": "Mount Shu - Mountain Gate & Snow Peak",
-"157": "Mount Shu - Front Hall Plaza",
-"159": "Mount Shu - Sword Sect Main Hall"
-},
-"notes": {
-"41": [
-"676 side and 677/boss/673 side are NOT joined inside; go via hall 765..766"
-],
-"47": [
-"769 behind door 768: use Stone Key #289 from (480,992)"
-],
-"48": [
-"map bug RePal#47: void/bamboo walkable"
-],
-"61": [
-"1204 -> s62 (1264,1304) house A (empty, tea table); 1203 -> s62 (912,1592) house B (bed behind shelves); chest 1215 (960,496) = Guide Bee (s22)"
-]
-}
+ "edges": {
+  "41:676": {
+   "to": 46,
+   "to_name": "Hidden Dragon Cave - Central Hall",
+   "x": 640,
+   "y": 1024
+  },
+  "46:766": {
+   "to": 41,
+   "to_name": "Hidden Dragon Cave - Snake Demon Chamber",
+   "x": 1152,
+   "y": 944
+  },
+  "41:673": {
+   "to": 47,
+   "to_name": "Hidden Dragon Cave - Back Chamber",
+   "x": 1280,
+   "y": 1328
+  },
+  "47:769": {
+   "to": 48,
+   "to_name": "White River Village - Forest Path",
+   "x": 448,
+   "y": 1664
+  },
+  "48:790": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 576,
+   "y": 1632
+  },
+  "49:808": {
+   "to": 51,
+   "to_name": "White River Village - Fisherman Homes",
+   "x": 1632,
+   "y": 448
+  },
+  "51:875": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 1312,
+   "y": 1424
+  },
+  "49:@1120,1280": {
+   "to": 51,
+   "to_name": "White River Village - Fisherman Homes",
+   "x": 832,
+   "y": 1664
+  },
+  "51:873": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 1088,
+   "y": 1264
+  },
+  "49:807": {
+   "to": 51,
+   "to_name": "White River Village - Fisherman Homes",
+   "x": 1600,
+   "y": 992
+  },
+  "51:874": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 832,
+   "y": 1408
+  },
+  "49:830": {
+   "to": 50,
+   "to_name": "White River Village - Rice Shop & Homes",
+   "x": 800,
+   "y": 912
+  },
+  "50:844": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 896,
+   "y": 848
+  },
+  "49:804": {
+   "to": 51,
+   "to_name": "White River Village - Fisherman Homes",
+   "x": 736,
+   "y": 448
+  },
+  "51:871": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 928,
+   "y": 1184
+  },
+  "49:809": {
+   "to": 51,
+   "to_name": "White River Village - Fisherman Homes",
+   "x": 1536,
+   "y": 1696
+  },
+  "51:876": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 1056,
+   "y": 1552
+  },
+  "49:803": {
+   "to": 52,
+   "to_name": "White River Village - Doctor Han's Courtyard",
+   "x": 416,
+   "y": 1264
+  },
+  "52:886": {
+   "to": 53,
+   "to_name": "White River Village - Doctor Han's Clinic",
+   "x": 1280,
+   "y": 880
+  },
+  "53:904": {
+   "to": 52,
+   "to_name": "White River Village - Doctor Han's Courtyard",
+   "x": 896,
+   "y": 832
+  },
+  "53:@1440,576": {
+   "to": 52,
+   "to_name": "White River Village - Doctor Han's Courtyard",
+   "x": 896,
+   "y": 896
+  },
+  "52:885": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 1600,
+   "y": 720
+  },
+  "49:801": {
+   "to": 48,
+   "to_name": "White River Village - Forest Path",
+   "x": 1760,
+   "y": 1520
+  },
+  "49:@832,560": {
+   "to": 54,
+   "to_name": "East White River - Crossroads",
+   "x": 1056,
+   "y": 1792
+  },
+  "54:927": {
+   "to": 56,
+   "to_name": "Jade Buddha Temple - Courtyard",
+   "x": 1472,
+   "y": 1824
+  },
+  "56:@1120,592": {
+   "to": 58,
+   "to_name": "Jade Buddha Temple - Main Hall",
+   "x": 1376,
+   "y": 1392
+  },
+  "57:945": {
+   "to": 54,
+   "to_name": "East White River - Crossroads",
+   "x": 416,
+   "y": 544
+  },
+  "54:925": {
+   "to": 61,
+   "to_name": "Blackwater Town",
+   "x": 1312,
+   "y": 1376
+  },
+  "61:1202": {
+   "to": 62,
+   "to_name": "Blackwater Town - Abandoned Homes",
+   "x": 960,
+   "y": 768
+  },
+  "62:1216": {
+   "to": 61,
+   "to_name": "Blackwater Town",
+   "x": 1248,
+   "y": 816
+  },
+  "61:1201": {
+   "to": 63,
+   "to_name": "Blackwater Town - Graveyard Path",
+   "x": 1824,
+   "y": 1888
+  },
+  "63:1231": {
+   "to": 64,
+   "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+   "x": 416,
+   "y": 1840
+  },
+  "64:1251": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 1344,
+   "y": 1520
+  },
+  "60:@1376,1496": {
+   "to": 64,
+   "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+   "x": 608,
+   "y": 240
+  },
+  "65:1288": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 1408,
+   "y": 992
+  },
+  "60:1127": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 1216,
+   "y": 1152
+  },
+  "60:@1360,1528": {
+   "to": 64,
+   "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+   "x": 608,
+   "y": 240
+  },
+  "60:@1344,1520": {
+   "to": 64,
+   "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+   "x": 608,
+   "y": 240
+  },
+  "60:1136": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 640,
+   "y": 1392
+  },
+  "65:1297": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 800,
+   "y": 1216
+  },
+  "65:1296": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 960,
+   "y": 1472
+  },
+  "60:1135": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 768,
+   "y": 1632
+  },
+  "60:1134": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 480,
+   "y": 1856
+  },
+  "65:1295": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 672,
+   "y": 1696
+  },
+  "60:1133": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 288,
+   "y": 1120
+  },
+  "64:1250": {
+   "to": 63,
+   "to_name": "Blackwater Town - Graveyard Path",
+   "x": 1568,
+   "y": 288
+  },
+  "63:1230": {
+   "to": 61,
+   "to_name": "Blackwater Town",
+   "x": 192,
+   "y": 464
+  },
+  "61:1200": {
+   "to": 54,
+   "to_name": "East White River - Crossroads",
+   "x": 1376,
+   "y": 320
+  },
+  "54:924": {
+   "to": 49,
+   "to_name": "White River Village",
+   "x": 704,
+   "y": 496
+  },
+  "49:802": {
+   "to": 54,
+   "to_name": "East White River - Crossroads",
+   "x": 1056,
+   "y": 1792
+  },
+  "62:1218": {
+   "to": 61,
+   "to_name": "Blackwater Town",
+   "x": 480,
+   "y": 528
+  },
+  "62:1217": {
+   "to": 61,
+   "to_name": "Blackwater Town",
+   "x": 928,
+   "y": 672
+  },
+  "54:926": {
+   "to": 55,
+   "to_name": "Guiyin Mountain - Entrance Path",
+   "x": 1728,
+   "y": 1488
+  },
+  "55:933": {
+   "to": 54,
+   "to_name": "East White River - Crossroads",
+   "x": 256,
+   "y": 1264
+  },
+  "54:@512,1392": {
+   "to": 53,
+   "to_name": "White River Village - Doctor Han's Clinic",
+   "x": 1184,
+   "y": 832
+  },
+  "65:1294": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 448,
+   "y": 944
+  },
+  "60:1128": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 1376,
+   "y": 896
+  },
+  "65:1293": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 576,
+   "y": 672
+  },
+  "65:1290": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 1792,
+   "y": 624
+  },
+  "60:1132": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 384,
+   "y": 832
+  },
+  "65:1292": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 1344,
+   "y": 256
+  },
+  "65:1291": {
+   "to": 60,
+   "to_name": "General's Tomb - 1F",
+   "x": 1632,
+   "y": 352
+  },
+  "60:1131": {
+   "to": 65,
+   "to_name": "General's Tomb - 2F",
+   "x": 1152,
+   "y": 416
+  },
+  "59:@832,128": {
+   "to": 64,
+   "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+   "x": 608,
+   "y": 240
+  },
+  "60:@1296,1544": {
+   "to": 64,
+   "to_name": "Blackwater Town - Graveyard & Tomb Exterior",
+   "x": 608,
+   "y": 240
+  },
+  "55:934": {
+   "to": 70,
+   "to_name": "Guiyin Mountain - Cave 1",
+   "x": 1632,
+   "y": 720
+  },
+  "68:@1792,1776": {
+   "to": 70,
+   "to_name": "Guiyin Mountain - Cave 1",
+   "x": 1536,
+   "y": 992
+  },
+  "70:1455": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1696,
+   "y": 1728
+  },
+  "70:@1296,888": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1696,
+   "y": 1728
+  },
+  "74:@512,1536": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1376,
+   "y": 928
+  },
+  "74:1489": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1376,
+   "y": 928
+  },
+  "68:1434": {
+   "to": 71,
+   "to_name": "Ghostshadow Mt. - Cave 1",
+   "x": 1120,
+   "y": 1056
+  },
+  "71:1464": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1408,
+   "y": 1168
+  },
+  "68:@1760,1760": {
+   "to": 70,
+   "to_name": "Guiyin Mountain - Cave 1",
+   "x": 1536,
+   "y": 992
+  },
+  "70:@1200,408": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1696,
+   "y": 1728
+  },
+  "68:1436": {
+   "to": 72,
+   "to_name": "Guiyin Mountain - Cave 2",
+   "x": 1568,
+   "y": 1712
+  },
+  "72:1474": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 992,
+   "y": 672
+  },
+  "68:1437": {
+   "to": 72,
+   "to_name": "Guiyin Mountain - Cave 2",
+   "x": 320,
+   "y": 1296
+  },
+  "72:1473": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1696,
+   "y": 1232
+  },
+  "71:1465": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 1440,
+   "y": 592
+  },
+  "68:1435": {
+   "to": 71,
+   "to_name": "Ghostshadow Mt. - Cave 1",
+   "x": 1696,
+   "y": 1104
+  },
+  "68:1440": {
+   "to": 74,
+   "to_name": "Ghostshadow Mt. - Cave 3",
+   "x": 608,
+   "y": 1584
+  },
+  "68:1438": {
+   "to": 73,
+   "to_name": "Ghostshadow Mt. - Cave 2",
+   "x": 1152,
+   "y": 1184
+  },
+  "74:@480,1184": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 896,
+   "y": 896,
+   "note": "s74 SW exit -> s68 lower ground by tree hole 1441 (s43 goalwalk; exit id not logged, position approx)"
+  },
+  "68:1441": {
+   "to": 74,
+   "to_name": "Ghostshadow Mt. - Cave 3",
+   "x": 480,
+   "y": 1184,
+   "note": "tree hole 1441 -> s74 SW exit area (reverse of the s43 link; arrival approx, not walked)"
+  },
+  "73:@far": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 352,
+   "y": 816,
+   "note": "s73 Cave 2 far (NW) exit -> s68 far west by tree 1439 (s43 goalwalk; exit id/position not logged)"
+  },
+  "68:1439": {
+   "to": 73,
+   "to_name": "Ghostshadow Mt. - Cave 2",
+   "x": 0,
+   "y": 0,
+   "note": "tree 1439 -> s73 far exit (reverse, not walked; arrival unknown)"
+  },
+  "68:@352,816>69": {
+   "to": 69,
+   "to_name": "Guiyin Altar - Outer Courtyard",
+   "x": 544,
+   "y": 1840,
+   "note": "s68 far west grass path NE -> s69 courtyard (s43 goalwalk, walked)"
+  },
+  "69:1446": {
+   "to": 68,
+   "to_name": "Guiyin Mountain - Outer Path",
+   "x": 352,
+   "y": 816,
+   "note": "s69 courtyard exit 1446 (496,1880) = way back to s68 far west (approx)"
+  },
+  "69:1448": {
+   "to": 76,
+   "to_name": "Guiyin Altar - Main Hall",
+   "x": 768,
+   "y": 1776,
+   "note": "s69 courtyard exit 1448 (1232,712) -> s76 Main Hall entrance (s43 walked; id seen s44)"
+  },
+  "76:@1072,1856": {
+   "to": 69,
+   "to_name": "Guiyin Altar - Outer Courtyard",
+   "x": 1344,
+   "y": 848,
+   "note": "s76 Main Hall south-east lane exit (~(1072,1856), cf.py sw from (1152,1808)) -> s69 by exit 1447 (s44, walked)"
+  },
+  "69:1447": {
+   "to": 76,
+   "to_name": "Guiyin Altar - Main Hall",
+   "x": 1072,
+   "y": 1840,
+   "note": "s69 exit 1447 (1424,808) -> probably the Main Hall south-east lane (reverse of the s44 link, GUESS, not walked)"
+  },
+  "76:1502": {
+   "to": 69,
+   "to_name": "Guiyin Altar - Outer Courtyard",
+   "x": 1232,
+   "y": 736,
+   "note": "Main Hall entrance exit 1502 (720,1800) -> s69 courtyard (approx)"
+  },
+  "1:@1264,344": {
+   "to": 3,
+   "to_name": "盛渔村·逍遥客栈大堂",
+   "x": 1568,
+   "y": 1504
+  },
+  "3:47": {
+   "to": 2,
+   "to_name": "盛渔村·李大娘卧室",
+   "x": 1216,
+   "y": 752
+  },
+  "2:33": {
+   "to": 3,
+   "to_name": "盛渔村·逍遥客栈大堂",
+   "x": 1280,
+   "y": 1456
+  },
+  "3:46": {
+   "to": 1,
+   "to_name": "盛渔村·客栈客房与厨房",
+   "x": 544,
+   "y": 784
+  },
+  "1:1": {
+   "to": 3,
+   "to_name": "盛渔村·逍遥客栈大堂",
+   "x": 1440,
+   "y": 1536
+  },
+  "1:19": {
+   "to": 3,
+   "to_name": "盛渔村·逍遥客栈大堂",
+   "x": 1024,
+   "y": 1488
+  },
+  "3:53": {
+   "to": 1,
+   "to_name": "盛渔村·客栈客房与厨房",
+   "x": 448,
+   "y": 368
+  },
+  "1:18": {
+   "to": 3,
+   "to_name": "盛渔村·逍遥客栈大堂",
+   "x": 1248,
+   "y": 1344
+  },
+  "3:52": {
+   "to": 1,
+   "to_name": "盛渔村·客栈客房与厨房",
+   "x": 1248,
+   "y": 1104
+  },
+  "1:@1312,1072": {
+   "to": 3,
+   "to_name": "盛渔村·逍遥客栈大堂",
+   "x": 1408,
+   "y": 1424
+  },
+  "3:@1088,1520": {
+   "to": 1,
+   "to_name": "盛渔村·客栈客房与厨房",
+   "x": 640,
+   "y": 1264
+  },
+  "3:@1136,1624": {
+   "to": 4,
+   "to_name": "盛渔村",
+   "x": 1248,
+   "y": 896
+  },
+  "80:1582": {
+   "to": 83,
+   "to_name": "Yangzhou Outskirts - Post Road",
+   "x": 224,
+   "y": 848
+  },
+  "83:1646": {
+   "to": 80,
+   "to_name": "Yangzhou Suburbs - Forest Path",
+   "x": 1600,
+   "y": 1200
+  },
+  "80:@1648,1192": {
+   "to": 83,
+   "to_name": "Yangzhou Outskirts - Post Road",
+   "x": 224,
+   "y": 848
+  },
+  "80:@1600,1200": {
+   "to": 83,
+   "to_name": "Yangzhou Outskirts - Post Road",
+   "x": 224,
+   "y": 848
+  },
+  "83:1647": {
+   "to": 79,
+   "to_name": "Yangzhou Outskirts - South Gate Bridge",
+   "x": 416,
+   "y": 1456
+  },
+  "82:1621": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 192,
+   "y": 368
+  },
+  "96:1846": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 320,
+   "y": 384
+  },
+  "84:1656": {
+   "to": 99,
+   "to_name": "Yangzhou - Residence",
+   "x": 544,
+   "y": 464
+  },
+  "99:1870": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 640,
+   "y": 448
+  },
+  "84:1649": {
+   "to": 82,
+   "to_name": "Yangzhou - South Street",
+   "x": 1696,
+   "y": 400
+  },
+  "82:1625": {
+   "to": 96,
+   "to_name": "Yangzhou - Shop Interior",
+   "x": 1440,
+   "y": 672
+  },
+  "82:1627": {
+   "to": 95,
+   "to_name": "Yangzhou - Inn Kitchen",
+   "x": 544,
+   "y": 704
+  },
+  "95:1839": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 1216,
+   "y": 848
+  },
+  "94:1837": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 576,
+   "y": 704
+  },
+  "93:1802": {
+   "to": 95,
+   "to_name": "Yangzhou - Inn Kitchen",
+   "x": 640,
+   "y": 560
+  },
+  "95:1838": {
+   "to": 82,
+   "to_name": "Yangzhou - South Street",
+   "x": 832,
+   "y": 608
+  },
+  "82:1623": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 800,
+   "y": 896
+  },
+  "93:1799": {
+   "to": 82,
+   "to_name": "Yangzhou - South Street",
+   "x": 704,
+   "y": 544
+  },
+  "82:@528,504": {
+   "to": 94,
+   "to_name": "Yangzhou - Inn Stairwell",
+   "x": 480,
+   "y": 496
+  },
+  "94:1836": {
+   "to": 82,
+   "to_name": "Yangzhou - South Street",
+   "x": 576,
+   "y": 480
+  },
+  "82:1624": {
+   "to": 96,
+   "to_name": "Yangzhou - Shop Interior",
+   "x": 672,
+   "y": 656
+  },
+  "96:1845": {
+   "to": 82,
+   "to_name": "Yangzhou - South Street",
+   "x": 992,
+   "y": 1152
+  },
+  "84:1651": {
+   "to": 96,
+   "to_name": "Yangzhou - Shop Interior",
+   "x": 1216,
+   "y": 992
+  },
+  "93:1804": {
+   "to": 97,
+   "to_name": "Yangzhou - Inn 2F Rooms",
+   "x": 1344,
+   "y": 432
+  },
+  "93:1803": {
+   "to": 97,
+   "to_name": "Yangzhou - Inn 2F Rooms",
+   "x": 384,
+   "y": 496
+  },
+  "97:1856": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 1024,
+   "y": 640
+  },
+  "97:1857": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 864,
+   "y": 560
+  },
+  "93:1800": {
+   "to": 85,
+   "to_name": "Yangzhou - West City Wall",
+   "x": 896,
+   "y": 352
+  },
+  "85:1694": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 736,
+   "y": 496
+  },
+  "93:1805": {
+   "to": 97,
+   "to_name": "Yangzhou - Inn 2F Rooms",
+   "x": 320,
+   "y": 1264
+  },
+  "93:1801": {
+   "to": 94,
+   "to_name": "Yangzhou - Inn Stairwell",
+   "x": 640,
+   "y": 480
+  },
+  "97:1855": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 1184,
+   "y": 720
+  },
+  "98:1866": {
+   "to": 87,
+   "to_name": "Yangzhou - Night Rooftops & Wall Maze",
+   "x": 320,
+   "y": 1680
+  },
+  "85:1695": {
+   "to": 98,
+   "to_name": "Yangzhou - Watchtower Interior",
+   "x": 576,
+   "y": 560
+  },
+  "98:1864": {
+   "to": 87,
+   "to_name": "Yangzhou - Night Rooftops & Wall Maze",
+   "x": 320,
+   "y": 1680
+  },
+  "87:1712": {
+   "to": 98,
+   "to_name": "Yangzhou - Watchtower Interior",
+   "x": 1408,
+   "y": 480
+  },
+  "98:1867": {
+   "to": 85,
+   "to_name": "Yangzhou - West City Wall",
+   "x": 1280,
+   "y": 224
+  },
+  "98:1865": {
+   "to": 85,
+   "to_name": "Yangzhou - West City Wall",
+   "x": 1280,
+   "y": 224
+  },
+  "87:1711": {
+   "to": 98,
+   "to_name": "Yangzhou - Watchtower Interior",
+   "x": 448,
+   "y": 496
+  },
+  "85:1697": {
+   "to": 98,
+   "to_name": "Yangzhou - Watchtower Interior",
+   "x": 416,
+   "y": 1088
+  },
+  "98:1869": {
+   "to": 86,
+   "to_name": "Yangzhou - East City Wall",
+   "x": 352,
+   "y": 224
+  },
+  "86:1701": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 1632,
+   "y": 704
+  },
+  "84:1655": {
+   "to": 86,
+   "to_name": "Yangzhou - East City Wall",
+   "x": 1520,
+   "y": 648
+  },
+  "97:@1392,392": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 1024,
+   "y": 640
+  },
+  "82:1626": {
+   "to": 96,
+   "to_name": "Yangzhou - Shop Interior",
+   "x": 544,
+   "y": 1072
+  },
+  "96:@608,1040": {
+   "to": 82,
+   "to_name": "Yangzhou - South Street",
+   "x": 992,
+   "y": 1152
+  },
+  "84:1657": {
+   "to": 99,
+   "to_name": "Yangzhou - Residence",
+   "x": 1216,
+   "y": 384
+  },
+  "99:1871": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 736,
+   "y": 480
+  },
+  "84:1654": {
+   "to": 89,
+   "to_name": "Yangzhou - Ji Sanniang's Manor",
+   "x": 800,
+   "y": 1216
+  },
+  "89:1724": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 1088,
+   "y": 464
+  },
+  "82:1628": {
+   "to": 94,
+   "to_name": "Yangzhou - Inn Stairwell",
+   "x": 480,
+   "y": 496
+  },
+  "94:@576,448": {
+   "to": 93,
+   "to_name": "Yangzhou - Inn",
+   "x": 576,
+   "y": 704
+  },
+  "98:1868": {
+   "to": 86,
+   "to_name": "Yangzhou - East City Wall",
+   "x": 352,
+   "y": 224
+  },
+  "84:@528,296": {
+   "to": 92,
+   "to_name": "Yangzhou - Ancient Well Passage & Vault",
+   "x": 512,
+   "y": 304
+  },
+  "90:1739": {
+   "to": 92,
+   "to_name": "Yangzhou - Ancient Well Passage & Vault",
+   "x": 512,
+   "y": 1360
+  },
+  "81:1593": {
+   "to": 84,
+   "to_name": "Yangzhou - North Street",
+   "x": 512,
+   "y": 928
+  },
+  "84:1658": {
+   "to": 105,
+   "to_name": "Yangzhou - North Gate Stone Bridge",
+   "x": 224,
+   "y": 1072
+  },
+  "105:2042": {
+   "to": 113,
+   "to_name": "Toad Mountain - North Woods & Swan Pond",
+   "x": 480,
+   "y": 1856
+  },
+  "113:2188": {
+   "to": 105,
+   "to_name": "Yangzhou - North Gate Stone Bridge",
+   "x": 960,
+   "y": 176
+  },
+  "105:2043": {
+   "to": 113,
+   "to_name": "Toad Mountain - North Woods & Swan Pond",
+   "x": 1632,
+   "y": 1888
+  },
+  "105:2040": {
+   "to": 102,
+   "to_name": "Toad Mountain - Path",
+   "x": 576,
+   "y": 1376
+  },
+  "101:1919": {
+   "to": 103,
+   "to_name": "Toad Valley - Cave",
+   "x": 544,
+   "y": 1808
+  },
+  "103:1980": {
+   "to": 101,
+   "to_name": "Toad Valley",
+   "x": 864,
+   "y": 912
+  },
+  "103:1982": {
+   "to": 104,
+   "to_name": "Toad Mountain - Back Cave Passage",
+   "x": 1504,
+   "y": 1696
+  },
+  "104:2002": {
+   "to": 103,
+   "to_name": "Toad Valley - Cave",
+   "x": 832,
+   "y": 784
+  },
+  "103:1981": {
+   "to": 104,
+   "to_name": "Toad Mountain - Back Cave Passage",
+   "x": 1344,
+   "y": 1760
+  },
+  "104:2003": {
+   "to": 106,
+   "to_name": "Wilderness Inn - Exterior",
+   "x": 1664,
+   "y": 512
+  },
+  "106:2046": {
+   "to": 110,
+   "to_name": "Wilderness Inn - Interior",
+   "x": 960,
+   "y": 704
+  },
+  "110:2131": {
+   "to": 109,
+   "to_name": "Wilderness Inn - Exterior (Post-Battle)",
+   "x": 896,
+   "y": 1056
+  },
+  "109:2111": {
+   "to": 107,
+   "to_name": "Capital Suburbs - Mountain Road",
+   "x": 1728,
+   "y": 1744
+  },
+  "107:2067": {
+   "to": 112,
+   "to_name": "Capital - South Ferry Street & Stage",
+   "x": 1216,
+   "y": 1728
+  },
+  "112:2162": {
+   "to": 111,
+   "to_name": "Capital - Ferry & Water Immortal Temple",
+   "x": 384,
+   "y": 1344
+  },
+  "114:2198": {
+   "to": 118,
+   "to_name": "Minister's Manor - Main Hall",
+   "x": 1088,
+   "y": 640
+  },
+  "115:2210": {
+   "to": 116,
+   "to_name": "Minister's Manor - Back Cloister",
+   "x": 1728,
+   "y": 1776
+  },
+  "116:2224": {
+   "to": 108,
+   "to_name": "Minister's Manor - Peony Garden",
+   "x": 608,
+   "y": 1856
+  },
+  "108:2072": {
+   "to": 122,
+   "to_name": "Minister's Manor - Liu Jinyuan's Parlor",
+   "x": 800,
+   "y": 656
+  },
+  "122:2278": {
+   "to": 123,
+   "to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+   "x": 736,
+   "y": 448
+  },
+  "123:2280": {
+   "to": 124,
+   "to_name": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
+   "x": 800,
+   "y": 704
+  },
+  "124:2281": {
+   "to": 123,
+   "to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+   "x": 352,
+   "y": 624
+  },
+  "123:2279": {
+   "to": 122,
+   "to_name": "Minister's Manor - Liu Jinyuan's Parlor",
+   "x": 608,
+   "y": 544
+  },
+  "122:2275": {
+   "to": 108,
+   "to_name": "Minister's Manor - Peony Garden",
+   "x": 864,
+   "y": 1104
+  },
+  "121:2271": {
+   "to": 118,
+   "to_name": "Minister's Manor - Main Hall",
+   "x": 832,
+   "y": 448
+  },
+  "118:2238": {
+   "to": 114,
+   "to_name": "Minister's Manor - Front Courtyard",
+   "x": 1280,
+   "y": 1056
+  },
+  "114:2199": {
+   "to": 100,
+   "to_name": "Capital - Main Street & Minister's Manor Gate",
+   "x": 416,
+   "y": 304
+  },
+  "100:1896": {
+   "to": 137,
+   "to_name": "Capital - Homes & Shops",
+   "x": 608,
+   "y": 576
+  },
+  "137:2407": {
+   "to": 100,
+   "to_name": "Capital - Main Street & Minister's Manor Gate",
+   "x": 704,
+   "y": 464
+  },
+  "100:1886": {
+   "to": 127,
+   "to_name": "Capital - Inn & Pawnshop",
+   "x": 736,
+   "y": 672
+  },
+  "127:2298": {
+   "to": 128,
+   "to_name": "Capital - Inn 2F Rooms",
+   "x": 704,
+   "y": 1296
+  },
+  "128:2307": {
+   "to": 127,
+   "to_name": "Capital - Inn & Pawnshop",
+   "x": 672,
+   "y": 560
+  },
+  "127:2297": {
+   "to": 100,
+   "to_name": "Capital - Main Street & Minister's Manor Gate",
+   "x": 928,
+   "y": 592
+  },
+  "130:2336": {
+   "to": 100,
+   "to_name": "Capital - Main Street & Minister's Manor Gate",
+   "x": 960,
+   "y": 1024
+  },
+  "100:1885": {
+   "to": 114,
+   "to_name": "Minister's Manor - Front Courtyard",
+   "x": 1568,
+   "y": 1216
+  },
+  "117:@336,1784": {
+   "to": 114,
+   "to_name": "Minister's Manor - Front Courtyard",
+   "x": 1232,
+   "y": 1048
+  },
+  "117:2228": {
+   "to": 108,
+   "to_name": "Minister's Manor - Peony Garden",
+   "x": 1088,
+   "y": 1072
+  },
+  "124:@896,560": {
+   "to": 125,
+   "to_name": "Minister's Manor - Jinyuan's Room (Event 1)",
+   "x": 864,
+   "y": 576
+  },
+  "125:2289": {
+   "to": 123,
+   "to_name": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+   "x": 352,
+   "y": 624
+  },
+  "108:2071": {
+   "to": 117,
+   "to_name": "Black Spider Forest - Entrance",
+   "x": 256,
+   "y": 1872
+  },
+  "108:2073": {
+   "to": 116,
+   "to_name": "Minister's Manor - Back Cloister",
+   "x": 672,
+   "y": 1456
+  },
+  "116:2225": {
+   "to": 115,
+   "to_name": "Minister's Manor - Inner Corridor",
+   "x": 256,
+   "y": 768
+  },
+  "115:2211": {
+   "to": 118,
+   "to_name": "Minister's Manor - Main Hall",
+   "x": 704,
+   "y": 512
+  },
+  "129:2322": {
+   "to": 100,
+   "to_name": "Capital - Main Street & Minister's Manor Gate",
+   "x": 1184,
+   "y": 1440
+  },
+  "100:1894": {
+   "to": 129,
+   "to_name": "Capital - Bathhouse",
+   "x": 960,
+   "y": 720
+  },
+  "118:2239": {
+   "to": 121,
+   "to_name": "Minister's Manor - Dining Hall",
+   "x": 544,
+   "y": 672
+  },
+  "100:@992,1024": {
+   "to": 130,
+   "to_name": "Capital - Yihong Pavilion",
+   "x": 736,
+   "y": 1104
+  },
+  "130:2337": {
+   "to": 131,
+   "to_name": "Capital - Yihong Pavilion Hall",
+   "x": 816,
+   "y": 920
+  },
+  "131:2361": {
+   "to": 132,
+   "to_name": "Capital - Yihong Pavilion Room 1",
+   "x": 576,
+   "y": 1440
+  },
+  "132:2373": {
+   "to": 131,
+   "to_name": "Capital - Yihong Pavilion Hall",
+   "x": 704,
+   "y": 864
+  },
+  "131:2362": {
+   "to": 132,
+   "to_name": "Capital - Yihong Pavilion Room 1",
+   "x": 512,
+   "y": 1808
+  },
+  "132:2374": {
+   "to": 131,
+   "to_name": "Capital - Yihong Pavilion Hall",
+   "x": 832,
+   "y": 816
+  },
+  "123:@800,416": {
+   "to": 122,
+   "to_name": "Minister's Manor - Liu Jinyuan's Parlor",
+   "x": 608,
+   "y": 544
+  },
+  "118:2237": {
+   "to": 119,
+   "to_name": "Minister's Manor - West Wing Storehouse",
+   "x": 704,
+   "y": 512
+  },
+  "119:2249": {
+   "to": 118,
+   "to_name": "Minister's Manor - Main Hall",
+   "x": 992,
+   "y": 400
+  },
+  "118:2236": {
+   "to": 115,
+   "to_name": "Minister's Manor - Inner Corridor",
+   "x": 1024,
+   "y": 928
+  },
+  "159:2761": {
+   "to": 160,
+   "to_name": "Mount Shu - Alchemy Chamber & Wing",
+   "x": 608,
+   "y": 784
+  },
+  "159:2760": {
+   "to": 160,
+   "to_name": "Mount Shu - Alchemy Chamber & Wing",
+   "x": 640,
+   "y": 1520
+  },
+  "160:2781": {
+   "to": 159,
+   "to_name": "Mount Shu - Sword Sect Main Hall",
+   "x": 960,
+   "y": 1152
+  },
+  "160:2780": {
+   "to": 159,
+   "to_name": "Mount Shu - Sword Sect Main Hall",
+   "x": 896,
+   "y": 1152
+  },
+  "159:2758": {
+   "to": 157,
+   "to_name": "Mount Shu - Front Hall Plaza",
+   "x": 1184,
+   "y": 1312
+  },
+  "157:@1152,1344": {
+   "to": 159,
+   "to_name": "Mount Shu - Sword Sect Main Hall",
+   "x": 608,
+   "y": 1488
+  },
+  "159:@752,1448": {
+   "to": 157,
+   "to_name": "Mount Shu - Front Hall Plaza",
+   "x": 1184,
+   "y": 1312
+  },
+  "157:@1184,1312": {
+   "to": 159,
+   "to_name": "Mount Shu - Sword Sect Main Hall",
+   "x": 608,
+   "y": 1488
+  },
+  "159:@608,1488": {
+   "to": 157,
+   "to_name": "Mount Shu - Front Hall Plaza",
+   "x": 1184,
+   "y": 1312
+  },
+  "157:@1232,1336": {
+   "to": 159,
+   "to_name": "Mount Shu - Sword Sect Main Hall",
+   "x": 608,
+   "y": 1488
+  },
+  "159:@1120,1200": {
+   "to": 158,
+   "to_name": "Mount Shu - Forbidden Back Mountain Path",
+   "x": 640,
+   "y": 1536
+  },
+  "158:@752,1512": {
+   "to": 159,
+   "to_name": "Mount Shu - Sword Sect Main Hall",
+   "x": 1216,
+   "y": 1152
+  }
+ },
+ "exits": {
+  "41": {
+   "676": [
+    1376,
+    864
+   ],
+   "677": [
+    1200,
+    968
+   ],
+   "673": [
+    768,
+    672
+   ]
+  },
+  "46": {
+   "765": [
+    704,
+    1056
+   ],
+   "766": [
+    176,
+    1112
+   ]
+  },
+  "47": {
+   "769": [
+    448,
+    976
+   ],
+   "770": [
+    1344,
+    1360
+   ]
+  },
+  "48": {
+   "790": [
+    1824,
+    1504
+   ]
+  },
+  "49": {
+   "801": [
+    528,
+    1656
+   ],
+   "807": [
+    800,
+    1392
+   ],
+   "809": [
+    1024,
+    1536
+   ],
+   "806": [
+    1072,
+    1256
+   ],
+   "808": [
+    1280,
+    1408
+   ],
+   "804": [
+    896,
+    1168
+   ],
+   "830": [
+    928,
+    832
+   ],
+   "803": [
+    1632,
+    704
+   ],
+   "802": [
+    672,
+    480
+   ],
+   "805": [
+    624,
+    1304
+   ]
+  },
+  "51": {
+   "875": [
+    1680,
+    472
+   ],
+   "873": [
+    864,
+    1680
+   ],
+   "874": [
+    1648,
+    1016
+   ],
+   "871": [
+    800,
+    480
+   ],
+   "876": [
+    1568,
+    1712
+   ]
+  },
+  "50": {
+   "844": [
+    768,
+    944
+   ]
+  },
+  "52": {
+   "885": [
+    384,
+    1280
+   ],
+   "886": [
+    864,
+    816
+   ]
+  },
+  "53": {
+   "904": [
+    1312,
+    896
+   ]
+  },
+  "60": {
+   "1135": [
+    928,
+    1488
+   ],
+   "1127": [
+    1376,
+    1008
+   ],
+   "1136": [
+    784,
+    1240
+   ],
+   "1134": [
+    640,
+    1712
+   ],
+   "1133": [
+    432,
+    968
+   ],
+   "1137": [
+    1152,
+    896
+   ],
+   "1128": [
+    1536,
+    752
+   ],
+   "1132": [
+    544,
+    688
+   ],
+   "1129": [
+    1776,
+    648
+   ],
+   "1131": [
+    1312,
+    272
+   ],
+   "1130": [
+    1616,
+    376
+   ]
+  },
+  "64": {
+   "1251": [
+    560,
+    264
+   ],
+   "1250": [
+    352,
+    1872
+   ]
+  },
+  "65": {
+   "1288": [
+    1264,
+    1144
+   ],
+   "1297": [
+    672,
+    1376
+   ],
+   "1296": [
+    816,
+    1624
+   ],
+   "1295": [
+    528,
+    1848
+   ],
+   "1294": [
+    320,
+    1104
+   ],
+   "1298": [
+    1040,
+    1032
+   ],
+   "1289": [
+    1424,
+    888
+   ],
+   "1293": [
+    432,
+    824
+   ],
+   "1290": [
+    1664,
+    784
+   ],
+   "1292": [
+    1200,
+    408
+   ],
+   "1291": [
+    1504,
+    512
+   ]
+  },
+  "63": {
+   "1231": [
+    1600,
+    272
+   ],
+   "1230": [
+    1872,
+    1912
+   ]
+  },
+  "61": {
+   "1201": [
+    160,
+    448
+   ],
+   "1204": [
+    528,
+    520
+   ],
+   "1203": [
+    912,
+    664
+   ],
+   "1200": [
+    1280,
+    1392
+   ],
+   "1202": [
+    1280,
+    800
+   ]
+  },
+  "54": {
+   "925": [
+    1488,
+    248
+   ],
+   "924": [
+    1104,
+    1816
+   ],
+   "926": [
+    192,
+    1296
+   ]
+  },
+  "62": {
+   "1218": [
+    1216,
+    1328
+   ],
+   "1217": [
+    960,
+    1616
+   ]
+  },
+  "55": {
+   "933": [
+    1808,
+    1464
+   ],
+   "934": [
+    192,
+    1504
+   ]
+  },
+  "70": {
+   "1456": [
+    1680,
+    744
+   ],
+   "1455": [
+    1584,
+    1032
+   ]
+  },
+  "68": {
+   "1433": [
+    1648,
+    1704
+   ],
+   "1436": [
+    1664,
+    1216
+   ],
+   "1434": [
+    1360,
+    1144
+   ],
+   "1440": [
+    1328,
+    904
+   ],
+   "1437": [
+    944,
+    648
+   ],
+   "1441": [
+    848,
+    872
+   ],
+   "1435": [
+    1392,
+    568
+   ],
+   "1438": [
+    576,
+    1056
+   ],
+   "1439": [
+    320,
+    800
+   ]
+  },
+  "74": {
+   "1489": [
+    672,
+    1616
+   ]
+  },
+  "71": {
+   "1464": [
+    1168,
+    1080
+   ],
+   "1465": [
+    1744,
+    1128
+   ]
+  },
+  "72": {
+   "1473": [
+    1616,
+    1736
+   ],
+   "1474": [
+    384,
+    1328
+   ]
+  },
+  "73": {
+   "1482": [
+    1216,
+    1216
+   ]
+  },
+  "69": {
+   "1446": [
+    496,
+    1880
+   ],
+   "1447": [
+    1424,
+    808
+   ]
+  },
+  "76": {
+   "1502": [
+    720,
+    1800
+   ]
+  },
+  "1": {
+   "4": [
+    1152,
+    384
+   ],
+   "1": [
+    512,
+    800
+   ],
+   "3": [
+    720,
+    664
+   ],
+   "2": [
+    672,
+    624
+   ],
+   "19": [
+    688,
+    1288
+   ],
+   "18": [
+    416,
+    400
+   ],
+   "13": [
+    1200,
+    1128
+   ]
+  },
+  "3": {
+   "51": [
+    1616,
+    1480
+   ],
+   "46": [
+    1472,
+    1520
+   ],
+   "52": [
+    1456,
+    1400
+   ],
+   "50": [
+    1328,
+    1448
+   ],
+   "47": [
+    1248,
+    1456
+   ],
+   "53": [
+    1296,
+    1320
+   ],
+   "48": [
+    1168,
+    1368
+   ],
+   "45": [
+    976,
+    1704
+   ],
+   "54": [
+    992,
+    1472
+   ]
+  },
+  "2": {
+   "33": [
+    1184,
+    784
+   ]
+  },
+  "4": {
+   "95": [
+    1296,
+    872
+   ]
+  },
+  "14": {
+   "202": [
+    240,
+    856
+   ]
+  },
+  "16": {
+   "230": [
+    352,
+    1696
+   ]
+  },
+  "23": {
+   "460": [
+    800,
+    1120
+   ],
+   "455": [
+    768,
+    896
+   ]
+  },
+  "67": {
+   "1411": [
+    880,
+    1736
+   ]
+  },
+  "77": {
+   "1562": [
+    1184,
+    880
+   ]
+  },
+  "78": {
+   "1571": [
+    368,
+    1080
+   ],
+   "1572": [
+    1104,
+    1320
+   ]
+  },
+  "80": {
+   "1581": [
+    256,
+    432
+   ],
+   "1582": [
+    1728,
+    1136
+   ]
+  },
+  "83": {
+   "1646": [
+    176,
+    872
+   ],
+   "1647": [
+    1760,
+    720
+   ]
+  },
+  "79": {
+   "1573": [
+    352,
+    1488
+   ]
+  },
+  "82": {
+   "1621": [
+    1744,
+    424
+   ],
+   "1625": [
+    1136,
+    728
+   ],
+   "1627": [
+    880,
+    584
+   ],
+   "1623": [
+    768,
+    512
+   ],
+   "1628": [
+    624,
+    456
+   ],
+   "1624": [
+    784,
+    904
+   ],
+   "1626": [
+    1040,
+    1128
+   ]
+  },
+  "84": {
+   "1649": [
+    176,
+    360
+   ],
+   "1651": [
+    368,
+    360
+   ],
+   "1656": [
+    608,
+    432
+   ],
+   "1657": [
+    784,
+    456
+   ],
+   "1655": [
+    1568,
+    704
+   ],
+   "1654": [
+    1152,
+    432
+   ],
+   "1658": [
+    1824,
+    384
+   ]
+  },
+  "96": {
+   "1846": [
+    1184,
+    1024
+   ],
+   "1844": [
+    1504,
+    704
+   ],
+   "1843": [
+    720,
+    680
+   ],
+   "1845": [
+    496,
+    1096
+   ]
+  },
+  "99": {
+   "1870": [
+    592,
+    488
+   ],
+   "1871": [
+    1184,
+    416
+   ]
+  },
+  "95": {
+   "1838": [
+    496,
+    728
+   ],
+   "1839": [
+    608,
+    544
+   ]
+  },
+  "93": {
+   "1802": [
+    1264,
+    872
+   ],
+   "1803": [
+    1248,
+    704
+   ],
+   "1804": [
+    1072,
+    616
+   ],
+   "1801": [
+    560,
+    696
+   ],
+   "1799": [
+    768,
+    928
+   ],
+   "1806": [
+    496,
+    728
+   ],
+   "1807": [
+    416,
+    656
+   ],
+   "1800": [
+    768,
+    464
+   ],
+   "1805": [
+    896,
+    528
+   ]
+  },
+  "94": {
+   "1837": [
+    704,
+    512
+   ],
+   "1836": [
+    432,
+    520
+   ]
+  },
+  "97": {
+   "1856": [
+    1296,
+    456
+   ],
+   "1855": [
+    352,
+    528
+   ],
+   "1857": [
+    288,
+    1280
+   ]
+  },
+  "85": {
+   "1694": [
+    880,
+    376
+   ],
+   "1697": [
+    1840,
+    296
+   ],
+   "1695": [
+    416,
+    128
+   ],
+   "1696": [
+    1344,
+    208
+   ]
+  },
+  "98": {
+   "1866": [
+    624,
+    584
+   ],
+   "1864": [
+    400,
+    472
+   ],
+   "1865": [
+    1456,
+    456
+   ],
+   "1867": [
+    1248,
+    560
+   ],
+   "1868": [
+    384,
+    1120
+   ],
+   "1869": [
+    592,
+    1016
+   ]
+  },
+  "87": {
+   "1711": [
+    400,
+    1704
+   ],
+   "1712": [
+    1360,
+    1784
+   ]
+  },
+  "86": {
+   "1700": [
+    320,
+    240
+   ],
+   "1701": [
+    1568,
+    656
+   ]
+  },
+  "89": {
+   "1724": [
+    768,
+    1248
+   ]
+  },
+  "92": {
+   "1764": [
+    1536,
+    1168
+   ],
+   "1765": [
+    512,
+    1712
+   ]
+  },
+  "90": {
+   "1739": [
+    960,
+    1008
+   ]
+  },
+  "81": {
+   "1593": [
+    848,
+    1336
+   ]
+  },
+  "105": {
+   "2041": [
+    160,
+    1104
+   ],
+   "2042": [
+    192,
+    400
+   ],
+   "2043": [
+    1024,
+    144
+   ],
+   "2040": [
+    1840,
+    680
+   ]
+  },
+  "113": {
+   "2187": [
+    544,
+    1904
+   ],
+   "2188": [
+    1584,
+    1912
+   ]
+  },
+  "102": {
+   "1955": [
+    480,
+    1344
+   ]
+  },
+  "101": {
+   "1918": [
+    1856,
+    1776
+   ],
+   "1919": [
+    928,
+    864
+   ]
+  },
+  "103": {
+   "1980": [
+    480,
+    1840
+   ],
+   "1982": [
+    800,
+    768
+   ],
+   "1981": [
+    688,
+    824
+   ]
+  },
+  "104": {
+   "2002": [
+    1552,
+    1720
+   ],
+   "2001": [
+    1408,
+    1792
+   ],
+   "2003": [
+    256,
+    416
+   ]
+  },
+  "106": {
+   "2044": [
+    1728,
+    496
+   ],
+   "2046": [
+    864,
+    1040
+   ]
+  },
+  "110": {
+   "2131": [
+    1024,
+    736
+   ]
+  },
+  "109": {
+   "2113": [
+    864,
+    1040
+   ],
+   "2111": [
+    320,
+    1008
+   ]
+  },
+  "107": {
+   "2066": [
+    1792,
+    1776
+   ],
+   "2068": [
+    768,
+    960
+   ],
+   "2069": [
+    784,
+    920
+   ],
+   "2067": [
+    992,
+    816
+   ]
+  },
+  "112": {
+   "2165": [
+    1264,
+    1704
+   ],
+   "2164": [
+    1296,
+    1752
+   ],
+   "2163": [
+    1088,
+    1792
+   ],
+   "2162": [
+    352,
+    1344
+   ]
+  },
+  "111": {
+   "2160": [
+    448,
+    1392
+   ]
+  },
+  "100": {
+   "1885": [
+    368,
+    264
+   ],
+   "1896": [
+    736,
+    432
+   ],
+   "1886": [
+    1008,
+    568
+   ],
+   "1898": [
+    1264,
+    1192
+   ],
+   "1897": [
+    1440,
+    816
+   ],
+   "1894": [
+    1248,
+    1424
+   ]
+  },
+  "114": {
+   "2199": [
+    1648,
+    1256
+   ],
+   "2198": [
+    1248,
+    1040
+   ]
+  },
+  "115": {
+   "2211": [
+    1072,
+    952
+   ],
+   "2210": [
+    192,
+    736
+   ]
+  },
+  "116": {
+   "2225": [
+    1808,
+    1800
+   ],
+   "2224": [
+    608,
+    1424
+   ]
+  },
+  "108": {
+   "2073": [
+    672,
+    1888
+   ],
+   "2072": [
+    816,
+    1080
+   ],
+   "2071": [
+    1168,
+    1048
+   ]
+  },
+  "122": {
+   "2275": [
+    848,
+    680
+   ],
+   "2278": [
+    656,
+    536
+   ],
+   "2276": [
+    832,
+    512
+   ],
+   "2277": [
+    1392,
+    552
+   ]
+  },
+  "123": {
+   "2279": [
+    704,
+    464
+   ],
+   "2280": [
+    320,
+    608
+   ]
+  },
+  "124": {
+   "2281": [
+    848,
+    728
+   ]
+  },
+  "121": {
+   "2271": [
+    592,
+    696
+   ]
+  },
+  "118": {
+   "2239": [
+    800,
+    432
+   ],
+   "2236": [
+    672,
+    496
+   ],
+   "2237": [
+    1024,
+    384
+   ],
+   "2238": [
+    1152,
+    672
+   ]
+  },
+  "137": {
+   "2407": [
+    560,
+    600
+   ]
+  },
+  "127": {
+   "2297": [
+    704,
+    704
+   ],
+   "2298": [
+    720,
+    552
+   ]
+  },
+  "128": {
+   "2307": [
+    688,
+    1320
+   ]
+  },
+  "130": {
+   "2336": [
+    688,
+    1128
+   ],
+   "2337": [
+    736,
+    1008
+   ]
+  },
+  "117": {
+   "2227": [
+    576,
+    1664
+   ],
+   "2228": [
+    160,
+    1920
+   ]
+  },
+  "125": {
+   "2289": [
+    848,
+    728
+   ]
+  },
+  "119": {
+   "2249": [
+    672,
+    528
+   ]
+  },
+  "136": {
+   "2403": [
+    752,
+    648
+   ]
+  },
+  "135": {
+   "2398": [
+    352,
+    496
+   ]
+  },
+  "129": {
+   "2322": [
+    912,
+    744
+   ]
+  },
+  "131": {
+   "2357": [
+    784,
+    936
+   ],
+   "2361": [
+    688,
+    856
+   ],
+   "2362": [
+    800,
+    800
+   ],
+   "2363": [
+    992,
+    768
+   ]
+  },
+  "132": {
+   "2373": [
+    624,
+    1464
+   ],
+   "2374": [
+    576,
+    1840
+   ]
+  },
+  "139": {
+   "2420": [
+    416,
+    1856
+   ],
+   "2421": [
+    528,
+    744
+   ]
+  },
+  "138": {
+   "2412": [
+    1616,
+    1464
+   ]
+  },
+  "155": {
+   "2615": [
+    1552,
+    1336
+   ]
+  },
+  "157": {
+   "2746": [
+    432,
+    1736
+   ],
+   "2747": [
+    1296,
+    1256
+   ]
+  },
+  "159": {
+   "2760": [
+    1008,
+    1128
+   ],
+   "2761": [
+    848,
+    1128
+   ],
+   "2758": [
+    512,
+    1536
+   ],
+   "2759": [
+    1280,
+    1120
+   ]
+  },
+  "160": {
+   "2780": [
+    656,
+    808
+   ],
+   "2781": [
+    608,
+    1552
+   ]
+  },
+  "158": {
+   "2750": [
+    592,
+    1576
+   ],
+   "2751": [
+    1024,
+    1344
+   ]
+  },
+  "161": {
+   "2793": [
+    400,
+    1768
+   ]
+  }
+ },
+ "names": {
+  "41": "Hidden Dragon Cave - Snake Demon Chamber",
+  "46": "Hidden Dragon Cave - Central Hall",
+  "47": "Hidden Dragon Cave - Back Chamber",
+  "48": "White River Village - Forest Path",
+  "49": "White River Village",
+  "51": "White River Village - Fisherman Homes",
+  "50": "White River Village - Rice Shop & Homes",
+  "52": "White River Village - Doctor Han's Courtyard",
+  "53": "White River Village - Doctor Han's Clinic",
+  "54": "East White River - Crossroads",
+  "56": "Jade Buddha Temple - Courtyard",
+  "58": "Jade Buddha Temple - Main Hall",
+  "61": "Blackwater Town",
+  "62": "Blackwater Town - Abandoned Homes",
+  "63": "Blackwater Town - Graveyard Path",
+  "64": "Blackwater Town - Graveyard & Tomb Exterior",
+  "60": "General's Tomb - 1F",
+  "57": "Jade Buddha Temple - Forest Clearing",
+  "65": "General's Tomb - 2F",
+  "55": "Guiyin Mountain - Entrance Path",
+  "59": "Blood Pool",
+  "70": "Guiyin Mountain - Cave 1",
+  "68": "Guiyin Mountain - Outer Path",
+  "74": "Ghostshadow Mt. - Cave 3",
+  "71": "Ghostshadow Mt. - Cave 1",
+  "72": "Guiyin Mountain - Cave 2",
+  "73": "Ghostshadow Mt. - Cave 2",
+  "69": "Guiyin Altar - Outer Courtyard",
+  "76": "Guiyin Altar - Main Hall",
+  "1": "盛渔村·客栈客房与厨房",
+  "3": "盛渔村·逍遥客栈大堂",
+  "2": "盛渔村·李大娘卧室",
+  "4": "盛渔村",
+  "14": "仙灵岛·灵池",
+  "16": "仙灵岛·山道草丛",
+  "23": "苏州城",
+  "67": "Guiyin Altar - Inner Sanctum",
+  "77": "Guiyin Altar - Rear Chamber",
+  "78": "Guiyin Mountain - Back Tunnel",
+  "80": "Yangzhou Suburbs - Forest Path",
+  "83": "Yangzhou Outskirts - Post Road",
+  "79": "Yangzhou Outskirts - South Gate Bridge",
+  "82": "Yangzhou - South Street",
+  "84": "Yangzhou - North Street",
+  "96": "Yangzhou - Shop Interior",
+  "99": "Yangzhou - Residence",
+  "95": "Yangzhou - Inn Kitchen",
+  "93": "Yangzhou - Inn",
+  "94": "Yangzhou - Inn Stairwell",
+  "97": "Yangzhou - Inn 2F Rooms",
+  "85": "Yangzhou - West City Wall",
+  "98": "Yangzhou - Watchtower Interior",
+  "87": "Yangzhou - Night Rooftops & Wall Maze",
+  "86": "Yangzhou - East City Wall",
+  "89": "Yangzhou - Ji Sanniang's Manor",
+  "92": "Yangzhou - Ancient Well Passage & Vault",
+  "90": "Yangzhou - Ji Sanniang's Manor (Secret Door)",
+  "81": "Yangzhou - Magistrate Hall",
+  "105": "Yangzhou - North Gate Stone Bridge",
+  "113": "Toad Mountain - North Woods & Swan Pond",
+  "102": "Toad Mountain - Path",
+  "101": "Toad Valley",
+  "103": "Toad Valley - Cave",
+  "104": "Toad Mountain - Back Cave Passage",
+  "106": "Wilderness Inn - Exterior",
+  "110": "Wilderness Inn - Interior",
+  "109": "Wilderness Inn - Exterior (Post-Battle)",
+  "107": "Capital Suburbs - Mountain Road",
+  "112": "Capital - South Ferry Street & Stage",
+  "111": "Capital - Ferry & Water Immortal Temple",
+  "100": "Capital - Main Street & Minister's Manor Gate",
+  "114": "Minister's Manor - Front Courtyard",
+  "118": "Minister's Manor - Main Hall",
+  "115": "Minister's Manor - Inner Corridor",
+  "116": "Minister's Manor - Back Cloister",
+  "108": "Minister's Manor - Peony Garden",
+  "122": "Minister's Manor - Liu Jinyuan's Parlor",
+  "123": "Minister's Manor - Liu Jinyuan's Garden Corridor",
+  "124": "Minister's Manor - Liu Jinyuan & Caiyi's Chamber",
+  "121": "Minister's Manor - Dining Hall",
+  "137": "Capital - Homes & Shops",
+  "127": "Capital - Inn & Pawnshop",
+  "128": "Capital - Inn 2F Rooms",
+  "130": "Capital - Yihong Pavilion",
+  "117": "Black Spider Forest - Entrance",
+  "125": "Minister's Manor - Jinyuan's Room (Event 1)",
+  "119": "Minister's Manor - West Wing Storehouse",
+  "136": "Capital - Residence",
+  "135": "Capital - Blacksmith",
+  "129": "Capital - Bathhouse",
+  "131": "Capital - Yihong Pavilion Hall",
+  "132": "Capital - Yihong Pavilion Room 1",
+  "139": "Black Spider Forest",
+  "138": "Black Spider Forest - Spider Demon Lair",
+  "155": "Mount Shu - Mountain Gate & Snow Peak",
+  "157": "Mount Shu - Front Hall Plaza",
+  "159": "Mount Shu - Sword Sect Main Hall",
+  "160": "Mount Shu - Alchemy Chamber & Wing",
+  "158": "Mount Shu - Forbidden Back Mountain Path",
+  "161": "Demon Lock Tower - Chain Bridge 1"
+ },
+ "notes": {
+  "41": [
+   "676 side and 677/boss/673 side are NOT joined inside; go via hall 765..766"
+  ],
+  "47": [
+   "769 behind door 768: use Stone Key #289 from (480,992)"
+  ],
+  "48": [
+   "map bug RePal#47: void/bamboo walkable"
+  ],
+  "61": [
+   "1204 -> s62 (1264,1304) house A (empty, tea table); 1203 -> s62 (912,1592) house B (bed behind shelves); chest 1215 (960,496) = Guide Bee (s22)"
+  ]
+ }
 }

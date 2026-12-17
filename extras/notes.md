@@ -1036,3 +1036,10 @@
   Immortal: "Back to Mount Shu for secluded training." / "He's my eldest senior brother!" (Sword Saint Dugu, t189128) -> "Close your eyes. I'm casting the spell!" (t189137)
 - s155 Mount Shu - Mountain Gate & Snow Peak (t189201): "that's our sect's Immortal Flight" (t189339). Yueru: "If you become a Taoist, I'll shave your head bald first!" (t189487). Immortal: "don't call me Master in front of my senior brother" (t189637). Shot s73_mount_shu.png (蜀山 stele).
 - s157 Front Hall Plaza (arrive (576,1664), exit 2746 back sw) -> (dfs, single steps) s159 Sword Sect Main Hall. Sword Saint offers discipleship; Li: "I'm a worldly man, and my heart isn't free of mortal desires." (s159 t191025); Immortal: "you've still got a pile of sweethearts to sort out, right?" (t191043). Talk to Sword Saint: "When did I ever save a young girl?" (t191059) -- so who took Ling'er? (lines before t190841 not captured; replay).
+
+## Session 74 (headless, fast)
+- s160 t194753-194799: Li finds Jade Buddha Pearl with Blue-Robe Disciple (string 2782); Little Shitou: "I heard the old man say he was going to lock my mistress in the Demon Lock Tower." "Anyone locked in the Demon Lock Tower never comes out alive!"
+- s159 t223764-224044: Li argues with Sword Saint ("Evil demons belong in the Demon Lock Tower."); Li: "I didn't come here for a lecture! Let Ling'er out right now!!" Sword Saint: "no one who entered that tower has ever come back alive."
+- s158 t224378-224384: Drunken Sword Immortal teaches Wine God Incantation (nine uses in a lifetime), Drunken Moonstep, Cloud-Step; gives Thunder Spirit Pearl, talismans, 2 Rice Wine. Yueru t224514: "Your business is my business."
+- s161 Chain Bridge 1: dead-end ledge at (1120,528) (shot s74_bridge.png). New enemies: Drunken Arhat, General Ha, Thunder Imp, Greataxe Warrior, Gold-Hammer Warrior.
+- Slip: used `goto 2760` once (6 steps) in s159 for the alchemy exit; exit-adjacent walk-in cells (e.g. plaza (1152,1344)) also trigger scene changes.
