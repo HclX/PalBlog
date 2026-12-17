@@ -1317,6 +1317,78 @@
 "to_name": "Minister's Manor - Inner Corridor",
 "x": 1024,
 "y": 928
+},
+"159:2761": {
+"to": 160,
+"to_name": "Mount Shu - Alchemy Chamber & Wing",
+"x": 608,
+"y": 784
+},
+"159:2760": {
+"to": 160,
+"to_name": "Mount Shu - Alchemy Chamber & Wing",
+"x": 640,
+"y": 1520
+},
+"160:2781": {
+"to": 159,
+"to_name": "Mount Shu - Sword Sect Main Hall",
+"x": 960,
+"y": 1152
+},
+"160:2780": {
+"to": 159,
+"to_name": "Mount Shu - Sword Sect Main Hall",
+"x": 896,
+"y": 1152
+},
+"159:2758": {
+"to": 157,
+"to_name": "Mount Shu - Front Hall Plaza",
+"x": 1184,
+"y": 1312
+},
+"157:@1152,1344": {
+"to": 159,
+"to_name": "Mount Shu - Sword Sect Main Hall",
+"x": 608,
+"y": 1488
+},
+"159:@752,1448": {
+"to": 157,
+"to_name": "Mount Shu - Front Hall Plaza",
+"x": 1184,
+"y": 1312
+},
+"157:@1184,1312": {
+"to": 159,
+"to_name": "Mount Shu - Sword Sect Main Hall",
+"x": 608,
+"y": 1488
+},
+"159:@608,1488": {
+"to": 157,
+"to_name": "Mount Shu - Front Hall Plaza",
+"x": 1184,
+"y": 1312
+},
+"157:@1232,1336": {
+"to": 159,
+"to_name": "Mount Shu - Sword Sect Main Hall",
+"x": 608,
+"y": 1488
+},
+"159:@1120,1200": {
+"to": 158,
+"to_name": "Mount Shu - Forbidden Back Mountain Path",
+"x": 640,
+"y": 1536
+},
+"158:@752,1512": {
+"to": 159,
+"to_name": "Mount Shu - Sword Sect Main Hall",
+"x": 1216,
+"y": 1152
 }
 },
 "exits": {
@@ -2489,6 +2561,56 @@
 528,
 744
 ]
+},
+"159": {
+"2760": [
+1008,
+1128
+],
+"2761": [
+848,
+1128
+],
+"2758": [
+512,
+1536
+],
+"2759": [
+1280,
+1120
+]
+},
+"160": {
+"2780": [
+656,
+808
+],
+"2781": [
+608,
+1552
+]
+},
+"157": {
+"2747": [
+1296,
+1256
+]
+},
+"158": {
+"2750": [
+592,
+1576
+],
+"2751": [
+1024,
+1344
+]
+},
+"161": {
+"2793": [
+400,
+1768
+]
 }
 },
 "names": {
@@ -2584,7 +2706,12 @@
 "129": "Capital - Bathhouse",
 "131": "Capital - Yihong Pavilion Hall",
 "132": "Capital - Yihong Pavilion Room 1",
-"139": "Black Spider Forest"
+"139": "Black Spider Forest",
+"159": "Mount Shu - Sword Sect Main Hall",
+"160": "Mount Shu - Alchemy Chamber & Wing",
+"157": "Mount Shu - Front Hall Plaza",
+"158": "Mount Shu - Forbidden Back Mountain Path",
+"161": "Demon Lock Tower - Chain Bridge 1"
 },
 "notes": {
 "41": [

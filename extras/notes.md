@@ -1023,3 +1023,23 @@
 
 ## s72 (2026-12-16)
 - s139 Black Spider Forest: long diagonal path; trash = Small Spider, Rainbow Spider, Giant Flea, Sapling Fiend. Chests: Wasp Nest, Soul-Binding Silk, Serenity Incense (one empty). Boss cutscene s139 t182038-182084: "Yueru, look out!" / Black Spider: "Chk-chk! Trespassers die!" -> Black Spider Fiend (enemy 99, no flee). Stopped at battle start (ch3_s72b.repal).
+
+## Session 73 (2026-12-16, headless, fast) -- two spiders, Caiyi's sacrifice, Mount Shu
+- FIGHT Black Spider Fiend (enemy 99, s139, no flee): WON 1st try, 14 rounds. Open Vajra (Yueru) + Celestial Battle Qi 311 (Li). His pattern: Five Thunders on both (~62 Yueru / ~41-62 Li under Vajra) most rounds, sometimes a 2-hit melee with poison (Yueru poisoned once, Calamus). Our dmg: Yueru melee 79 (crit 237), Li under 311 255-269 (crit 501-521). Total dealt 2758 = his HP (exact, he died on it). Log: tools/maps/duo_s73.jsonl.
+- s139 after fight: walk nw/ne -> exit -> s138 "Black Spider Forest - Spider Demon Lair" (1536,1424). nw path -> cutscene (t183554):
+  Poison Lady: "Did you really think your Hundred-Flower Immortal Brew could undo the Soul-Binding Silk I put in this man?!" (s138 t183620)
+  Caiyi: "I... I'm willing... to trade my life... for his." (s138 t183629) / Spider Demon: "This time you came willingly, so I'll eat you first." (t183680) / Both in Unison: "Stop!!" (t183720) / Yueru: "Don't you dare touch a hair on my sister-in-law's head!" (t183773)
+- FIGHT Six-Legged Spider (enemy 38, no flee): Raging Thunder every round, ~155 each, sometimes 310 on Li (2 hits). Li fell twice (Meng Po x2), Li's MP ran 362 -> 2; Yueru wasted turns attacking (duo.py bug, fixed). At T40 both under 60 HP, then "Booming Voice Above: Vile beast! Harm no one!" (t185632): the Drunken Sword Immortal ends it (猜测: scripted, at HP threshold or turn count). Dealt 6964. Log: maps/duo_s73_six.jsonl.
+- GAP: lines t185632-186040 (the Immortal kills the spider) were not captured (tail cut). Read them from ch3_s73.repal.
+- s140 (t186059-189137): Caiyi gives her thousand-year cultivation for Jinyuan; Immortal: "Even if you throw away a thousand years of cultivation like this, it will only buy him ten more years of life." (s140 t186341); Caiyi: "Please... never let my husband know about this." (t186394). Flashback s141: Jinyuan saves a butterfly from a web ("Don't be afraid! I'll save you." t187387). s143: wedding/medicine scene.
+  Immortal (t189035): "The world has heartless people, yet a demon holds such deep love." Yueru (t189063): "Brother Li... if someday the same thing happened to me, would you... would you sacrifice yourself to save me?" Li: "Tsk! Don't say such unlucky things!" ... Li: "And what part of you is like a girl?" Yueru: "You! You ungrateful jerk!" (t189081)
+  Immortal: "Back to Mount Shu for secluded training." / "He's my eldest senior brother!" (Sword Saint Dugu, t189128) -> "Close your eyes. I'm casting the spell!" (t189137)
+- s155 Mount Shu - Mountain Gate & Snow Peak (t189201): "that's our sect's Immortal Flight" (t189339). Yueru: "If you become a Taoist, I'll shave your head bald first!" (t189487). Immortal: "don't call me Master in front of my senior brother" (t189637). Shot s73_mount_shu.png (蜀山 stele).
+- s157 Front Hall Plaza (arrive (576,1664), exit 2746 back sw) -> (dfs, single steps) s159 Sword Sect Main Hall. Sword Saint offers discipleship; Li: "I'm a worldly man, and my heart isn't free of mortal desires." (s159 t191025); Immortal: "you've still got a pile of sweethearts to sort out, right?" (t191043). Talk to Sword Saint: "When did I ever save a young girl?" (t191059) -- so who took Ling'er? (lines before t190841 not captured; replay).
+
+## Session 74 (headless, fast)
+- s160 t194753-194799: Li finds Jade Buddha Pearl with Blue-Robe Disciple (string 2782); Little Shitou: "I heard the old man say he was going to lock my mistress in the Demon Lock Tower." "Anyone locked in the Demon Lock Tower never comes out alive!"
+- s159 t223764-224044: Li argues with Sword Saint ("Evil demons belong in the Demon Lock Tower."); Li: "I didn't come here for a lecture! Let Ling'er out right now!!" Sword Saint: "no one who entered that tower has ever come back alive."
+- s158 t224378-224384: Drunken Sword Immortal teaches Wine God Incantation (nine uses in a lifetime), Drunken Moonstep, Cloud-Step; gives Thunder Spirit Pearl, talismans, 2 Rice Wine. Yueru t224514: "Your business is my business."
+- s161 Chain Bridge 1: dead-end ledge at (1120,528) (shot s74_bridge.png). New enemies: Drunken Arhat, General Ha, Thunder Imp, Greataxe Warrior, Gold-Hammer Warrior.
+- Slip: used `goto 2760` once (6 steps) in s159 for the alchemy exit; exit-adjacent walk-in cells (e.g. plaza (1152,1344)) also trigger scene changes.
