@@ -1061,3 +1061,8 @@
 
 ## Session 79 (PLAYER-S79)
 - 老邢's hint: the Taiji Array hall (s146) has story, deal with a character there. Entry to s165 1F from s146 is one-way: dfs TRYALL at the arrival finds no exit; Earth Spirit Pearl #267 in the tower says "No effect.". Need a load of s77_a/s76_c to revisit s146.
+
+## Session 80 (PLAYER-S80)
+- Used the approved load (老邢 OK): replay ch3_s79_end.repal exported, then loaded agent_play_ch3_s77_a.json (s146 after the Hellwarden dialog). `events` in s146 is EMPTY (the king 2481 is gone), `talk 2481` does nothing.
+- dfs TRYALL BOX x700..1330 (step 2): only 77 cells; the west/terrace part of the hall is small and has no events. From (1328,424) `ne 3` -> (1376,400), `se 3` -> (1424,424): a big EAST region of s146 opens (walk ne9/se8/sw10 there), where dfs printed never-seen event 2479 @(1552,376) (maybe a character). The s165 exit fires near (1376,448); a dfs with BOX x0=1392 still walked into it (exits fire from neighbour cells, and no exit shows in s146 events). Back in s165 (1376,288), no way back without a load.
+- LESSON: in s146 keep dfs BOX away from x 1344..1400, y 420..480; walk east manually from (1376,400) with `se`/`ne` single steps.
