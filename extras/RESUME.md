@@ -46,6 +46,13 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 80 state (2026-12-16, headless, fast, RePal v0.6.13) -- USED THE ONE LOAD, DFS WALKED BACK INTO THE ONE-WAY s165 EXIT; NEED 2nd LOAD (NEED_LAOXING)
+- Game RUNNING on 9999 (HEADLESS), s165 1F (1376,288). Save `agent_play_ch3_s80_a.json`, replay ch3_s80.repal (15739 ticks), ch3_s79_end.repal. Li L28 460/610 427/433, Yueru L27 594/623 339/342 (the s77_a state; s78 items/levels were lost with the load: chests of s165 are closed again).
+- Done (已验证): loaded `agent_play_ch3_s77_a.json` (approved). s146 `events` empty, king gone, `talk 2481` nothing. West/terrace part of the hall (x700..1330) = 77 cells, no events. East region: from seen cell (1328,424) `ne 3` -> (1376,400), `se 3` -> (1424,424) is a big open area of s146 with never-seen event 2479 @(1552,376) (a character? 猜测). The s165 exit sits near (1376,448) and fires from neighbour cells; dfs with BOX x0=1392 still stepped into it.
+- NEXT: need a 2nd load of `agent_play_ch3_s77_a.json`. Then: from (1232,520) seenwalk/steps to (1328,424), `ne 3`, `se 3`, then walk EAST by single steps (se/ne, check `look -e` after each, stay away from x1344..1400,y420..480), reach event 2479, talk with dlgrec to file. Do NOT run dfs near the exit.
+- Supplies: Li 75%/99%, Yueru 95%/99%; items as in the S77 save (Vajra x15, Holy Spirit x3, Guanyin x2, etc.).
+- Standing instructions: as S79/S78 blocks (goto disabled, no loads without OK, dlgrec to file, relative names, replay-export + NEED_LAOXING before boss, healing<5 stop, headless fast, wrap ~120k, branch off FRESH origin/main, scrub, PR, 已验证/猜测).
+
 ## Session 79 state (2026-12-16, headless, fast) -- 1F ENTRY IS ONE-WAY; CANNOT REACH s146 WITHOUT A LOAD (NEED_LAOXING)
 - Game RUNNING on 9999 (HEADLESS), s165 1F (1440,288) (arrival cell). Li L29 628/631, Yueru L28 636/640. Save `agent_play_ch3_s79_a.json` (same place). No replay this session (no story beat).
 - Done (已验证): seenwalk back to arrival (1440,288), single steps nw/ne/sw/se around it, re-ran dfs TRYALL BOX 1280,200,1520,420 from there: no scene change, no exit back to s146. `use 267` (Earth Spirit Pearl, 'Escapes dungeons') -> "No effect." in the tower. So s146 is unreachable without a load.
