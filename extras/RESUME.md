@@ -46,6 +46,14 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 79 state (2026-12-16, headless, fast) -- 1F ENTRY IS ONE-WAY; CANNOT REACH s146 WITHOUT A LOAD (NEED_LAOXING)
+- Game RUNNING on 9999 (HEADLESS), s165 1F (1440,288) (arrival cell). Li L29 628/631, Yueru L28 636/640. Save `agent_play_ch3_s79_a.json` (same place). No replay this session (no story beat).
+- Done (已验证): seenwalk back to arrival (1440,288), single steps nw/ne/sw/se around it, re-ran dfs TRYALL BOX 1280,200,1520,420 from there: no scene change, no exit back to s146. `use 267` (Earth Spirit Pearl, 'Escapes dungeons') -> "No effect." in the tower. So s146 is unreachable without a load.
+- 老邢's hint (his memory): the Taiji Array hall (s146) has story; deal with some character there to move on. Not yet done.
+- Load candidate: `agent_play_ch3_s77_a.json` (s146 right after the Hellwarden dialog) or `agent_play_ch3_s76_c.json` (s146 just before it). Ask 老邢 OK for ONE load.
+- Supplies: Li 99%/100%, Yueru 99%/100%; items unchanged from S78.
+- Standing instructions: as S78 block (goto disabled, no loads without OK, dlgrec to file, relative names, replay-export + NEED_LAOXING before boss, healing<5 stop, headless fast, wrap ~120k, branch off fresh origin/main, scrub, PR, 已验证/猜测).
+
 ## Session 78 state (2026-12-16, headless, fast, RePal v0.6.13) -- DEMON LOCK TOWER 1F: FULL SWEEP DONE, STILL NO STAIRS (NEED IDEAS)
 - Game RUNNING on 9999 (HEADLESS, AI profile), explore, s165 1F (1520,712). Li L29 611/631 449/449, Yueru L28 616/639 355/355. Save `agent_play_ch3_s78_f1.json`, replay ch3_s78.repal.gz (402753 ticks). Launch if gone: S74 line with `--save .../agent_play_ch3_s78_f1.json`.
 - Done (已验证): equipment compared: Heartguard Mirror/Warrior Cloak are WORSE than Bodhi Kasaya (Li) and Rainbow Feather Cloak (Yueru: mirror DEF+2 but AGI-18 LUK-18); Jade Buddha Pearl #274 cannot be equipped by Li or Yueru (probably Ling'er's). Ate 2 Sarira Relic (Li Max MP +6) and Trial Fruit (Max MAG +3, Li). New chests: 2856 Trial Fruit, 2855 Taoist Master Talisman (= Celestial Talisman #66, now x5). 2854 and 2855 report "An empty chest..." when searched again.

@@ -1058,3 +1058,6 @@
 
 ## Session 78 (s165 Demon Lock Tower 1F)
 - Equipment: mirror/cloak no upgrade; Pearl #274 unequippable by Li/Yueru. Sarira x2, Trial Fruit used. Chests 2855 (Taoist Master Talisman), 2856 (Trial Fruit). Full dfs TRYALL done, no stairs; search-probe at ~350 wall cells found nothing (tick 402753 at stop).
+
+## Session 79 (PLAYER-S79)
+- 老邢's hint: the Taiji Array hall (s146) has story, deal with a character there. Entry to s165 1F from s146 is one-way: dfs TRYALL at the arrival finds no exit; Earth Spirit Pearl #267 in the tower says "No effect.". Need a load of s77_a/s76_c to revisit s146.
