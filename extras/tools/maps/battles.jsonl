@@ -7239,3 +7239,107 @@
 {"t": 1797481702, "en": ["Boar-Head Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
 {"t": 1797481702, "en": ["Boar-Head Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1797481702, "en": ["Boar-Head Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482005, "en": ["Piggyback Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482005, "en": ["Piggyback Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482005, "en": ["Piggyback Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482005, "en": ["Piggyback Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482007, "en": ["Weird Old Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482007, "en": ["Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482008, "en": ["Weird Old Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482008, "en": ["Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand", "Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand", "Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand", "Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482076, "en": ["Giant Hand", "Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482091, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482091, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482091, "en": ["Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482091, "en": ["Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482091, "en": ["Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482091, "en": ["Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482145, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482145, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482145, "en": ["Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797482145, "en": ["Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797482146, "en": ["Haunted Broom"], "who": 0, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482146, "en": ["Haunted Broom"], "who": 1, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482197, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482197, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482197, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482197, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482300, "en": ["Chubby Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482300, "en": ["Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482300, "en": ["Chubby Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482300, "en": ["Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482301, "en": ["Fox Spirit", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Giant Hand"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Giant Hand"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Giant Hand", "Haunted Broom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Giant Hand", "Haunted Broom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Haunted Broom"], "who": 0, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482345, "en": ["Giant Hand", "Haunted Broom"], "who": 1, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482345, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482346, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482386, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482386, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482431, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482431, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482431, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482431, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482431, "en": ["Giant Hand", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482431, "en": ["Giant Hand", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482468, "en": ["Conjoined Fiend", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482468, "en": ["Conjoined Fiend", "Conjoined Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482468, "en": ["Conjoined Fiend", "Conjoined Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482468, "en": ["Conjoined Fiend", "Conjoined Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482733, "en": ["Piggyback Fiend", "Piggyback Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482733, "en": ["Piggyback Fiend", "Piggyback Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482733, "en": ["Piggyback Fiend", "Piggyback Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482733, "en": ["Piggyback Fiend", "Piggyback Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482733, "en": ["Piggyback Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482733, "en": ["Piggyback Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482736, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482736, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482736, "en": ["Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797482736, "en": ["Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797482736, "en": ["Haunted Broom"], "who": 0, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482736, "en": ["Haunted Broom"], "who": 1, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482810, "en": ["Chubby Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482810, "en": ["Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482810, "en": ["Chubby Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482810, "en": ["Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482856, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482856, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482856, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482856, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482856, "en": ["Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482856, "en": ["Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482868, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482868, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482868, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482868, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482868, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482868, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797482868, "en": ["Haunted Broom", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482868, "en": ["Haunted Broom", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797482868, "en": ["Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 3", "log": [], "err": null}
+{"t": 1797482868, "en": ["Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 3", "log": [], "err": null}
