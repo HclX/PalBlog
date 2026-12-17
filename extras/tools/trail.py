@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # trail.py <goto args...> [--max S]: send one engine `goto`, then poll `look` every 0.15 s and print every
 # position the party passes, as single-step directions (ne/nw/se/sw runs). Stops on a battle, a scene change,
 # or 2 s without moving; wall-clock cap --max (default 90 s). Output path -> trail_last.json.

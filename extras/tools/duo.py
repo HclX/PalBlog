@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # duo.py [act ...]: two-hero boss driver with a per-turn log (s73, Black Spider Fiend). Generalizes duel.py (Li solo) to the
 # Yueru+Li party: plays the given actions first, then POLICY; presses `next` on barks; logs every feed event to
 # maps/duo_<LOGTAG>.jsonl and prints one line per action. 100 s cap per call (rerun to continue). Stops when the battle ends.

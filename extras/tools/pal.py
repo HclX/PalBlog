@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 """RePal socket client. Usage: pal.py [-e] [-f] [-m] cmd1 cmd2 ...
  -e  print events of final state   -f full json   -m minimap
 Compact by default: dialog lines, errors, and final status line."""

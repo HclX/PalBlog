@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # flee.py: try to run from the current battle. Each turn sends `flee`; stops on explore/dialog/choice. 60 s cap.
 # Why: with no MP and no herbs, a zombie pack wiped the party (s19); the retry is only worth taking if we run.
 import json, socket, time, sys

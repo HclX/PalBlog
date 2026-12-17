@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # bt.py "cmd" ...: hand-played battle turns. Sends each raw command, then prints a one-line battle state
 # (whose turn, hero HP/MP/status, enemy names/alive/status) and any new log lines. 1.2 s between commands.
 # Why (session 22): three auto-battle wipes in s63; 老邢 wants this fight played by hand, turn by turn, watchable.

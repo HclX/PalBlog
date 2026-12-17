@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # grind.py [secs] [dir] [n] : pace back and forth (dir n / opposite n) to meet random encounters; each fight goes to
 # pal.py's auto-battle (pal.choose); a wipe takes the in-game retry and fights again. Stops on a level-up, story
 # dialogue, scene change, or the wall clock (default 150 s). Prints one line per fight.

@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # hand-written boss policy (s38): one heal per target per round (Marching Pill = no MP), Five-Qi if 2+ low, AoE on adds, else attack the boss.
 # Stops on any KO, non-battle, LIM actions, 200 s.
 # Why (s38): bt.py needs one call per command; the Crimson Demon King fight ran ~40 hero turns. A fixed hand policy kept it watchable and cheap. Usage: boss_s38.py <actions> <marching pills> <spirit pills>

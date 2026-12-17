@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # Why (s50): in fast mode a script pressed through the post-boss dialogue printing ui_view (always "dialog") instead of prompt text, so the lines were lost. This prints speaker: text with scene + tick for notes.
 # Why (s57): a talk that opened a shop kept pressing `next` (= confirm = buy), so dlgrec bought 28 Vajra Talismans (36400 Wen). Stop on any non-dialog mode.
 # Why (s73): a story cutscene between lines stopped it (STOP: mode cutscene); cutscenes only need `wait`.

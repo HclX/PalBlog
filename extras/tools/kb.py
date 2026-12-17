@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # kb.py: refresh maps/items.md and maps/skills.md from the live game (`bag` + `status`).
 # Hand-written columns (found / notes) and the hand-written sections below the generated tables are kept:
 # items.md rows keep their 'found' and 'notes' cells by id; everything after the marker line is preserved.
