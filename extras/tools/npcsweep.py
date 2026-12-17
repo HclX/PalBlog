@@ -1,4 +1,5 @@
-# npcsweep.py: talk to every NPC within 3 steps (goto <=3 allowed by the rules), print the lines with scene+tick; 'no' on choices, back out of shops.
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
+# npcsweep.py: talk to every NPC within 3 steps (talk walks there; goto is disabled), print the lines with scene+tick; 'no' on choices, back out of shops.
 # Why (s67): sweeping Capital NPCs for changed dialogue after the scent cutscene; one call per waypoint instead of 3 per NPC.
 import json,socket,sys
 SEEN=set(sys.argv[1:])
@@ -7,7 +8,7 @@ def raw(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 r=raw("look")
 for e in r["events"]:
     if e["kind"]!="npc" or e["id"] in map(int,SEEN) or e["dist"]>3: continue
-    raw("goto %d"%e["id"]); r2=raw("talk %d"%e["id"]); last=None; n=0
+    r2=raw("talk %d"%e["id"])  # no goto (nogoto.py): talk walks the last cells itself; last=None; n=0
     for i in range(8):
         r2=raw("look"); m=r2["mode"]; p=r2.get("prompt") or {}
         if m=="explore" and i>0: break
