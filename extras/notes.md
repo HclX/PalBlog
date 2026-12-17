@@ -1046,3 +1046,7 @@
 
 ## Session 75 (s161 Chain Bridge 1)
 - S74 stop ledge (1120,528) was only reachable by goto teleport; reloaded s74_tower and swept with TRYALL dfs. Chains A/B from the east platform edge end at cliff base (1472,896) and a 14-cell ring platform (~(1552,888)); both searched, nothing. Warrior 2802 (1632,784) on a NE plateau not connected. Bird 2796 never visible. Unfinished: see RESUME Session 75 block.
+
+## Session 76 (2026-12-17, headless)
+- s161 solved: upper chain on the platform's east side (1232,984)->(1248,976)->ne 16->(1504,848) NE platform -> ne 7 -> se 9 -> exit 2792 -> s162 Chain Bridge 2 (s161 t~0) -> exit 2804 -> s163 -> exit 2811 -> s146 Entry Hall Taiji Array.
+- s146 (1232,520): "Hellwarden King: Who are you, and why have you come?" (replay ch3_s76b.repal, segment end). Stopped before the fight.

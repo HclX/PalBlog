@@ -98,6 +98,18 @@ Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swa
   <li><code class="language-plaintext highlighter-rouge">ride.py &lt;pad|dir&gt;...</code> rides pads one at a time. Every command is logged to <code class="language-plaintext highlighter-rouge">play_log.jsonl</code> next to pal.py (session 1 log kept at <code class="language-plaintext highlighter-rouge">blog/play_log_session1.jsonl</code>).</li>
 </ul>
 
+<h2 id="session-76-state-2026-12-17-headless-fast-repal-v0613--demon-lock-tower-entry-hall-story-dialog-hellwarden-king-open-boss-ahead-stopped-need_laoxing">Session 76 state (2026-12-17, headless, fast, RePal v0.6.13) – DEMON LOCK TOWER ENTRY HALL: STORY DIALOG "Hellwarden King" OPEN (boss ahead), STOPPED, NEED_LAOXING</h2>
+<ul>
+  <li>Game RUNNING on 9999 (HEADLESS, AI profile) in a DIALOG at s146 Entry Hall Taiji Array (1232,520), first line "Hellwarden King: Who are you, and why have you come?" (event 2481, six-armed beard, at (1296,488)). Not advanced (likely a boss fight). Party Li L28 460/610 427/433, Yueru L27 594/623 339/342.
+Saves: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s76_c.json</code> (s146 (1184,560), just BEFORE the dialog; save in dialog is refused), s76_a (s161 NE platform exit done, s162 arrival), s76_b (s162 near exit 2804). Replays ch3_s76a.repal, ch3_s76b.repal (2 segs, 128316 ticks, taken in dialog).
+Launch if gone: same line as S74 with <code class="language-plaintext highlighter-rouge">--save .../agent_play_ch3_s76_c.json</code>.</li>
+  <li>Route (已验证, single steps): s161 from (752,1544): seenwalk to (1232,984), <code class="language-plaintext highlighter-rouge">ne 1</code> (1248,976), <code class="language-plaintext highlighter-rouge">ne 16</code> (1504,848) NE platform, <code class="language-plaintext highlighter-rouge">ne 7</code> (1616,792), dfs to (1648,856), <code class="language-plaintext highlighter-rouge">se 9</code> -&gt; exit 2792 -&gt; s162 (416,160). s162: winding bridge, exit 2804 @(864,1392) (se 2-3 from (832,1376)) -&gt; s163 (672,704). s163: exit 2810 @(608,672) is back; dfs walked into exit 2811 @(1184,1104) -&gt; s146 Taiji Array (1184,560); dfs 1 sweep -&gt; story trigger at (1232,520).</li>
+  <li>Fights on the way were all normal packs (Wrestler Brute NEW ENEMY, Drunken Arhat, General Ha, Thunder Imp, Gold-Hammer/Greataxe Warrior).</li>
+  <li>Supplies: Li 75%/99%, Yueru 95%/99%. Healing items unchanged from S75 (Vajra x15 etc., not recounted). No shop.</li>
+  <li>NEXT: main agent decides on the Hellwarden King fight (boss rule), replay already exported.</li>
+  <li>Standing instructions: carry S75/S74 list (no goto travel &gt;3 steps, no loads, dlgrec to file, relative save/replay names (absolute is refused over TCP), replay-export before boss, BOSS RULE stop with NEED_LAOXING, supplies &lt; ~5 healing items stop, headless fast, wrap up ~120k, branch agent-s<N> off FRESH origin/main, scrub, PR, never comment on GitHub, 已验证/猜测, blind).</N></li>
+</ul>
+
 <h2 id="session-75-state-2026-12-16-headless-fast-repal-v0613--s161-chain-bridge-1-all-reachable-cells-swept-no-way-on-found-yet">Session 75 state (2026-12-16, headless, fast, RePal v0.6.13) – s161 CHAIN BRIDGE 1: ALL REACHABLE CELLS SWEPT, NO WAY ON FOUND YET</h2>
 <ul>
   <li>Game RUNNING on 9999 (HEADLESS, AI profile), explore, s161 (752,1544) on the lower bridge fork. Party Li L28 + Yueru L27.
