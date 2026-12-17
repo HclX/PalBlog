@@ -1389,6 +1389,12 @@
 "to_name": "Mount Shu - Sword Sect Main Hall",
 "x": 1216,
 "y": 1152
+},
+"146:@1376,448": {
+"to": 165,
+"to_name": "Demon Lock Tower - 1F",
+"x": 1440,
+"y": 288
 }
 },
 "exits": {
@@ -2751,7 +2757,9 @@
 "158": "Mount Shu - Forbidden Back Mountain Path",
 "161": "Demon Lock Tower - Chain Bridge 1",
 "162": "Demon Lock Tower - Chain Bridge 2",
-"163": "Demon Lock Tower - Chain Bridge 3 & Entrance"
+"163": "Demon Lock Tower - Chain Bridge 3 & Entrance",
+"146": "Demon Lock Tower - Entry Hall Taiji Array",
+"165": "Demon Lock Tower - 1F"
 },
 "notes": {
 "41": [

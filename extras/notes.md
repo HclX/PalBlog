@@ -1050,3 +1050,8 @@
 ## Session 76 (2026-12-17, headless)
 - s161 solved: upper chain on the platform's east side (1232,984)->(1248,976)->ne 16->(1504,848) NE platform -> ne 7 -> se 9 -> exit 2792 -> s162 Chain Bridge 2 (s161 t~0) -> exit 2804 -> s163 -> exit 2811 -> s146 Entry Hall Taiji Array.
 - s146 (1232,520): "Hellwarden King: Who are you, and why have you come?" (replay ch3_s76b.repal, segment end). Stopped before the fight.
+
+## Session 77 (2026-12-16, headless, fast)
+- s146 t128316-128346 Hellwarden King dialog, no fight (full text: blog/dlg_s77a.txt). "I am one of the gods of heaven, sent down at the request of the human realm to help guard it..." / Li: "A friend of mine is trapped in the tower. It's because she'll only find death here that I have to save her." / "Only Mount Shu disciples are forbidden to enter... You may pass..."
+- s165 Demon Lock Tower 1F: walled maze, green barred doors everywhere, monsters walk as map sprites (Chubby Fiend, Fox Spirit, Boar-Head Fiend NEW). 7 chests: 2x Sarira Relic (Max MP +3), Guanyin, Thunder, Fire Spirit Talisman, Soul-Reviving Incense. No stairs found after two full dfs sweeps (~20 min). Shots: shots/s77_hall.png (Taiji hall), shots/s77_door.png (brown door by chest 2848).
+- Fail of the day: `talk` silently did nothing 3x (target hidden behind walls), and a stale seen_165.json made dfs say "done" in 0 s twice.
