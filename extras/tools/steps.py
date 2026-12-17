@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # steps.py dir [dir ...]: single steps ("ne", "se 2"...), a `look` after each, one line per step with the new
 # position and walk dict; stops at once on a battle/dialog (fight it with bt.py/fw.py, then rerun). 60 s cap.
 # Why (s34): a bash loop of `pal.py "se 1" look` kept firing 11 steps into a battle and printed noise;

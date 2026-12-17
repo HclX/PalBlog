@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 """Never deadlock a paused game (RePal v0.6.9, HclX/RePal#53).
 
 A step sent while the game is paused never replies, and `resume` queues behind it forever.

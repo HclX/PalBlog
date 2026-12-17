@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # fw.py: watched fight. Each turn: party HP/MP, chosen action, battle log lines. Stops at victory/dialog/choice. 100 s cap.
 import json,socket,time,sys
 import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53

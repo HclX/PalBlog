@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # mmdiff.py "cmd" ... : snapshot the minimap window, run the commands (single socket), look, snapshot again,
 # and print every cell whose class changed (e.g. '.' -> '~').
 # Why (session 14): the engine marks floor it can't reach on foot as '~'. If doors count, stepping a plate

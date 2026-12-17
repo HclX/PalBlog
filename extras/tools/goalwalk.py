@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # goalwalk.py X Y SCENE: goal-directed walk (unvisited cell nearest the goal first, backtrack via stack), single steps only, 105 s cap; stops on battle/dialog/scene change.
 # BOX=x0,y0,x1,y1 keeps it inside a box, AVOID="x,y;x,y" keeps it off those exit cells (1 cell), CAP=seconds (s40: unboxed, it wandered over a cliff face the map marks walkable).
 # Why (s39): mmpath had no stitched path on the s55 zigzag trail and the s70 cave; this got through with plain steps.

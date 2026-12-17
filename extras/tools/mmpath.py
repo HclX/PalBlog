@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # mmpath.py X Y [--go]   : BFS from the party to (X,Y) on the STITCHED minimap (maps/mm_<scene>.json, walls
 #                          included), print single-step runs ("sw 8, ne 3"); --go walks them step by step
 #                          (collision-safe, stops on battle/dialogue, absorbs the minimap after every step).

@@ -1,8 +1,11 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 import json, socket, sys, os, time, random
 import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pal
 # go.py X Y [timeout]: engine click-walk toward far world target, clamped to viewport each hop
+# DISABLED 2026-12-16: it is engine goto all the way (see nogoto.py). Use nav.py / goalwalk.py.
+sys.exit('go.py is disabled: it only works through engine goto (see nogoto.py); use nav.py or goalwalk.py')
 X, Y = int(sys.argv[1]), int(sys.argv[2]); T = float(sys.argv[3]) if len(sys.argv) > 3 else 120
 sock = socket.create_connection(("127.0.0.1", 9999), timeout=120); f = sock.makefile("r", encoding="utf-8"); f.readline()
 def raw(c): sock.sendall((c + "\n").encode()); return json.loads(f.readline())

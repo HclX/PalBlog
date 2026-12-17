@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # cf.py DIR [N] : corridor follower for wall mazes where the minimap can't see walls.
 # Walks single steps in DIR (one socket, smooth on screen) until blocked or N steps,
 # and after every step prints the engine's walkable_dist, so side openings show up

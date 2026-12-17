@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # route.py "sw 7" "nw 2" ... : walk a known route with single steps; fights are handed to fw.py and the walk
 # resumes; every step's minimap is stitched into maps/mm_<scene>.json (same store as mmpath.py).
 # Stops on: dialogue/story, a step that doesn't move (prints where), scene change, 150 s wall clock.

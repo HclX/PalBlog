@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # watch.py SECS [ID ...]: poll `look` and print moving events' positions when they change
 # (default: every npc in view). Prints each id's x/y range at the end (add -v for every move).
 import json,socket,sys,time

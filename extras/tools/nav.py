@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 import json, socket, sys, os, time
 import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import pauseguard  # HclX/RePal#53
 from collections import deque
@@ -85,8 +86,21 @@ while time.time() - t0 < T:
     path.reverse()
     cam = r["view"]["camera"]; m = 12
     vis = [c for c in path if cam["x"] + m <= c[0] <= cam["x"] + cam["w"] - m and cam["y"] + m <= c[1] <= cam["y"] + cam["h"] - m]
-    tgt = path[min(len(path) - 1, 4)]  # short hops only: engine goto can cut through void
-    r = raw(f"goto {tgt[0]} {tgt[1]}"); hops += 1
+    tgt = path[min(len(path) - 1, 4)]  # short hops only
+    # direction steps instead of engine goto (disabled, see nogoto.py): one run per direction
+    DIRS = {(16, -8): "ne", (-16, -8): "nw", (16, 8): "se", (-16, 8): "sw"}
+    pts = path[:path.index(tgt) + 1]
+    if pts[0] != p: pts = [p] + pts
+    runs = []
+    for a, b in zip(pts, pts[1:]):
+        d = DIRS.get((b[0] - a[0], b[1] - a[1]))
+        if not d: break  # p not one step from the snapped start: walk what we can, re-plan next hop
+        if runs and runs[-1][0] == d: runs[-1][1] += 1
+        else: runs.append([d, 1])
+    for d, k in runs:
+        r = raw(f"{d} {k}")
+        if r.get("mode") != "explore" or (r.get("scene") or {}).get("id") != sc: break
+    hops += 1
     if os.environ.get("DBG"): print(p, "goal", goal, "tgt", tgt, "->", r["party"][0]["x"], r["party"][0]["y"], (r.get("error") or "")[:60], len(G))
     q = (r["party"][0]["x"], r["party"][0]["y"]) if r.get("party") else p
     if q == p and r.get("mode") == "explore":

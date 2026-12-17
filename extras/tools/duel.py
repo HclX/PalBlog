@@ -1,3 +1,4 @@
+import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # duel.py [act ...]: Li-solo duel driver with a per-turn log (s60, Lin Tiannan). Plays the given actions first, then the
 # POLICY below; presses `next` on battle barks; logs every battle feed event (who, what, damage) to maps/duel_s60.jsonl
 # and prints one line per turn. 100 s cap per call (rerun to continue). Stops when the battle ends.
