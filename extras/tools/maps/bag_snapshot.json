@@ -1,7 +1,7 @@
 {
 "61": [
 "Guanyin Talisman",
-1
+2
 ],
 "62": [
 "Holy Spirit Talisman",
@@ -25,11 +25,11 @@
 ],
 "67": [
 "Wind Spirit Talisman",
-2
+3
 ],
 "68": [
 "Thunder Talisman",
-1
+2
 ],
 "69": [
 "Water Spirit Talisman",
@@ -37,11 +37,15 @@
 ],
 "70": [
 "Fire Spirit Talisman",
-1
+2
 ],
 "71": [
 "Earth Spirit Talisman",
 1
+],
+"72": [
+"Sarira Relic",
+2
 ],
 "76": [
 "Sweet Rice Cake",
@@ -89,7 +93,7 @@
 ],
 "95": [
 "Soul-Reviving Incense",
-2
+3
 ],
 "96": [
 "Soul-Ransom Lantern",
@@ -97,7 +101,7 @@
 ],
 "97": [
 "Meng Po's Soup",
-3
+2
 ],
 "99": [
 "Hemostatic Herb",
