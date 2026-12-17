@@ -46,6 +46,16 @@ Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). T
 - `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
 - `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
 
+## Session 76 state (2026-12-17, headless, fast, RePal v0.6.13) -- DEMON LOCK TOWER ENTRY HALL: STORY DIALOG "Hellwarden King" OPEN (boss ahead), STOPPED, NEED_LAOXING
+- Game RUNNING on 9999 (HEADLESS, AI profile) in a DIALOG at s146 Entry Hall Taiji Array (1232,520), first line "Hellwarden King: Who are you, and why have you come?" (event 2481, six-armed beard, at (1296,488)). Not advanced (likely a boss fight). Party Li L28 460/610 427/433, Yueru L27 594/623 339/342.
+  Saves: `agent_play_ch3_s76_c.json` (s146 (1184,560), just BEFORE the dialog; save in dialog is refused), s76_a (s161 NE platform exit done, s162 arrival), s76_b (s162 near exit 2804). Replays ch3_s76a.repal, ch3_s76b.repal (2 segs, 128316 ticks, taken in dialog).
+  Launch if gone: same line as S74 with `--save .../agent_play_ch3_s76_c.json`.
+- Route (已验证, single steps): s161 from (752,1544): seenwalk to (1232,984), `ne 1` (1248,976), `ne 16` (1504,848) NE platform, `ne 7` (1616,792), dfs to (1648,856), `se 9` -> exit 2792 -> s162 (416,160). s162: winding bridge, exit 2804 @(864,1392) (se 2-3 from (832,1376)) -> s163 (672,704). s163: exit 2810 @(608,672) is back; dfs walked into exit 2811 @(1184,1104) -> s146 Taiji Array (1184,560); dfs 1 sweep -> story trigger at (1232,520).
+- Fights on the way were all normal packs (Wrestler Brute NEW ENEMY, Drunken Arhat, General Ha, Thunder Imp, Gold-Hammer/Greataxe Warrior).
+- Supplies: Li 75%/99%, Yueru 95%/99%. Healing items unchanged from S75 (Vajra x15 etc., not recounted). No shop.
+- NEXT: main agent decides on the Hellwarden King fight (boss rule), replay already exported.
+- Standing instructions: carry S75/S74 list (no goto travel >3 steps, no loads, dlgrec to file, relative save/replay names (absolute is refused over TCP), replay-export before boss, BOSS RULE stop with NEED_LAOXING, supplies < ~5 healing items stop, headless fast, wrap up ~120k, branch agent-s<N> off FRESH origin/main, scrub, PR, never comment on GitHub, 已验证/猜测, blind).
+
 ## Session 75 state (2026-12-16, headless, fast, RePal v0.6.13) -- s161 CHAIN BRIDGE 1: ALL REACHABLE CELLS SWEPT, NO WAY ON FOUND YET
 - Game RUNNING on 9999 (HEADLESS, AI profile), explore, s161 (752,1544) on the lower bridge fork. Party Li L28 + Yueru L27.
   Saves: `agent_play_ch3_s75_stop.json` (stop), s75_a (bird pedestal area), s75_b (ring platform). Replay ch3_s75.repal.gz (72069 ticks). Launch if gone: same line as S74 with `--save .../agent_play_ch3_s75_stop.json`.
