@@ -1043,3 +1043,6 @@
 - s158 t224378-224384: Drunken Sword Immortal teaches Wine God Incantation (nine uses in a lifetime), Drunken Moonstep, Cloud-Step; gives Thunder Spirit Pearl, talismans, 2 Rice Wine. Yueru t224514: "Your business is my business."
 - s161 Chain Bridge 1: dead-end ledge at (1120,528) (shot s74_bridge.png). New enemies: Drunken Arhat, General Ha, Thunder Imp, Greataxe Warrior, Gold-Hammer Warrior.
 - Slip: used `goto 2760` once (6 steps) in s159 for the alchemy exit; exit-adjacent walk-in cells (e.g. plaza (1152,1344)) also trigger scene changes.
+
+## Session 75 (s161 Chain Bridge 1)
+- S74 stop ledge (1120,528) was only reachable by goto teleport; reloaded s74_tower and swept with TRYALL dfs. Chains A/B from the east platform edge end at cliff base (1472,896) and a 14-cell ring platform (~(1552,888)); both searched, nothing. Warrior 2802 (1632,784) on a NE plateau not connected. Bird 2796 never visible. Unfinished: see RESUME Session 75 block.
