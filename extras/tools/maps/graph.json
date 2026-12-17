@@ -1401,6 +1401,18 @@
 "to_name": "Demon Lock Tower - Entry Hall Taiji Array",
 "x": 1232,
 "y": 520
+},
+"165:@1376,288": {
+"to": 146,
+"to_name": "Demon Lock Tower - Entry Hall Taiji Array",
+"x": 1232,
+"y": 520
+},
+"146:2479": {
+"to": 165,
+"to_name": "Demon Lock Tower - 1F",
+"x": 1440,
+"y": 288
 }
 },
 "exits": {
