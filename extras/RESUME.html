@@ -98,6 +98,16 @@ Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swa
   <li><code class="language-plaintext highlighter-rouge">ride.py &lt;pad|dir&gt;...</code> rides pads one at a time. Every command is logged to <code class="language-plaintext highlighter-rouge">play_log.jsonl</code> next to pal.py (session 1 log kept at <code class="language-plaintext highlighter-rouge">blog/play_log_session1.jsonl</code>).</li>
 </ul>
 
+<h2 id="session-79-state-2026-12-16-headless-fast--1f-entry-is-one-way-cannot-reach-s146-without-a-load-need_laoxing">Session 79 state (2026-12-16, headless, fast) – 1F ENTRY IS ONE-WAY; CANNOT REACH s146 WITHOUT A LOAD (NEED_LAOXING)</h2>
+<ul>
+  <li>Game RUNNING on 9999 (HEADLESS), s165 1F (1440,288) (arrival cell). Li L29 628/631, Yueru L28 636/640. Save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s79_a.json</code> (same place). No replay this session (no story beat).</li>
+  <li>Done (已验证): seenwalk back to arrival (1440,288), single steps nw/ne/sw/se around it, re-ran dfs TRYALL BOX 1280,200,1520,420 from there: no scene change, no exit back to s146. <code class="language-plaintext highlighter-rouge">use 267</code> (Earth Spirit Pearl, 'Escapes dungeons') -&gt; "No effect." in the tower. So s146 is unreachable without a load.</li>
+  <li>老邢's hint (his memory): the Taiji Array hall (s146) has story; deal with some character there to move on. Not yet done.</li>
+  <li>Load candidate: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s77_a.json</code> (s146 right after the Hellwarden dialog) or <code class="language-plaintext highlighter-rouge">agent_play_ch3_s76_c.json</code> (s146 just before it). Ask 老邢 OK for ONE load.</li>
+  <li>Supplies: Li 99%/100%, Yueru 99%/100%; items unchanged from S78.</li>
+  <li>Standing instructions: as S78 block (goto disabled, no loads without OK, dlgrec to file, relative names, replay-export + NEED_LAOXING before boss, healing&lt;5 stop, headless fast, wrap ~120k, branch off fresh origin/main, scrub, PR, 已验证/猜测).</li>
+</ul>
+
 <h2 id="session-78-state-2026-12-16-headless-fast-repal-v0613--demon-lock-tower-1f-full-sweep-done-still-no-stairs-need-ideas">Session 78 state (2026-12-16, headless, fast, RePal v0.6.13) – DEMON LOCK TOWER 1F: FULL SWEEP DONE, STILL NO STAIRS (NEED IDEAS)</h2>
 <ul>
   <li>Game RUNNING on 9999 (HEADLESS, AI profile), explore, s165 1F (1520,712). Li L29 611/631 449/449, Yueru L28 616/639 355/355. Save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s78_f1.json</code>, replay ch3_s78.repal.gz (402753 ticks). Launch if gone: S74 line with <code class="language-plaintext highlighter-rouge">--save .../agent_play_ch3_s78_f1.json</code>.</li>
