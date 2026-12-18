@@ -1431,6 +1431,18 @@
 "to_name": "Demon Lock Tower - 4F",
 "x": 832,
 "y": 704
+},
+"167:2904": {
+"to": 148,
+"to_name": "Demon Lock Tower - 5F (Jar Demon)",
+"x": 1280,
+"y": 288
+},
+"148:2505": {
+"to": 154,
+"to_name": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)",
+"x": 1440,
+"y": 1376
 }
 },
 "exits": {
@@ -2713,6 +2725,24 @@
 1104,
 376
 ]
+},
+"167": {
+"2904": [
+688,
+520
+]
+},
+"148": {
+"2505": [
+320,
+576
+]
+},
+"154": {
+"2577": [
+1504,
+1408
+]
 }
 },
 "names": {
@@ -2822,7 +2852,9 @@
 "165": "Demon Lock Tower - 1F",
 "166": "Demon Lock Tower - 2F",
 "147": "Demon Lock Tower - 3F (Jiang Qing's Remains)",
-"167": "Demon Lock Tower - 4F"
+"167": "Demon Lock Tower - 4F",
+"148": "Demon Lock Tower - 5F (Jar Demon)",
+"154": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)"
 },
 "notes": {
 "41": [

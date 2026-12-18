@@ -1108,3 +1108,13 @@
 - Wandering skulls, green-faced flame ghosts, blue blobs = ordinary fights (Violet Beastman, Iron-Fork Oxhead, Giant Hand, Haunted Broom, Boar-Head Fiend, Chubby Fiend).
 - Taiji 3: exit 2482 (1104,376) on the north landing; `ne` from (1072,392) -> s167 Demon Lock Tower 4F (832,704). No jar / Bagua gate / ghost+Book Immortal on 3F.
 - New tool tools/frontier.py (the s84-s86 "/tmp frontier BFS", now kept).
+
+## Session 88 (2026-12-17, headless, fast) -- 4F, Jar Demon (5F), taiji door -> 6F
+- 4F (s167) is a wall maze with doors; chests 2949 Repel Incense, 2951 Sleeve Dart. The frontier loop walked into exit 2904 (688,520) -> s148 "5F (Jar Demon)". Chest 2954 (320,624) on 4F left unopened.
+- 5F: auto-fight (PAL_FIGHT=1) lost Fox Spirit + Xingtian; "Victory and defeat are all part of a warrior's life. Please try again, great hero!" -> Retry -> won with duo.py.
+- Jar 2511 (864,1440): "Jar Demon: Let... me... out!" (s148 t410070), "Lin Yueru: Brother Li, should we let him out?" Yes.
+- "Heavenly Demon King: Are you the ones who let me out? Hmm... I ought to repay you." (t410092) "...And my repayment is to eat you, so you become part of me!" (t410098) "Lin Yueru: You rotten demon, repaying kindness with treachery!" (t410099)
+- Fight: Heavenly Demon King, Hellfire 150/300 single target every turn. Li KO at the end, no Meng Po. Scripted stop at T78; dealt 7573 (HP lower bound), took 12142.
+- "Li Xiaoyao: Wait, hear me out first!" (t413670) ... "By human rules, we don't have to fight to the death. All the one who was saved has to do is one honorable favor for the one who saved him." (t413697) "Li Xiaoyao (thinking): Ha! Perfect. Demons really are simple-minded." (t413703) "Heavenly Demon King: Easy. Head northwest and wait for me by a bronze door." (t413709)
+- Red taiji door 2506 (368,600): "Heavenly Demon King: Let me handle this!" (t416167) "[Hyaaah... Haaah!]" "Until we meet again!" (t416527). Door opens; exit 2505 -> s154 6F (Pondering Ghost & Book Immortal).
+- 6F: chest 2610 Ten-Mile Incense. duo.py got NOBUFF=1 (it had spent all 12 Vajra on map monsters).

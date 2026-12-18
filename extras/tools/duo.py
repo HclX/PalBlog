@@ -33,9 +33,10 @@ def policy(hs, me):
         if mp >= 18: return f"magic 298 {t}"
         if st["pork"]: st["pork"] -= 1; return f"item 93 {t}"
     k = str(me["idx"]); stat = {x["name"]: x["turns"] for x in me.get("statuses") or []}
-    if not any("protect" in n.lower() or "def" in n.lower() for n in stat) and T >= st["vaj"].get(k, 0):
+    if os.environ.get("NOBUFF"): pass  # s88: map-monster fights burned all 12 Vajra; buffs are for bosses only
+    elif not any("protect" in n.lower() or "def" in n.lower() for n in stat) and T >= st["vaj"].get(k, 0):
         st["vaj"][k] = T + 12; return f"item 63 {me['idx']}"
-    if rid == 0 and mp >= 13 and T >= st["cel"].get(k, 0): st["cel"][k] = T + 13; return f"magic 311 {me['idx']}"
+    if rid == 0 and mp >= 13 and not os.environ.get("NOBUFF") and T >= st["cel"].get(k, 0): st["cel"][k] = T + 13; return f"magic 311 {me['idx']}"
     return ATK.get(rid, "attack 0")
 while time.time() - t0 < 100:
     r = q("look"); m = r["mode"]; b = r.get("battle") or {}; p = r.get("prompt") or {}

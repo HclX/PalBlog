@@ -1,0 +1,318 @@
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[694, 388], [703, 380]], "turn": 1, "try_": "?", "gtick": 410102, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[694, 388], [703, 380]], "turn": 2, "try_": "?", "gtick": 410103, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 4, "value": null, "try_": "?", "turn": 2, "gtick": 410150}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 16, "value": null, "try_": "?", "turn": 2, "gtick": 410150}
+{"action": "attack", "actor": "enemy#0:天鬼皇", "kind": "dmg", "name": "", "target": "hero#1", "text": "-13", "tick": 38, "value": 13, "try_": "?", "turn": 2, "gtick": 410150}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[694, 388], [690, 380]], "turn": 3, "try_": "?", "gtick": 410150, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[694, 388], [690, 380]], "turn": 4, "try_": "?", "gtick": 410151, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 55, "value": null, "try_": "?", "turn": 4, "gtick": 410257}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 122, "value": 109, "try_": "?", "turn": 4, "gtick": 410257}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 148, "value": null, "try_": "?", "turn": 4, "gtick": 410257}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-66", "tick": 148, "value": 66, "try_": "?", "turn": 4, "gtick": 410257}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-68", "tick": 148, "value": 68, "try_": "?", "turn": 4, "gtick": 410257}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 375], [622, 380]], "turn": 5, "try_": "?", "gtick": 410257, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[628, 375], [622, 380]], "turn": 6, "try_": "?", "gtick": 410258, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-456", "tick": 174, "value": 456, "try_": "?", "turn": 6, "gtick": 410331}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 198, "value": 109, "try_": "?", "turn": 6, "gtick": 410331}
+{"action": "attack", "actor": "enemy#0:天鬼皇", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 223, "value": null, "try_": "?", "turn": 6, "gtick": 410331}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 375], [622, 380]], "turn": 7, "try_": "?", "gtick": 410331, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[628, 375], [622, 380]], "turn": 8, "try_": "?", "gtick": 410332, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-459", "tick": 249, "value": 459, "try_": "?", "turn": 8, "gtick": 410405}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 273, "value": 109, "try_": "?", "turn": 8, "gtick": 410405}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 298, "value": null, "try_": "?", "turn": 8, "gtick": 410405}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#1", "text": "-132", "tick": 298, "value": 132, "try_": "?", "turn": 8, "gtick": 410405}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 375], [490, 380]], "turn": 9, "try_": "?", "gtick": 410405, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[628, 375], [490, 380]], "turn": 10, "try_": "?", "gtick": 410406, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-327", "tick": 324, "value": 327, "try_": "?", "turn": 10, "gtick": 410479}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-470", "tick": 348, "value": 470, "try_": "?", "turn": 10, "gtick": 410479}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 373, "value": null, "try_": "?", "turn": 10, "gtick": 410479}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#1", "text": "-133", "tick": 373, "value": 133, "try_": "?", "turn": 10, "gtick": 410479}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[628, 375], [357, 380]], "turn": 11, "try_": "?", "gtick": 410479, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[628, 375], [357, 380]], "turn": 12, "try_": "?", "gtick": 410480, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 390, "value": null, "try_": "?", "turn": 12, "gtick": 410586}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+346", "tick": 432, "value": 346, "try_": "?", "turn": 12, "gtick": 410586}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 457, "value": 109, "try_": "?", "turn": 12, "gtick": 410586}
+{"action": "attack", "actor": "enemy#0:天鬼皇", "kind": "dmg", "name": "", "target": "hero#0", "text": "-8", "tick": 482, "value": 8, "try_": "?", "turn": 12, "gtick": 410586}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[620, 335], [703, 380]], "turn": 13, "try_": "?", "gtick": 410586, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[620, 335], [703, 380]], "turn": 14, "try_": "?", "gtick": 410587, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-476", "tick": 508, "value": 476, "try_": "?", "turn": 14, "gtick": 410660}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 532, "value": 109, "try_": "?", "turn": 14, "gtick": 410660}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 557, "value": null, "try_": "?", "turn": 14, "gtick": 410660}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Demon Palm", "target": "hero#1", "text": "-166", "tick": 557, "value": 166, "try_": "?", "turn": 14, "gtick": 410660}
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[620, 335], [537, 380]], "turn": 15, "try_": "?", "gtick": 410660, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[620, 335], [537, 380]], "turn": 16, "try_": "?", "gtick": 410661, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 574, "value": null, "try_": "?", "turn": 16, "gtick": 410708}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 586, "value": null, "try_": "?", "turn": 16, "gtick": 410708}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 609, "value": null, "try_": "?", "turn": 16, "gtick": 410708}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-100", "tick": 609, "value": 100, "try_": "?", "turn": 16, "gtick": 410708}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-68", "tick": 609, "value": 68, "try_": "?", "turn": 16, "gtick": 410708}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[520, 335], [469, 380]], "turn": 17, "try_": "?", "gtick": 410708, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[520, 335], [469, 380]], "turn": 18, "try_": "?", "gtick": 410709, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 626, "value": null, "try_": "?", "turn": 18, "gtick": 410815}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 693, "value": 109, "try_": "?", "turn": 18, "gtick": 410815}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 719, "value": null, "try_": "?", "turn": 18, "gtick": 410815}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 719, "value": 148, "try_": "?", "turn": 18, "gtick": 410815}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-99", "tick": 719, "value": 99, "try_": "?", "turn": 18, "gtick": 410815}
+{"bark": "Wait!", "gtick": 410815, "try_": "?"}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[372, 322], [370, 380]], "turn": 19, "try_": "?", "gtick": 410815, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[372, 322], [370, 380]], "turn": 20, "try_": "?", "gtick": 410816, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 736, "value": null, "try_": "?", "turn": 20, "gtick": 410955}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+333", "tick": 778, "value": 333, "try_": "?", "turn": 20, "gtick": 410955}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 794, "value": null, "try_": "?", "turn": 20, "gtick": 410955}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+322", "tick": 836, "value": 322, "try_": "?", "turn": 20, "gtick": 410955}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 863, "value": null, "try_": "?", "turn": 20, "gtick": 410955}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 863, "value": 148, "try_": "?", "turn": 20, "gtick": 410955}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-100", "tick": 863, "value": 100, "try_": "?", "turn": 20, "gtick": 410955}
+{"bark": "Wait!", "gtick": 410955, "try_": "?"}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[546, 282], [603, 340]], "turn": 21, "try_": "?", "gtick": 410955, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[546, 282], [603, 340]], "turn": 22, "try_": "?", "gtick": 410956, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-459", "tick": 889, "value": 459, "try_": "?", "turn": 22, "gtick": 411029}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 913, "value": 109, "try_": "?", "turn": 22, "gtick": 411029}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 939, "value": null, "try_": "?", "turn": 22, "gtick": 411029}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-99", "tick": 939, "value": 99, "try_": "?", "turn": 22, "gtick": 411029}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-99", "tick": 939, "value": 99, "try_": "?", "turn": 22, "gtick": 411029}
+{"bark": "Wait!", "gtick": 411029, "try_": "?"}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[447, 282], [504, 340]], "turn": 23, "try_": "?", "gtick": 411029, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[447, 282], [504, 340]], "turn": 24, "try_": "?", "gtick": 411030, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-457", "tick": 965, "value": 457, "try_": "?", "turn": 24, "gtick": 411103}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 989, "value": 109, "try_": "?", "turn": 24, "gtick": 411103}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1015, "value": null, "try_": "?", "turn": 24, "gtick": 411103}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 1015, "value": 148, "try_": "?", "turn": 24, "gtick": 411103}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-100", "tick": 1015, "value": 100, "try_": "?", "turn": 24, "gtick": 411103}
+{"bark": "Wait!", "gtick": 411103, "try_": "?"}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[299, 282], [404, 340]], "turn": 25, "try_": "?", "gtick": 411103, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[299, 282], [404, 340]], "turn": 26, "try_": "?", "gtick": 411104, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1032, "value": null, "try_": "?", "turn": 26, "gtick": 411210}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+395", "tick": 1074, "value": 395, "try_": "?", "turn": 26, "gtick": 411210}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 1099, "value": 109, "try_": "?", "turn": 26, "gtick": 411210}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1125, "value": null, "try_": "?", "turn": 26, "gtick": 411210}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 1125, "value": 148, "try_": "?", "turn": 26, "gtick": 411210}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 1125, "value": 150, "try_": "?", "turn": 26, "gtick": 411210}
+{"bark": "Wait!", "gtick": 411210, "try_": "?"}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[546, 242], [254, 340]], "turn": 27, "try_": "?", "gtick": 411210, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[546, 242], [254, 340]], "turn": 28, "try_": "?", "gtick": 411211, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1142, "value": null, "try_": "?", "turn": 28, "gtick": 411317}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+449", "tick": 1184, "value": 449, "try_": "?", "turn": 28, "gtick": 411317}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-327", "tick": 1209, "value": 327, "try_": "?", "turn": 28, "gtick": 411317}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1235, "value": null, "try_": "?", "turn": 28, "gtick": 411317}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 1235, "value": 148, "try_": "?", "turn": 28, "gtick": 411317}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 1235, "value": 150, "try_": "?", "turn": 28, "gtick": 411317}
+{"bark": "Wait!", "gtick": 411317, "try_": "?"}
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[398, 202], [553, 340]], "turn": 29, "try_": "?", "gtick": 411317, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[398, 202], [553, 340]], "turn": 30, "try_": "?", "gtick": 411318, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1252, "value": null, "try_": "?", "turn": 30, "gtick": 411365}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 1264, "value": null, "try_": "?", "turn": 30, "gtick": 411365}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1287, "value": null, "try_": "?", "turn": 30, "gtick": 411365}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-98", "tick": 1287, "value": 98, "try_": "?", "turn": 30, "gtick": 411365}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-100", "tick": 1287, "value": 100, "try_": "?", "turn": 30, "gtick": 411365}
+{"bark": "Wait!", "gtick": 411365, "try_": "?"}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[300, 202], [453, 340]], "turn": 31, "try_": "?", "gtick": 411365, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[300, 202], [453, 340]], "turn": 32, "try_": "?", "gtick": 411366, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1304, "value": null, "try_": "?", "turn": 32, "gtick": 411472}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+394", "tick": 1346, "value": 394, "try_": "?", "turn": 32, "gtick": 411472}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 1371, "value": 109, "try_": "?", "turn": 32, "gtick": 411472}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1397, "value": null, "try_": "?", "turn": 32, "gtick": 411472}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-147", "tick": 1397, "value": 147, "try_": "?", "turn": 32, "gtick": 411472}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 1397, "value": 150, "try_": "?", "turn": 32, "gtick": 411472}
+{"bark": "Wait!", "gtick": 411472, "try_": "?"}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[547, 162], [303, 340]], "turn": 33, "try_": "?", "gtick": 411472, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[547, 162], [303, 340]], "turn": 34, "try_": "?", "gtick": 411473, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1414, "value": null, "try_": "?", "turn": 34, "gtick": 411579}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+400", "tick": 1456, "value": 400, "try_": "?", "turn": 34, "gtick": 411579}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-327", "tick": 1481, "value": 327, "try_": "?", "turn": 34, "gtick": 411579}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1507, "value": null, "try_": "?", "turn": 34, "gtick": 411579}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-99", "tick": 1507, "value": 99, "try_": "?", "turn": 34, "gtick": 411579}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-151", "tick": 1507, "value": 151, "try_": "?", "turn": 34, "gtick": 411579}
+{"bark": "Wait!", "gtick": 411579, "try_": "?"}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[448, 122], [552, 340]], "turn": 35, "try_": "?", "gtick": 411579, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[448, 122], [552, 340]], "turn": 36, "try_": "?", "gtick": 411580, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1524, "value": null, "try_": "?", "turn": 36, "gtick": 411686}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 1591, "value": 109, "try_": "?", "turn": 36, "gtick": 411686}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1617, "value": null, "try_": "?", "turn": 36, "gtick": 411686}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 1617, "value": 148, "try_": "?", "turn": 36, "gtick": 411686}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-100", "tick": 1617, "value": 100, "try_": "?", "turn": 36, "gtick": 411686}
+{"bark": "Wait!", "gtick": 411686, "try_": "?"}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[300, 109], [452, 340]], "turn": 37, "try_": "?", "gtick": 411686, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[300, 109], [452, 340]], "turn": 38, "try_": "?", "gtick": 411687, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1634, "value": null, "try_": "?", "turn": 38, "gtick": 411793}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+394", "tick": 1676, "value": 394, "try_": "?", "turn": 38, "gtick": 411793}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 1701, "value": 109, "try_": "?", "turn": 38, "gtick": 411793}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1727, "value": null, "try_": "?", "turn": 38, "gtick": 411793}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 1727, "value": 148, "try_": "?", "turn": 38, "gtick": 411793}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 1727, "value": 150, "try_": "?", "turn": 38, "gtick": 411793}
+{"bark": "Wait!", "gtick": 411793, "try_": "?"}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[546, 69], [302, 340]], "turn": 39, "try_": "?", "gtick": 411793, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[546, 69], [302, 340]], "turn": 40, "try_": "?", "gtick": 411794, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1744, "value": null, "try_": "?", "turn": 40, "gtick": 411900}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+401", "tick": 1786, "value": 401, "try_": "?", "turn": 40, "gtick": 411900}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 1811, "value": 109, "try_": "?", "turn": 40, "gtick": 411900}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1837, "value": null, "try_": "?", "turn": 40, "gtick": 411900}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-98", "tick": 1837, "value": 98, "try_": "?", "turn": 40, "gtick": 411900}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-100", "tick": 1837, "value": 100, "try_": "?", "turn": 40, "gtick": 411900}
+{"bark": "Wait!", "gtick": 411900, "try_": "?"}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[448, 29], [603, 340]], "turn": 41, "try_": "?", "gtick": 411900, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[448, 29], [603, 340]], "turn": 42, "try_": "?", "gtick": 411901, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-481", "tick": 1863, "value": 481, "try_": "?", "turn": 42, "gtick": 411974}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 1887, "value": 109, "try_": "?", "turn": 42, "gtick": 411974}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1913, "value": null, "try_": "?", "turn": 42, "gtick": 411974}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-147", "tick": 1913, "value": 147, "try_": "?", "turn": 42, "gtick": 411974}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 1913, "value": 150, "try_": "?", "turn": 42, "gtick": 411974}
+{"bark": "Wait!", "gtick": 411974, "try_": "?"}
+{"act": "magic 298 0", "who": "Li Xiaoyao", "hps": [[301, 29], [453, 340]], "turn": 43, "try_": "?", "gtick": 411974, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[301, 29], [453, 340]], "turn": 44, "try_": "?", "gtick": 411975, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[301, 29], [453, 340]], "turn": 45, "try_": "?", "gtick": 411975, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1930, "value": null, "try_": "?", "turn": 45, "gtick": 412114}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+393", "tick": 1972, "value": 393, "try_": "?", "turn": 45, "gtick": 412114}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 1988, "value": null, "try_": "?", "turn": 45, "gtick": 412114}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2057, "value": null, "try_": "?", "turn": 45, "gtick": 412114}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-297", "tick": 2057, "value": 297, "try_": "?", "turn": 45, "gtick": 412114}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-302", "tick": 2057, "value": 302, "try_": "?", "turn": 45, "gtick": 412114}
+{"bark": "Wait!", "gtick": 412114, "try_": "?"}
+{"act": "item 93 1", "who": "Li Xiaoyao", "hps": [[397, 11], [151, 300]], "turn": 46, "try_": "?", "gtick": 412114, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[397, 11], [151, 300]], "turn": 47, "try_": "?", "gtick": 412115, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 2074, "value": null, "try_": "?", "turn": 47, "gtick": 412175}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#1", "text": "+30", "tick": 2074, "value": 30, "try_": "?", "turn": 47, "gtick": 412175}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 2095, "value": 109, "try_": "?", "turn": 47, "gtick": 412175}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2121, "value": null, "try_": "?", "turn": 47, "gtick": 412175}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-297", "tick": 2121, "value": 297, "try_": "?", "turn": 47, "gtick": 412175}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 2121, "value": 150, "try_": "?", "turn": 47, "gtick": 412175}
+{"bark": "Wait!", "gtick": 412175, "try_": "?"}
+{"act": "item 93 1", "who": "Li Xiaoyao", "hps": [[100, 11], [31, 330]], "turn": 48, "try_": "?", "gtick": 412175, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[100, 11], [31, 330]], "turn": 49, "try_": "?", "gtick": 412176, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 2138, "value": null, "try_": "?", "turn": 49, "gtick": 412269}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#1", "text": "+30", "tick": 2138, "value": 30, "try_": "?", "turn": 49, "gtick": 412269}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2150, "value": null, "try_": "?", "turn": 49, "gtick": 412269}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 2192, "value": 500, "try_": "?", "turn": 49, "gtick": 412269}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2219, "value": null, "try_": "?", "turn": 49, "gtick": 412269}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 2219, "value": 148, "try_": "?", "turn": 49, "gtick": 412269}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-301", "tick": 2219, "value": 301, "try_": "?", "turn": 49, "gtick": 412269}
+{"bark": "Wait!", "gtick": 412269, "try_": "?"}
+{"act": "item 97 1", "who": "Li Xiaoyao", "hps": [[452, 11], [0, 320]], "turn": 50, "try_": "?", "gtick": 412269, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Meng Po's Soup", "target": "", "text": "Meng Po's Soup", "tick": 2235, "value": null, "try_": "?", "turn": 50, "gtick": 412329}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2258, "value": null, "try_": "?", "turn": 50, "gtick": 412329}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-296", "tick": 2258, "value": 296, "try_": "?", "turn": 50, "gtick": 412329}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 2258, "value": 150, "try_": "?", "turn": 50, "gtick": 412329}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 2281, "value": 109, "try_": "?", "turn": 50, "gtick": 412329}
+{"bark": "Wait!", "gtick": 412329, "try_": "?"}
+{"act": "item 93 0", "who": "Li Xiaoyao", "hps": [[156, 11], [201, 320]], "turn": 51, "try_": "?", "gtick": 412329, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[156, 11], [201, 320]], "turn": 52, "try_": "?", "gtick": 412330, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 2299, "value": null, "try_": "?", "turn": 52, "gtick": 412423}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#0", "text": "+30", "tick": 2299, "value": 30, "try_": "?", "turn": 52, "gtick": 412423}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2311, "value": null, "try_": "?", "turn": 52, "gtick": 412423}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+500", "tick": 2353, "value": 500, "try_": "?", "turn": 52, "gtick": 412423}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2380, "value": null, "try_": "?", "turn": 52, "gtick": 412423}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-295", "tick": 2380, "value": 295, "try_": "?", "turn": 52, "gtick": 412423}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-301", "tick": 2380, "value": 301, "try_": "?", "turn": 52, "gtick": 412423}
+{"bark": "Wait!", "gtick": 412423, "try_": "?"}
+{"act": "item 97 0", "who": "Lin Yueru", "hps": [[0, 41], [400, 280]], "turn": 53, "try_": "?", "gtick": 412423, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Meng Po's Soup", "target": "", "text": "Meng Po's Soup", "tick": 2396, "value": null, "try_": "?", "turn": 53, "gtick": 412483}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2419, "value": null, "try_": "?", "turn": 53, "gtick": 412483}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-296", "tick": 2419, "value": 296, "try_": "?", "turn": 53, "gtick": 412483}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-149", "tick": 2419, "value": 149, "try_": "?", "turn": 53, "gtick": 412483}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-500", "tick": 2442, "value": 500, "try_": "?", "turn": 53, "gtick": 412483}
+{"bark": "Wait!", "gtick": 412483, "try_": "?"}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[51, 41], [251, 280]], "turn": 54, "try_": "?", "gtick": 412483, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[51, 41], [251, 280]], "turn": 55, "try_": "?", "gtick": 412484, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2460, "value": null, "try_": "?", "turn": 55, "gtick": 412623}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+452", "tick": 2502, "value": 452, "try_": "?", "turn": 55, "gtick": 412623}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2518, "value": null, "try_": "?", "turn": 55, "gtick": 412623}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 2560, "value": 500, "try_": "?", "turn": 55, "gtick": 412623}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2587, "value": null, "try_": "?", "turn": 55, "gtick": 412623}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-297", "tick": 2587, "value": 297, "try_": "?", "turn": 55, "gtick": 412623}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 2587, "value": 150, "try_": "?", "turn": 55, "gtick": 412623}
+{"bark": "Wait!", "gtick": 412623, "try_": "?"}
+{"act": "item 93 0", "who": "Li Xiaoyao", "hps": [[254, 1], [553, 240]], "turn": 56, "try_": "?", "gtick": 412623, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[254, 1], [553, 240]], "turn": 57, "try_": "?", "gtick": 412624, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[254, 1], [553, 240]], "turn": 58, "try_": "?", "gtick": 412624, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 2604, "value": null, "try_": "?", "turn": 58, "gtick": 412717}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#0", "text": "+30", "tick": 2604, "value": 30, "try_": "?", "turn": 58, "gtick": 412717}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2616, "value": null, "try_": "?", "turn": 58, "gtick": 412717}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+410", "tick": 2658, "value": 410, "try_": "?", "turn": 58, "gtick": 412717}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2685, "value": null, "try_": "?", "turn": 58, "gtick": 412717}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-297", "tick": 2685, "value": 297, "try_": "?", "turn": 58, "gtick": 412717}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-149", "tick": 2685, "value": 149, "try_": "?", "turn": 58, "gtick": 412717}
+{"bark": "Wait!", "gtick": 412717, "try_": "?"}
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[397, 31], [404, 200]], "turn": 59, "try_": "?", "gtick": 412717, "err": null}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[397, 31], [404, 200]], "turn": 60, "try_": "?", "gtick": 412717, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[397, 31], [404, 200]], "turn": 61, "try_": "?", "gtick": 412718, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 2702, "value": null, "try_": "?", "turn": 61, "gtick": 412824}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 2769, "value": 109, "try_": "?", "turn": 61, "gtick": 412824}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2795, "value": null, "try_": "?", "turn": 61, "gtick": 412824}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-147", "tick": 2795, "value": 147, "try_": "?", "turn": 61, "gtick": 412824}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-299", "tick": 2795, "value": 299, "try_": "?", "turn": 61, "gtick": 412824}
+{"bark": "Wait!", "gtick": 412824, "try_": "?"}
+{"act": "magic 298 1", "who": "Li Xiaoyao", "hps": [[250, 18], [105, 200]], "turn": 62, "try_": "?", "gtick": 412824, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[250, 18], [105, 200]], "turn": 63, "try_": "?", "gtick": 412825, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2812, "value": null, "try_": "?", "turn": 63, "gtick": 412964}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+444", "tick": 2854, "value": 444, "try_": "?", "turn": 63, "gtick": 412964}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 2870, "value": null, "try_": "?", "turn": 63, "gtick": 412964}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Spirit Renewal", "target": "hero#1", "text": "+220", "tick": 2912, "value": 220, "try_": "?", "turn": 63, "gtick": 412964}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2939, "value": null, "try_": "?", "turn": 63, "gtick": 412964}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-297", "tick": 2939, "value": 297, "try_": "?", "turn": 63, "gtick": 412964}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-301", "tick": 2939, "value": 301, "try_": "?", "turn": 63, "gtick": 412964}
+{"bark": "Wait!", "gtick": 412964, "try_": "?"}
+{"act": "item 93 1", "who": "Li Xiaoyao", "hps": [[397, 0], [24, 160]], "turn": 64, "try_": "?", "gtick": 412964, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[397, 0], [24, 160]], "turn": 65, "try_": "?", "gtick": 412965, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Roast Pork", "target": "", "text": "Roast Pork", "tick": 2956, "value": null, "try_": "?", "turn": 65, "gtick": 413025}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Roast Pork", "target": "hero#1", "text": "+30", "tick": 2956, "value": 30, "try_": "?", "turn": 65, "gtick": 413025}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-327", "tick": 2977, "value": 327, "try_": "?", "turn": 65, "gtick": 413025}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3003, "value": null, "try_": "?", "turn": 65, "gtick": 413025}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-148", "tick": 3003, "value": 148, "try_": "?", "turn": 65, "gtick": 413025}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-299", "tick": 3003, "value": 299, "try_": "?", "turn": 65, "gtick": 413025}
+{"bark": "Wait!", "gtick": 413025, "try_": "?"}
+{"act": "item 97 1", "who": "Li Xiaoyao", "hps": [[249, 0], [0, 190]], "turn": 66, "try_": "?", "gtick": 413025, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Meng Po's Soup", "target": "", "text": "Meng Po's Soup", "tick": 3019, "value": null, "try_": "?", "turn": 66, "gtick": 413085}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3042, "value": null, "try_": "?", "turn": 66, "gtick": 413085}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-296", "tick": 3042, "value": 296, "try_": "?", "turn": 66, "gtick": 413085}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-300", "tick": 3042, "value": 300, "try_": "?", "turn": 66, "gtick": 413085}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 3065, "value": 109, "try_": "?", "turn": 66, "gtick": 413085}
+{"bark": "Wait!", "gtick": 413085, "try_": "?"}
+{"act": "item 97 0", "who": "Lin Yueru", "hps": [[0, 0], [51, 190]], "turn": 67, "try_": "?", "gtick": 413085, "err": null}
+{"act": "item 97 0", "who": "Lin Yueru", "hps": [[0, 0], [51, 190]], "turn": 68, "try_": "?", "gtick": 413085, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[0, 0], [51, 190]], "turn": 69, "try_": "?", "gtick": 413085, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3082, "value": null, "try_": "?", "turn": 69, "gtick": 413167}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+500", "tick": 3124, "value": 500, "try_": "?", "turn": 69, "gtick": 413167}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3151, "value": null, "try_": "?", "turn": 69, "gtick": 413167}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-302", "tick": 3151, "value": 302, "try_": "?", "turn": 69, "gtick": 413167}
+{"bark": "Wait!", "gtick": 413167, "try_": "?"}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[0, 0], [249, 150]], "turn": 70, "try_": "?", "gtick": 413167, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[0, 0], [249, 150]], "turn": 71, "try_": "?", "gtick": 413167, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3167, "value": null, "try_": "?", "turn": 71, "gtick": 413249}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+454", "tick": 3209, "value": 454, "try_": "?", "turn": 71, "gtick": 413249}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3236, "value": null, "try_": "?", "turn": 71, "gtick": 413249}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-300", "tick": 3236, "value": 300, "try_": "?", "turn": 71, "gtick": 413249}
+{"bark": "Wait!", "gtick": 413249, "try_": "?"}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[0, 0], [403, 110]], "turn": 72, "try_": "?", "gtick": 413249, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-327", "tick": 3261, "value": 327, "try_": "?", "turn": 72, "gtick": 413298}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3287, "value": null, "try_": "?", "turn": 72, "gtick": 413298}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-150", "tick": 3287, "value": 150, "try_": "?", "turn": 72, "gtick": 413298}
+{"bark": "Wait!", "gtick": 413298, "try_": "?"}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[0, 0], [253, 110]], "turn": 73, "try_": "?", "gtick": 413298, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3303, "value": null, "try_": "?", "turn": 73, "gtick": 413380}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+450", "tick": 3345, "value": 450, "try_": "?", "turn": 73, "gtick": 413380}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3372, "value": null, "try_": "?", "turn": 73, "gtick": 413380}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-302", "tick": 3372, "value": 302, "try_": "?", "turn": 73, "gtick": 413380}
+{"bark": "Wait!", "gtick": 413380, "try_": "?"}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[0, 0], [401, 70]], "turn": 74, "try_": "?", "gtick": 413380, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 3397, "value": 109, "try_": "?", "turn": 74, "gtick": 413429}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3423, "value": null, "try_": "?", "turn": 74, "gtick": 413429}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-302", "tick": 3423, "value": 302, "try_": "?", "turn": 74, "gtick": 413429}
+{"bark": "Wait!", "gtick": 413429, "try_": "?"}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[0, 0], [99, 70]], "turn": 75, "try_": "?", "gtick": 413429, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3439, "value": null, "try_": "?", "turn": 75, "gtick": 413511}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+500", "tick": 3481, "value": 500, "try_": "?", "turn": 75, "gtick": 413511}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3508, "value": null, "try_": "?", "turn": 75, "gtick": 413511}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-149", "tick": 3508, "value": 149, "try_": "?", "turn": 75, "gtick": 413511}
+{"bark": "Wait!", "gtick": 413511, "try_": "?"}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[0, 0], [450, 30]], "turn": 76, "try_": "?", "gtick": 413511, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:天鬼皇", "text": "-109", "tick": 3533, "value": 109, "try_": "?", "turn": 76, "gtick": 413560}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3559, "value": null, "try_": "?", "turn": 76, "gtick": 413560}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-299", "tick": 3559, "value": 299, "try_": "?", "turn": 76, "gtick": 413560}
+{"bark": "Wait!", "gtick": 413560, "try_": "?"}
+{"act": "magic 298 1", "who": "Lin Yueru", "hps": [[0, 0], [151, 30]], "turn": 77, "try_": "?", "gtick": 413560, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 3575, "value": null, "try_": "?", "turn": 77, "gtick": 413642}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Spirit Renewal", "target": "hero#1", "text": "+220", "tick": 3617, "value": 220, "try_": "?", "turn": 77, "gtick": 413642}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3644, "value": null, "try_": "?", "turn": 77, "gtick": 413642}
+{"action": "magic", "actor": "enemy#0:Heavenly Demon King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-299", "tick": 3644, "value": 299, "try_": "?", "turn": 77, "gtick": 413642}
+{"bark": "Wait!", "gtick": 413642, "try_": "?"}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[0, 0], [72, 12]], "turn": 78, "try_": "?", "gtick": 413642, "err": null}
