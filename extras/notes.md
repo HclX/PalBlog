@@ -1134,3 +1134,15 @@
 - Swept the west half and the long corridors of 6F (s154): chests 2607 Immortal Peach, 2608 Phoenix Cry Saber (after a Weird Old Fiend x2 + Piggyback Fiend fight). Seen new monster ids 2585/2586/2603 (blobs), 2588 (headless).
 - Green wall doors did not teleport when walked into (tried one). The north half is a stepping-stone maze over a blood pool (shot s90_n3.png); Book Immortal ids 2580/2581 (猜测) are probably in there.
 - 6 map fights, 0 losses, no consumables used.
+
+## Session 91 (2026-12-17, headless) -- Book Immortal, Pensive Ghost answered, taiji 2578 -> 7F
+- North maze of 6F: map monsters block the 1-tile stone strips; fought through (White Impermanence/Xingtian/Iron-Fork Oxhead etc.), dfs step 1 then reached 212 cells.
+- Book Immortal = 2580 "rolled brown bamboo mat" (1392,776). Full text blog/dlg_s91_book.txt (s154 t476013-476062). Key lines:
+  - s154 t476013 Book Immortal: "I'm reading—don't bother me!"; t476019 "How rude! Call me Immortal!"; Li "Im... mortal?"
+  - s154 t476022 "After death my spirit dwelt in this bamboo scroll, and for five hundred years I've mastered countless texts of Heaven, Earth, and Man."
+  - s154 t476049 "No! I'll tell him myself. Take me with you." -> hops into the pack, Obtained the Heavenly Tome (t476062).
+- Pensive Ghost answer, blog/dlg_s91_ghost.txt (s154 t480959-480971):
+  - Book Spirit: "Hahaha! That's hilarious! So that's your silly little question!"; Ghost: "This question has plagued me for five hundred years!"
+  - s154 t480968 Book Spirit: "Just chop off both feet at once and the problem's solved!"; t480971 Ghost: "Ahh!! Indeed... indeed..." (ghost gone after).
+- Taiji 2578 (1152,1120) -> s156 7F "Blood Sea Chain Mechanisms" (320,1712): platforms + giant chains in a blood sea, shot shots/s91_7f_arrive.png.
+- Kept the Seven-Star Sword over the Phoenix Cry Saber (+4 ATK only, -34 MAG -33 LUK). 0 losses.
