@@ -28,7 +28,8 @@ def policy(hs, me):
     hurt = [h for h in up if fr(h) < 0.6]
     ling = next((h for h in up if h["role_id"] == 1), None)
     if rid == 1:
-        if len(hurt) >= 2 and mp >= 40: return "magic 300"
+        miss = sum(h["max_hp"] - h["hp"] for h in up)  # s99 try1: Five-Qi 300 healed 300 x3, Guanyin 297 only 150
+        if (len(hurt) >= 2 or miss >= int(os.environ.get("MISS", "500")) or (low and fr(low[0]) < HEAL)) and mp >= 40: return "magic 300"
         if low and fr(low[0]) < HEAL and mp >= 10: return f"magic 297 {low[0]['idx']}"
         if len(hurt) >= 2 and st.get("holy", 0): st["holy"] -= 1; return "item 62"
         if low and fr(low[0]) < HEAL and st.get("peach", 0): st["peach"] -= 1; return f"item 102 {low[0]['idx']}"
