@@ -1,0 +1,19 @@
+dialog s154 t446959 Li Xiaoyao: Hey, demon buddy, if you don't want a fight, please step aside!
+dialog s154 t446962 Pensive Ghost: I'd love to move, but... I have a big problem...
+dialog s154 t446965 Li Xiaoyao: A problem? What is it? Tell me, maybe I can help.
+dialog s154 t446968 Pensive Ghost: You'd... really help me...?
+dialog s154 t446971 Li Xiaoyao: Tell me, and I'll help—as long as you step aside.
+dialog s154 t446974 Pensive Ghost: Wonderful! Then please tell me: should I step off with my left foot first... or my right?
+dialog s154 t446977 Li Xiaoyao: Huh...? What difference does it make which foot goes first?!
+dialog s154 t446980 Pensive Ghost: Wrong, wrong! The left foot is the left foot, the right foot is the right foot. How could they be the same?
+dialog s154 t446983 Li Xiaoyao: Then just pick one—whichever foot you're used to. Now please, get out of the way!
+dialog s154 t446986 Pensive Ghost: How can I just pick one? I've been pondering this for five hundred years and still can't work it out!
+dialog s154 t446989 Li Xiaoyao: Then... the left foot.
+dialog s154 t446992 Pensive Ghost: The left foot... why not the right? You'd get there stepping off with the right just the same. So why should walking start with the left and not the right?
+dialog s154 t446995 Lin Yueru: You're so annoying! If not the left, then the right!
+dialog s154 t446998 Pensive Ghost: The right? The right foot is my foot, and so is the left! Why must two feet be divided into left and right, first and second? Why?
+dialog s154 t447003 Lin Yueru: Wh... you... If you don't move, I'll cut you down!
+dialog s154 t447006 Pensive Ghost: Cut me down? I haven't cut you down, so why would you cut me down? Do you know the answer to that question?
+dialog s154 t447016 Lin Yueru: You...!!
+dialog s154 t447019 Li Xiaoyao: Yueru, let it go! A dumb question like this can't stump us. Besides, we promised to help him first.
+explore s154 t447019 : 
