@@ -1146,3 +1146,10 @@
   - s154 t480968 Book Spirit: "Just chop off both feet at once and the problem's solved!"; t480971 Ghost: "Ahh!! Indeed... indeed..." (ghost gone after).
 - Taiji 2578 (1152,1120) -> s156 7F "Blood Sea Chain Mechanisms" (320,1712): platforms + giant chains in a blood sea, shot shots/s91_7f_arrive.png.
 - Kept the Seven-Star Sword over the Phoenix Cry Saber (+4 ATK only, -34 MAG -33 LUK). 0 losses.
+
+## Session 92 (2026-12-17, headless, s156 Demon Lock Tower 7F "Blood Sea Chain Mechanisms")
+- Red interlocking floor tiles (2691+): all in the blood, unreachable, no reaction to talk/search; static. Probably scenery. Shot shots/s92_piece1.png.
+- Chests: 2684 Puppet Bug, 2680 Immortal Peach, 2682 Bagua Mirror (blob 2672 on the chain had to be killed first), 2687 Puppet Bug, 2683 "An empty chest..." (s156).
+- Green diamond plates 2621/2635 on chest platforms: stood on, nothing visible.
+- Earth Flood Dragon: Earthshatter ~210 x2 heroes per round; lost once to dfs's auto-fight, won on retry with duo.py (Li healed with 299 every round, Yueru hit 152/turn).
+- Way up not found yet; unreached: around (1312,1040) and the south strip (880..992,1736).
