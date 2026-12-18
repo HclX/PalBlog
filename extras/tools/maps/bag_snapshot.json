@@ -117,7 +117,7 @@
 ],
 "102": [
 "Immortal Peach",
-2
+3
 ],
 "105": [
 "Spirit-Restoring Pill",
@@ -137,7 +137,7 @@
 ],
 "112": [
 "Trial Fruit",
-1
+2
 ],
 "113": [
 "Nuwa Stone",
@@ -209,7 +209,7 @@
 ],
 "152": [
 "Puppet Bug",
-9
+11
 ],
 "153": [
 "Plum Blossom Dart",
@@ -322,6 +322,10 @@
 "256": [
 "Bronze Mirror",
 2
+],
+"257": [
+"Bagua Mirror",
+1
 ],
 "264": [
 "Thunder Spirit Pearl",
