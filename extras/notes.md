@@ -1185,3 +1185,9 @@ Think first (5 lines):
 - s145 Demon Lock Tower Base - Dragon Pillar Pool: a blood pool with stone walkways and huge sword pillars (some wrapped in chains). Walked every reachable cell by single steps: no fights, no characters; exit 2473 at the causeway tip just leads back to 8F. Walkways behind the pillars stay out of reach. Shot: shots/s97_pool.png.
 - 8F fully walked (1144 cells): chests Trial Fruit x3 ("Obtained Trial Fruit!" s168), Twin Dragon Swords ("Obtained Twin Dragon Sword!"), Mengpo's Soup. Trial Fruits eaten by Li (MAG 337->346). Twin Dragon Swords: Yueru can't equip.
 - Lesson: the s145 minimap + screenshots show unreachable walkways; the pocket is a dead end from this side.
+
+## Session 98 (2026-12-18, headless) -- Ling'er found
+- 8F: hunted every map monster; talk -> battle (2958, 2960, 2961, 2962), 2970 talk did nothing. ~20 fights won, Li L35.
+- s145: 92 `search`es next to pillars: nothing. Key find: minimap '?' (occluded) cells are walkable; frontier walk through them doubled the pool (783 -> 1468 cells) and hit the story trigger at ~(1584,408).
+- Cutscene s145 t758407: "Brother... Xiao... yao..." / Li: "Ling'er... is it... really... really you?" (t758772) / Ling'er: "I'm just an ugly snake woman who's lost the power to take human form." / flashbacks s169-s171 (Xianling Isle night; Li: "I, Li Xiaoyao, swear to heaven: from now on, I'll never leave you lonely and on your own again!" s171 t759260) / Ling'er's poem (s145 t759472) / Li: "I... I... remember! I remember now!" (t759491) / Yueru: "From now on, we're sisters!" (t759728) / Hellwarden King: "Insolent fools!! You dare free an imprisoned demon? This cannot be forgiven!" (t759788) / "This serpent girl holds a terrifying latent demonic power..." (t759792) / Li: "So what if she's a demon? She's never hurt anyone!" (t759795). Stopped in dialog before the fight.
+- Shot: shots/s98_hellwarden_king.png.
