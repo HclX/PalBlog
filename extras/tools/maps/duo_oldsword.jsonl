@@ -1,0 +1,62 @@
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[626, 444], [615, 362]], "turn": 1, "try_": "?", "gtick": 291696, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[626, 444], [615, 362]], "turn": 2, "try_": "?", "gtick": 291697, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 4, "value": null, "try_": "?", "turn": 2, "gtick": 291744}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 16, "value": null, "try_": "?", "turn": 2, "gtick": 291744}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Exorcist Talisman", "target": "", "text": "Exorcist Talisman", "tick": 38, "value": null, "try_": "?", "turn": 2, "gtick": 291744}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Exorcist Talisman", "target": "hero#0", "text": "-61", "tick": 38, "value": 61, "try_": "?", "turn": 2, "gtick": 291744}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[565, 444], [615, 362]], "turn": 3, "try_": "?", "gtick": 291744, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[565, 444], [615, 362]], "turn": 4, "try_": "?", "gtick": 291745, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 55, "value": null, "try_": "?", "turn": 4, "gtick": 291851}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-109", "tick": 122, "value": 109, "try_": "?", "turn": 4, "gtick": 291851}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Exorcist Talisman", "target": "", "text": "Exorcist Talisman", "tick": 147, "value": null, "try_": "?", "turn": 4, "gtick": 291851}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Exorcist Talisman", "target": "hero#0", "text": "-90", "tick": 147, "value": 90, "try_": "?", "turn": 4, "gtick": 291851}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[475, 431], [615, 362]], "turn": 5, "try_": "?", "gtick": 291851, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[475, 431], [615, 362]], "turn": 6, "try_": "?", "gtick": 291852, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-109", "tick": 173, "value": 109, "try_": "?", "turn": 6, "gtick": 291925}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-390", "tick": 197, "value": 390, "try_": "?", "turn": 6, "gtick": 291925}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Demon-Bane Sword", "target": "", "text": "Demon-Bane Sword", "tick": 222, "value": null, "try_": "?", "turn": 6, "gtick": 291925}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Demon-Bane Sword", "target": "hero#0", "text": "-110", "tick": 222, "value": 110, "try_": "?", "turn": 6, "gtick": 291925}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Demon-Bane Sword", "target": "hero#1", "text": "-112", "tick": 222, "value": 112, "try_": "?", "turn": 6, "gtick": 291925}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[365, 431], [503, 362]], "turn": 7, "try_": "?", "gtick": 291925, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[365, 431], [503, 362]], "turn": 8, "try_": "?", "gtick": 291926, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-327", "tick": 248, "value": 327, "try_": "?", "turn": 8, "gtick": 291985}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-363", "tick": 272, "value": 363, "try_": "?", "turn": 8, "gtick": 291985}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[365, 431], [503, 362]], "turn": 9, "try_": "?", "gtick": 291985, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[365, 431], [503, 362]], "turn": 10, "try_": "?", "gtick": 291986, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-109", "tick": 309, "value": 109, "try_": "?", "turn": 10, "gtick": 292059}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Exorcist Talisman", "target": "", "text": "Exorcist Talisman", "tick": 334, "value": null, "try_": "?", "turn": 10, "gtick": 292059}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Exorcist Talisman", "target": "hero#1", "text": "-95", "tick": 334, "value": 95, "try_": "?", "turn": 10, "gtick": 292059}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-391", "tick": 357, "value": 391, "try_": "?", "turn": 10, "gtick": 292059}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[365, 431], [408, 362]], "turn": 11, "try_": "?", "gtick": 292059, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[365, 431], [408, 362]], "turn": 12, "try_": "?", "gtick": 292060, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-109", "tick": 384, "value": 109, "try_": "?", "turn": 12, "gtick": 292133}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Sword-Qi Finger", "target": "", "text": "Sword-Qi Finger", "tick": 409, "value": null, "try_": "?", "turn": 12, "gtick": 292133}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#0", "text": "-47", "tick": 409, "value": 47, "try_": "?", "turn": 12, "gtick": 292133}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#1", "text": "-51", "tick": 409, "value": 51, "try_": "?", "turn": 12, "gtick": 292133}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-372", "tick": 432, "value": 372, "try_": "?", "turn": 12, "gtick": 292133}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[318, 431], [357, 362]], "turn": 13, "try_": "?", "gtick": 292133, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[318, 431], [357, 362]], "turn": 14, "try_": "?", "gtick": 292134, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 450, "value": null, "try_": "?", "turn": 14, "gtick": 292273}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+317", "tick": 492, "value": 317, "try_": "?", "turn": 14, "gtick": 292273}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 508, "value": null, "try_": "?", "turn": 14, "gtick": 292273}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+333", "tick": 550, "value": 333, "try_": "?", "turn": 14, "gtick": 292273}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Demon-Bane Sword", "target": "", "text": "Demon-Bane Sword", "tick": 576, "value": null, "try_": "?", "turn": 14, "gtick": 292273}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Demon-Bane Sword", "target": "hero#0", "text": "-73", "tick": 576, "value": 73, "try_": "?", "turn": 14, "gtick": 292273}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Demon-Bane Sword", "target": "hero#1", "text": "-108", "tick": 576, "value": 108, "try_": "?", "turn": 14, "gtick": 292273}
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[578, 391], [566, 322]], "turn": 15, "try_": "?", "gtick": 292273, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[578, 391], [566, 322]], "turn": 16, "try_": "?", "gtick": 292274, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 593, "value": null, "try_": "?", "turn": 16, "gtick": 292321}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 605, "value": null, "try_": "?", "turn": 16, "gtick": 292321}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Exorcist Talisman", "target": "", "text": "Exorcist Talisman", "tick": 627, "value": null, "try_": "?", "turn": 16, "gtick": 292321}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Exorcist Talisman", "target": "hero#1", "text": "-95", "tick": 627, "value": 95, "try_": "?", "turn": 16, "gtick": 292321}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[578, 391], [471, 322]], "turn": 17, "try_": "?", "gtick": 292321, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[578, 391], [471, 322]], "turn": 18, "try_": "?", "gtick": 292322, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 644, "value": null, "try_": "?", "turn": 18, "gtick": 292428}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-327", "tick": 711, "value": 327, "try_": "?", "turn": 18, "gtick": 292428}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "cast", "name": "Sword-Qi Finger", "target": "", "text": "Sword-Qi Finger", "tick": 736, "value": null, "try_": "?", "turn": 18, "gtick": 292428}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#0", "text": "-32", "tick": 736, "value": 32, "try_": "?", "turn": 18, "gtick": 292428}
+{"action": "magic", "actor": "enemy#0:Old Swordsman", "kind": "dmg", "name": "Sword-Qi Finger", "target": "hero#1", "text": "-33", "tick": 736, "value": 33, "try_": "?", "turn": 18, "gtick": 292428}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[546, 378], [438, 322]], "turn": 19, "try_": "?", "gtick": 292428, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[546, 378], [438, 322]], "turn": 20, "try_": "?", "gtick": 292429, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-109", "tick": 762, "value": 109, "try_": "?", "turn": 20, "gtick": 292478}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:剑老头", "text": "-361", "tick": 786, "value": 361, "try_": "?", "turn": 20, "gtick": 292478}

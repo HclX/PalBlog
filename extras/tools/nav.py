@@ -58,10 +58,10 @@ def bfs(s):
         c = q.popleft()
         for dx, dy in NB:
             n = (c[0] + dx, c[1] + dy)
-            if n not in prev and G.get(n) == ".": prev[n] = c; q.append(n)
+            if n not in prev and G.get(n) == "." and (c, n) not in BLK: prev[n] = c; q.append(n)
     return prev
 def snap(p): return min((c for c in G if G[c] == "."), key=lambda c: abs(c[0] - p[0]) + abs(c[1] - p[1]))
-TRIED = set()
+TRIED = set(); BLK = set()  # edges the engine refused (0 steps moved): mm can show '.' across a wall edge (s86)
 t0 = time.time(); hops = 0; stall = 0; last = None; why = "timeout"
 while time.time() - t0 < T:
     if r.get("mode") == "dialog" and not (r.get("battle") or {}).get("active") and not ((r.get("prompt") or {}).get("text") or "").startswith("["):
@@ -97,14 +97,20 @@ while time.time() - t0 < T:
         if not d: break  # p not one step from the snapped start: walk what we can, re-plan next hop
         if runs and runs[-1][0] == d: runs[-1][1] += 1
         else: runs.append([d, 1])
+    i0 = 0
     for d, k in runs:
         r = raw(f"{d} {k}")
         if r.get("mode") != "explore" or (r.get("scene") or {}).get("id") != sc: break
+        i0 += k; at = (r["party"][0]["x"], r["party"][0]["y"]) if r.get("party") else None
+        if at != pts[i0]:  # run cut short: block the edge it stopped at (s86: ping-pong at (592,1144) without this)
+            if at in pts[:i0]: j = pts.index(at); BLK.add((pts[j], pts[j + 1]))
+            break
     hops += 1
     if os.environ.get("DBG"): print(p, "goal", goal, "tgt", tgt, "->", r["party"][0]["x"], r["party"][0]["y"], (r.get("error") or "")[:60], len(G))
     q = (r["party"][0]["x"], r["party"][0]["y"]) if r.get("party") else p
     if q == p and r.get("mode") == "explore":
         TRIED.add((goal[0] // 16, goal[1] // 8)); stall += 1
+        if len(pts) > 1: BLK.add((pts[0], pts[1]))
         if stall > 6: why = "stuck"; break
     else: stall = 0
 json.dump({f"{k[0]},{k[1]}": v for k, v in G.items()}, open(fn, "w"))

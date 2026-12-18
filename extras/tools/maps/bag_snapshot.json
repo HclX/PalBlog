@@ -1,7 +1,7 @@
 {
 "61": [
 "Guanyin Talisman",
-2
+3
 ],
 "62": [
 "Holy Spirit Talisman",
@@ -9,7 +9,7 @@
 ],
 "63": [
 "Vajra Talisman",
-16
+12
 ],
 "64": [
 "Cleansing Talisman",
@@ -49,7 +49,7 @@
 ],
 "74": [
 "Ginkgo Nut",
-1
+2
 ],
 "76": [
 "Sweet Rice Cake",
@@ -97,7 +97,7 @@
 ],
 "95": [
 "Soul-Reviving Incense",
-3
+4
 ],
 "96": [
 "Soul-Ransom Lantern",
@@ -115,9 +115,17 @@
 "Wound Salve",
 1
 ],
+"102": [
+"Immortal Peach",
+1
+],
 "105": [
 "Spirit-Restoring Pill",
 3
+],
+"106": [
+"Dragon's Saliva Herb",
+1
 ],
 "109": [
 "Heavenly Jade Dew",
@@ -125,6 +133,10 @@
 ],
 "112": [
 "Trial Fruit",
+1
+],
+"113": [
+"Nuwa Stone",
 1
 ],
 "115": [
@@ -215,6 +227,10 @@
 "Yue Maiden Sword",
 1
 ],
+"186": [
+"Seven-Star Sword",
+1
+],
 "197": [
 "Azure Silk Ribbon",
 1
@@ -234,6 +250,10 @@
 "211": [
 "Chainmail",
 2
+],
+"216": [
+"Heavenly Master Robe",
+1
 ],
 "225": [
 "Cloak",
