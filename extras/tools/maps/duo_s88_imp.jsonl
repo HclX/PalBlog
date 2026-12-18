@@ -1,0 +1,30 @@
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[656, 458], [654, 364]], "turn": 1, "try_": "?", "gtick": 336862, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[656, 458], [654, 364]], "turn": 2, "try_": "?", "gtick": 336863, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 3, "value": null, "try_": "?", "turn": 2, "gtick": 336958}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 15, "value": null, "try_": "?", "turn": 2, "gtick": 336958}
+{"action": "attack", "actor": "enemy#1:小土鬼", "kind": "dmg", "name": "", "target": "hero#1", "text": "-3", "tick": 38, "value": 3, "try_": "?", "turn": 2, "gtick": 336958}
+{"action": "magic", "actor": "enemy#2:Earth Imp", "kind": "cast", "name": "Fire Art", "target": "", "text": "Fire Art", "tick": 63, "value": null, "try_": "?", "turn": 2, "gtick": 336958}
+{"action": "magic", "actor": "enemy#2:Earth Imp", "kind": "dmg", "name": "Fire Art", "target": "hero#0", "text": "-12", "tick": 63, "value": 12, "try_": "?", "turn": 2, "gtick": 336958}
+{"action": "magic", "actor": "enemy#0:Earth Imp", "kind": "cast", "name": "Fire Art", "target": "", "text": "Fire Art", "tick": 88, "value": null, "try_": "?", "turn": 2, "gtick": 336958}
+{"action": "magic", "actor": "enemy#0:Earth Imp", "kind": "dmg", "name": "Fire Art", "target": "hero#0", "text": "-19", "tick": 88, "value": 19, "try_": "?", "turn": 2, "gtick": 336958}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[625, 458], [651, 364]], "turn": 3, "try_": "?", "gtick": 336958, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[625, 458], [651, 364]], "turn": 4, "try_": "?", "gtick": 336959, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 104, "value": null, "try_": "?", "turn": 4, "gtick": 337085}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:小土鬼", "text": "-222", "tick": 171, "value": 222, "try_": "?", "turn": 4, "gtick": 337085}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:小土鬼", "text": "-111", "tick": 171, "value": 111, "try_": "?", "turn": 4, "gtick": 337085}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:小土鬼", "text": "-55", "tick": 171, "value": 55, "try_": "?", "turn": 4, "gtick": 337085}
+{"action": "magic", "actor": "enemy#1:Earth Imp", "kind": "cast", "name": "Fire Art", "target": "", "text": "Fire Art", "tick": 219, "value": null, "try_": "?", "turn": 4, "gtick": 337085}
+{"action": "magic", "actor": "enemy#1:Earth Imp", "kind": "dmg", "name": "Fire Art", "target": "hero#0", "text": "-18", "tick": 219, "value": 18, "try_": "?", "turn": 4, "gtick": 337085}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[607, 445], [651, 364]], "turn": 5, "try_": "?", "gtick": 337085, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[607, 445], [651, 364]], "turn": 6, "try_": "?", "gtick": 337086, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:肥肥", "text": "-200", "tick": 244, "value": 200, "try_": "?", "turn": 6, "gtick": 337193}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:小土鬼", "text": "-111", "tick": 244, "value": 111, "try_": "?", "turn": 6, "gtick": 337193}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:肥肥", "text": "-50", "tick": 244, "value": 50, "try_": "?", "turn": 6, "gtick": 337193}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:肥肥", "text": "-916", "tick": 268, "value": 916, "try_": "?", "turn": 6, "gtick": 337193}
+{"action": "attack", "actor": "enemy#2:肥肥", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 294, "value": null, "try_": "?", "turn": 6, "gtick": 337193}
+{"action": "attack", "actor": "enemy#2:肥肥", "kind": "dmg", "name": "", "target": "hero#0", "text": "-10", "tick": 319, "value": 10, "try_": "?", "turn": 6, "gtick": 337193}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[597, 445], [651, 364]], "turn": 7, "try_": "?", "gtick": 337193, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[597, 445], [651, 364]], "turn": 8, "try_": "?", "gtick": 337194, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:肥肥", "text": "-600", "tick": 355, "value": 600, "try_": "?", "turn": 8, "gtick": 337243}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:肥肥", "text": "-300", "tick": 355, "value": 300, "try_": "?", "turn": 8, "gtick": 337243}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:肥肥", "text": "-836", "tick": 379, "value": 836, "try_": "?", "turn": 8, "gtick": 337243}

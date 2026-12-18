@@ -8247,3 +8247,622 @@
 {"t": 1797569959, "en": ["Boar-Head Fiend", "Chubby Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
 {"t": 1797569959, "en": ["Boar-Head Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1797569959, "en": ["Boar-Head Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571737, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571738, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571739, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571739, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571739, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571739, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571739, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571739, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571740, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571741, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571741, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571753, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571753, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571753, "en": ["Crouching Arhat"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571753, "en": ["Crouching Arhat"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571754, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571754, "en": ["Half-Zombie"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571754, "en": ["Half-Zombie"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571754, "en": ["Half-Zombie"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571757, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571757, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571757, "en": ["Giant Hand", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571757, "en": ["Giant Hand", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571757, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571757, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571758, "en": ["Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797571758, "en": ["Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797571785, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571785, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571785, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571785, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571841, "en": ["Earth Imp", "Earth Imp", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571841, "en": ["Earth Imp", "Earth Imp", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571841, "en": ["Earth Imp", "Earth Imp", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571841, "en": ["Earth Imp", "Earth Imp", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571841, "en": ["Chubby Fiend", "Chubby Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571841, "en": ["Chubby Fiend", "Chubby Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571842, "en": ["Earth Imp", "Earth Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571842, "en": ["Earth Imp", "Earth Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571843, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571843, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571850, "en": ["White Impermanence"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571850, "en": ["White Impermanence"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571851, "en": ["Boar-Head Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571851, "en": ["Boar-Head Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571851, "en": ["Boar-Head Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571851, "en": ["Boar-Head Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571852, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571852, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571852, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571852, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571852, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571852, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571854, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571854, "en": ["Crouching Arhat", "Crouching Arhat"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571869, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571878, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571879, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571879, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571879, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571879, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571879, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571882, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571882, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571882, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571882, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571883, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571884, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571888, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571890, "en": ["Earth Imp", "Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571890, "en": ["Earth Imp", "Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571890, "en": ["Earth Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571890, "en": ["Earth Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571894, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571894, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571894, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571894, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571894, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571894, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571895, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1797571895, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1797571896, "en": ["Flying Head", "Flying Head", "Flying Head"], "who": 0, "act": "flee", "log": [], "err": null}
+{"t": 1797571897, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571897, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571897, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571897, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571897, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571897, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571897, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571897, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571931, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1797571931, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 1, "act": "magic 340 0", "log": [], "err": null}
+{"t": 1797571932, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1797571932, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 1, "act": "magic 340 0", "log": [], "err": null}
+{"t": 1797571932, "en": ["Nine-Headed Hydra"], "who": 0, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1797571932, "en": ["Nine-Headed Hydra"], "who": 1, "act": "magic 340 1", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571933, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571934, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571934, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571934, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571934, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571934, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571934, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571935, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571935, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571935, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571935, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571935, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571936, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571937, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571943, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571943, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571943, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797571943, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797571943, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571943, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797571945, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Xingtian"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571946, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571946, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571950, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571951, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571952, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571952, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571955, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571955, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571955, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571955, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571955, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571955, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571955, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797571955, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797571957, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571958, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571960, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571960, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571960, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571960, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571960, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571960, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571962, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571963, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571967, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571967, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571967, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571967, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571967, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797571968, "en": ["Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 0, "act": "item 97 1", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572003, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572715, "en": ["Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572719, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572720, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572720, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572720, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572720, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572721, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572721, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572721, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572722, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572723, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572723, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572723, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572723, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572723, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572725, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572725, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572725, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572725, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572725, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572725, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572725, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797572725, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572726, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572727, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572727, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572727, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572727, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572727, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572729, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572729, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572729, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572729, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572729, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572729, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572730, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572730, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572730, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572730, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572733, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572733, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572733, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572733, "en": ["Violet Beastman", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572733, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797572733, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572733, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572733, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572734, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572734, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572735, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797572735, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572736, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797572737, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572738, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572738, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572738, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572738, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572738, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572739, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572744, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572744, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572744, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572744, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797572744, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797572744, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573328, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573328, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573328, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573328, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573329, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573329, "en": ["Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573329, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573330, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1797573330, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 1, "act": "magic 340 0", "log": [], "err": null}
+{"t": 1797573330, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1797573330, "en": ["Venom Serpent", "Nine-Headed Hydra"], "who": 1, "act": "magic 340 0", "log": [], "err": null}
+{"t": 1797573330, "en": ["Nine-Headed Hydra"], "who": 0, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1797573330, "en": ["Nine-Headed Hydra"], "who": 1, "act": "magic 340 1", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573332, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573333, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573335, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Golden Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Golden Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Violet Beastman", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Violet Beastman", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573336, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573336, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573337, "en": ["Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573337, "en": ["Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573337, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573337, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573337, "en": ["Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573337, "en": ["Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573338, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573339, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573340, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573341, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573341, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573341, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573341, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573341, "en": ["Sapling Fiend", "Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573341, "en": ["Sapling Fiend", "Sapling Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573341, "en": ["Sapling Fiend", "Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573342, "en": ["Sapling Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573342, "en": ["Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Fox Spirit", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573456, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573456, "en": ["Xingtian"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797573456, "en": ["Xingtian"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573458, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573458, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573458, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573458, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573458, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573458, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573458, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573458, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit", "Honeybee", "Honeybee", "Honeybee", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit", "Honeybee"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573459, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573461, "en": ["Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573461, "en": ["Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573486, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573486, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573486, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573486, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573486, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573486, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573486, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573486, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797573486, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573486, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797573489, "en": ["Sickle Weasel"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573489, "en": ["Sickle Weasel"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573489, "en": ["Sickle Weasel"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573489, "en": ["Sickle Weasel"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573491, "en": ["Weird Old Fiend", "Weird Old Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797573491, "en": ["Weird Old Fiend", "Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}

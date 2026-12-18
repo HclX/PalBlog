@@ -7,10 +7,6 @@
 "Holy Spirit Talisman",
 3
 ],
-"63": [
-"Vajra Talisman",
-12
-],
 "64": [
 "Cleansing Talisman",
 1
@@ -83,6 +79,10 @@
 "Nine-Node Calamus",
 1
 ],
+"90": [
+"Repel Incense",
+1
+],
 "91": [
 "Ten-Mile Incense",
 1
@@ -93,7 +93,7 @@
 ],
 "93": [
 "Roast Pork",
-7
+2
 ],
 "94": [
 "Salted Pork",
@@ -106,10 +106,6 @@
 "96": [
 "Soul-Ransom Lantern",
 2
-],
-"97": [
-"Meng Po's Soup",
-3
 ],
 "99": [
 "Hemostatic Herb",
@@ -149,7 +145,7 @@
 ],
 "115": [
 "Beehive",
-3
+4
 ],
 "116": [
 "Putrid Flesh",
@@ -181,7 +177,7 @@
 ],
 "131": [
 "Royal Jelly",
-3
+1
 ],
 "133": [
 "Red Scorpion Powder",
@@ -213,7 +209,7 @@
 ],
 "152": [
 "Puppet Bug",
-6
+9
 ],
 "153": [
 "Plum Blossom Dart",
@@ -221,7 +217,7 @@
 ],
 "154": [
 "Sleeve Dagger",
-2
+3
 ],
 "159": [
 "Soul-Binding Silk",
@@ -250,6 +246,10 @@
 "199": [
 "Silver Hairpin",
 2
+],
+"203": [
+"Taoist Hat",
+1
 ],
 "209": [
 "Rattan Armor",

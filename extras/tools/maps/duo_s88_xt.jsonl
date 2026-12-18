@@ -1,0 +1,36 @@
+{"act": "item 63 0", "who": "Li Xiaoyao", "hps": [[579, 443], [514, 379]], "turn": 1, "try_": "?", "gtick": 372562, "err": null}
+{"act": "item 63 1", "who": "Lin Yueru", "hps": [[579, 443], [514, 379]], "turn": 2, "try_": "?", "gtick": 372563, "err": null}
+{"action": "item", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 3, "value": null, "try_": "?", "turn": 2, "gtick": 372658}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vajra Talisman", "target": "", "text": "Vajra Talisman", "tick": 15, "value": null, "try_": "?", "turn": 2, "gtick": 372658}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 37, "value": null, "try_": "?", "turn": 2, "gtick": 372658}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#1", "text": "-70", "tick": 37, "value": 70, "try_": "?", "turn": 2, "gtick": 372658}
+{"action": "magic", "actor": "enemy#0:Fox Spirit", "kind": "cast", "name": "Thunder Spell", "target": "", "text": "Thunder Spell", "tick": 62, "value": null, "try_": "?", "turn": 2, "gtick": 372658}
+{"action": "magic", "actor": "enemy#0:Fox Spirit", "kind": "dmg", "name": "Thunder Spell", "target": "hero#1", "text": "-20", "tick": 62, "value": 20, "try_": "?", "turn": 2, "gtick": 372658}
+{"action": "attack", "actor": "enemy#0:狐狸精", "kind": "dmg", "name": "", "target": "hero#0", "text": "-1", "tick": 87, "value": 1, "try_": "?", "turn": 2, "gtick": 372658}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[578, 443], [424, 379]], "turn": 3, "try_": "?", "gtick": 372658, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[578, 443], [424, 379]], "turn": 4, "try_": "?", "gtick": 372659, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 103, "value": null, "try_": "?", "turn": 4, "gtick": 372813}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-130", "tick": 170, "value": 130, "try_": "?", "turn": 4, "gtick": 372813}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:狐狸精", "text": "-122", "tick": 170, "value": 122, "try_": "?", "turn": 4, "gtick": 372813}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "dmg", "name": "", "target": "hero#0", "text": "-14", "tick": 195, "value": 14, "try_": "?", "turn": 4, "gtick": 372813}
+{"action": "attack", "actor": "enemy#0:狐狸精", "kind": "dmg", "name": "", "target": "hero#0", "text": "-1", "tick": 220, "value": 1, "try_": "?", "turn": 4, "gtick": 372813}
+{"action": "attack", "actor": "enemy#0:狐狸精", "kind": "dmg", "name": "", "target": "hero#0", "text": "-1", "tick": 245, "value": 1, "try_": "?", "turn": 4, "gtick": 372813}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[562, 430], [424, 379]], "turn": 5, "try_": "?", "gtick": 372813, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[562, 430], [424, 379]], "turn": 6, "try_": "?", "gtick": 372814, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-130", "tick": 270, "value": 130, "try_": "?", "turn": 6, "gtick": 372935}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:狐狸精", "text": "-122", "tick": 270, "value": 122, "try_": "?", "turn": 6, "gtick": 372935}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:狐狸精", "text": "-1061", "tick": 294, "value": 1061, "try_": "?", "turn": 6, "gtick": 372935}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 319, "value": null, "try_": "?", "turn": 6, "gtick": 372935}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-67", "tick": 319, "value": 67, "try_": "?", "turn": 6, "gtick": 372935}
+{"action": "attack", "actor": "enemy#0:狐狸精", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 344, "value": null, "try_": "?", "turn": 6, "gtick": 372935}
+{"action": "magic", "actor": "enemy#0:Fox Spirit", "kind": "cast", "name": "Dreamweave", "target": "", "text": "Dreamweave", "tick": 369, "value": null, "try_": "?", "turn": 6, "gtick": 372935}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[495, 430], [423, 379]], "turn": 7, "try_": "?", "gtick": 372935, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:狐狸精", "text": "-988", "tick": 394, "value": 988, "try_": "?", "turn": 7, "gtick": 372984}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 419, "value": null, "try_": "?", "turn": 7, "gtick": 372984}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-100", "tick": 419, "value": 100, "try_": "?", "turn": 7, "gtick": 372984}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[395, 430], [423, 379]], "turn": 8, "try_": "?", "gtick": 372984, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-585", "tick": 443, "value": 585, "try_": "?", "turn": 8, "gtick": 373033}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "dmg", "name": "", "target": "hero#0", "text": "-14", "tick": 468, "value": 14, "try_": "?", "turn": 8, "gtick": 373033}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[381, 430], [423, 379]], "turn": 9, "try_": "?", "gtick": 373033, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[381, 430], [423, 379]], "turn": 10, "try_": "?", "gtick": 373034, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-543", "tick": 493, "value": 543, "try_": "?", "turn": 10, "gtick": 373059}
