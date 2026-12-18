@@ -1455,6 +1455,12 @@
 "to_name": "Demon Lock Tower - 7F (Blood Sea Chain Mechanisms)",
 "x": 320,
 "y": 1712
+},
+"145:2473": {
+"to": 168,
+"to_name": "Demon Lock Tower - 8F",
+"x": 1280,
+"y": 704
 }
 },
 "exits": {

@@ -1180,3 +1180,8 @@ Think first (5 lines):
 ## Session 96 (2026-12-18, headless, fast)
 - 7F: edgeprobe continued on the lower network from (672,1760): 25 new cells SW then SE to (576,1808); next step -> s168 Demon Lock Tower - 8F (448,848). Way up from 7F = the far SW end of the south strip (found by real single steps, not by a visible stair).
 - 8F: blood pool with stone platforms (shot s96_8F_arrive.png). edgeprobe 796 cells, ~10 fights won. Exit 2955 @(1264,696) -> s145 "Demon Lock Tower Base - Dragon Pillar Pool" (448,1152), a stone causeway in a blood lake with spikes (shot s96_dragon_pool.png). Stopped there (new area, possible story/boss).
+
+## Session 97 (2026-12-18, headless, fast)
+- s145 Demon Lock Tower Base - Dragon Pillar Pool: a blood pool with stone walkways and huge sword pillars (some wrapped in chains). Walked every reachable cell by single steps: no fights, no characters; exit 2473 at the causeway tip just leads back to 8F. Walkways behind the pillars stay out of reach. Shot: shots/s97_pool.png.
+- 8F fully walked (1144 cells): chests Trial Fruit x3 ("Obtained Trial Fruit!" s168), Twin Dragon Swords ("Obtained Twin Dragon Sword!"), Mengpo's Soup. Trial Fruits eaten by Li (MAG 337->346). Twin Dragon Swords: Yueru can't equip.
+- Lesson: the s145 minimap + screenshots show unreachable walkways; the pocket is a dead end from this side.
