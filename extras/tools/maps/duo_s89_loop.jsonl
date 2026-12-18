@@ -1,0 +1,308 @@
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[695, 394], [719, 392]], "turn": 1, "try_": "?", "gtick": 421478, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[695, 394], [719, 392]], "turn": 2, "try_": "?", "gtick": 421479, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-597", "tick": 12, "value": 597, "try_": "?", "turn": 2, "gtick": 421576}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-291", "tick": 36, "value": 291, "try_": "?", "turn": 2, "gtick": 421576}
+{"action": "attack", "actor": "enemy#0:镰刀鼬", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 61, "value": null, "try_": "?", "turn": 2, "gtick": 421576}
+{"action": "magic", "actor": "enemy#0:Sickle Weasel", "kind": "cast", "name": "Crescent Slash", "target": "", "text": "Crescent Slash", "tick": 85, "value": null, "try_": "?", "turn": 2, "gtick": 421576}
+{"action": "magic", "actor": "enemy#0:Sickle Weasel", "kind": "dmg", "name": "Crescent Slash", "target": "hero#0", "text": "-161", "tick": 85, "value": 161, "try_": "?", "turn": 2, "gtick": 421576}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[534, 394], [719, 392]], "turn": 3, "try_": "?", "gtick": 421576, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[534, 394], [719, 392]], "turn": 4, "try_": "?", "gtick": 421577, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-907", "tick": 110, "value": 907, "try_": "?", "turn": 4, "gtick": 421602}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[617, 439], [719, 392]], "turn": 1, "try_": "?", "gtick": 422370, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[617, 439], [719, 392]], "turn": 2, "try_": "?", "gtick": 422371, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-138", "tick": 12, "value": 138, "try_": "?", "turn": 2, "gtick": 422468}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-69", "tick": 12, "value": 69, "try_": "?", "turn": 2, "gtick": 422468}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-209", "tick": 36, "value": 209, "try_": "?", "turn": 2, "gtick": 422468}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 61, "value": null, "try_": "?", "turn": 2, "gtick": 422468}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-58", "tick": 85, "value": 58, "try_": "?", "turn": 2, "gtick": 422468}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[559, 439], [719, 392]], "turn": 3, "try_": "?", "gtick": 422468, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[559, 439], [719, 392]], "turn": 4, "try_": "?", "gtick": 422469, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-414", "tick": 110, "value": 414, "try_": "?", "turn": 4, "gtick": 422566}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-207", "tick": 110, "value": 207, "try_": "?", "turn": 4, "gtick": 422566}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-208", "tick": 134, "value": 208, "try_": "?", "turn": 4, "gtick": 422566}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 159, "value": null, "try_": "?", "turn": 4, "gtick": 422566}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 183, "value": null, "try_": "?", "turn": 4, "gtick": 422566}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[559, 439], [719, 392]], "turn": 5, "try_": "?", "gtick": 422566, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[559, 439], [719, 392]], "turn": 6, "try_": "?", "gtick": 422567, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-138", "tick": 208, "value": 138, "try_": "?", "turn": 6, "gtick": 422664}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-69", "tick": 208, "value": 69, "try_": "?", "turn": 6, "gtick": 422664}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-199", "tick": 232, "value": 199, "try_": "?", "turn": 6, "gtick": 422664}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-59", "tick": 257, "value": 59, "try_": "?", "turn": 6, "gtick": 422664}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 281, "value": null, "try_": "?", "turn": 6, "gtick": 422664}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[500, 439], [719, 392]], "turn": 7, "try_": "?", "gtick": 422664, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[500, 439], [719, 392]], "turn": 8, "try_": "?", "gtick": 422665, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-138", "tick": 306, "value": 138, "try_": "?", "turn": 8, "gtick": 422714}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-69", "tick": 306, "value": 69, "try_": "?", "turn": 8, "gtick": 422714}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-212", "tick": 330, "value": 212, "try_": "?", "turn": 8, "gtick": 422714}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[601, 461], [720, 392]], "turn": 1, "try_": "?", "gtick": 423824, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[601, 461], [720, 392]], "turn": 2, "try_": "?", "gtick": 423825, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-842", "tick": 12, "value": 842, "try_": "?", "turn": 2, "gtick": 423874}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-600", "tick": 36, "value": 600, "try_": "?", "turn": 2, "gtick": 423874}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[652, 472], [720, 392]], "turn": 1, "try_": "?", "gtick": 423996, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[652, 472], [720, 392]], "turn": 2, "try_": "?", "gtick": 423997, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-215", "tick": 12, "value": 215, "try_": "?", "turn": 2, "gtick": 424070}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-140", "tick": 36, "value": 140, "try_": "?", "turn": 2, "gtick": 424070}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 61, "value": null, "try_": "?", "turn": 2, "gtick": 424070}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[652, 472], [720, 392]], "turn": 3, "try_": "?", "gtick": 424070, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[652, 472], [720, 392]], "turn": 4, "try_": "?", "gtick": 424071, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-207", "tick": 86, "value": 207, "try_": "?", "turn": 4, "gtick": 424144}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-140", "tick": 110, "value": 140, "try_": "?", "turn": 4, "gtick": 424144}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-28", "tick": 135, "value": 28, "try_": "?", "turn": 4, "gtick": 424144}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[624, 472], [720, 392]], "turn": 5, "try_": "?", "gtick": 424144, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[624, 472], [720, 392]], "turn": 6, "try_": "?", "gtick": 424145, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-213", "tick": 160, "value": 213, "try_": "?", "turn": 6, "gtick": 424218}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-140", "tick": 184, "value": 140, "try_": "?", "turn": 6, "gtick": 424218}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-28", "tick": 209, "value": 28, "try_": "?", "turn": 6, "gtick": 424218}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[596, 472], [720, 392]], "turn": 7, "try_": "?", "gtick": 424218, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[596, 472], [720, 392]], "turn": 8, "try_": "?", "gtick": 424219, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-420", "tick": 234, "value": 420, "try_": "?", "turn": 8, "gtick": 424244}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[651, 478], [722, 392]], "turn": 1, "try_": "?", "gtick": 424494, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[651, 478], [722, 392]], "turn": 2, "try_": "?", "gtick": 424495, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-286", "tick": 12, "value": 286, "try_": "?", "turn": 2, "gtick": 424592}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-201", "tick": 36, "value": 201, "try_": "?", "turn": 2, "gtick": 424592}
+{"action": "magic", "actor": "enemy#0:Sickle Weasel", "kind": "cast", "name": "Crescent Slash", "target": "", "text": "Crescent Slash", "tick": 61, "value": null, "try_": "?", "turn": 2, "gtick": 424592}
+{"action": "magic", "actor": "enemy#0:Sickle Weasel", "kind": "dmg", "name": "Crescent Slash", "target": "hero#0", "text": "-80", "tick": 61, "value": 80, "try_": "?", "turn": 2, "gtick": 424592}
+{"action": "attack", "actor": "enemy#0:镰刀鼬", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 85, "value": null, "try_": "?", "turn": 2, "gtick": 424592}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[571, 478], [722, 392]], "turn": 3, "try_": "?", "gtick": 424592, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[571, 478], [722, 392]], "turn": 4, "try_": "?", "gtick": 424593, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-296", "tick": 110, "value": 296, "try_": "?", "turn": 4, "gtick": 424666}
+{"action": "attack", "actor": "enemy#0:镰刀鼬", "kind": "dmg", "name": "", "target": "hero#1", "text": "-95", "tick": 135, "value": 95, "try_": "?", "turn": 4, "gtick": 424666}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-201", "tick": 158, "value": 201, "try_": "?", "turn": 4, "gtick": 424666}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[638, 481], [676, 392]], "turn": 1, "try_": "?", "gtick": 424994, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[638, 481], [676, 392]], "turn": 2, "try_": "?", "gtick": 424995, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:怪老子", "text": "-222", "tick": 14, "value": 222, "try_": "?", "turn": 2, "gtick": 425054}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:怪老子", "text": "-111", "tick": 14, "value": 111, "try_": "?", "turn": 2, "gtick": 425054}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:怪老子", "text": "-301", "tick": 38, "value": 301, "try_": "?", "turn": 2, "gtick": 425054}
+{"action": "magic", "actor": "enemy#0:Weird Old Fiend", "kind": "cast", "name": "Phantom Hex", "target": "", "text": "Phantom Hex", "tick": 64, "value": null, "try_": "?", "turn": 2, "gtick": 425054}
+{"bark": "Failed. No effect.", "gtick": 425054, "try_": "?"}
+{"action": "magic", "actor": "enemy#1:Weird Old Fiend", "kind": "cast", "name": "Phantom Hex", "target": "", "text": "Phantom Hex", "tick": 90, "value": null, "try_": "?", "turn": 2, "gtick": 425092}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[637, 481], [676, 392]], "turn": 3, "try_": "?", "gtick": 425092, "err": null}
+{"action": "magic", "actor": "enemy#1:Weird Old Fiend", "kind": "dmg", "name": "Phantom Hex", "target": "hero#1", "text": "-249", "tick": 117, "value": 249, "try_": "?", "turn": 3, "gtick": 425151}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:怪老子", "text": "-222", "tick": 141, "value": 222, "try_": "?", "turn": 3, "gtick": 425151}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:怪老子", "text": "-111", "tick": 141, "value": 111, "try_": "?", "turn": 3, "gtick": 425151}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[637, 481], [427, 392]], "turn": 4, "try_": "?", "gtick": 425151, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:怪老子", "text": "-222", "tick": 178, "value": 222, "try_": "?", "turn": 4, "gtick": 425176}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[672, 482], [576, 392]], "turn": 1, "try_": "?", "gtick": 440889, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[672, 482], [576, 392]], "turn": 2, "try_": "?", "gtick": 440890, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-141", "tick": 12, "value": 141, "try_": "?", "turn": 2, "gtick": 440963}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-207", "tick": 36, "value": 207, "try_": "?", "turn": 2, "gtick": 440963}
+{"action": "magic", "actor": "enemy#0:Earth Flood Dragon", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 62, "value": null, "try_": "?", "turn": 2, "gtick": 440963}
+{"action": "magic", "actor": "enemy#0:Earth Flood Dragon", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-104", "tick": 62, "value": 104, "try_": "?", "turn": 2, "gtick": 440963}
+{"action": "magic", "actor": "enemy#0:Earth Flood Dragon", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-217", "tick": 62, "value": 217, "try_": "?", "turn": 2, "gtick": 440963}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[568, 482], [359, 392]], "turn": 3, "try_": "?", "gtick": 440963, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[568, 482], [359, 392]], "turn": 4, "try_": "?", "gtick": 440964, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 78, "value": null, "try_": "?", "turn": 4, "gtick": 441070}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+367", "tick": 120, "value": 367, "try_": "?", "turn": 4, "gtick": 441070}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-141", "tick": 145, "value": 141, "try_": "?", "turn": 4, "gtick": 441070}
+{"action": "magic", "actor": "enemy#0:Earth Flood Dragon", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 171, "value": null, "try_": "?", "turn": 4, "gtick": 441070}
+{"action": "magic", "actor": "enemy#0:Earth Flood Dragon", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-204", "tick": 171, "value": 204, "try_": "?", "turn": 4, "gtick": 441070}
+{"action": "magic", "actor": "enemy#0:Earth Flood Dragon", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-109", "tick": 171, "value": 109, "try_": "?", "turn": 4, "gtick": 441070}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[364, 442], [617, 392]], "turn": 5, "try_": "?", "gtick": 441070, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[364, 442], [617, 392]], "turn": 6, "try_": "?", "gtick": 441071, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 187, "value": null, "try_": "?", "turn": 6, "gtick": 441177}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+344", "tick": 229, "value": 344, "try_": "?", "turn": 6, "gtick": 441177}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-141", "tick": 254, "value": 141, "try_": "?", "turn": 6, "gtick": 441177}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-43", "tick": 279, "value": 43, "try_": "?", "turn": 6, "gtick": 441177}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 402], [574, 392]], "turn": 7, "try_": "?", "gtick": 441177, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 402], [574, 392]], "turn": 8, "try_": "?", "gtick": 441178, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-141", "tick": 304, "value": 141, "try_": "?", "turn": 8, "gtick": 441251}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-208", "tick": 328, "value": 208, "try_": "?", "turn": 8, "gtick": 441251}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-40", "tick": 353, "value": 40, "try_": "?", "turn": 8, "gtick": 441251}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 402], [534, 392]], "turn": 9, "try_": "?", "gtick": 441251, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 402], [534, 392]], "turn": 10, "try_": "?", "gtick": 441252, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-423", "tick": 378, "value": 423, "try_": "?", "turn": 10, "gtick": 441301}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-205", "tick": 402, "value": 205, "try_": "?", "turn": 10, "gtick": 441301}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 445], [630, 392]], "turn": 1, "try_": "?", "gtick": 441463, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 445], [630, 392]], "turn": 2, "try_": "?", "gtick": 441464, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-420", "tick": 12, "value": 420, "try_": "?", "turn": 2, "gtick": 441561}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-211", "tick": 12, "value": 211, "try_": "?", "turn": 2, "gtick": 441561}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:白无常", "text": "-381", "tick": 12, "value": 381, "try_": "?", "turn": 2, "gtick": 441561}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-195", "tick": 36, "value": 195, "try_": "?", "turn": 2, "gtick": 441561}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-82", "tick": 61, "value": 82, "try_": "?", "turn": 2, "gtick": 441561}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 85, "value": null, "try_": "?", "turn": 2, "gtick": 441561}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 445], [548, 392]], "turn": 3, "try_": "?", "gtick": 441561, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 445], [548, 392]], "turn": 4, "try_": "?", "gtick": 441562, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-202", "tick": 110, "value": 202, "try_": "?", "turn": 4, "gtick": 441659}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-140", "tick": 134, "value": 140, "try_": "?", "turn": 4, "gtick": 441659}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-70", "tick": 134, "value": 70, "try_": "?", "turn": 4, "gtick": 441659}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-82", "tick": 159, "value": 82, "try_": "?", "turn": 4, "gtick": 441659}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 183, "value": null, "try_": "?", "turn": 4, "gtick": 441659}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 445], [466, 392]], "turn": 5, "try_": "?", "gtick": 441659, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 445], [466, 392]], "turn": 6, "try_": "?", "gtick": 441660, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-140", "tick": 208, "value": 140, "try_": "?", "turn": 6, "gtick": 441733}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-70", "tick": 208, "value": 70, "try_": "?", "turn": 6, "gtick": 441733}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-418", "tick": 232, "value": 418, "try_": "?", "turn": 6, "gtick": 441733}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 257, "value": null, "try_": "?", "turn": 6, "gtick": 441733}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 445], [466, 392]], "turn": 7, "try_": "?", "gtick": 441733, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 445], [466, 392]], "turn": 8, "try_": "?", "gtick": 441734, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-140", "tick": 282, "value": 140, "try_": "?", "turn": 8, "gtick": 441783}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-639", "tick": 306, "value": 639, "try_": "?", "turn": 8, "gtick": 441783}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 466], [596, 392]], "turn": 1, "try_": "?", "gtick": 442138, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 466], [596, 392]], "turn": 2, "try_": "?", "gtick": 442139, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:怪老子", "text": "-317", "tick": 14, "value": 317, "try_": "?", "turn": 2, "gtick": 442222}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:怪老子", "text": "-224", "tick": 38, "value": 224, "try_": "?", "turn": 2, "gtick": 442222}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:怪老子", "text": "-112", "tick": 38, "value": 112, "try_": "?", "turn": 2, "gtick": 442222}
+{"action": "magic", "actor": "enemy#1:Weird Old Fiend", "kind": "cast", "name": "Phantom Hex", "target": "", "text": "Phantom Hex", "tick": 64, "value": null, "try_": "?", "turn": 2, "gtick": 442222}
+{"action": "magic", "actor": "enemy#0:Weird Old Fiend", "kind": "cast", "name": "Phantom Hex", "target": "", "text": "Phantom Hex", "tick": 90, "value": null, "try_": "?", "turn": 2, "gtick": 442222}
+{"bark": "Failed. No effect.", "gtick": 442222, "try_": "?"}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[707, 466], [596, 392]], "turn": 3, "try_": "?", "gtick": 442236, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:怪老子", "text": "-224", "tick": 117, "value": 224, "try_": "?", "turn": 3, "gtick": 442295}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:怪老子", "text": "-112", "tick": 117, "value": 112, "try_": "?", "turn": 3, "gtick": 442295}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "hero#1", "text": "-251", "tick": 141, "value": 251, "try_": "?", "turn": 3, "gtick": 442295}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[707, 466], [345, 392]], "turn": 4, "try_": "?", "gtick": 442295, "err": null}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 169, "value": null, "try_": "?", "turn": 4, "gtick": 442387}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+382", "tick": 211, "value": 382, "try_": "?", "turn": 4, "gtick": 442387}
+{"action": "magic", "actor": "hero#1:Lin Yueru", "kind": "dmg", "name": "Vital Restoration", "target": "hero#1", "text": "-251", "tick": 236, "value": 251, "try_": "?", "turn": 4, "gtick": 442387}
+{"action": "magic", "actor": "enemy#1:Weird Old Fiend", "kind": "cast", "name": "Phantom Hex", "target": "", "text": "Phantom Hex", "tick": 262, "value": null, "try_": "?", "turn": 4, "gtick": 442387}
+{"bark": "Failed. No effect.", "gtick": 442387, "try_": "?"}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[707, 466], [476, 352]], "turn": 5, "try_": "?", "gtick": 442401, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[707, 466], [476, 352]], "turn": 6, "try_": "?", "gtick": 442402, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:怪老子", "text": "-1020", "tick": 289, "value": 1020, "try_": "?", "turn": 6, "gtick": 442427}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[708, 477], [601, 372]], "turn": 1, "try_": "?", "gtick": 442547, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[708, 477], [601, 372]], "turn": 2, "try_": "?", "gtick": 442548, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 12, "value": 141, "try_": "?", "turn": 2, "gtick": 442645}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-70", "tick": 12, "value": 70, "try_": "?", "turn": 2, "gtick": 442645}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-631", "tick": 36, "value": 631, "try_": "?", "turn": 2, "gtick": 442645}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-59", "tick": 61, "value": 59, "try_": "?", "turn": 2, "gtick": 442645}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 85, "value": null, "try_": "?", "turn": 2, "gtick": 442645}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[649, 477], [601, 372]], "turn": 3, "try_": "?", "gtick": 442645, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[649, 477], [601, 372]], "turn": 4, "try_": "?", "gtick": 442646, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 110, "value": 141, "try_": "?", "turn": 4, "gtick": 442743}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-70", "tick": 110, "value": 70, "try_": "?", "turn": 4, "gtick": 442743}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-215", "tick": 134, "value": 215, "try_": "?", "turn": 4, "gtick": 442743}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-57", "tick": 159, "value": 57, "try_": "?", "turn": 4, "gtick": 442743}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-81", "tick": 183, "value": 81, "try_": "?", "turn": 4, "gtick": 442743}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[592, 477], [520, 372]], "turn": 5, "try_": "?", "gtick": 442743, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[592, 477], [520, 372]], "turn": 6, "try_": "?", "gtick": 442744, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 208, "value": 141, "try_": "?", "turn": 6, "gtick": 442817}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-70", "tick": 208, "value": 70, "try_": "?", "turn": 6, "gtick": 442817}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-210", "tick": 232, "value": 210, "try_": "?", "turn": 6, "gtick": 442817}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-81", "tick": 257, "value": 81, "try_": "?", "turn": 6, "gtick": 442817}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[592, 477], [439, 372]], "turn": 7, "try_": "?", "gtick": 442817, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[592, 477], [439, 372]], "turn": 8, "try_": "?", "gtick": 442818, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 282, "value": 141, "try_": "?", "turn": 8, "gtick": 442867}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-599", "tick": 306, "value": 599, "try_": "?", "turn": 8, "gtick": 442867}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[650, 482], [583, 382]], "turn": 1, "try_": "?", "gtick": 443582, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[650, 482], [583, 382]], "turn": 2, "try_": "?", "gtick": 443583, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-944", "tick": 12, "value": 944, "try_": "?", "turn": 2, "gtick": 443608}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[679, 485], [655, 387]], "turn": 1, "try_": "?", "gtick": 443745, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[679, 485], [655, 387]], "turn": 2, "try_": "?", "gtick": 443746, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-203", "tick": 12, "value": 203, "try_": "?", "turn": 2, "gtick": 443843}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 36, "value": 141, "try_": "?", "turn": 2, "gtick": 443843}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-70", "tick": 36, "value": 70, "try_": "?", "turn": 2, "gtick": 443843}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-81", "tick": 61, "value": 81, "try_": "?", "turn": 2, "gtick": 443843}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-58", "tick": 85, "value": 58, "try_": "?", "turn": 2, "gtick": 443843}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[621, 485], [574, 387]], "turn": 3, "try_": "?", "gtick": 443843, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[621, 485], [574, 387]], "turn": 4, "try_": "?", "gtick": 443844, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-195", "tick": 110, "value": 195, "try_": "?", "turn": 4, "gtick": 443941}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 134, "value": 141, "try_": "?", "turn": 4, "gtick": 443941}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-70", "tick": 134, "value": 70, "try_": "?", "turn": 4, "gtick": 443941}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 159, "value": null, "try_": "?", "turn": 4, "gtick": 443941}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 183, "value": null, "try_": "?", "turn": 4, "gtick": 443941}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[621, 485], [574, 387]], "turn": 5, "try_": "?", "gtick": 443941, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[621, 485], [574, 387]], "turn": 6, "try_": "?", "gtick": 443942, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 208, "value": 141, "try_": "?", "turn": 6, "gtick": 444039}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-70", "tick": 208, "value": 70, "try_": "?", "turn": 6, "gtick": 444039}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-206", "tick": 232, "value": 206, "try_": "?", "turn": 6, "gtick": 444039}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-82", "tick": 257, "value": 82, "try_": "?", "turn": 6, "gtick": 444039}
+{"action": "attack", "actor": "enemy#0:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-58", "tick": 281, "value": 58, "try_": "?", "turn": 6, "gtick": 444039}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[563, 485], [492, 387]], "turn": 7, "try_": "?", "gtick": 444039, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[563, 485], [492, 387]], "turn": 8, "try_": "?", "gtick": 444040, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:铁叉牛头", "text": "-217", "tick": 306, "value": 217, "try_": "?", "turn": 8, "gtick": 444113}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-141", "tick": 330, "value": 141, "try_": "?", "turn": 8, "gtick": 444113}
+{"action": "attack", "actor": "enemy#1:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-81", "tick": 355, "value": 81, "try_": "?", "turn": 8, "gtick": 444113}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[563, 485], [411, 387]], "turn": 9, "try_": "?", "gtick": 444113, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[563, 485], [411, 387]], "turn": 10, "try_": "?", "gtick": 444114, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-217", "tick": 380, "value": 217, "try_": "?", "turn": 10, "gtick": 444163}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:铁叉牛头", "text": "-423", "tick": 404, "value": 423, "try_": "?", "turn": 10, "gtick": 444163}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[636, 486], [569, 389]], "turn": 1, "try_": "?", "gtick": 444361, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[636, 486], [569, 389]], "turn": 2, "try_": "?", "gtick": 444362, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-141", "tick": 12, "value": 141, "try_": "?", "turn": 2, "gtick": 444459}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-71", "tick": 12, "value": 71, "try_": "?", "turn": 2, "gtick": 444459}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:白无常", "text": "-128", "tick": 12, "value": 128, "try_": "?", "turn": 2, "gtick": 444459}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:白无常", "text": "-714", "tick": 36, "value": 714, "try_": "?", "turn": 2, "gtick": 444459}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 61, "value": null, "try_": "?", "turn": 2, "gtick": 444459}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-201", "tick": 61, "value": 201, "try_": "?", "turn": 2, "gtick": 444459}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-80", "tick": 85, "value": 80, "try_": "?", "turn": 2, "gtick": 444459}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[435, 486], [489, 389]], "turn": 3, "try_": "?", "gtick": 444459, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[435, 486], [489, 389]], "turn": 4, "try_": "?", "gtick": 444460, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-141", "tick": 110, "value": 141, "try_": "?", "turn": 4, "gtick": 444557}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-71", "tick": 110, "value": 71, "try_": "?", "turn": 4, "gtick": 444557}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-210", "tick": 134, "value": 210, "try_": "?", "turn": 4, "gtick": 444557}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-82", "tick": 159, "value": 82, "try_": "?", "turn": 4, "gtick": 444557}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 183, "value": null, "try_": "?", "turn": 4, "gtick": 444557}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[435, 486], [407, 389]], "turn": 5, "try_": "?", "gtick": 444557, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[435, 486], [407, 389]], "turn": 6, "try_": "?", "gtick": 444558, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-403", "tick": 208, "value": 403, "try_": "?", "turn": 6, "gtick": 444655}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-141", "tick": 232, "value": 141, "try_": "?", "turn": 6, "gtick": 444655}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-71", "tick": 232, "value": 71, "try_": "?", "turn": 6, "gtick": 444655}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-58", "tick": 257, "value": 58, "try_": "?", "turn": 6, "gtick": 444655}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "dmg", "name": "", "target": "hero#0", "text": "-28", "tick": 281, "value": 28, "try_": "?", "turn": 6, "gtick": 444655}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[349, 486], [407, 389]], "turn": 7, "try_": "?", "gtick": 444655, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[349, 486], [407, 389]], "turn": 8, "try_": "?", "gtick": 444656, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 297, "value": null, "try_": "?", "turn": 8, "gtick": 444762}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+360", "tick": 339, "value": 360, "try_": "?", "turn": 8, "gtick": 444762}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-423", "tick": 364, "value": 423, "try_": "?", "turn": 8, "gtick": 444762}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-213", "tick": 364, "value": 213, "try_": "?", "turn": 8, "gtick": 444762}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-82", "tick": 389, "value": 82, "try_": "?", "turn": 8, "gtick": 444762}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[709, 446], [325, 389]], "turn": 9, "try_": "?", "gtick": 444762, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[709, 446], [325, 389]], "turn": 10, "try_": "?", "gtick": 444763, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 405, "value": null, "try_": "?", "turn": 10, "gtick": 444869}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+402", "tick": 447, "value": 402, "try_": "?", "turn": 10, "gtick": 444869}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-141", "tick": 472, "value": 141, "try_": "?", "turn": 10, "gtick": 444869}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 497, "value": null, "try_": "?", "turn": 10, "gtick": 444869}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[709, 406], [727, 389]], "turn": 11, "try_": "?", "gtick": 444869, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[709, 406], [727, 389]], "turn": 12, "try_": "?", "gtick": 444870, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-141", "tick": 522, "value": 141, "try_": "?", "turn": 12, "gtick": 444895}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[709, 448], [728, 390]], "turn": 1, "try_": "?", "gtick": 445163, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[709, 448], [728, 390]], "turn": 2, "try_": "?", "gtick": 445164, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-612", "tick": 12, "value": 612, "try_": "?", "turn": 2, "gtick": 445213}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:镰刀鼬", "text": "-871", "tick": 36, "value": 871, "try_": "?", "turn": 2, "gtick": 445213}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[710, 469], [728, 391]], "turn": 1, "try_": "?", "gtick": 447694, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[710, 469], [728, 391]], "turn": 2, "try_": "?", "gtick": 447695, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-221", "tick": 12, "value": 221, "try_": "?", "turn": 2, "gtick": 447768}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-142", "tick": 36, "value": 142, "try_": "?", "turn": 2, "gtick": 447768}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-30", "tick": 61, "value": 30, "try_": "?", "turn": 2, "gtick": 447768}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[680, 469], [728, 391]], "turn": 3, "try_": "?", "gtick": 447768, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[680, 469], [728, 391]], "turn": 4, "try_": "?", "gtick": 447769, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-212", "tick": 86, "value": 212, "try_": "?", "turn": 4, "gtick": 447842}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-426", "tick": 110, "value": 426, "try_": "?", "turn": 4, "gtick": 447842}
+{"action": "attack", "actor": "enemy#0:土蛟龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-42", "tick": 135, "value": 42, "try_": "?", "turn": 4, "gtick": 447842}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[680, 469], [686, 391]], "turn": 5, "try_": "?", "gtick": 447842, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[680, 469], [686, 391]], "turn": 6, "try_": "?", "gtick": 447843, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-426", "tick": 160, "value": 426, "try_": "?", "turn": 6, "gtick": 447892}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土蛟龙", "text": "-218", "tick": 184, "value": 218, "try_": "?", "turn": 6, "gtick": 447892}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[695, 479], [707, 391]], "turn": 1, "try_": "?", "gtick": 448023, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[695, 479], [707, 391]], "turn": 2, "try_": "?", "gtick": 448024, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-142", "tick": 12, "value": 142, "try_": "?", "turn": 2, "gtick": 448121}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-71", "tick": 12, "value": 71, "try_": "?", "turn": 2, "gtick": 448121}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:白无常", "text": "-128", "tick": 12, "value": 128, "try_": "?", "turn": 2, "gtick": 448121}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:白无常", "text": "-756", "tick": 36, "value": 756, "try_": "?", "turn": 2, "gtick": 448121}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 61, "value": null, "try_": "?", "turn": 2, "gtick": 448121}
+{"action": "magic", "actor": "enemy#1:Xingtian", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-201", "tick": 61, "value": 201, "try_": "?", "turn": 2, "gtick": 448121}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#1", "text": "-82", "tick": 85, "value": 82, "try_": "?", "turn": 2, "gtick": 448121}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[494, 479], [625, 391]], "turn": 3, "try_": "?", "gtick": 448121, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[494, 479], [625, 391]], "turn": 4, "try_": "?", "gtick": 448122, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-212", "tick": 110, "value": 212, "try_": "?", "turn": 4, "gtick": 448219}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-142", "tick": 134, "value": 142, "try_": "?", "turn": 4, "gtick": 448219}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-71", "tick": 134, "value": 71, "try_": "?", "turn": 4, "gtick": 448219}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 159, "value": null, "try_": "?", "turn": 4, "gtick": 448219}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "dmg", "name": "", "target": "hero#0", "text": "-29", "tick": 183, "value": 29, "try_": "?", "turn": 4, "gtick": 448219}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[465, 479], [625, 391]], "turn": 5, "try_": "?", "gtick": 448219, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[465, 479], [625, 391]], "turn": 6, "try_": "?", "gtick": 448220, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-142", "tick": 208, "value": 142, "try_": "?", "turn": 6, "gtick": 448317}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-71", "tick": 208, "value": 71, "try_": "?", "turn": 6, "gtick": 448317}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-207", "tick": 232, "value": 207, "try_": "?", "turn": 6, "gtick": 448317}
+{"action": "attack", "actor": "enemy#1:刑天", "kind": "dmg", "name": "", "target": "hero#0", "text": "-29", "tick": 257, "value": 29, "try_": "?", "turn": 6, "gtick": 448317}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 281, "value": null, "try_": "?", "turn": 6, "gtick": 448317}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[436, 479], [625, 391]], "turn": 7, "try_": "?", "gtick": 448317, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[436, 479], [625, 391]], "turn": 8, "try_": "?", "gtick": 448318, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-210", "tick": 306, "value": 210, "try_": "?", "turn": 8, "gtick": 448391}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-426", "tick": 330, "value": 426, "try_": "?", "turn": 8, "gtick": 448391}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:刑天", "text": "-214", "tick": 330, "value": 214, "try_": "?", "turn": 8, "gtick": 448391}
+{"action": "attack", "actor": "enemy#2:铁叉牛头", "kind": "dmg", "name": "", "target": "hero#0", "text": "-58", "tick": 355, "value": 58, "try_": "?", "turn": 8, "gtick": 448391}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[378, 479], [625, 391]], "turn": 9, "try_": "?", "gtick": 448391, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[378, 479], [625, 391]], "turn": 10, "try_": "?", "gtick": 448392, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 371, "value": null, "try_": "?", "turn": 10, "gtick": 448474}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+333", "tick": 413, "value": 333, "try_": "?", "turn": 10, "gtick": 448474}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:铁叉牛头", "text": "-426", "tick": 438, "value": 426, "try_": "?", "turn": 10, "gtick": 448474}

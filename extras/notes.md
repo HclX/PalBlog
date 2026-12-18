@@ -1118,3 +1118,14 @@
 - "Li Xiaoyao: Wait, hear me out first!" (t413670) ... "By human rules, we don't have to fight to the death. All the one who was saved has to do is one honorable favor for the one who saved him." (t413697) "Li Xiaoyao (thinking): Ha! Perfect. Demons really are simple-minded." (t413703) "Heavenly Demon King: Easy. Head northwest and wait for me by a bronze door." (t413709)
 - Red taiji door 2506 (368,600): "Heavenly Demon King: Let me handle this!" (t416167) "[Hyaaah... Haaah!]" "Until we meet again!" (t416527). Door opens; exit 2505 -> s154 6F (Pondering Ghost & Book Immortal).
 - 6F: chest 2610 Ten-Mile Incense. duo.py got NOBUFF=1 (it had spent all 12 Vajra on map monsters).
+
+## Session 89 (2026-12-17, headless) -- 6F, the Pondering Ghost
+- 6F (s154) is a wall maze with green doors; nav hops jumped across the map (猜测: the doors teleport). Exit 2577 back to 5F sits ~64 px from the arrival spot and swallowed nav 4 times.
+- nav.py's built-in auto-fight used 2 Soul-Reviving Incense on map trash and lost one fight to a Sickle Weasel (Retry, then duo.py won easily). nav now stops on battles.
+- Pensive Ghost 2582 at (1072,1080), next to floor taiji 2578. Full dialogue: blog/dlg_s89_ghost.txt (s154 t446959-447019). Key lines:
+  - s154 t446974 Pensive Ghost: "should I step off with my left foot first... or my right?"
+  - s154 t446986 Pensive Ghost: "I've been pondering this for five hundred years and still can't work it out!"
+  - s154 t446998 Pensive Ghost: "Why must two feet be divided into left and right, first and second? Why?"
+  - s154 t447006 Pensive Ghost: "Cut me down? I haven't cut you down, so why would you cut me down?"
+  - s154 t447019 Li: "A dumb question like this can't stump us. Besides, we promised to help him first."
+- Shots: shots/s89_ghost_hd.png (ghost + taiji), shots/s89_e.png.
