@@ -27,7 +27,7 @@ xfn = os.path.join(D, f"exits_{sc}.json"); EX = json.load(open(xfn)) if os.path.
 for k in EX:
     ex, ey = map(int, k.split(","))
     if abs(ex - X) + abs(ey - Y) > 24:  # fence known exits (and a small ring: exit triggers are wider than one cell)
-        for c in [c for c in G if abs(c[0] - ex) <= 48 and abs(c[1] - ey) <= 32]: G[c] = "X"
+        FX = int(os.environ.get("NAV_FENCE", "48")); [G.__setitem__(c, "X") for c in G if abs(c[0] - ex) <= FX and abs(c[1] - ey) <= FX * 2 // 3]  # NAV_FENCE: s89 6F exit 2577 caught nav at 64 px
 def absorb(r):
     for e in r.get("events") or []:
         if e.get("kind") == "exit":
@@ -66,6 +66,8 @@ t0 = time.time(); hops = 0; stall = 0; last = None; why = "timeout"
 while time.time() - t0 < T:
     if r.get("mode") == "dialog" and not (r.get("battle") or {}).get("active") and not ((r.get("prompt") or {}).get("text") or "").startswith("["):
         pr = r.get("prompt") or {}; print(f"STORY DIALOG: {pr.get('speaker') or ''}: {pr.get('text')}"); why = "dialog"; break
+    if r.get("mode", "").startswith("battle") and not os.environ.get("NAV_FIGHT"):
+        why = "battle"; break  # s89: auto-fight burned 2 Soul-Reviving Incense + lost a fight; caller fights (NOBUFF=1 duo.py)
     while r.get("mode") != "explore" and time.time() - t0 < T:
         r = pal.fight(send, r, auto=True) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
     if r["scene"]["id"] != sc: why = "scene"; break
