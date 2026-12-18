@@ -1083,3 +1083,10 @@
 - 老邢 saw the 1F mosaic was incomplete. Cause: dfs step 2 + walkable hints skipped 1-cell links. mm_165 BFS frontier (cells with unmapped neighbours) at (288..416,1264) led into a new south area y1192..1952 (704 cells, chests 2851/2852, 5 more map monsters). Also walked into chest 2848's room from (752,824) se: Sarira Relic.
 - Party sprite is hidden behind tall walls in many corridors (shots show no party): normal occlusion, not a bug.
 - Shots: shots/s84_south_corridor.png, shots/s84_mosaic165_south.png.
+
+## Session 85 (2026-12-17, headless, fast, v0.6.13) -- 1F SE HALL: TAIJI TELEPORTER -> TOWER 2F (s166)
+- Chests: 2851 (1120,1856) Ginkgo Nut (blocked nw step + `search`); 2852 (752,1816) Wound Salve: its room is NOT reachable from the corridor NE of it (sw blocked along the whole wall), nav.py 720 1840 found the way in from the SW; 2849 (1664,1872) Vajra Talisman.
+- Map monsters = fights: 2831 blue blob (Giant Hand + Haunted Brooms), 2829 (2x Weird Old Fiend), 2836 blob (Piggyback Fiend). No dialogue.
+- Key: tools/mm_165.json stopped at y1264 (S84 never stitched the south), so mmp.py had no path. nav.py stitches as it walks; a frontier BFS on mm_165 then showed the east edge (1344,1792..1920) -> SE hall x1350..1700 y1500..1900.
+- TAIJI: yin-yang floor disc in the SE hall, exit 2815 (1392,1528); step on it -> s166 Demon Lock Tower 2F (1024,720), railed platform in a blood pool (shots s85_d.png, s85_taiji_hd.png, s85_e.png).
+- 2F first look: W (592,696), E (1392,696), SE (1536,912); objects 2880 (1224,652), flame 2886; new enemy Iron-Fork Oxhead (won).

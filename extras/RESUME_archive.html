@@ -133,6 +133,17 @@ Saves: <code class="language-plaintext highlighter-rouge">agent_play_ch3_s75_sto
   <li>Standing instructions: as S79/S78 blocks (goto disabled, no loads without OK, dlgrec to file, relative names, replay-export + NEED_LAOXING before boss, healing&lt;5 stop, headless fast, wrap ~120k, branch off FRESH origin/main, scrub, PR, 已验证/猜测).</li>
 </ul>
 
+<h2 id="session-83-state-2026-12-17-headless-fast-repal-v0613--taiji-hunt-on-1f-no-taiji-on-any-reachable-1f-floor-need_laoxing">Session 83 state (2026-12-17, headless, fast, RePal v0.6.13) – TAIJI HUNT ON 1F: NO TAIJI ON ANY REACHABLE 1F FLOOR (NEED_LAOXING)</h2>
+<ul>
+  <li>Game RUNNING on 9999 (HEADLESS), s165 1F (1120,304) (nook by the blood pool, chest 2843). Save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s83_end.json</code> (s83_a = start). Replays ch3_s83_a/end.repal. Li L29 637/647 441/441, Yueru L28 605/653 351/351.</li>
+  <li>老邢's key (s83 prompt): taiji (yin-yang) floor symbols are TELEPORTERS, not listed in events; step onto the CENTRE, <code class="language-plaintext highlighter-rouge">look</code>, else <code class="language-plaintext highlighter-rouge">search</code> + step off/on.</li>
+  <li>Done (已验证): tools/mosaic.py over all of seen_165 (42 small shots, 1:1 world image blog/shots/s83_mosaic165.png): NO taiji symbol on any reachable 1F floor (taiji in s146 is ~90 world px wide, would be obvious). Unshot holes are only where no seen cell is near: around chest 2848's walled room (x960..1280,y855..895), and SE x1280..1700,y890..1150 (no reachable cells). Brown wooden door at (~448,248): nw blocked from 3 cells, <code class="language-plaintext highlighter-rouge">search</code> started a Boar-Head Fiend fight (won), door does not open. Blood pool railing: steps nw + <code class="language-plaintext highlighter-rouge">search</code> along all of it (1440,288)-&gt;(1104,312): nothing (pool not walkable).</li>
+  <li>Teleporter network so far: s146 taiji #2 (event 2479 ~(1552,376)) -&gt; s165 1F (1440,288), one-way. s146 taiji #1 (west ~(1184,576)): nothing (S81). 1F: none found.</li>
+  <li>NEXT ideas (猜测): the taiji may be inside the walled rooms (chest 2848 room has a Fox Spirit flame inside, so monsters reach it; its brown door ~(974,882)); talk to every remaining map monster (2816-2828/2840/2841, only 2823/2826 talked); ask 老邢 where on 1F his taiji is (screenshot area / which room).</li>
+  <li>Supplies: Li 98%/100%, Yueru 93%/100%. Guanyin x2, Holy Spirit x3, Vajra x15, Roast Pork x7, Meng Po x3, Lantern x2, Incense x4. No shop.</li>
+  <li>Standing instructions: goto DISABLED; NO loads without OK; whole-map interact rule; taiji = teleporter (step on centre, look, search, step off/on; record from/to scene+coords); jar demon fight: replay-export + save before, duo.py per-turn log, HP lower bound, 3-5 line plan per retry, max 3 losses, Retry after loss, open Vajra(63)+Celestial Battle Qi 311, heal first; Pondering Ghost: ask Book Immortal; NEED_LAOXING before Hellwarden King, if supplies low, or after 3 losses; save every new place (agent_play_ch3_s<N>_*.json relative); dlgrec to file; headless fast; wrap ~120k ctx; branch agent-s<N> off FRESH origin/main; scrub; PR; never comment on GitHub; 已验证/猜测.</N></N></li>
+</ul>
+
 
   </div>
 
