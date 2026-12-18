@@ -8866,3 +8866,49 @@
 {"t": 1797573489, "en": ["Sickle Weasel"], "who": 1, "act": "attack 0", "log": [], "err": null}
 {"t": 1797573491, "en": ["Weird Old Fiend", "Weird Old Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1797573491, "en": ["Weird Old Fiend", "Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574057, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574057, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574057, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574057, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574057, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574057, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574057, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797574057, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797574059, "en": ["Sickle Weasel"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574059, "en": ["Sickle Weasel"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574061, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574061, "en": ["White Impermanence", "Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574061, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574061, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574061, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574061, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574061, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574061, "en": ["Xingtian", "Iron-Fork Oxhead"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574061, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797574061, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1797574062, "en": ["Weird Old Fiend", "Piggyback Fiend", "Weird Old Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574062, "en": ["Weird Old Fiend", "Piggyback Fiend", "Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574062, "en": ["Weird Old Fiend", "Piggyback Fiend", "Weird Old Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797574063, "en": ["Weird Old Fiend", "Piggyback Fiend", "Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574063, "en": ["Weird Old Fiend", "Piggyback Fiend", "Weird Old Fiend"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1797574063, "en": ["Weird Old Fiend", "Piggyback Fiend", "Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574063, "en": ["Piggyback Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797574063, "en": ["Piggyback Fiend"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1797574064, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "item 95 0", "log": [], "err": null}
+{"t": 1797574064, "en": ["Xingtian"], "who": 0, "act": "item 95 1", "log": [], "err": null}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 1, "act": "item 95 0", "log": [], "err": null}
+{"t": 1797574066, "en": ["Sickle Weasel"], "who": 1, "act": "item 95 0", "log": [], "err": null}

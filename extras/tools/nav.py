@@ -66,6 +66,8 @@ t0 = time.time(); hops = 0; stall = 0; last = None; why = "timeout"
 while time.time() - t0 < T:
     if r.get("mode") == "dialog" and not (r.get("battle") or {}).get("active") and not ((r.get("prompt") or {}).get("text") or "").startswith("["):
         pr = r.get("prompt") or {}; print(f"STORY DIALOG: {pr.get('speaker') or ''}: {pr.get('text')}"); why = "dialog"; break
+    if r.get("mode", "").startswith("battle") and not os.environ.get("NAV_FIGHT"):
+        why = "battle"; break  # s89: auto-fight burned 2 Soul-Reviving Incense + lost a fight; caller fights (NOBUFF=1 duo.py)
     while r.get("mode") != "explore" and time.time() - t0 < T:
         r = pal.fight(send, r, auto=True) if r.get("mode") in ("battle", "battle_victory", "dialog") else raw("wait 30")
     if r["scene"]["id"] != sc: why = "scene"; break
