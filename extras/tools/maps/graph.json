@@ -1473,6 +1473,12 @@
 "to_name": "Demon Lock Tower - Seven-Star Dragon Pillars",
 "x": 1184,
 "y": 272
+},
+"144:@1184,1616": {
+"to": 149,
+"to_name": "Demon Lock Tower - Collapse",
+"x": 832,
+"y": 1040
 }
 },
 "exits": {
@@ -2911,7 +2917,8 @@
 "168": "Demon Lock Tower - 8F",
 "145": "Demon Lock Tower Base - Dragon Pillar Pool",
 "152": "Demon Lock Tower - Demon Pool (Post-Battle)",
-"144": "Demon Lock Tower - Seven-Star Dragon Pillars"
+"144": "Demon Lock Tower - Seven-Star Dragon Pillars",
+"149": "Demon Lock Tower - Collapse"
 },
 "notes": {
 "41": [

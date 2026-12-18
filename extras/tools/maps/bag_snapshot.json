@@ -107,6 +107,10 @@
 "Soul-Ransom Lantern",
 2
 ],
+"97": [
+"Meng Po's Soup",
+1
+],
 "99": [
 "Hemostatic Herb",
 1
@@ -134,10 +138,6 @@
 "111": [
 "Mystic Gourd Pill",
 1
-],
-"112": [
-"Trial Fruit",
-3
 ],
 "113": [
 "Nuwa Stone",
@@ -227,6 +227,14 @@
 "Long Whip",
 1
 ],
+"164": [
+"Nine-Section Whip",
+1
+],
+"170": [
+"Maiden's Twin Swords",
+1
+],
 "172": [
 "Red-Tassel Saber",
 1
@@ -243,10 +251,6 @@
 "Phoenix Cry Saber",
 1
 ],
-"181": [
-"Twin Dragon Swords",
-1
-],
 "197": [
 "Azure Silk Ribbon",
 1
@@ -254,6 +258,10 @@
 "199": [
 "Silver Hairpin",
 2
+],
+"200": [
+"Jade-Gold Hairpin",
+1
 ],
 "203": [
 "Taoist Hat",
@@ -275,6 +283,10 @@
 "Arhat Robe",
 1
 ],
+"215": [
+"Iron Scale Armor",
+1
+],
 "225": [
 "Cloak",
 2
@@ -287,8 +299,12 @@
 "Warrior Cloak",
 1
 ],
-"228": [
-"Heartguard Mirror",
+"229": [
+"Rainbow Feather Cloak",
+1
+],
+"230": [
+"Bodhi Kasaya",
 1
 ],
 "237": [
@@ -301,6 +317,10 @@
 ],
 "239": [
 "Iron-Soled Boots",
+2
+],
+"248": [
+"Scented Sachet",
 1
 ],
 "249": [
@@ -345,10 +365,6 @@
 ],
 "274": [
 "Jade Buddha Pearl",
-1
-],
-"290": [
-"Heavenly Tome",
 1
 ]
 }

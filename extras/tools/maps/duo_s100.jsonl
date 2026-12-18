@@ -1,0 +1,587 @@
+{"act": "magic 295", "who": "Zhao Ling'er", "hps": [[559, 303], [714, 402], [832, 448]], "turn": 1, "try_": "wd1", "gtick": 778353, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[559, 303], [714, 402], [832, 448]], "turn": 2, "try_": "wd1", "gtick": 778354, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[559, 303], [714, 402], [832, 448]], "turn": 3, "try_": "wd1", "gtick": 778355, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Serpent's Dream", "target": "", "text": "Serpent's Dream", "tick": 4, "value": null, "try_": "wd1", "turn": 3, "gtick": 778510}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 20, "value": null, "try_": "wd1", "turn": 3, "gtick": 778510}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 79, "value": null, "try_": "wd1", "turn": 3, "gtick": 778510}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:风神龙", "text": "-244", "tick": 121, "value": 244, "try_": "wd1", "turn": 3, "gtick": 778510}
+{"action": "attack", "actor": "enemy#0:风神龙", "kind": "dmg", "name": "", "target": "hero#2", "text": "-81", "tick": 147, "value": 81, "try_": "wd1", "turn": 3, "gtick": 778510}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[559, 204], [714, 389], [751, 447]], "turn": 4, "try_": "wd1", "gtick": 778510, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[559, 204], [714, 389], [751, 447]], "turn": 5, "try_": "wd1", "gtick": 778511, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[559, 204], [714, 389], [751, 447]], "turn": 6, "try_": "wd1", "gtick": 778512, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 164, "value": null, "try_": "wd1", "turn": 6, "gtick": 778676}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-285", "tick": 231, "value": 285, "try_": "wd1", "turn": 6, "gtick": 778676}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-96", "tick": 231, "value": 96, "try_": "wd1", "turn": 6, "gtick": 778676}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 247, "value": null, "try_": "wd1", "turn": 6, "gtick": 778676}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:风神龙", "text": "-243", "tick": 289, "value": 243, "try_": "wd1", "turn": 6, "gtick": 778676}
+{"action": "attack", "actor": "enemy#0:风神龙", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 315, "value": null, "try_": "wd1", "turn": 6, "gtick": 778676}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[559, 204], [714, 367], [751, 446]], "turn": 7, "try_": "wd1", "gtick": 778676, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[559, 204], [714, 367], [751, 446]], "turn": 8, "try_": "wd1", "gtick": 778677, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[559, 204], [714, 367], [751, 446]], "turn": 9, "try_": "wd1", "gtick": 778678, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-1421", "tick": 341, "value": 1421, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-1440", "tick": 341, "value": 1440, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 357, "value": null, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:风神龙", "text": "-243", "tick": 399, "value": 243, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-96", "tick": 424, "value": 96, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-90", "tick": 424, "value": 90, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"action": "attack", "actor": "enemy#0:风神龙", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 449, "value": null, "try_": "wd1", "turn": 9, "gtick": 778809}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[559, 204], [714, 367], [751, 445]], "turn": 10, "try_": "wd1", "gtick": 778809, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[559, 204], [714, 367], [751, 445]], "turn": 11, "try_": "wd1", "gtick": 778810, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[559, 204], [714, 367], [751, 445]], "turn": 12, "try_": "wd1", "gtick": 778811, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-1308", "tick": 475, "value": 1308, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-1307", "tick": 475, "value": 1307, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-96", "tick": 499, "value": 96, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-100", "tick": 499, "value": 100, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 515, "value": null, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:风神龙", "text": "-237", "tick": 557, "value": 237, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"action": "attack", "actor": "enemy#0:风神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-78", "tick": 583, "value": 78, "try_": "wd1", "turn": 12, "gtick": 778942}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[481, 204], [714, 367], [751, 444]], "turn": 13, "try_": "wd1", "gtick": 778942, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[481, 204], [714, 367], [751, 444]], "turn": 14, "try_": "wd1", "gtick": 778943, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[481, 204], [714, 367], [751, 444]], "turn": 15, "try_": "wd1", "gtick": 778944, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-1349", "tick": 609, "value": 1349, "try_": "wd1", "turn": 15, "gtick": 778969}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:风神龙", "text": "-1341", "tick": 609, "value": 1341, "try_": "wd1", "turn": 15, "gtick": 778969}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[544, 398], [769, 466], [791, 447]], "turn": 1, "try_": "p2", "gtick": 779505, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[544, 398], [769, 466], [791, 447]], "turn": 2, "try_": "p2", "gtick": 779506, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[544, 398], [769, 466], [791, 447]], "turn": 3, "try_": "p2", "gtick": 779507, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 4, "value": null, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 63, "value": null, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-242", "tick": 105, "value": 242, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-87", "tick": 130, "value": 87, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-286", "tick": 130, "value": 286, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "cast", "name": "Hellfire Claw", "target": "", "text": "Hellfire Claw", "tick": 156, "value": null, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#0", "text": "-71", "tick": 156, "value": 71, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#1", "text": "-69", "tick": 156, "value": 69, "try_": "p2", "turn": 3, "gtick": 779671}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#2", "text": "-143", "tick": 156, "value": 143, "try_": "p2", "turn": 3, "gtick": 779671}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[473, 398], [700, 453], [648, 446]], "turn": 4, "try_": "p2", "gtick": 779671, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[473, 398], [700, 453], [648, 446]], "turn": 5, "try_": "p2", "gtick": 779672, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[473, 398], [700, 453], [648, 446]], "turn": 6, "try_": "p2", "gtick": 779673, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 173, "value": null, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 232, "value": null, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-238", "tick": 274, "value": 238, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-90", "tick": 299, "value": 90, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-88", "tick": 299, "value": 88, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "cast", "name": "Hellfire Claw", "target": "", "text": "Hellfire Claw", "tick": 325, "value": null, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#0", "text": "-73", "tick": 325, "value": 73, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#1", "text": "-132", "tick": 325, "value": 132, "try_": "p2", "turn": 6, "gtick": 779837}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#2", "text": "-74", "tick": 325, "value": 74, "try_": "p2", "turn": 6, "gtick": 779837}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[400, 398], [568, 431], [574, 445]], "turn": 7, "try_": "p2", "gtick": 779837, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[400, 398], [568, 431], [574, 445]], "turn": 8, "try_": "p2", "gtick": 779838, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[400, 398], [568, 431], [574, 445]], "turn": 9, "try_": "p2", "gtick": 779839, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 342, "value": null, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+207", "tick": 384, "value": 207, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+256", "tick": 384, "value": 256, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+258", "tick": 384, "value": 258, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 401, "value": null, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-240", "tick": 443, "value": 240, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-699", "tick": 468, "value": 699, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-719", "tick": 468, "value": 719, "try_": "p2", "turn": 9, "gtick": 780003}
+{"action": "attack", "actor": "enemy#0:土神龙", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 493, "value": null, "try_": "p2", "turn": 9, "gtick": 780003}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[607, 358], [824, 431], [832, 444]], "turn": 10, "try_": "p2", "gtick": 780003, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[607, 358], [824, 431], [832, 444]], "turn": 11, "try_": "p2", "gtick": 780004, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[607, 358], [824, 431], [832, 444]], "turn": 12, "try_": "p2", "gtick": 780005, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-88", "tick": 519, "value": 88, "try_": "p2", "turn": 12, "gtick": 780136}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-93", "tick": 519, "value": 93, "try_": "p2", "turn": 12, "gtick": 780136}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-679", "tick": 543, "value": 679, "try_": "p2", "turn": 12, "gtick": 780136}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-697", "tick": 543, "value": 697, "try_": "p2", "turn": 12, "gtick": 780136}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 559, "value": null, "try_": "p2", "turn": 12, "gtick": 780136}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-240", "tick": 601, "value": 240, "try_": "p2", "turn": 12, "gtick": 780136}
+{"action": "attack", "actor": "enemy#0:土神龙", "kind": "dmg", "name": "", "target": "hero#2", "text": "-96", "tick": 627, "value": 96, "try_": "p2", "turn": 12, "gtick": 780136}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[607, 358], [824, 431], [736, 443]], "turn": 13, "try_": "p2", "gtick": 780136, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[607, 358], [824, 431], [736, 443]], "turn": 14, "try_": "p2", "gtick": 780137, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[607, 358], [824, 431], [736, 443]], "turn": 15, "try_": "p2", "gtick": 780138, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-90", "tick": 653, "value": 90, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-94", "tick": 653, "value": 94, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-695", "tick": 677, "value": 695, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-650", "tick": 677, "value": 650, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 693, "value": null, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-241", "tick": 735, "value": 241, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "cast", "name": "Hellfire Claw", "target": "", "text": "Hellfire Claw", "tick": 762, "value": null, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#0", "text": "-140", "tick": 762, "value": 140, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#1", "text": "-136", "tick": 762, "value": 136, "try_": "p2", "turn": 15, "gtick": 780269}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#2", "text": "-149", "tick": 762, "value": 149, "try_": "p2", "turn": 15, "gtick": 780269}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[467, 358], [688, 431], [587, 442]], "turn": 16, "try_": "p2", "gtick": 780269, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[467, 358], [688, 431], [587, 442]], "turn": 17, "try_": "p2", "gtick": 780270, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[467, 358], [688, 431], [587, 442]], "turn": 18, "try_": "p2", "gtick": 780271, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 779, "value": null, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+140", "tick": 821, "value": 140, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+136", "tick": 821, "value": 136, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+245", "tick": 821, "value": 245, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 838, "value": null, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-241", "tick": 880, "value": 241, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-674", "tick": 905, "value": 674, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-656", "tick": 905, "value": 656, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "cast", "name": "Hellfire Claw", "target": "", "text": "Hellfire Claw", "tick": 931, "value": null, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#0", "text": "-141", "tick": 931, "value": 141, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#1", "text": "-65", "tick": 931, "value": 65, "try_": "p2", "turn": 18, "gtick": 780435}
+{"action": "magic", "actor": "enemy#0:Earth Dragon", "kind": "dmg", "name": "Hellfire Claw", "target": "hero#2", "text": "-74", "tick": 931, "value": 74, "try_": "p2", "turn": 18, "gtick": 780435}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[466, 318], [759, 431], [758, 441]], "turn": 19, "try_": "p2", "gtick": 780435, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[466, 318], [759, 431], [758, 441]], "turn": 20, "try_": "p2", "gtick": 780436, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[466, 318], [759, 431], [758, 441]], "turn": 21, "try_": "p2", "gtick": 780437, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 948, "value": null, "try_": "p2", "turn": 21, "gtick": 780601}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-275", "tick": 1015, "value": 275, "try_": "p2", "turn": 21, "gtick": 780601}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-90", "tick": 1015, "value": 90, "try_": "p2", "turn": 21, "gtick": 780601}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1031, "value": null, "try_": "p2", "turn": 21, "gtick": 780601}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:土神龙", "text": "-237", "tick": 1073, "value": 237, "try_": "p2", "turn": 21, "gtick": 780601}
+{"action": "attack", "actor": "enemy#0:土神龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-70", "tick": 1099, "value": 70, "try_": "p2", "turn": 21, "gtick": 780601}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[466, 318], [689, 409], [758, 440]], "turn": 22, "try_": "p2", "gtick": 780601, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[466, 318], [689, 409], [758, 440]], "turn": 23, "try_": "p2", "gtick": 780602, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[466, 318], [689, 409], [758, 440]], "turn": 24, "try_": "p2", "gtick": 780603, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1116, "value": null, "try_": "p2", "turn": 24, "gtick": 780685}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-255", "tick": 1183, "value": 255, "try_": "p2", "turn": 24, "gtick": 780685}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:土神龙", "text": "-88", "tick": 1183, "value": 88, "try_": "p2", "turn": 24, "gtick": 780685}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[625, 608], [757, 481], [795, 447]], "turn": 1, "try_": "p3", "gtick": 780846, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[625, 608], [757, 481], [795, 447]], "turn": 2, "try_": "p3", "gtick": 780847, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[625, 608], [757, 481], [795, 447]], "turn": 3, "try_": "p3", "gtick": 780848, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 5, "value": null, "try_": "p3", "turn": 3, "gtick": 781012}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-157", "tick": 72, "value": 157, "try_": "p3", "turn": 3, "gtick": 781012}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-145", "tick": 72, "value": 145, "try_": "p3", "turn": 3, "gtick": 781012}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 88, "value": null, "try_": "p3", "turn": 3, "gtick": 781012}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:毒神龙", "text": "-244", "tick": 130, "value": 244, "try_": "p3", "turn": 3, "gtick": 781012}
+{"action": "attack", "actor": "enemy#0:毒神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-71", "tick": 156, "value": 71, "try_": "p3", "turn": 3, "gtick": 781012}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[554, 608], [757, 468], [795, 446]], "turn": 4, "try_": "p3", "gtick": 781012, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[554, 608], [757, 468], [795, 446]], "turn": 5, "try_": "p3", "gtick": 781013, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[554, 608], [757, 468], [795, 446]], "turn": 6, "try_": "p3", "gtick": 781014, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 174, "value": null, "try_": "p3", "turn": 6, "gtick": 781178}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-145", "tick": 241, "value": 145, "try_": "p3", "turn": 6, "gtick": 781178}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-442", "tick": 241, "value": 442, "try_": "p3", "turn": 6, "gtick": 781178}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 257, "value": null, "try_": "p3", "turn": 6, "gtick": 781178}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:毒神龙", "text": "-248", "tick": 299, "value": 248, "try_": "p3", "turn": 6, "gtick": 781178}
+{"action": "attack", "actor": "enemy#0:毒神龙", "kind": "dmg", "name": "", "target": "hero#2", "text": "-77", "tick": 325, "value": 77, "try_": "p3", "turn": 6, "gtick": 781178}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[554, 608], [757, 446], [718, 445]], "turn": 7, "try_": "p3", "gtick": 781178, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[554, 608], [757, 446], [718, 445]], "turn": 8, "try_": "p3", "gtick": 781179, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[554, 608], [757, 446], [718, 445]], "turn": 9, "try_": "p3", "gtick": 781180, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-160", "tick": 352, "value": 160, "try_": "p3", "turn": 9, "gtick": 781297}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-154", "tick": 352, "value": 154, "try_": "p3", "turn": 9, "gtick": 781297}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 368, "value": null, "try_": "p3", "turn": 9, "gtick": 781297}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:毒神龙", "text": "-243", "tick": 410, "value": 243, "try_": "p3", "turn": 9, "gtick": 781297}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-1102", "tick": 435, "value": 1102, "try_": "p3", "turn": 9, "gtick": 781297}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-1052", "tick": 435, "value": 1052, "try_": "p3", "turn": 9, "gtick": 781297}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[554, 608], [757, 446], [718, 444]], "turn": 10, "try_": "p3", "gtick": 781297, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[554, 608], [757, 446], [718, 444]], "turn": 11, "try_": "p3", "gtick": 781298, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[554, 608], [757, 446], [718, 444]], "turn": 12, "try_": "p3", "gtick": 781299, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-147", "tick": 473, "value": 147, "try_": "p3", "turn": 12, "gtick": 781430}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-437", "tick": 473, "value": 437, "try_": "p3", "turn": 12, "gtick": 781430}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-1070", "tick": 497, "value": 1070, "try_": "p3", "turn": 12, "gtick": 781430}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-1038", "tick": 497, "value": 1038, "try_": "p3", "turn": 12, "gtick": 781430}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 513, "value": null, "try_": "p3", "turn": 12, "gtick": 781430}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:毒神龙", "text": "-244", "tick": 555, "value": 244, "try_": "p3", "turn": 12, "gtick": 781430}
+{"action": "attack", "actor": "enemy#0:毒神龙", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 581, "value": null, "try_": "p3", "turn": 12, "gtick": 781430}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[554, 608], [757, 446], [718, 443]], "turn": 13, "try_": "p3", "gtick": 781430, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[554, 608], [757, 446], [718, 443]], "turn": 14, "try_": "p3", "gtick": 781431, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[554, 608], [757, 446], [718, 443]], "turn": 15, "try_": "p3", "gtick": 781432, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-150", "tick": 608, "value": 150, "try_": "p3", "turn": 15, "gtick": 781481}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-161", "tick": 608, "value": 161, "try_": "p3", "turn": 15, "gtick": 781481}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-999", "tick": 632, "value": 999, "try_": "p3", "turn": 15, "gtick": 781481}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:毒神龙", "text": "-1097", "tick": 632, "value": 1097, "try_": "p3", "turn": 15, "gtick": 781481}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[590, 608], [841, 580], [775, 449]], "turn": 1, "try_": "p4", "gtick": 781797, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[590, 608], [841, 580], [775, 449]], "turn": 2, "try_": "p4", "gtick": 781798, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[590, 608], [841, 580], [775, 449]], "turn": 3, "try_": "p4", "gtick": 781799, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 4, "value": null, "try_": "p4", "turn": 3, "gtick": 781963}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-90", "tick": 71, "value": 90, "try_": "p4", "turn": 3, "gtick": 781963}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-92", "tick": 71, "value": 92, "try_": "p4", "turn": 3, "gtick": 781963}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 87, "value": null, "try_": "p4", "turn": 3, "gtick": 781963}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:雷神龙", "text": "-243", "tick": 129, "value": 243, "try_": "p4", "turn": 3, "gtick": 781963}
+{"action": "attack", "actor": "enemy#0:雷神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-93", "tick": 155, "value": 93, "try_": "p4", "turn": 3, "gtick": 781963}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[497, 608], [841, 567], [775, 448]], "turn": 4, "try_": "p4", "gtick": 781963, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[497, 608], [841, 567], [775, 448]], "turn": 5, "try_": "p4", "gtick": 781964, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[497, 608], [841, 567], [775, 448]], "turn": 6, "try_": "p4", "gtick": 781965, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 172, "value": null, "try_": "p4", "turn": 6, "gtick": 782129}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-95", "tick": 239, "value": 95, "try_": "p4", "turn": 6, "gtick": 782129}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 255, "value": null, "try_": "p4", "turn": 6, "gtick": 782129}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:雷神龙", "text": "-241", "tick": 297, "value": 241, "try_": "p4", "turn": 6, "gtick": 782129}
+{"action": "magic", "actor": "enemy#0:Lightning Dragon", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 323, "value": null, "try_": "p4", "turn": 6, "gtick": 782129}
+{"action": "magic", "actor": "enemy#0:Lightning Dragon", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#1", "text": "-294", "tick": 323, "value": 294, "try_": "p4", "turn": 6, "gtick": 782129}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[497, 608], [547, 545], [775, 447]], "turn": 7, "try_": "p4", "gtick": 782129, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[497, 608], [547, 545], [775, 447]], "turn": 8, "try_": "p4", "gtick": 782130, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[497, 608], [547, 545], [775, 447]], "turn": 9, "try_": "p4", "gtick": 782131, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-92", "tick": 349, "value": 92, "try_": "p4", "turn": 9, "gtick": 782262}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-95", "tick": 349, "value": 95, "try_": "p4", "turn": 9, "gtick": 782262}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-659", "tick": 373, "value": 659, "try_": "p4", "turn": 9, "gtick": 782262}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-725", "tick": 373, "value": 725, "try_": "p4", "turn": 9, "gtick": 782262}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 389, "value": null, "try_": "p4", "turn": 9, "gtick": 782262}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:雷神龙", "text": "-240", "tick": 431, "value": 240, "try_": "p4", "turn": 9, "gtick": 782262}
+{"action": "attack", "actor": "enemy#0:雷神龙", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 457, "value": null, "try_": "p4", "turn": 9, "gtick": 782262}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[497, 608], [547, 545], [775, 446]], "turn": 10, "try_": "p4", "gtick": 782262, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[497, 608], [547, 545], [775, 446]], "turn": 11, "try_": "p4", "gtick": 782263, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[497, 608], [547, 545], [775, 446]], "turn": 12, "try_": "p4", "gtick": 782264, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-97", "tick": 483, "value": 97, "try_": "p4", "turn": 12, "gtick": 782395}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-89", "tick": 483, "value": 89, "try_": "p4", "turn": 12, "gtick": 782395}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-727", "tick": 507, "value": 727, "try_": "p4", "turn": 12, "gtick": 782395}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-722", "tick": 507, "value": 722, "try_": "p4", "turn": 12, "gtick": 782395}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 523, "value": null, "try_": "p4", "turn": 12, "gtick": 782395}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:雷神龙", "text": "-240", "tick": 565, "value": 240, "try_": "p4", "turn": 12, "gtick": 782395}
+{"action": "attack", "actor": "enemy#0:雷神龙", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 591, "value": null, "try_": "p4", "turn": 12, "gtick": 782395}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[497, 608], [547, 545], [775, 445]], "turn": 13, "try_": "p4", "gtick": 782395, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[497, 608], [547, 545], [775, 445]], "turn": 14, "try_": "p4", "gtick": 782396, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[497, 608], [547, 545], [775, 445]], "turn": 15, "try_": "p4", "gtick": 782397, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-664", "tick": 617, "value": 664, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-706", "tick": 617, "value": 706, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-91", "tick": 641, "value": 91, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-96", "tick": 641, "value": 96, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 657, "value": null, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:雷神龙", "text": "-239", "tick": 699, "value": 239, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "magic", "actor": "enemy#0:Lightning Dragon", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 725, "value": null, "try_": "p4", "turn": 15, "gtick": 782528}
+{"action": "magic", "actor": "enemy#0:Lightning Dragon", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#2", "text": "-152", "tick": 725, "value": 152, "try_": "p4", "turn": 15, "gtick": 782528}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[497, 608], [547, 545], [623, 444]], "turn": 16, "try_": "p4", "gtick": 782528, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[497, 608], [547, 545], [623, 444]], "turn": 17, "try_": "p4", "gtick": 782529, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[497, 608], [547, 545], [623, 444]], "turn": 18, "try_": "p4", "gtick": 782530, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 742, "value": null, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+129", "tick": 784, "value": 129, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+294", "tick": 784, "value": 294, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+209", "tick": 784, "value": 209, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 801, "value": null, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:雷神龙", "text": "-235", "tick": 843, "value": 235, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-689", "tick": 868, "value": 689, "try_": "p4", "turn": 18, "gtick": 782670}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:雷神龙", "text": "-1455", "tick": 868, "value": 1455, "try_": "p4", "turn": 18, "gtick": 782670}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[627, 588], [841, 563], [832, 450]], "turn": 1, "try_": "p5", "gtick": 783076, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[627, 588], [841, 563], [832, 450]], "turn": 2, "try_": "p5", "gtick": 783077, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[627, 588], [841, 563], [832, 450]], "turn": 3, "try_": "p5", "gtick": 783078, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 4, "value": null, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-97", "tick": 71, "value": 97, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-96", "tick": 71, "value": 96, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 87, "value": null, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-249", "tick": 129, "value": 249, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 155, "value": null, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-211", "tick": 155, "value": 211, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-99", "tick": 155, "value": 99, "try_": "p5", "turn": 3, "gtick": 783242}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-210", "tick": 155, "value": 210, "try_": "p5", "turn": 3, "gtick": 783242}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[416, 588], [742, 550], [622, 449]], "turn": 4, "try_": "p5", "gtick": 783242, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[416, 588], [742, 550], [622, 449]], "turn": 5, "try_": "p5", "gtick": 783243, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[416, 588], [742, 550], [622, 449]], "turn": 6, "try_": "p5", "gtick": 783244, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 172, "value": null, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+212", "tick": 214, "value": 212, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+100", "tick": 214, "value": 100, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+210", "tick": 214, "value": 210, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 230, "value": null, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 289, "value": null, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-244", "tick": 331, "value": 244, "try_": "p5", "turn": 6, "gtick": 783441}
+{"action": "attack", "actor": "enemy#0:冰神龙", "kind": "dmg", "name": "", "target": "hero#2", "text": "-82", "tick": 357, "value": 82, "try_": "p5", "turn": 6, "gtick": 783441}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 548], [842, 528], [750, 448]], "turn": 7, "try_": "p5", "gtick": 783441, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 548], [842, 528], [750, 448]], "turn": 8, "try_": "p5", "gtick": 783442, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 548], [842, 528], [750, 448]], "turn": 9, "try_": "p5", "gtick": 783443, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-97", "tick": 383, "value": 97, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-104", "tick": 383, "value": 104, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-721", "tick": 407, "value": 721, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-699", "tick": 407, "value": 699, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 423, "value": null, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-245", "tick": 465, "value": 245, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 491, "value": null, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-215", "tick": 491, "value": 215, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-100", "tick": 491, "value": 100, "try_": "p5", "turn": 9, "gtick": 783574}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-108", "tick": 491, "value": 108, "try_": "p5", "turn": 9, "gtick": 783574}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[413, 548], [742, 528], [642, 447]], "turn": 10, "try_": "p5", "gtick": 783574, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[413, 548], [742, 528], [642, 447]], "turn": 11, "try_": "p5", "gtick": 783575, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[413, 548], [742, 528], [642, 447]], "turn": 12, "try_": "p5", "gtick": 783576, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 508, "value": null, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+215", "tick": 550, "value": 215, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+100", "tick": 550, "value": 100, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+190", "tick": 550, "value": 190, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 567, "value": null, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-241", "tick": 609, "value": 241, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-744", "tick": 634, "value": 744, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-750", "tick": 634, "value": 750, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 659, "value": null, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-216", "tick": 659, "value": 216, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-207", "tick": 659, "value": 207, "try_": "p5", "turn": 12, "gtick": 783740}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-106", "tick": 659, "value": 106, "try_": "p5", "turn": 12, "gtick": 783740}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[412, 508], [635, 528], [726, 446]], "turn": 13, "try_": "p5", "gtick": 783740, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[412, 508], [635, 528], [726, 446]], "turn": 14, "try_": "p5", "gtick": 783741, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[412, 508], [635, 528], [726, 446]], "turn": 15, "try_": "p5", "gtick": 783742, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 676, "value": null, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+216", "tick": 718, "value": 216, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+207", "tick": 718, "value": 207, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+106", "tick": 718, "value": 106, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-710", "tick": 743, "value": 710, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-701", "tick": 743, "value": 701, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 759, "value": null, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-250", "tick": 801, "value": 250, "try_": "p5", "turn": 15, "gtick": 783906}
+{"action": "attack", "actor": "enemy#0:冰神龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-54", "tick": 827, "value": 54, "try_": "p5", "turn": 15, "gtick": 783906}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 468], [788, 528], [832, 445]], "turn": 16, "try_": "p5", "gtick": 783906, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 468], [788, 528], [832, 445]], "turn": 17, "try_": "p5", "gtick": 783907, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 468], [788, 528], [832, 445]], "turn": 18, "try_": "p5", "gtick": 783908, "err": null}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 845, "value": null, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-244", "tick": 887, "value": 244, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-293", "tick": 912, "value": 293, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-97", "tick": 912, "value": 97, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-749", "tick": 936, "value": 749, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:冰神龙", "text": "-734", "tick": 936, "value": 734, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 961, "value": null, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-210", "tick": 961, "value": 210, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-199", "tick": 961, "value": 199, "try_": "p5", "turn": 18, "gtick": 784039}
+{"action": "magic", "actor": "enemy#0:Ice Dragon", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-220", "tick": 961, "value": 220, "try_": "p5", "turn": 18, "gtick": 784039}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[418, 468], [589, 528], [612, 444]], "turn": 19, "try_": "p5", "gtick": 784039, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[418, 468], [589, 528], [612, 444]], "turn": 20, "try_": "p5", "gtick": 784040, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[418, 468], [589, 528], [612, 444]], "turn": 21, "try_": "p5", "gtick": 784041, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 978, "value": null, "try_": "p5", "turn": 21, "gtick": 784214}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+210", "tick": 1020, "value": 210, "try_": "p5", "turn": 21, "gtick": 784214}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+253", "tick": 1020, "value": 253, "try_": "p5", "turn": 21, "gtick": 784214}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+220", "tick": 1020, "value": 220, "try_": "p5", "turn": 21, "gtick": 784214}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 1036, "value": null, "try_": "p5", "turn": 21, "gtick": 784214}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1095, "value": null, "try_": "p5", "turn": 21, "gtick": 784214}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:冰神龙", "text": "-248", "tick": 1137, "value": 248, "try_": "p5", "turn": 21, "gtick": 784214}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 519], [843, 544], [847, 470]], "turn": 1, "try_": "p6", "gtick": 784555, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[628, 519], [843, 544], [847, 470]], "turn": 2, "try_": "p6", "gtick": 784556, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 519], [843, 544], [847, 470]], "turn": 3, "try_": "p6", "gtick": 784557, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 4, "value": null, "try_": "p6", "turn": 3, "gtick": 784721}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-31", "tick": 71, "value": 31, "try_": "p6", "turn": 3, "gtick": 784721}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 71, "value": 28, "try_": "p6", "turn": 3, "gtick": 784721}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 87, "value": null, "try_": "p6", "turn": 3, "gtick": 784721}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-246", "tick": 129, "value": 246, "try_": "p6", "turn": 3, "gtick": 784721}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-102", "tick": 155, "value": 102, "try_": "p6", "turn": 3, "gtick": 784721}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[526, 519], [843, 531], [847, 469]], "turn": 4, "try_": "p6", "gtick": 784721, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[526, 519], [843, 531], [847, 469]], "turn": 5, "try_": "p6", "gtick": 784722, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[526, 519], [843, 531], [847, 469]], "turn": 6, "try_": "p6", "gtick": 784723, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 172, "value": null, "try_": "p6", "turn": 6, "gtick": 784887}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 231, "value": null, "try_": "p6", "turn": 6, "gtick": 784887}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-237", "tick": 273, "value": 237, "try_": "p6", "turn": 6, "gtick": 784887}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-29", "tick": 298, "value": 29, "try_": "p6", "turn": 6, "gtick": 784887}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 298, "value": 28, "try_": "p6", "turn": 6, "gtick": 784887}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 323, "value": null, "try_": "p6", "turn": 6, "gtick": 784887}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[526, 519], [843, 509], [847, 468]], "turn": 7, "try_": "p6", "gtick": 784887, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[526, 519], [843, 509], [847, 468]], "turn": 8, "try_": "p6", "gtick": 784888, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[526, 519], [843, 509], [847, 468]], "turn": 9, "try_": "p6", "gtick": 784889, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-27", "tick": 349, "value": 27, "try_": "p6", "turn": 9, "gtick": 785020}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-30", "tick": 349, "value": 30, "try_": "p6", "turn": 9, "gtick": 785020}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 365, "value": null, "try_": "p6", "turn": 9, "gtick": 785020}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-241", "tick": 407, "value": 241, "try_": "p6", "turn": 9, "gtick": 785020}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-214", "tick": 432, "value": 214, "try_": "p6", "turn": 9, "gtick": 785020}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-218", "tick": 432, "value": 218, "try_": "p6", "turn": 9, "gtick": 785020}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#2", "text": "-105", "tick": 457, "value": 105, "try_": "p6", "turn": 9, "gtick": 785020}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[526, 519], [843, 509], [742, 467]], "turn": 10, "try_": "p6", "gtick": 785020, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[526, 519], [843, 509], [742, 467]], "turn": 11, "try_": "p6", "gtick": 785021, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[526, 519], [843, 509], [742, 467]], "turn": 12, "try_": "p6", "gtick": 785022, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-217", "tick": 483, "value": 217, "try_": "p6", "turn": 12, "gtick": 785153}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-208", "tick": 483, "value": 208, "try_": "p6", "turn": 12, "gtick": 785153}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 507, "value": 28, "try_": "p6", "turn": 12, "gtick": 785153}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-29", "tick": 507, "value": 29, "try_": "p6", "turn": 12, "gtick": 785153}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 523, "value": null, "try_": "p6", "turn": 12, "gtick": 785153}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-243", "tick": 565, "value": 243, "try_": "p6", "turn": 12, "gtick": 785153}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-99", "tick": 591, "value": 99, "try_": "p6", "turn": 12, "gtick": 785153}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[427, 519], [843, 509], [742, 466]], "turn": 13, "try_": "p6", "gtick": 785153, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[427, 519], [843, 509], [742, 466]], "turn": 14, "try_": "p6", "gtick": 785154, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[427, 519], [843, 509], [742, 466]], "turn": 15, "try_": "p6", "gtick": 785155, "err": null}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 609, "value": null, "try_": "p6", "turn": 15, "gtick": 785286}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-243", "tick": 651, "value": 243, "try_": "p6", "turn": 15, "gtick": 785286}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 676, "value": 28, "try_": "p6", "turn": 15, "gtick": 785286}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-415", "tick": 700, "value": 415, "try_": "p6", "turn": 15, "gtick": 785286}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-203", "tick": 700, "value": 203, "try_": "p6", "turn": 15, "gtick": 785286}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-78", "tick": 725, "value": 78, "try_": "p6", "turn": 15, "gtick": 785286}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[427, 519], [765, 509], [742, 465]], "turn": 16, "try_": "p6", "gtick": 785286, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[427, 519], [765, 509], [742, 465]], "turn": 17, "try_": "p6", "gtick": 785287, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[427, 519], [765, 509], [742, 465]], "turn": 18, "try_": "p6", "gtick": 785288, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 751, "value": 28, "try_": "p6", "turn": 18, "gtick": 785419}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-83", "tick": 751, "value": 83, "try_": "p6", "turn": 18, "gtick": 785419}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 767, "value": null, "try_": "p6", "turn": 18, "gtick": 785419}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-237", "tick": 809, "value": 237, "try_": "p6", "turn": 18, "gtick": 785419}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-203", "tick": 834, "value": 203, "try_": "p6", "turn": 18, "gtick": 785419}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-214", "tick": 834, "value": 214, "try_": "p6", "turn": 18, "gtick": 785419}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-100", "tick": 859, "value": 100, "try_": "p6", "turn": 18, "gtick": 785419}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[327, 519], [765, 509], [742, 464]], "turn": 19, "try_": "p6", "gtick": 785419, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[327, 519], [765, 509], [742, 464]], "turn": 20, "try_": "p6", "gtick": 785420, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[327, 519], [765, 509], [742, 464]], "turn": 21, "try_": "p6", "gtick": 785421, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 876, "value": null, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 918, "value": 300, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+79", "tick": 918, "value": 79, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+105", "tick": 918, "value": 105, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 934, "value": null, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 993, "value": null, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-237", "tick": 1035, "value": 237, "try_": "p6", "turn": 21, "gtick": 785618}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#2", "text": "-106", "tick": 1061, "value": 106, "try_": "p6", "turn": 21, "gtick": 785618}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[627, 479], [844, 487], [741, 463]], "turn": 22, "try_": "p6", "gtick": 785618, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[627, 479], [844, 487], [741, 463]], "turn": 23, "try_": "p6", "gtick": 785619, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[627, 479], [844, 487], [741, 463]], "turn": 24, "try_": "p6", "gtick": 785620, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1078, "value": null, "try_": "p6", "turn": 24, "gtick": 785784}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-84", "tick": 1145, "value": 84, "try_": "p6", "turn": 24, "gtick": 785784}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-27", "tick": 1145, "value": 27, "try_": "p6", "turn": 24, "gtick": 785784}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1161, "value": null, "try_": "p6", "turn": 24, "gtick": 785784}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-242", "tick": 1203, "value": 242, "try_": "p6", "turn": 24, "gtick": 785784}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 1229, "value": null, "try_": "p6", "turn": 24, "gtick": 785784}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[627, 479], [844, 474], [741, 462]], "turn": 25, "try_": "p6", "gtick": 785784, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[627, 479], [844, 474], [741, 462]], "turn": 26, "try_": "p6", "gtick": 785785, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[627, 479], [844, 474], [741, 462]], "turn": 27, "try_": "p6", "gtick": 785786, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 1255, "value": 28, "try_": "p6", "turn": 27, "gtick": 785917}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-29", "tick": 1255, "value": 29, "try_": "p6", "turn": 27, "gtick": 785917}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-202", "tick": 1279, "value": 202, "try_": "p6", "turn": 27, "gtick": 785917}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-212", "tick": 1279, "value": 212, "try_": "p6", "turn": 27, "gtick": 785917}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1295, "value": null, "try_": "p6", "turn": 27, "gtick": 785917}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-241", "tick": 1337, "value": 241, "try_": "p6", "turn": 27, "gtick": 785917}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#0", "text": "-100", "tick": 1363, "value": 100, "try_": "p6", "turn": 27, "gtick": 785917}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[527, 479], [844, 474], [741, 461]], "turn": 28, "try_": "p6", "gtick": 785917, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[527, 479], [844, 474], [741, 461]], "turn": 29, "try_": "p6", "gtick": 785918, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[527, 479], [844, 474], [741, 461]], "turn": 30, "try_": "p6", "gtick": 785919, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-29", "tick": 1389, "value": 29, "try_": "p6", "turn": 30, "gtick": 786050}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1405, "value": null, "try_": "p6", "turn": 30, "gtick": 786050}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-243", "tick": 1447, "value": 243, "try_": "p6", "turn": 30, "gtick": 786050}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-215", "tick": 1472, "value": 215, "try_": "p6", "turn": 30, "gtick": 786050}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-216", "tick": 1472, "value": 216, "try_": "p6", "turn": 30, "gtick": 786050}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 1497, "value": null, "try_": "p6", "turn": 30, "gtick": 786050}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-196", "tick": 1497, "value": 196, "try_": "p6", "turn": 30, "gtick": 786050}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[331, 479], [844, 474], [741, 460]], "turn": 31, "try_": "p6", "gtick": 786050, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[331, 479], [844, 474], [741, 460]], "turn": 32, "try_": "p6", "gtick": 786051, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[331, 479], [844, 474], [741, 460]], "turn": 33, "try_": "p6", "gtick": 786052, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1514, "value": null, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+297", "tick": 1556, "value": 297, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+106", "tick": 1556, "value": 106, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-205", "tick": 1581, "value": 205, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-206", "tick": 1581, "value": 206, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1597, "value": null, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-238", "tick": 1639, "value": 238, "try_": "p6", "turn": 33, "gtick": 786216}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "dmg", "name": "", "target": "hero#1", "text": "-79", "tick": 1665, "value": 79, "try_": "p6", "turn": 33, "gtick": 786216}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 439], [765, 474], [847, 459]], "turn": 34, "try_": "p6", "gtick": 786216, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[628, 439], [765, 474], [847, 459]], "turn": 35, "try_": "p6", "gtick": 786217, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 439], [765, 474], [847, 459]], "turn": 36, "try_": "p6", "gtick": 786218, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 1682, "value": null, "try_": "p6", "turn": 36, "gtick": 786382}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-29", "tick": 1749, "value": 29, "try_": "p6", "turn": 36, "gtick": 786382}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1765, "value": null, "try_": "p6", "turn": 36, "gtick": 786382}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-238", "tick": 1807, "value": 238, "try_": "p6", "turn": 36, "gtick": 786382}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 1833, "value": null, "try_": "p6", "turn": 36, "gtick": 786382}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#1", "text": "-89", "tick": 1833, "value": 89, "try_": "p6", "turn": 36, "gtick": 786382}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 439], [676, 452], [847, 458]], "turn": 37, "try_": "p6", "gtick": 786382, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 439], [676, 452], [847, 458]], "turn": 38, "try_": "p6", "gtick": 786383, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 439], [676, 452], [847, 458]], "turn": 39, "try_": "p6", "gtick": 786384, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-31", "tick": 1859, "value": 31, "try_": "p6", "turn": 39, "gtick": 786515}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1875, "value": null, "try_": "p6", "turn": 39, "gtick": 786515}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-239", "tick": 1917, "value": 239, "try_": "p6", "turn": 39, "gtick": 786515}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-205", "tick": 1942, "value": 205, "try_": "p6", "turn": 39, "gtick": 786515}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-207", "tick": 1942, "value": 207, "try_": "p6", "turn": 39, "gtick": 786515}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 1967, "value": null, "try_": "p6", "turn": 39, "gtick": 786515}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#2", "text": "-192", "tick": 1967, "value": 192, "try_": "p6", "turn": 39, "gtick": 786515}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 439], [676, 452], [655, 457]], "turn": 40, "try_": "p6", "gtick": 786515, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 439], [676, 452], [655, 457]], "turn": 41, "try_": "p6", "gtick": 786516, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 439], [676, 452], [655, 457]], "turn": 42, "try_": "p6", "gtick": 786517, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-29", "tick": 1993, "value": 29, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-30", "tick": 1993, "value": 30, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-204", "tick": 2017, "value": 204, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-212", "tick": 2017, "value": 212, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2033, "value": null, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-241", "tick": 2075, "value": 241, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 2101, "value": null, "try_": "p6", "turn": 42, "gtick": 786648}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#1", "text": "-183", "tick": 2101, "value": 183, "try_": "p6", "turn": 42, "gtick": 786648}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[628, 439], [493, 452], [655, 456]], "turn": 43, "try_": "p6", "gtick": 786648, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[628, 439], [493, 452], [655, 456]], "turn": 44, "try_": "p6", "gtick": 786649, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 439], [493, 452], [655, 456]], "turn": 45, "try_": "p6", "gtick": 786650, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 2118, "value": null, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 2160, "value": 300, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+192", "tick": 2160, "value": 192, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 2176, "value": null, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2235, "value": null, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-240", "tick": 2277, "value": 240, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 2303, "value": null, "try_": "p6", "turn": 45, "gtick": 786847}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#1", "text": "-92", "tick": 2303, "value": 92, "try_": "p6", "turn": 45, "gtick": 786847}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 399], [701, 439], [847, 455]], "turn": 46, "try_": "p6", "gtick": 786847, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[628, 399], [701, 439], [847, 455]], "turn": 47, "try_": "p6", "gtick": 786848, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 399], [701, 439], [847, 455]], "turn": 48, "try_": "p6", "gtick": 786849, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 2329, "value": 28, "try_": "p6", "turn": 48, "gtick": 786980}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-31", "tick": 2329, "value": 31, "try_": "p6", "turn": 48, "gtick": 786980}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2345, "value": null, "try_": "p6", "turn": 48, "gtick": 786980}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-240", "tick": 2387, "value": 240, "try_": "p6", "turn": 48, "gtick": 786980}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-198", "tick": 2412, "value": 198, "try_": "p6", "turn": 48, "gtick": 786980}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-195", "tick": 2412, "value": 195, "try_": "p6", "turn": 48, "gtick": 786980}
+{"action": "attack", "actor": "enemy#0:金神龙", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 2437, "value": null, "try_": "p6", "turn": 48, "gtick": 786980}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[628, 399], [701, 439], [847, 454]], "turn": 49, "try_": "p6", "gtick": 786980, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[628, 399], [701, 439], [847, 454]], "turn": 50, "try_": "p6", "gtick": 786981, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[628, 399], [701, 439], [847, 454]], "turn": 51, "try_": "p6", "gtick": 786982, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 2454, "value": null, "try_": "p6", "turn": 51, "gtick": 787146}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 2521, "value": 28, "try_": "p6", "turn": 51, "gtick": 787146}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2537, "value": null, "try_": "p6", "turn": 51, "gtick": 787146}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-237", "tick": 2579, "value": 237, "try_": "p6", "turn": 51, "gtick": 787146}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "cast", "name": "Annihilation Strike", "target": "", "text": "Annihilation Strike", "tick": 2605, "value": null, "try_": "p6", "turn": 51, "gtick": 787146}
+{"action": "magic", "actor": "enemy#0:Golden Dragon", "kind": "dmg", "name": "Annihilation Strike", "target": "hero#0", "text": "-188", "tick": 2605, "value": 188, "try_": "p6", "turn": 51, "gtick": 787146}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[440, 399], [701, 417], [847, 453]], "turn": 52, "try_": "p6", "gtick": 787146, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[440, 399], [701, 417], [847, 453]], "turn": 53, "try_": "p6", "gtick": 787147, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[440, 399], [701, 417], [847, 453]], "turn": 54, "try_": "p6", "gtick": 787148, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-86", "tick": 2631, "value": 86, "try_": "p6", "turn": 54, "gtick": 787255}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-28", "tick": 2631, "value": 28, "try_": "p6", "turn": 54, "gtick": 787255}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-201", "tick": 2655, "value": 201, "try_": "p6", "turn": 54, "gtick": 787255}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:金神龙", "text": "-217", "tick": 2655, "value": 217, "try_": "p6", "turn": 54, "gtick": 787255}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2671, "value": null, "try_": "p6", "turn": 54, "gtick": 787255}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:金神龙", "text": "-243", "tick": 2713, "value": 243, "try_": "p6", "turn": 54, "gtick": 787255}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[645, 618], [773, 500], [847, 461]], "turn": 1, "try_": "p7", "gtick": 787516, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[645, 618], [773, 500], [847, 461]], "turn": 2, "try_": "p7", "gtick": 787517, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[645, 618], [773, 500], [847, 461]], "turn": 3, "try_": "p7", "gtick": 787518, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 4, "value": null, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-109", "tick": 71, "value": 109, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-99", "tick": 71, "value": 99, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 87, "value": null, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-247", "tick": 129, "value": 247, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "cast", "name": "Samadhi Fire", "target": "", "text": "Samadhi Fire", "tick": 155, "value": null, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#0", "text": "-162", "tick": 155, "value": 162, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#1", "text": "-143", "tick": 155, "value": 143, "try_": "p7", "turn": 3, "gtick": 787682}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#2", "text": "-158", "tick": 155, "value": 158, "try_": "p7", "turn": 3, "gtick": 787682}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[483, 618], [630, 487], [689, 460]], "turn": 4, "try_": "p7", "gtick": 787682, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[483, 618], [630, 487], [689, 460]], "turn": 5, "try_": "p7", "gtick": 787683, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[483, 618], [630, 487], [689, 460]], "turn": 6, "try_": "p7", "gtick": 787684, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 172, "value": null, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 230, "value": null, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+162", "tick": 272, "value": 162, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+215", "tick": 272, "value": 215, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+158", "tick": 272, "value": 158, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 289, "value": null, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-249", "tick": 331, "value": 249, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "cast", "name": "Samadhi Fire", "target": "", "text": "Samadhi Fire", "tick": 357, "value": null, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#0", "text": "-153", "tick": 357, "value": 153, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#1", "text": "-148", "tick": 357, "value": 148, "try_": "p7", "turn": 6, "gtick": 787881}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#2", "text": "-78", "tick": 357, "value": 78, "try_": "p7", "turn": 6, "gtick": 787881}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[492, 578], [697, 465], [769, 459]], "turn": 7, "try_": "p7", "gtick": 787881, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[492, 578], [697, 465], [769, 459]], "turn": 8, "try_": "p7", "gtick": 787882, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[492, 578], [697, 465], [769, 459]], "turn": 9, "try_": "p7", "gtick": 787883, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-309", "tick": 383, "value": 309, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-110", "tick": 383, "value": 110, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-742", "tick": 407, "value": 742, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-710", "tick": 407, "value": 710, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 423, "value": null, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-246", "tick": 465, "value": 246, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "cast", "name": "Samadhi Fire", "target": "", "text": "Samadhi Fire", "tick": 491, "value": null, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#0", "text": "-157", "tick": 491, "value": 157, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#1", "text": "-145", "tick": 491, "value": 145, "try_": "p7", "turn": 9, "gtick": 788014}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#2", "text": "-158", "tick": 491, "value": 158, "try_": "p7", "turn": 9, "gtick": 788014}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[335, 578], [552, 465], [611, 458]], "turn": 10, "try_": "p7", "gtick": 788014, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[335, 578], [552, 465], [611, 458]], "turn": 11, "try_": "p7", "gtick": 788015, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[335, 578], [552, 465], [611, 458]], "turn": 12, "try_": "p7", "gtick": 788016, "err": null}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 508, "value": null, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 550, "value": 300, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+293", "tick": 550, "value": 293, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "hero#0:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+236", "tick": 550, "value": 236, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-760", "tick": 575, "value": 760, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-681", "tick": 575, "value": 681, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 591, "value": null, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-249", "tick": 633, "value": 249, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "cast", "name": "Samadhi Fire", "target": "", "text": "Samadhi Fire", "tick": 659, "value": null, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#0", "text": "-80", "tick": 659, "value": 80, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#1", "text": "-71", "tick": 659, "value": 71, "try_": "p7", "turn": 12, "gtick": 788180}
+{"action": "magic", "actor": "enemy#0:Fire Dragon", "kind": "dmg", "name": "Samadhi Fire", "target": "hero#2", "text": "-158", "tick": 659, "value": 158, "try_": "p7", "turn": 12, "gtick": 788180}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[555, 538], [774, 465], [689, 457]], "turn": 13, "try_": "p7", "gtick": 788180, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[555, 538], [774, 465], [689, 457]], "turn": 14, "try_": "p7", "gtick": 788181, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[555, 538], [774, 465], [689, 457]], "turn": 15, "try_": "p7", "gtick": 788182, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-326", "tick": 685, "value": 326, "try_": "p7", "turn": 15, "gtick": 788313}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-110", "tick": 685, "value": 110, "try_": "p7", "turn": 15, "gtick": 788313}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-750", "tick": 709, "value": 750, "try_": "p7", "turn": 15, "gtick": 788313}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-753", "tick": 709, "value": 753, "try_": "p7", "turn": 15, "gtick": 788313}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 725, "value": null, "try_": "p7", "turn": 15, "gtick": 788313}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-245", "tick": 767, "value": 245, "try_": "p7", "turn": 15, "gtick": 788313}
+{"action": "attack", "actor": "enemy#0:火神龙", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 793, "value": null, "try_": "p7", "turn": 15, "gtick": 788313}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[555, 538], [774, 465], [689, 456]], "turn": 16, "try_": "p7", "gtick": 788313, "err": null}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[555, 538], [774, 465], [689, 456]], "turn": 17, "try_": "p7", "gtick": 788314, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[555, 538], [774, 465], [689, 456]], "turn": 18, "try_": "p7", "gtick": 788315, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-107", "tick": 819, "value": 107, "try_": "p7", "turn": 18, "gtick": 788446}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-102", "tick": 819, "value": 102, "try_": "p7", "turn": 18, "gtick": 788446}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 835, "value": null, "try_": "p7", "turn": 18, "gtick": 788446}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-248", "tick": 877, "value": 248, "try_": "p7", "turn": 18, "gtick": 788446}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-760", "tick": 902, "value": 760, "try_": "p7", "turn": 18, "gtick": 788446}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-711", "tick": 902, "value": 711, "try_": "p7", "turn": 18, "gtick": 788446}
+{"action": "attack", "actor": "enemy#0:火神龙", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 927, "value": null, "try_": "p7", "turn": 18, "gtick": 788446}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[555, 538], [774, 465], [689, 455]], "turn": 19, "try_": "p7", "gtick": 788446, "err": null}
+{"act": "magic 390 1", "who": "Li Xiaoyao", "hps": [[555, 538], [774, 465], [689, 455]], "turn": 20, "try_": "p7", "gtick": 788447, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[555, 538], [774, 465], [689, 455]], "turn": 21, "try_": "p7", "gtick": 788448, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 944, "value": null, "try_": "p7", "turn": 21, "gtick": 788612}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1003, "value": null, "try_": "p7", "turn": 21, "gtick": 788612}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:火神龙", "text": "-250", "tick": 1045, "value": 250, "try_": "p7", "turn": 21, "gtick": 788612}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-109", "tick": 1070, "value": 109, "try_": "p7", "turn": 21, "gtick": 788612}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-108", "tick": 1070, "value": 108, "try_": "p7", "turn": 21, "gtick": 788612}
+{"action": "attack", "actor": "enemy#0:火神龙", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 1095, "value": null, "try_": "p7", "turn": 21, "gtick": 788612}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[555, 538], [774, 443], [689, 454]], "turn": 22, "try_": "p7", "gtick": 788612, "err": null}
+{"act": "magic 311 1", "who": "Li Xiaoyao", "hps": [[555, 538], [774, 443], [689, 454]], "turn": 23, "try_": "p7", "gtick": 788613, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[555, 538], [774, 443], [689, 454]], "turn": 24, "try_": "p7", "gtick": 788614, "err": null}
+{"action": "magic", "actor": "hero#1:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1112, "value": null, "try_": "p7", "turn": 24, "gtick": 788696}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-110", "tick": 1179, "value": 110, "try_": "p7", "turn": 24, "gtick": 788696}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:火神龙", "text": "-312", "tick": 1179, "value": 312, "try_": "p7", "turn": 24, "gtick": 788696}
