@@ -1153,3 +1153,9 @@
 - Green diamond plates 2621/2635 on chest platforms: stood on, nothing visible.
 - Earth Flood Dragon: Earthshatter ~210 x2 heroes per round; lost once to dfs's auto-fight, won on retry with duo.py (Li healed with 299 every round, Yueru hit 152/turn).
 - Way up not found yet; unreached: around (1312,1040) and the south strip (880..992,1736).
+
+## Session 93 (2026-12-18, headless, s156 7F)
+- Plate 2628 (464,1096): stood on, waited, search, talk = "interaction triggered nothing". All three diamond plates did nothing visible.
+- Chest 2685 = Guanyin Talisman, chest 2686 = Jade Lotus Balm (s156).
+- Map monsters on the chains respawn; ~20 map fights this session, all won with duo.py (2x Earth Flood Dragon, no items).
+- The unreached south strip / headless 2648 / (1312,1040) look like a LOWER chain layer (shots s93_south, s93_e); no link from the upper chains found. Stopped early per main agent.
