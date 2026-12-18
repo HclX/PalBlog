@@ -2765,6 +2765,18 @@
 592,
 1832
 ]
+},
+"168": {
+"2955": [
+1264,
+696
+]
+},
+"145": {
+"2473": [
+512,
+1184
+]
 }
 },
 "names": {
@@ -2877,7 +2889,9 @@
 "167": "Demon Lock Tower - 4F",
 "148": "Demon Lock Tower - 5F (Jar Demon)",
 "154": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)",
-"156": "Demon Lock Tower - 7F (Blood Sea Chain Mechanisms)"
+"156": "Demon Lock Tower - 7F (Blood Sea Chain Mechanisms)",
+"168": "Demon Lock Tower - 8F",
+"145": "Demon Lock Tower Base - Dragon Pillar Pool"
 },
 "notes": {
 "41": [
@@ -2891,6 +2905,9 @@
 ],
 "61": [
 "1204 -> s62 (1264,1304) house A (empty, tea table); 1203 -> s62 (912,1592) house B (bed behind shelves); chest 1215 (960,496) = Guide Bee (s22)"
+],
+"168": [
+"s96: exit 2955 @(1264,696) (stepped from ~(1296,728) area) -> s145 Dragon Pillar Pool (448,1152). 7F->8F stairs found by edgeprobe at SW end of south strip ~(560-576,1808-1816) -> 8F (448,848)"
 ]
 }
 }

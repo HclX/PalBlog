@@ -2,7 +2,7 @@
 # probe.py SECS [cells...]: TRYALL edge test over the seen set. Walks (BFS on seen, single-dir runs) to nearest cell with untested
 # unseen-neighbour dirs, steps each for real, logs NEW cells (then steps back). Stops on battle (exit 2), scene change (3), dialog (4).
 import json,socket,sys,time,collections,os
-sys.path.insert(0,"~/Projects/test/blog/tools"); import nogoto, pauseguard
+sys.path.insert(0,os.path.expanduser("~/Projects/test/blog/tools")); import nogoto, pauseguard
 s=socket.create_connection(("127.0.0.1",9999),timeout=60);f=s.makefile("r");f.readline()
 def q(c): s.sendall((c+"\n").encode()); return json.loads(f.readline())
 D={'ne':(16,-8),'nw':(-16,-8),'se':(16,8),'sw':(-16,8)}; REV={'ne':'sw','sw':'ne','nw':'se','se':'nw'}
