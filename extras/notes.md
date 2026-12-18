@@ -1176,3 +1176,7 @@ Think first (5 lines):
 - Pillar rows are already bridges: walkway over the pillar tops at y-32 (walked (1520,472)..(1568,448) over 2629-2632). 已验证.
 - Plate 2635 (1552,296): search + Heavenly Tome #290 on it -> Book Spirit "I'm reading. Don't bother me unless it's important!" (s156); step off/on: no change. Chest 2680: "An empty chest..." (s156).
 - Breakthrough: edgeprobe.py (a real single step for every untested edge of the 1484 known cells) found `se` from dead end (976,1464) -> new chain -> 521 new cells, the lower network incl. the south strip (672,1760). walkable_dist had hidden it for 4 sessions. Lesson: on chain/bridge maps, test every edge with a real step before declaring a dead end.
+
+## Session 96 (2026-12-18, headless, fast)
+- 7F: edgeprobe continued on the lower network from (672,1760): 25 new cells SW then SE to (576,1808); next step -> s168 Demon Lock Tower - 8F (448,848). Way up from 7F = the far SW end of the south strip (found by real single steps, not by a visible stair).
+- 8F: blood pool with stone platforms (shot s96_8F_arrive.png). edgeprobe 796 cells, ~10 fights won. Exit 2955 @(1264,696) -> s145 "Demon Lock Tower Base - Dragon Pillar Pool" (448,1152), a stone causeway in a blood lake with spikes (shot s96_dragon_pool.png). Stopped there (new area, possible story/boss).
