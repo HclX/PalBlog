@@ -1413,6 +1413,12 @@
 "to_name": "Demon Lock Tower - 1F",
 "x": 1440,
 "y": 288
+},
+"165:2815": {
+"to": 166,
+"to_name": "Demon Lock Tower - 2F",
+"x": 1024,
+"y": 720
 }
 },
 "exits": {
@@ -2677,6 +2683,12 @@
 1552,
 376
 ]
+},
+"165": {
+"2815": [
+1392,
+1528
+]
 }
 },
 "names": {
@@ -2783,7 +2795,8 @@
 "162": "Demon Lock Tower - Chain Bridge 2",
 "163": "Demon Lock Tower - Chain Bridge 3 & Entrance",
 "146": "Demon Lock Tower - Entry Hall Taiji Array",
-"165": "Demon Lock Tower - 1F"
+"165": "Demon Lock Tower - 1F",
+"166": "Demon Lock Tower - 2F"
 },
 "notes": {
 "41": [
