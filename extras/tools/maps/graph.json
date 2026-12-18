@@ -1461,6 +1461,12 @@
 "to_name": "Demon Lock Tower - 8F",
 "x": 1280,
 "y": 704
+},
+"168:2955": {
+"to": 145,
+"to_name": "Demon Lock Tower Base - Dragon Pillar Pool",
+"x": 448,
+"y": 1152
 }
 },
 "exits": {
