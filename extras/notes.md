@@ -1159,3 +1159,15 @@
 - Chest 2685 = Guanyin Talisman, chest 2686 = Jade Lotus Balm (s156).
 - Map monsters on the chains respawn; ~20 map fights this session, all won with duo.py (2x Earth Flood Dragon, no items).
 - The unreached south strip / headless 2648 / (1312,1040) look like a LOWER chain layer (shots s93_south, s93_e); no link from the upper chains found. Stopped early per main agent.
+
+## Session 94 (2026-12-18, headless, fast) -- 7F Blood Sea Chain Mechanisms
+Think first (5 lines):
+1. The scene is named Chain MECHANISMS: something must move/switch a chain, or raise us to the lower/other network.
+2. Candidates: a key item used on the spot (Heavenly Tome #290 from the Book Immortal), an ORDER of the 3 green plates, a monster on a chain that blocks a link.
+3. Unseen ids (2619-20, 2626-27, 2633-34, 2646, 2649, 2651-54, ...) sit in the pillar/plate runs: maybe hidden plates/pillars that appear only after a trigger.
+4. Height: chains may cross at different levels; a link could be a stair-like cell where walk= reads 0 (s32 lesson) -> TRYALL single steps at tips.
+5. The arrival area (320,1712) is the closest point to the lower network: re-check it first for a taiji or step.
+- Heavenly Tome #290 at the east tip: Book Spirit "I'm reading. Don't bother me unless it's important!" (s156). No effect.
+- New side chain: from (1200,824) a single `se` step (walk= said 0) opens a V chain down to (864,1056)/(1008,1128); 50 cells, dead end. Zombie 2660 + headless 2662 stand on a lower chain beside a stone block there, unreachable (shot s94_lower1).
+- Whole-floor event tour (40 viewpoints, ~20 fights, 0 losses): positions in tools/maps/events_156.json. New: chest 2681 (1408,592) and headless 2670 on a lower east area, not reachable from (1408,432).
+- Pillar groups: 4 carved stones + 2 never-seen ids + 1 plate per group (2617-2621, 2622-2628, 2629-2635). Stones 2622-25 stand in a row from a chain end to the next post (shot s94_pillars).
