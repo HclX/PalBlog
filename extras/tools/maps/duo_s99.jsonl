@@ -1,0 +1,869 @@
+{"bark": "Ling'er was born with strong spiritual power\u2014that's her blessing! What are you so jealous of?! And you\u2014your power's limitless too, so why not kill yourself first?", "gtick": 759801, "try_": "1"}
+{"bark": "Ling'er was born with strong spiritual power\u2014that's her blessing! What are you so jealous of?! And you\u2014your power's limitless too, so why not kill yourself first?", "gtick": 759801, "try_": "1"}
+{"bark": "Ignorant mortal! I am a divine being of the immortal realm, not some lowly mountain sprite or water fiend!", "gtick": 759804, "try_": "1"}
+{"bark": "Turn back while you can, and do not side with demons in defiance of heaven! Otherwise I will cast you all into purgatory, to burn in eternal hellfire!", "gtick": 759807, "try_": "1"}
+{"bark": "My mother is a direct descendant of Nuwa! My body may be a demon's, but my heart is not evil. How can you condemn me for that?!", "gtick": 759810, "try_": "1"}
+{"bark": "Nuwa? Among the gods and buddhas of heaven who sit beneath the Tathagata of the West, there is no one by that name.", "gtick": 759813, "try_": "1"}
+{"bark": "Your ancestor is nothing but a spirit worshipped by the witches of the Miao villagers in the southern wilds. The world has now been enlightened by the Buddha's teachings. There is no longer any place for heresy! Accept your fate!!", "gtick": 759813, "try_": "1"}
+{"bark": "Your ancestor is nothing but a spirit worshipped by the witches of the Miao villagers in the southern wilds. The world has now been enlightened by the Buddha's teachings. There is no longer any place for heresy! Accept your fate!!", "gtick": 759813, "try_": "1"}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[809, 547], [427, 313], [815, 425]], "turn": 1, "try_": "1", "gtick": 759813, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 547], [427, 313], [815, 425]], "turn": 2, "try_": "1", "gtick": 759814, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 547], [427, 313], [815, 425]], "turn": 3, "try_": "1", "gtick": 759815, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 5, "value": null, "try_": "1", "turn": 3, "gtick": 759897}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 72, "value": 79, "try_": "1", "turn": 3, "gtick": 759897}
+{"bark": "Hmph! You pack of heretics\u2014I'll see that you never find rebirth!", "gtick": 759897, "try_": "1"}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 98, "value": null, "try_": "1", "turn": 3, "gtick": 759945}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-161", "tick": 98, "value": 161, "try_": "1", "turn": 3, "gtick": 759945}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-378", "tick": 98, "value": 378, "try_": "1", "turn": 3, "gtick": 759945}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-338", "tick": 98, "value": 338, "try_": "1", "turn": 3, "gtick": 759945}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-2", "tick": 121, "value": 2, "try_": "1", "turn": 3, "gtick": 759945}
+{"bark": "Heaven gave me powers unlike any mortal's, so there are things I must do. If I die here, I'll have failed not only heaven and earth, but the countless Miao villagers who revere me!", "gtick": 759945, "try_": "1"}
+{"bark": "Heaven gave me powers unlike any mortal's, so there are things I must do. If I die here, I'll have failed not only heaven and earth, but the countless Miao villagers who revere me!", "gtick": 759945, "try_": "1"}
+{"bark": "The Way is the Way, demons are demons, and I am myself! Not even gods or buddhas can decide my fate!", "gtick": 759945, "try_": "1"}
+{"action": "attack", "actor": "hero#1", "kind": "heal", "name": "", "target": "hero#0", "text": "+161", "tick": 136, "value": 161, "try_": "1", "turn": 3, "gtick": 759948}
+{"action": "attack", "actor": "hero#1", "kind": "heal", "name": "", "target": "hero#1", "text": "+548", "tick": 136, "value": 548, "try_": "1", "turn": 3, "gtick": 759948}
+{"action": "attack", "actor": "hero#1", "kind": "heal", "name": "", "target": "hero#2", "text": "+338", "tick": 136, "value": 338, "try_": "1", "turn": 3, "gtick": 759948}
+{"bark": "[Zhao Ling'er's power awakens]", "gtick": 759948, "try_": "1"}
+{"bark": "Let's take him on!", "gtick": 759951, "try_": "1"}
+{"bark": "Right!", "gtick": 759954, "try_": "1"}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[809, 549], [597, 583], [815, 425]], "turn": 4, "try_": "1", "gtick": 759954, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 549], [597, 583], [815, 425]], "turn": 5, "try_": "1", "gtick": 759955, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 549], [597, 583], [815, 425]], "turn": 6, "try_": "1", "gtick": 759956, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 140, "value": null, "try_": "1", "turn": 6, "gtick": 760062}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 207, "value": 29, "try_": "1", "turn": 6, "gtick": 760062}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 231, "value": 79, "try_": "1", "turn": 6, "gtick": 760062}
+{"bark": "Foolish humans! Go to hell!", "gtick": 760062, "try_": "1"}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 257, "value": null, "try_": "1", "turn": 6, "gtick": 760086}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#1", "text": "-374", "tick": 257, "value": 374, "try_": "1", "turn": 6, "gtick": 760086}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 527], [223, 583], [815, 425]], "turn": 7, "try_": "1", "gtick": 760086, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[809, 527], [223, 583], [815, 425]], "turn": 8, "try_": "1", "gtick": 760087, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 527], [223, 583], [815, 425]], "turn": 9, "try_": "1", "gtick": 760088, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 275, "value": null, "try_": "1", "turn": 9, "gtick": 760218}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#1", "text": "+150", "tick": 317, "value": 150, "try_": "1", "turn": 9, "gtick": 760218}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-352", "tick": 342, "value": 352, "try_": "1", "turn": 9, "gtick": 760218}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-342", "tick": 342, "value": 342, "try_": "1", "turn": 9, "gtick": 760218}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 366, "value": 79, "try_": "1", "turn": 9, "gtick": 760218}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "dmg", "name": "", "target": "hero#2", "text": "-72", "tick": 392, "value": 72, "try_": "1", "turn": 9, "gtick": 760218}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 527], [373, 573], [743, 425]], "turn": 10, "try_": "1", "gtick": 760218, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 527], [373, 573], [743, 425]], "turn": 11, "try_": "1", "gtick": 760219, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 527], [373, 573], [743, 425]], "turn": 12, "try_": "1", "gtick": 760220, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-86", "tick": 419, "value": 86, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 419, "value": 28, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 443, "value": 79, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-336", "tick": 467, "value": 336, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 494, "value": null, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-351", "tick": 494, "value": 351, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-188", "tick": 494, "value": 188, "try_": "1", "turn": 12, "gtick": 760317}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-365", "tick": 494, "value": 365, "try_": "1", "turn": 12, "gtick": 760317}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[458, 527], [185, 573], [378, 425]], "turn": 13, "try_": "1", "gtick": 760317, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[458, 527], [185, 573], [378, 425]], "turn": 14, "try_": "1", "gtick": 760318, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[458, 527], [185, 573], [378, 425]], "turn": 15, "try_": "1", "gtick": 760319, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 512, "value": null, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+412", "tick": 554, "value": 412, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 570, "value": null, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 612, "value": 300, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 612, "value": 300, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 628, "value": null, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 697, "value": null, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-329", "tick": 697, "value": 329, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-357", "tick": 697, "value": 357, "try_": "1", "turn": 15, "gtick": 760515}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-340", "tick": 697, "value": 340, "try_": "1", "turn": 15, "gtick": 760515}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[429, 487], [240, 533], [338, 385]], "turn": 16, "try_": "1", "gtick": 760515, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[429, 487], [240, 533], [338, 385]], "turn": 17, "try_": "1", "gtick": 760516, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[429, 487], [240, 533], [338, 385]], "turn": 18, "try_": "1", "gtick": 760517, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 715, "value": null, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 757, "value": 300, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 757, "value": 300, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 757, "value": 300, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-346", "tick": 782, "value": 346, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-328", "tick": 782, "value": 328, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 806, "value": 79, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 832, "value": null, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-163", "tick": 832, "value": 163, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-354", "tick": 832, "value": 354, "try_": "1", "turn": 18, "gtick": 760647}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-167", "tick": 832, "value": 167, "try_": "1", "turn": 18, "gtick": 760647}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[566, 487], [186, 493], [471, 385]], "turn": 19, "try_": "1", "gtick": 760647, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[566, 487], [186, 493], [471, 385]], "turn": 20, "try_": "1", "gtick": 760648, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[566, 487], [186, 493], [471, 385]], "turn": 21, "try_": "1", "gtick": 760649, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 850, "value": null, "try_": "1", "turn": 21, "gtick": 760831}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+243", "tick": 892, "value": 243, "try_": "1", "turn": 21, "gtick": 760831}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 892, "value": 300, "try_": "1", "turn": 21, "gtick": 760831}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 892, "value": 300, "try_": "1", "turn": 21, "gtick": 760831}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 908, "value": null, "try_": "1", "turn": 21, "gtick": 760831}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+111", "tick": 950, "value": 111, "try_": "1", "turn": 21, "gtick": 760831}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 966, "value": null, "try_": "1", "turn": 21, "gtick": 760831}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[809, 447], [597, 453], [771, 345]], "turn": 22, "try_": "1", "gtick": 760831, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 447], [597, 453], [771, 345]], "turn": 23, "try_": "1", "gtick": 760832, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 447], [597, 453], [771, 345]], "turn": 24, "try_": "1", "gtick": 760833, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1039, "value": null, "try_": "1", "turn": 24, "gtick": 760963}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-237", "tick": 1106, "value": 237, "try_": "1", "turn": 24, "gtick": 760963}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 1130, "value": 29, "try_": "1", "turn": 24, "gtick": 760963}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1157, "value": null, "try_": "1", "turn": 24, "gtick": 760963}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-351", "tick": 1157, "value": 351, "try_": "1", "turn": 24, "gtick": 760963}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-378", "tick": 1157, "value": 378, "try_": "1", "turn": 24, "gtick": 760963}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-181", "tick": 1157, "value": 181, "try_": "1", "turn": 24, "gtick": 760963}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[458, 434], [219, 453], [590, 345]], "turn": 25, "try_": "1", "gtick": 760963, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[458, 434], [219, 453], [590, 345]], "turn": 26, "try_": "1", "gtick": 760964, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[458, 434], [219, 453], [590, 345]], "turn": 27, "try_": "1", "gtick": 760965, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 1175, "value": null, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1233, "value": null, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 1275, "value": 300, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 1275, "value": 300, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+225", "tick": 1275, "value": 225, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 1300, "value": 79, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 1327, "value": null, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-87", "tick": 1327, "value": 87, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-99", "tick": 1327, "value": 99, "try_": "1", "turn": 27, "gtick": 761128}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#2", "text": "-186", "tick": 1327, "value": 186, "try_": "1", "turn": 27, "gtick": 761128}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[671, 412], [420, 413], [629, 345]], "turn": 28, "try_": "1", "gtick": 761128, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[671, 412], [420, 413], [629, 345]], "turn": 29, "try_": "1", "gtick": 761129, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[671, 412], [420, 413], [629, 345]], "turn": 30, "try_": "1", "gtick": 761130, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-365", "tick": 1354, "value": 365, "try_": "1", "turn": 30, "gtick": 761227}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-329", "tick": 1354, "value": 329, "try_": "1", "turn": 30, "gtick": 761227}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 1378, "value": 28, "try_": "1", "turn": 30, "gtick": 761227}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 1402, "value": 79, "try_": "1", "turn": 30, "gtick": 761227}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 1428, "value": null, "try_": "1", "turn": 30, "gtick": 761227}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#2", "text": "-287", "tick": 1428, "value": 287, "try_": "1", "turn": 30, "gtick": 761227}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[671, 412], [420, 413], [342, 345]], "turn": 31, "try_": "1", "gtick": 761227, "err": null}
+{"act": "magic 297 2", "who": "Zhao Ling'er", "hps": [[671, 412], [420, 413], [342, 345]], "turn": 32, "try_": "1", "gtick": 761228, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[671, 412], [420, 413], [342, 345]], "turn": 33, "try_": "1", "gtick": 761229, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 1446, "value": null, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#2", "text": "+150", "tick": 1488, "value": 150, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-237", "tick": 1513, "value": 237, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-359", "tick": 1537, "value": 359, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-681", "tick": 1537, "value": 681, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 1563, "value": null, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-98", "tick": 1563, "value": 98, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-113", "tick": 1563, "value": 113, "try_": "1", "turn": 33, "gtick": 761359}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-208", "tick": 1563, "value": 208, "try_": "1", "turn": 33, "gtick": 761359}
+{"act": "magic 299 2", "who": "Li Xiaoyao", "hps": [[573, 412], [307, 403], [284, 345]], "turn": 34, "try_": "1", "gtick": 761359, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[573, 412], [307, 403], [284, 345]], "turn": 35, "try_": "1", "gtick": 761360, "err": null}
+{"act": "magic 299 2", "who": "Lin Yueru", "hps": [[573, 412], [307, 403], [284, 345]], "turn": 36, "try_": "1", "gtick": 761361, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1581, "value": null, "try_": "1", "turn": 36, "gtick": 761543}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+236", "tick": 1623, "value": 236, "try_": "1", "turn": 36, "gtick": 761543}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+290", "tick": 1623, "value": 290, "try_": "1", "turn": 36, "gtick": 761543}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 1623, "value": 300, "try_": "1", "turn": 36, "gtick": 761543}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1639, "value": null, "try_": "1", "turn": 36, "gtick": 761543}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#2", "text": "+231", "tick": 1681, "value": 231, "try_": "1", "turn": 36, "gtick": 761543}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1697, "value": null, "try_": "1", "turn": 36, "gtick": 761543}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 372], [597, 363], [815, 305]], "turn": 37, "try_": "1", "gtick": 761543, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 372], [597, 363], [815, 305]], "turn": 38, "try_": "1", "gtick": 761544, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 372], [597, 363], [815, 305]], "turn": 39, "try_": "1", "gtick": 761545, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 1779, "value": 29, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-31", "tick": 1779, "value": 31, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-356", "tick": 1803, "value": 356, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-351", "tick": 1803, "value": 351, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 1827, "value": 79, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1854, "value": null, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-170", "tick": 1854, "value": 170, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-370", "tick": 1854, "value": 370, "try_": "1", "turn": 39, "gtick": 761642}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-181", "tick": 1854, "value": 181, "try_": "1", "turn": 39, "gtick": 761642}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[639, 372], [227, 363], [634, 305]], "turn": 40, "try_": "1", "gtick": 761642, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[639, 372], [227, 363], [634, 305]], "turn": 41, "try_": "1", "gtick": 761643, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[639, 372], [227, 363], [634, 305]], "turn": 42, "try_": "1", "gtick": 761644, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 1872, "value": null, "try_": "1", "turn": 42, "gtick": 761807}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#1", "text": "+150", "tick": 1914, "value": 150, "try_": "1", "turn": 42, "gtick": 761807}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 1930, "value": null, "try_": "1", "turn": 42, "gtick": 761807}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 1997, "value": 79, "try_": "1", "turn": 42, "gtick": 761807}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 2023, "value": null, "try_": "1", "turn": 42, "gtick": 761807}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#1", "text": "-308", "tick": 2023, "value": 308, "try_": "1", "turn": 42, "gtick": 761807}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[639, 350], [69, 353], [634, 305]], "turn": 43, "try_": "1", "gtick": 761807, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[639, 350], [69, 353], [634, 305]], "turn": 44, "try_": "1", "gtick": 761808, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[639, 350], [69, 353], [634, 305]], "turn": 45, "try_": "1", "gtick": 761809, "err": null}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2041, "value": null, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+500", "tick": 2083, "value": 500, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2099, "value": null, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+28", "tick": 2141, "value": 28, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 2157, "value": null, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 2226, "value": null, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-328", "tick": 2226, "value": 328, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-175", "tick": 2226, "value": 175, "try_": "1", "turn": 45, "gtick": 762005}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-168", "tick": 2226, "value": 168, "try_": "1", "turn": 45, "gtick": 762005}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[311, 310], [422, 343], [466, 265]], "turn": 46, "try_": "1", "gtick": 762005, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[311, 310], [422, 343], [466, 265]], "turn": 47, "try_": "1", "gtick": 762006, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[311, 310], [422, 343], [466, 265]], "turn": 48, "try_": "1", "gtick": 762007, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 2244, "value": null, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 2302, "value": null, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 2344, "value": 300, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+175", "tick": 2344, "value": 175, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 2344, "value": 300, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-168", "tick": 2369, "value": 168, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-84", "tick": 2369, "value": 84, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-19", "tick": 2369, "value": 19, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 2405, "value": null, "try_": "1", "turn": 48, "gtick": 762204}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 2429, "value": null, "try_": "1", "turn": 48, "gtick": 762204}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[611, 297], [597, 303], [766, 265]], "turn": 49, "try_": "1", "gtick": 762204, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[611, 297], [597, 303], [766, 265]], "turn": 50, "try_": "1", "gtick": 762205, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[611, 297], [597, 303], [766, 265]], "turn": 51, "try_": "1", "gtick": 762206, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 2456, "value": 29, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-88", "tick": 2456, "value": 88, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-353", "tick": 2480, "value": 353, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-347", "tick": 2480, "value": 347, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-168", "tick": 2504, "value": 168, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-84", "tick": 2504, "value": 84, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-19", "tick": 2504, "value": 19, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 2530, "value": null, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#0", "text": "-343", "tick": 2530, "value": 343, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 2554, "value": 36, "try_": "1", "turn": 51, "gtick": 762351}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-35", "tick": 2578, "value": 35, "try_": "1", "turn": 51, "gtick": 762351}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[197, 297], [597, 303], [766, 265]], "turn": 52, "try_": "1", "gtick": 762351, "err": null}
+{"act": "magic 297 0", "who": "Zhao Ling'er", "hps": [[197, 297], [597, 303], [766, 265]], "turn": 53, "try_": "1", "gtick": 762352, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[197, 297], [597, 303], [766, 265]], "turn": 54, "try_": "1", "gtick": 762353, "err": null}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2596, "value": null, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+500", "tick": 2638, "value": 500, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 2654, "value": null, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#0", "text": "+112", "tick": 2696, "value": 112, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2712, "value": null, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "dmg", "name": "", "target": "hero#1", "text": "-99", "tick": 2781, "value": 99, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-58", "tick": 2805, "value": 58, "try_": "1", "turn": 54, "gtick": 762597}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-56", "tick": 2829, "value": 56, "try_": "1", "turn": 54, "gtick": 762597}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[809, 257], [498, 293], [652, 225]], "turn": 55, "try_": "1", "gtick": 762597, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 257], [498, 293], [652, 225]], "turn": 56, "try_": "1", "gtick": 762598, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 257], [498, 293], [652, 225]], "turn": 57, "try_": "1", "gtick": 762599, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 2847, "value": null, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 2914, "value": 30, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-27", "tick": 2914, "value": 27, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-168", "tick": 2938, "value": 168, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-84", "tick": 2938, "value": 84, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-19", "tick": 2938, "value": 19, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 2964, "value": null, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#1", "text": "-188", "tick": 2964, "value": 188, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 2988, "value": null, "try_": "1", "turn": 57, "gtick": 762777}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 3012, "value": null, "try_": "1", "turn": 57, "gtick": 762777}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 235], [310, 293], [652, 225]], "turn": 58, "try_": "1", "gtick": 762777, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[809, 235], [310, 293], [652, 225]], "turn": 59, "try_": "1", "gtick": 762778, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 235], [310, 293], [652, 225]], "turn": 60, "try_": "1", "gtick": 762779, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 3030, "value": null, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#1", "text": "+150", "tick": 3072, "value": 150, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-168", "tick": 3097, "value": 168, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-84", "tick": 3097, "value": 84, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-19", "tick": 3097, "value": 19, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-362", "tick": 3121, "value": 362, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-357", "tick": 3121, "value": 357, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 3147, "value": null, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#2", "text": "-358", "tick": 3147, "value": 358, "try_": "1", "turn": 60, "gtick": 762933}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 3171, "value": null, "try_": "1", "turn": 60, "gtick": 762933}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 235], [460, 283], [294, 225]], "turn": 61, "try_": "1", "gtick": 762933, "err": null}
+{"act": "magic 297 2", "who": "Zhao Ling'er", "hps": [[809, 235], [460, 283], [294, 225]], "turn": 62, "try_": "1", "gtick": 762934, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 235], [460, 283], [294, 225]], "turn": 63, "try_": "1", "gtick": 762935, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 3189, "value": null, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#2", "text": "+150", "tick": 3231, "value": 150, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-168", "tick": 3256, "value": 168, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-39", "tick": 3256, "value": 39, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-333", "tick": 3280, "value": 333, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-654", "tick": 3280, "value": 654, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3307, "value": null, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-171", "tick": 3307, "value": 171, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-375", "tick": 3307, "value": 375, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-358", "tick": 3307, "value": 358, "try_": "1", "turn": 63, "gtick": 763089}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-87", "tick": 3331, "value": 87, "try_": "1", "turn": 63, "gtick": 763089}
+{"act": "item 97 1", "who": "Li Xiaoyao", "hps": [[638, 235], [0, 273], [86, 225]], "turn": 64, "try_": "1", "gtick": 763089, "err": null}
+{"act": "item 96 1", "who": "Lin Yueru", "hps": [[638, 235], [0, 273], [86, 225]], "turn": 65, "try_": "1", "gtick": 763090, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Meng Po's Soup", "target": "", "text": "Meng Po's Soup", "tick": 3348, "value": null, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "item", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Soul-Ransom Lantern", "target": "", "text": "Soul-Ransom Lantern", "tick": 3360, "value": null, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 3384, "value": null, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-84", "tick": 3384, "value": 84, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-194", "tick": 3384, "value": 194, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#2", "text": "-184", "tick": 3384, "value": 184, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-35", "tick": 3408, "value": 35, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 3431, "value": 30, "try_": "1", "turn": 65, "gtick": 763185}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-92", "tick": 3431, "value": 92, "try_": "1", "turn": 65, "gtick": 763185}
+{"act": "item 96 2", "who": "Li Xiaoyao", "hps": [[519, 235], [104, 273], [0, 225]], "turn": 66, "try_": "1", "gtick": 763185, "err": null}
+{"act": "item 95 2", "who": "Zhao Ling'er", "hps": [[519, 235], [104, 273], [0, 225]], "turn": 67, "try_": "1", "gtick": 763186, "err": null}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Soul-Reviving Incense", "target": "", "text": "Soul-Reviving Incense", "tick": 3449, "value": null, "try_": "1", "turn": 67, "gtick": 763281}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Soul-Ransom Lantern", "target": "", "text": "Soul-Ransom Lantern", "tick": 3461, "value": null, "try_": "1", "turn": 67, "gtick": 763281}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 3484, "value": null, "try_": "1", "turn": 67, "gtick": 763281}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 3508, "value": 36, "try_": "1", "turn": 67, "gtick": 763281}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-168", "tick": 3531, "value": 168, "try_": "1", "turn": 67, "gtick": 763281}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-39", "tick": 3531, "value": 39, "try_": "1", "turn": 67, "gtick": 763281}
+{"act": "magic 299 2", "who": "Li Xiaoyao", "hps": [[483, 235], [104, 273], [81, 225]], "turn": 68, "try_": "1", "gtick": 763281, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[483, 235], [104, 273], [81, 225]], "turn": 69, "try_": "1", "gtick": 763282, "err": null}
+{"act": "magic 299 2", "who": "Lin Yueru", "hps": [[483, 235], [104, 273], [81, 225]], "turn": 70, "try_": "1", "gtick": 763283, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 3550, "value": null, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 3592, "value": 300, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 3592, "value": 300, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 3592, "value": 300, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3608, "value": null, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#2", "text": "+434", "tick": 3650, "value": 434, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3666, "value": null, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 3735, "value": null, "try_": "1", "turn": 70, "gtick": 763479}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#0", "text": "-277", "tick": 3735, "value": 277, "try_": "1", "turn": 70, "gtick": 763479}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[506, 195], [404, 233], [815, 185]], "turn": 71, "try_": "1", "gtick": 763479, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[506, 195], [404, 233], [815, 185]], "turn": 72, "try_": "1", "gtick": 763480, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[506, 195], [404, 233], [815, 185]], "turn": 73, "try_": "1", "gtick": 763481, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 3753, "value": null, "try_": "1", "turn": 73, "gtick": 763611}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 3820, "value": 29, "try_": "1", "turn": 73, "gtick": 763611}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 3844, "value": 79, "try_": "1", "turn": 73, "gtick": 763611}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 3870, "value": null, "try_": "1", "turn": 73, "gtick": 763611}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#0", "text": "-281", "tick": 3870, "value": 281, "try_": "1", "turn": 73, "gtick": 763611}
+{"act": "magic 299 0", "who": "Li Xiaoyao", "hps": [[225, 182], [404, 233], [815, 185]], "turn": 74, "try_": "1", "gtick": 763611, "err": null}
+{"act": "magic 297 0", "who": "Zhao Ling'er", "hps": [[225, 182], [404, 233], [815, 185]], "turn": 75, "try_": "1", "gtick": 763612, "err": null}
+{"act": "magic 299 0", "who": "Lin Yueru", "hps": [[225, 182], [404, 233], [815, 185]], "turn": 76, "try_": "1", "gtick": 763613, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 3888, "value": null, "try_": "1", "turn": 76, "gtick": 763843}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#0", "text": "+150", "tick": 3930, "value": 150, "try_": "1", "turn": 76, "gtick": 763843}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3946, "value": null, "try_": "1", "turn": 76, "gtick": 763843}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#0", "text": "+434", "tick": 3988, "value": 434, "try_": "1", "turn": 76, "gtick": 763843}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4004, "value": null, "try_": "1", "turn": 76, "gtick": 763843}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-86", "tick": 4083, "value": 86, "try_": "1", "turn": 76, "gtick": 763843}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 4107, "value": null, "try_": "1", "turn": 76, "gtick": 763843}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[809, 142], [318, 223], [815, 145]], "turn": 77, "try_": "1", "gtick": 763843, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[809, 142], [318, 223], [815, 145]], "turn": 78, "try_": "1", "gtick": 763844, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 142], [318, 223], [815, 145]], "turn": 79, "try_": "1", "gtick": 763845, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 4125, "value": null, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#1", "text": "+150", "tick": 4167, "value": 150, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 4183, "value": null, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-237", "tick": 4250, "value": 237, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#4:巨斧武士", "text": "-252", "tick": 4250, "value": 252, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-126", "tick": 4250, "value": 126, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 4276, "value": null, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-327", "tick": 4276, "value": 327, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-355", "tick": 4276, "value": 355, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-337", "tick": 4276, "value": 337, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 4300, "value": null, "try_": "1", "turn": 79, "gtick": 764056}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 4324, "value": null, "try_": "1", "turn": 79, "gtick": 764056}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[482, 120], [113, 213], [478, 145]], "turn": 80, "try_": "1", "gtick": 764056, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[482, 120], [113, 213], [478, 145]], "turn": 81, "try_": "1", "gtick": 764057, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[482, 120], [113, 213], [478, 145]], "turn": 82, "try_": "1", "gtick": 764058, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4342, "value": null, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+484", "tick": 4384, "value": 484, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 4400, "value": null, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 4442, "value": 300, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 4442, "value": 300, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4458, "value": null, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "dmg", "name": "", "target": "hero#1", "text": "-101", "tick": 4527, "value": 101, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 4551, "value": null, "try_": "1", "turn": 82, "gtick": 764302}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 4575, "value": null, "try_": "1", "turn": 82, "gtick": 764302}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[782, 80], [496, 173], [778, 105]], "turn": 83, "try_": "1", "gtick": 764302, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[782, 80], [496, 173], [778, 105]], "turn": 84, "try_": "1", "gtick": 764303, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[782, 80], [496, 173], [778, 105]], "turn": 85, "try_": "1", "gtick": 764304, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-362", "tick": 4602, "value": 362, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-343", "tick": 4602, "value": 343, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 4626, "value": 30, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-27", "tick": 4626, "value": 27, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 4650, "value": 79, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#4:巨斧武士", "text": "-84", "tick": 4650, "value": 84, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-42", "tick": 4650, "value": 42, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 4677, "value": null, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-346", "tick": 4677, "value": 346, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-375", "tick": 4677, "value": 375, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-357", "tick": 4677, "value": 357, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 4701, "value": null, "try_": "1", "turn": 85, "gtick": 764449}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-87", "tick": 4725, "value": 87, "try_": "1", "turn": 85, "gtick": 764449}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[436, 80], [34, 173], [421, 105]], "turn": 86, "try_": "1", "gtick": 764449, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[436, 80], [34, 173], [421, 105]], "turn": 87, "try_": "1", "gtick": 764450, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[436, 80], [34, 173], [421, 105]], "turn": 88, "try_": "1", "gtick": 764451, "err": null}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4743, "value": null, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+500", "tick": 4785, "value": 500, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4801, "value": null, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+63", "tick": 4843, "value": 63, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 4859, "value": null, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 4901, "value": 300, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 4901, "value": 300, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 4928, "value": null, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-162", "tick": 4928, "value": 162, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-355", "tick": 4928, "value": 355, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-337", "tick": 4928, "value": 337, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 4952, "value": null, "try_": "1", "turn": 88, "gtick": 764695}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-37", "tick": 4976, "value": 37, "try_": "1", "turn": 88, "gtick": 764695}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[537, 40], [242, 133], [384, 65]], "turn": 89, "try_": "1", "gtick": 764695, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[537, 40], [242, 133], [384, 65]], "turn": 90, "try_": "1", "gtick": 764696, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[537, 40], [242, 133], [384, 65]], "turn": 91, "try_": "1", "gtick": 764697, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 4994, "value": null, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+272", "tick": 5036, "value": 272, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 5036, "value": 300, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 5036, "value": 300, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 5061, "value": 79, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#4:巨斧武士", "text": "-84", "tick": 5061, "value": 84, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-42", "tick": 5061, "value": 42, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-669", "tick": 5085, "value": 669, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-354", "tick": 5085, "value": 354, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 5111, "value": null, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-162", "tick": 5111, "value": 162, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-348", "tick": 5111, "value": 348, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-334", "tick": 5111, "value": 334, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-87", "tick": 5135, "value": 87, "try_": "1", "turn": 91, "gtick": 764875}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-57", "tick": 5159, "value": 57, "try_": "1", "turn": 91, "gtick": 764875}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[647, 40], [107, 93], [293, 65]], "turn": 92, "try_": "1", "gtick": 764875, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[647, 40], [107, 93], [293, 65]], "turn": 93, "try_": "1", "gtick": 764876, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[647, 40], [107, 93], [293, 65]], "turn": 94, "try_": "1", "gtick": 764877, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 5177, "value": null, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+490", "tick": 5219, "value": 490, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 5235, "value": null, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+162", "tick": 5277, "value": 162, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 5277, "value": 300, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 5293, "value": null, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 5372, "value": 36, "try_": "1", "turn": 94, "gtick": 765107}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-58", "tick": 5396, "value": 58, "try_": "1", "turn": 94, "gtick": 765107}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[773, 0], [597, 53], [535, 25]], "turn": 95, "try_": "1", "gtick": 765107, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[773, 0], [597, 53], [535, 25]], "turn": 96, "try_": "1", "gtick": 765108, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[773, 0], [597, 53], [535, 25]], "turn": 97, "try_": "1", "gtick": 765109, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-89", "tick": 5423, "value": 89, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 5423, "value": 28, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-119", "tick": 5447, "value": 119, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 5471, "value": 79, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#4:巨斧武士", "text": "-84", "tick": 5471, "value": 84, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-42", "tick": 5471, "value": 42, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 5498, "value": null, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-344", "tick": 5498, "value": 344, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-372", "tick": 5498, "value": 372, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-356", "tick": 5498, "value": 356, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 5522, "value": null, "try_": "1", "turn": 97, "gtick": 765254}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-84", "tick": 5546, "value": 84, "try_": "1", "turn": 97, "gtick": 765254}
+{"act": "item 102 2", "who": "Li Xiaoyao", "hps": [[429, 0], [141, 53], [179, 25]], "turn": 98, "try_": "1", "gtick": 765254, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[429, 0], [141, 53], [179, 25]], "turn": 99, "try_": "1", "gtick": 765255, "err": null}
+{"act": "magic 298 2", "who": "Lin Yueru", "hps": [[429, 0], [141, 53], [179, 25]], "turn": 100, "try_": "1", "gtick": 765256, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 5564, "value": null, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 5606, "value": 300, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 5606, "value": 300, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 5606, "value": 300, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Spirit Renewal", "target": "", "text": "Spirit Renewal", "tick": 5622, "value": null, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "heal", "name": "Spirit Renewal", "target": "hero#2", "text": "+220", "tick": 5664, "value": 220, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Immortal Peach", "target": "", "text": "Immortal Peach", "tick": 5680, "value": null, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Immortal Peach", "target": "hero#2", "text": "+116", "tick": 5680, "value": 116, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 5704, "value": null, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-175", "tick": 5704, "value": 175, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-195", "tick": 5704, "value": 195, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#2", "text": "-185", "tick": 5704, "value": 185, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 5728, "value": 36, "try_": "1", "turn": 100, "gtick": 765454}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-87", "tick": 5752, "value": 87, "try_": "1", "turn": 100, "gtick": 765454}
+{"act": "item 102 1", "who": "Li Xiaoyao", "hps": [[518, 0], [159, 13], [630, 7]], "turn": 101, "try_": "1", "gtick": 765454, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[518, 0], [159, 13], [630, 7]], "turn": 102, "try_": "1", "gtick": 765455, "err": null}
+{"act": "item 102 1", "who": "Lin Yueru", "hps": [[518, 0], [159, 13], [630, 7]], "turn": 103, "try_": "1", "gtick": 765456, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Immortal Peach", "target": "", "text": "Immortal Peach", "tick": 5770, "value": null, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Immortal Peach", "target": "hero#1", "text": "+438", "tick": 5770, "value": 438, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "item", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Immortal Peach", "target": "", "text": "Immortal Peach", "tick": 5782, "value": null, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 5794, "value": null, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 5863, "value": null, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#2", "text": "-287", "tick": 5863, "value": 287, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-35", "tick": 5887, "value": 35, "try_": "1", "turn": 103, "gtick": 765608}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-57", "tick": 5911, "value": 57, "try_": "1", "turn": 103, "gtick": 765608}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[483, 0], [597, 3], [286, 7]], "turn": 104, "try_": "1", "gtick": 765608, "err": null}
+{"act": "item 62", "who": "Zhao Ling'er", "hps": [[483, 0], [597, 3], [286, 7]], "turn": 105, "try_": "1", "gtick": 765609, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[483, 0], [597, 3], [286, 7]], "turn": 106, "try_": "1", "gtick": 765610, "err": null}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Holy Spirit Talisman", "target": "", "text": "Holy Spirit Talisman", "tick": 5929, "value": null, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#0", "text": "+300", "tick": 5929, "value": 300, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#2", "text": "+300", "tick": 5929, "value": 300, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 5950, "value": 79, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#4:巨斧武士", "text": "-84", "tick": 5950, "value": 84, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-42", "tick": 5950, "value": 42, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-116", "tick": 5974, "value": 116, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 6000, "value": null, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-193", "tick": 6000, "value": 193, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-220", "tick": 6000, "value": 220, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-206", "tick": 6000, "value": 206, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "attack", "actor": "enemy#4:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-84", "tick": 6024, "value": 84, "try_": "1", "turn": 106, "gtick": 765742}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 6048, "value": null, "try_": "1", "turn": 106, "gtick": 765742}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[590, 0], [293, 3], [380, 7]], "turn": 107, "try_": "1", "gtick": 765742, "err": null}
+{"act": "item 62", "who": "Zhao Ling'er", "hps": [[590, 0], [293, 3], [380, 7]], "turn": 108, "try_": "1", "gtick": 765743, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[590, 0], [293, 3], [380, 7]], "turn": 109, "try_": "1", "gtick": 765744, "err": null}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Holy Spirit Talisman", "target": "", "text": "Holy Spirit Talisman", "tick": 6066, "value": null, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#0", "text": "+219", "tick": 6066, "value": 219, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#1", "text": "+300", "tick": 6066, "value": 300, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#2", "text": "+300", "tick": 6066, "value": 300, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 6087, "value": 79, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#4:巨斧武士", "text": "-84", "tick": 6087, "value": 84, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-42", "tick": 6087, "value": 42, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-114", "tick": 6111, "value": 114, "try_": "1", "turn": 109, "gtick": 765838}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-56", "tick": 6147, "value": 56, "try_": "1", "turn": 109, "gtick": 765838}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 0], [593, 3], [624, 7]], "turn": 110, "try_": "1", "gtick": 765838, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 0], [593, 3], [624, 7]], "turn": 111, "try_": "1", "gtick": 765839, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[809, 0], [593, 3], [624, 7]], "turn": 112, "try_": "1", "gtick": 765840, "err": null}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-237", "tick": 6174, "value": 237, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-252", "tick": 6174, "value": 252, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 6198, "value": 29, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 6198, "value": 30, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-115", "tick": 6222, "value": 115, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 6249, "value": null, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-350", "tick": 6249, "value": 350, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-374", "tick": 6249, "value": 374, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-359", "tick": 6249, "value": 359, "try_": "1", "turn": 112, "gtick": 765961}
+{"action": "attack", "actor": "enemy#3:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 6273, "value": 36, "try_": "1", "turn": 112, "gtick": 765961}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[423, 0], [219, 3], [265, 7]], "turn": 113, "try_": "1", "gtick": 765961, "err": null}
+{"act": "item 62", "who": "Zhao Ling'er", "hps": [[423, 0], [219, 3], [265, 7]], "turn": 114, "try_": "1", "gtick": 765962, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[423, 0], [219, 3], [265, 7]], "turn": 115, "try_": "1", "gtick": 765963, "err": null}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Holy Spirit Talisman", "target": "", "text": "Holy Spirit Talisman", "tick": 6291, "value": null, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#0", "text": "+300", "tick": 6291, "value": 300, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#1", "text": "+300", "tick": 6291, "value": 300, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "item", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Holy Spirit Talisman", "target": "hero#2", "text": "+300", "tick": 6291, "value": 300, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-119", "tick": 6312, "value": 119, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 6336, "value": 79, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#3:巨斧武士", "text": "-84", "tick": 6336, "value": 84, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 6362, "value": null, "try_": "1", "turn": 115, "gtick": 766047}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#2", "text": "-295", "tick": 6362, "value": 295, "try_": "1", "turn": 115, "gtick": 766047}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[723, 0], [519, 3], [270, 7]], "turn": 116, "try_": "1", "gtick": 766047, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[723, 0], [519, 3], [270, 7]], "turn": 117, "try_": "1", "gtick": 766048, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[723, 0], [519, 3], [270, 7]], "turn": 118, "try_": "1", "gtick": 766049, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 6389, "value": 30, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 6389, "value": 29, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-79", "tick": 6413, "value": 79, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-116", "tick": 6437, "value": 116, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 6463, "value": null, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-326", "tick": 6463, "value": 326, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-175", "tick": 6463, "value": 175, "try_": "1", "turn": 118, "gtick": 766146}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-337", "tick": 6463, "value": 337, "try_": "1", "turn": 118, "gtick": 766146}
+{"act": "item 95 2", "who": "Li Xiaoyao", "hps": [[397, 0], [344, 3], [0, 7]], "turn": 119, "try_": "1", "gtick": 766146, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[397, 0], [344, 3], [0, 7]], "turn": 120, "try_": "1", "gtick": 766147, "err": null}
+{"action": "item", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Soul-Reviving Incense", "target": "", "text": "Soul-Reviving Incense", "tick": 6480, "value": null, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-31", "tick": 6501, "value": 31, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 6501, "value": 28, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 6537, "value": null, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 6561, "value": null, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-168", "tick": 6584, "value": 168, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-84", "tick": 6584, "value": 84, "try_": "1", "turn": 120, "gtick": 766265}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-19", "tick": 6584, "value": 19, "try_": "1", "turn": 120, "gtick": 766265}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[397, 0], [344, 3], [81, 7]], "turn": 121, "try_": "1", "gtick": 766265, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[397, 0], [344, 3], [81, 7]], "turn": 122, "try_": "1", "gtick": 766266, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[397, 0], [344, 3], [81, 7]], "turn": 123, "try_": "1", "gtick": 766267, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 6612, "value": 28, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 6612, "value": 29, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-117", "tick": 6636, "value": 117, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 6662, "value": null, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#0", "text": "-175", "tick": 6662, "value": 175, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-85", "tick": 6686, "value": 85, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-85", "tick": 6710, "value": 85, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-168", "tick": 6733, "value": 168, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-84", "tick": 6733, "value": 84, "try_": "1", "turn": 123, "gtick": 766412}
+{"action": "attack", "actor": "hero#2", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-19", "tick": 6733, "value": 19, "try_": "1", "turn": 123, "gtick": 766412}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[222, 0], [174, 3], [81, 7]], "turn": 124, "try_": "1", "gtick": 766412, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[222, 0], [174, 3], [81, 7]], "turn": 125, "try_": "1", "gtick": 766413, "err": null}
+{"act": "attack 0", "who": "Lin Yueru", "hps": [[222, 0], [174, 3], [81, 7]], "turn": 126, "try_": "1", "gtick": 766414, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-112", "tick": 6761, "value": 112, "try_": "1", "turn": 126, "gtick": 766535}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 6785, "value": 30, "try_": "1", "turn": 126, "gtick": 766535}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "dmg", "name": "", "target": "hero#2", "text": "-72", "tick": 6811, "value": 72, "try_": "1", "turn": 126, "gtick": 766535}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-59", "tick": 6835, "value": 59, "try_": "1", "turn": 126, "gtick": 766535}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-86", "tick": 6859, "value": 86, "try_": "1", "turn": 126, "gtick": 766535}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[222, 0], [88, 3], [0, 7]], "turn": 127, "try_": "1", "gtick": 766535, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[222, 0], [88, 3], [0, 7]], "turn": 128, "try_": "1", "gtick": 766536, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-110", "tick": 6885, "value": 110, "try_": "1", "turn": 128, "gtick": 766657}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 6911, "value": null, "try_": "1", "turn": 128, "gtick": 766657}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#0", "text": "-175", "tick": 6911, "value": 175, "try_": "1", "turn": 128, "gtick": 766657}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 6934, "value": 30, "try_": "1", "turn": 128, "gtick": 766657}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 6934, "value": 28, "try_": "1", "turn": 128, "gtick": 766657}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-85", "tick": 6959, "value": 85, "try_": "1", "turn": 128, "gtick": 766657}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 6983, "value": 36, "try_": "1", "turn": 128, "gtick": 766657}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[11, 0], [3, 3], [0, 7]], "turn": 129, "try_": "1", "gtick": 766657, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[11, 0], [3, 3], [0, 7]], "turn": 130, "try_": "1", "gtick": 766658, "err": null}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[809, 547], [427, 313], [815, 425]], "turn": 1, "try_": "2", "gtick": 768268, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 547], [427, 313], [815, 425]], "turn": 2, "try_": "2", "gtick": 768269, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[809, 547], [427, 313], [815, 425]], "turn": 3, "try_": "2", "gtick": 768270, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 5, "value": null, "try_": "2", "turn": 3, "gtick": 768386}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 64, "value": null, "try_": "2", "turn": 3, "gtick": 768386}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-237", "tick": 106, "value": 237, "try_": "2", "turn": 3, "gtick": 768386}
+{"bark": "Hmph! You pack of heretics\u2014I'll see that you never find rebirth!", "gtick": 768386, "try_": "2"}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 133, "value": null, "try_": "2", "turn": 3, "gtick": 768434}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-161", "tick": 133, "value": 161, "try_": "2", "turn": 3, "gtick": 768434}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-378", "tick": 133, "value": 378, "try_": "2", "turn": 3, "gtick": 768434}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-338", "tick": 133, "value": 338, "try_": "2", "turn": 3, "gtick": 768434}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-2", "tick": 156, "value": 2, "try_": "2", "turn": 3, "gtick": 768434}
+{"bark": "Heaven gave me powers unlike any mortal's, so there are things I must do. If I die here, I'll have failed not only heaven and earth, but the countless Miao villagers who revere me!", "gtick": 768434, "try_": "2"}
+{"bark": "Heaven gave me powers unlike any mortal's, so there are things I must do. If I die here, I'll have failed not only heaven and earth, but the countless Miao villagers who revere me!", "gtick": 768434, "try_": "2"}
+{"bark": "The Way is the Way, demons are demons, and I am myself! Not even gods or buddhas can decide my fate!", "gtick": 768434, "try_": "2"}
+{"action": "attack", "actor": "hero#1", "kind": "heal", "name": "", "target": "hero#0", "text": "+161", "tick": 171, "value": 161, "try_": "2", "turn": 3, "gtick": 768437}
+{"action": "attack", "actor": "hero#1", "kind": "heal", "name": "", "target": "hero#1", "text": "+548", "tick": 171, "value": 548, "try_": "2", "turn": 3, "gtick": 768437}
+{"action": "attack", "actor": "hero#1", "kind": "heal", "name": "", "target": "hero#2", "text": "+338", "tick": 171, "value": 338, "try_": "2", "turn": 3, "gtick": 768437}
+{"bark": "[Zhao Ling'er's power awakens]", "gtick": 768437, "try_": "2"}
+{"bark": "Let's take him on!", "gtick": 768440, "try_": "2"}
+{"bark": "Right!", "gtick": 768443, "try_": "2"}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[809, 549], [597, 583], [815, 425]], "turn": 4, "try_": "2", "gtick": 768443, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 549], [597, 583], [815, 425]], "turn": 5, "try_": "2", "gtick": 768444, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[809, 549], [597, 583], [815, 425]], "turn": 6, "try_": "2", "gtick": 768445, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 175, "value": null, "try_": "2", "turn": 6, "gtick": 768585}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 242, "value": 29, "try_": "2", "turn": 6, "gtick": 768585}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 258, "value": null, "try_": "2", "turn": 6, "gtick": 768585}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-241", "tick": 300, "value": 241, "try_": "2", "turn": 6, "gtick": 768585}
+{"bark": "Foolish humans! Go to hell!", "gtick": 768585, "try_": "2"}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 327, "value": null, "try_": "2", "turn": 6, "gtick": 768609}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#1", "text": "-374", "tick": 327, "value": 374, "try_": "2", "turn": 6, "gtick": 768609}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 527], [223, 583], [815, 424]], "turn": 7, "try_": "2", "gtick": 768609, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[809, 527], [223, 583], [815, 424]], "turn": 8, "try_": "2", "gtick": 768610, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[809, 527], [223, 583], [815, 424]], "turn": 9, "try_": "2", "gtick": 768611, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 345, "value": null, "try_": "2", "turn": 9, "gtick": 768775}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 387, "value": 300, "try_": "2", "turn": 9, "gtick": 768775}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-352", "tick": 412, "value": 352, "try_": "2", "turn": 9, "gtick": 768775}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-342", "tick": 412, "value": 342, "try_": "2", "turn": 9, "gtick": 768775}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 428, "value": null, "try_": "2", "turn": 9, "gtick": 768775}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-240", "tick": 470, "value": 240, "try_": "2", "turn": 9, "gtick": 768775}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "dmg", "name": "", "target": "hero#2", "text": "-72", "tick": 497, "value": 72, "try_": "2", "turn": 9, "gtick": 768775}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[809, 527], [523, 543], [743, 423]], "turn": 10, "try_": "2", "gtick": 768775, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 527], [523, 543], [743, 423]], "turn": 11, "try_": "2", "gtick": 768776, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[809, 527], [523, 543], [743, 423]], "turn": 12, "try_": "2", "gtick": 768777, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-86", "tick": 524, "value": 86, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 524, "value": 28, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 540, "value": null, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 582, "value": 236, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-336", "tick": 607, "value": 336, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 634, "value": null, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-351", "tick": 634, "value": 351, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-188", "tick": 634, "value": 188, "try_": "2", "turn": 12, "gtick": 768908}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-365", "tick": 634, "value": 365, "try_": "2", "turn": 12, "gtick": 768908}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[458, 527], [335, 543], [378, 422]], "turn": 13, "try_": "2", "gtick": 768908, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[458, 527], [335, 543], [378, 422]], "turn": 14, "try_": "2", "gtick": 768909, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[458, 527], [335, 543], [378, 422]], "turn": 15, "try_": "2", "gtick": 768910, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 652, "value": null, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 694, "value": 300, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+262", "tick": 694, "value": 262, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 694, "value": 300, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-329", "tick": 719, "value": 329, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-360", "tick": 719, "value": 360, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 735, "value": null, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-239", "tick": 777, "value": 239, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 804, "value": null, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-329", "tick": 804, "value": 329, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-348", "tick": 804, "value": 348, "try_": "2", "turn": 15, "gtick": 769074}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-169", "tick": 804, "value": 169, "try_": "2", "turn": 15, "gtick": 769074}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[429, 527], [249, 503], [509, 421]], "turn": 16, "try_": "2", "gtick": 769074, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[429, 527], [249, 503], [509, 421]], "turn": 17, "try_": "2", "gtick": 769075, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[429, 527], [249, 503], [509, 421]], "turn": 18, "try_": "2", "gtick": 769076, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 822, "value": null, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 864, "value": 300, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 864, "value": 300, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 864, "value": 300, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-347", "tick": 889, "value": 347, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-352", "tick": 889, "value": 352, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 905, "value": null, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-234", "tick": 947, "value": 234, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 974, "value": null, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-160", "tick": 974, "value": 160, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-347", "tick": 974, "value": 347, "try_": "2", "turn": 18, "gtick": 769240}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-339", "tick": 974, "value": 339, "try_": "2", "turn": 18, "gtick": 769240}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[569, 527], [202, 463], [470, 420]], "turn": 19, "try_": "2", "gtick": 769240, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[569, 527], [202, 463], [470, 420]], "turn": 20, "try_": "2", "gtick": 769241, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[569, 527], [202, 463], [470, 420]], "turn": 21, "try_": "2", "gtick": 769242, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 992, "value": null, "try_": "2", "turn": 21, "gtick": 769424}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+395", "tick": 1034, "value": 395, "try_": "2", "turn": 21, "gtick": 769424}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 1050, "value": null, "try_": "2", "turn": 21, "gtick": 769424}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1108, "value": null, "try_": "2", "turn": 21, "gtick": 769424}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+240", "tick": 1150, "value": 240, "try_": "2", "turn": 21, "gtick": 769424}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 1150, "value": 300, "try_": "2", "turn": 21, "gtick": 769424}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[809, 487], [597, 423], [770, 380]], "turn": 22, "try_": "2", "gtick": 769424, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[809, 487], [597, 423], [770, 380]], "turn": 23, "try_": "2", "gtick": 769425, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[809, 487], [597, 423], [770, 380]], "turn": 24, "try_": "2", "gtick": 769426, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 1181, "value": null, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-90", "tick": 1248, "value": 90, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-31", "tick": 1248, "value": 31, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1264, "value": null, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-239", "tick": 1306, "value": 239, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 1334, "value": null, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-342", "tick": 1334, "value": 342, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-187", "tick": 1334, "value": 187, "try_": "2", "turn": 24, "gtick": 769590}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-365", "tick": 1334, "value": 365, "try_": "2", "turn": 24, "gtick": 769590}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[467, 474], [410, 423], [405, 379]], "turn": 25, "try_": "2", "gtick": 769590, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[467, 474], [410, 423], [405, 379]], "turn": 26, "try_": "2", "gtick": 769591, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[467, 474], [410, 423], [405, 379]], "turn": 27, "try_": "2", "gtick": 769592, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1352, "value": null, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 1394, "value": 300, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+187", "tick": 1394, "value": 187, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 1394, "value": 300, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 1410, "value": null, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1469, "value": null, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-240", "tick": 1511, "value": 240, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 1539, "value": null, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-176", "tick": 1539, "value": 176, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-196", "tick": 1539, "value": 196, "try_": "2", "turn": 27, "gtick": 769789}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#2", "text": "-185", "tick": 1539, "value": 185, "try_": "2", "turn": 27, "gtick": 769789}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[591, 452], [401, 383], [520, 378]], "turn": 28, "try_": "2", "gtick": 769789, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[591, 452], [401, 383], [520, 378]], "turn": 29, "try_": "2", "gtick": 769790, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[591, 452], [401, 383], [520, 378]], "turn": 30, "try_": "2", "gtick": 769791, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1557, "value": null, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+218", "tick": 1599, "value": 218, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+196", "tick": 1599, "value": 196, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+295", "tick": 1599, "value": 295, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-724", "tick": 1624, "value": 724, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-357", "tick": 1624, "value": 357, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1640, "value": null, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-237", "tick": 1682, "value": 237, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 1709, "value": null, "try_": "2", "turn": 30, "gtick": 769955}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#0", "text": "-138", "tick": 1709, "value": 138, "try_": "2", "turn": 30, "gtick": 769955}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[671, 452], [597, 343], [815, 377]], "turn": 31, "try_": "2", "gtick": 769955, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[671, 452], [597, 343], [815, 377]], "turn": 32, "try_": "2", "gtick": 769956, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[671, 452], [597, 343], [815, 377]], "turn": 33, "try_": "2", "gtick": 769957, "err": null}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1728, "value": null, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 1770, "value": 236, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-363", "tick": 1795, "value": 363, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-352", "tick": 1795, "value": 352, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-27", "tick": 1819, "value": 27, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-29", "tick": 1819, "value": 29, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Blizzard", "target": "", "text": "Blizzard", "tick": 1845, "value": null, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#0", "text": "-197", "tick": 1845, "value": 197, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#1", "text": "-221", "tick": 1845, "value": 221, "try_": "2", "turn": 33, "gtick": 770088}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Blizzard", "target": "hero#2", "text": "-212", "tick": 1845, "value": 212, "try_": "2", "turn": 33, "gtick": 770088}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[474, 452], [376, 343], [603, 376]], "turn": 34, "try_": "2", "gtick": 770088, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[474, 452], [376, 343], [603, 376]], "turn": 35, "try_": "2", "gtick": 770089, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[474, 452], [376, 343], [603, 376]], "turn": 36, "try_": "2", "gtick": 770090, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 1863, "value": null, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 1905, "value": 300, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+221", "tick": 1905, "value": 221, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+212", "tick": 1905, "value": 212, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-360", "tick": 1930, "value": 360, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-350", "tick": 1930, "value": 350, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 1946, "value": null, "try_": "2", "turn": 36, "gtick": 770240}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-240", "tick": 1988, "value": 240, "try_": "2", "turn": 36, "gtick": 770240}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[774, 452], [597, 303], [815, 375]], "turn": 37, "try_": "2", "gtick": 770240, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[774, 452], [597, 303], [815, 375]], "turn": 38, "try_": "2", "gtick": 770241, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[774, 452], [597, 303], [815, 375]], "turn": 39, "try_": "2", "gtick": 770242, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-27", "tick": 2028, "value": 27, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-349", "tick": 2052, "value": 349, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-359", "tick": 2052, "value": 359, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2068, "value": null, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-237", "tick": 2110, "value": 237, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 2138, "value": null, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-170", "tick": 2138, "value": 170, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-378", "tick": 2138, "value": 378, "try_": "2", "turn": 39, "gtick": 770373}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-180", "tick": 2138, "value": 180, "try_": "2", "turn": 39, "gtick": 770373}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[604, 452], [219, 303], [635, 374]], "turn": 40, "try_": "2", "gtick": 770373, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[604, 452], [219, 303], [635, 374]], "turn": 41, "try_": "2", "gtick": 770374, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[604, 452], [219, 303], [635, 374]], "turn": 42, "try_": "2", "gtick": 770375, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 2156, "value": null, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 2214, "value": null, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+205", "tick": 2256, "value": 205, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 2256, "value": 300, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+180", "tick": 2256, "value": 180, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2273, "value": null, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 2315, "value": 236, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Skybolt Strike", "target": "", "text": "Skybolt Strike", "tick": 2342, "value": null, "try_": "2", "turn": 42, "gtick": 770572}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Skybolt Strike", "target": "hero#1", "text": "-303", "tick": 2342, "value": 303, "try_": "2", "turn": 42, "gtick": 770572}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[809, 430], [216, 263], [815, 373]], "turn": 43, "try_": "2", "gtick": 770572, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[809, 430], [216, 263], [815, 373]], "turn": 44, "try_": "2", "gtick": 770573, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[809, 430], [216, 263], [815, 373]], "turn": 45, "try_": "2", "gtick": 770574, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 2360, "value": null, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 2402, "value": 300, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 2418, "value": null, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2477, "value": null, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-242", "tick": 2519, "value": 242, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Raging Thunder", "target": "", "text": "Raging Thunder", "tick": 2546, "value": null, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#0", "text": "-323", "tick": 2546, "value": 323, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#1", "text": "-350", "tick": 2546, "value": 350, "try_": "2", "turn": 45, "gtick": 770771}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Raging Thunder", "target": "hero#2", "text": "-343", "tick": 2546, "value": 343, "try_": "2", "turn": 45, "gtick": 770771}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[486, 417], [166, 223], [472, 372]], "turn": 46, "try_": "2", "gtick": 770771, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[486, 417], [166, 223], [472, 372]], "turn": 47, "try_": "2", "gtick": 770772, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[486, 417], [166, 223], [472, 372]], "turn": 48, "try_": "2", "gtick": 770773, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 2564, "value": null, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 2606, "value": 300, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 2606, "value": 300, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 2606, "value": 300, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2622, "value": null, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+131", "tick": 2664, "value": 131, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 2680, "value": null, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-57", "tick": 2759, "value": 57, "try_": "2", "turn": 48, "gtick": 771003}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 2783, "value": null, "try_": "2", "turn": 48, "gtick": 771003}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[786, 377], [597, 183], [715, 332]], "turn": 49, "try_": "2", "gtick": 771003, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[786, 377], [597, 183], [715, 332]], "turn": 50, "try_": "2", "gtick": 771004, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[786, 377], [597, 183], [715, 332]], "turn": 51, "try_": "2", "gtick": 771005, "err": null}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-334", "tick": 2810, "value": 334, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-665", "tick": 2810, "value": 665, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 2826, "value": null, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 2868, "value": 236, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-27", "tick": 2893, "value": 27, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 2893, "value": 30, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 2919, "value": null, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#2", "text": "-358", "tick": 2919, "value": 358, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#0", "text": "Block", "tick": 2943, "value": null, "try_": "2", "turn": 51, "gtick": 771184}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 2967, "value": null, "try_": "2", "turn": 51, "gtick": 771184}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[786, 377], [597, 183], [357, 331]], "turn": 52, "try_": "2", "gtick": 771184, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[786, 377], [597, 183], [357, 331]], "turn": 53, "try_": "2", "gtick": 771185, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[786, 377], [597, 183], [357, 331]], "turn": 54, "try_": "2", "gtick": 771186, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 2985, "value": null, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+23", "tick": 3027, "value": 23, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 3027, "value": 300, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 3044, "value": null, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 3086, "value": 236, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-357", "tick": 3111, "value": 357, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-336", "tick": 3111, "value": 336, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "dmg", "name": "", "target": "hero#0", "text": "-43", "tick": 3137, "value": 43, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-58", "tick": 3161, "value": 58, "try_": "2", "turn": 54, "gtick": 771398}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-86", "tick": 3185, "value": 86, "try_": "2", "turn": 54, "gtick": 771398}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[766, 377], [511, 143], [599, 330]], "turn": 55, "try_": "2", "gtick": 771398, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[766, 377], [511, 143], [599, 330]], "turn": 56, "try_": "2", "gtick": 771399, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[766, 377], [511, 143], [599, 330]], "turn": 57, "try_": "2", "gtick": 771400, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 3203, "value": null, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-87", "tick": 3270, "value": 87, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-28", "tick": 3270, "value": 28, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 3286, "value": null, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 3328, "value": 236, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 3355, "value": null, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#0", "text": "-172", "tick": 3355, "value": 172, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-37", "tick": 3379, "value": 37, "try_": "2", "turn": 57, "gtick": 771612}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-87", "tick": 3403, "value": 87, "try_": "2", "turn": 57, "gtick": 771612}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[557, 355], [424, 143], [599, 329]], "turn": 58, "try_": "2", "gtick": 771612, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[557, 355], [424, 143], [599, 329]], "turn": 59, "try_": "2", "gtick": 771613, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[557, 355], [424, 143], [599, 329]], "turn": 60, "try_": "2", "gtick": 771614, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 3421, "value": null, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+252", "tick": 3463, "value": 252, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+173", "tick": 3463, "value": 173, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+216", "tick": 3463, "value": 216, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 3480, "value": null, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-239", "tick": 3522, "value": 239, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-337", "tick": 3547, "value": 337, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-346", "tick": 3547, "value": 346, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Demon Palm", "target": "", "text": "Demon Palm", "tick": 3573, "value": null, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Demon Palm", "target": "hero#1", "text": "-371", "tick": 3573, "value": 371, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 3597, "value": null, "try_": "2", "turn": 60, "gtick": 771826}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-84", "tick": 3621, "value": 84, "try_": "2", "turn": 60, "gtick": 771826}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[809, 355], [142, 103], [815, 328]], "turn": 61, "try_": "2", "gtick": 771826, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[809, 355], [142, 103], [815, 328]], "turn": 62, "try_": "2", "gtick": 771827, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[809, 355], [142, 103], [815, 328]], "turn": 63, "try_": "2", "gtick": 771828, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 3639, "value": null, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 3681, "value": 300, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3697, "value": null, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+155", "tick": 3739, "value": 155, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 3755, "value": null, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Hellfire", "target": "", "text": "Hellfire", "tick": 3825, "value": null, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#0", "text": "-344", "tick": 3825, "value": 344, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#1", "text": "-379", "tick": 3825, "value": 379, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Hellfire", "target": "hero#2", "text": "-356", "tick": 3825, "value": 356, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "info", "name": "", "target": "hero#2", "text": "Block", "tick": 3849, "value": null, "try_": "2", "turn": 63, "gtick": 772072}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 3873, "value": 36, "try_": "2", "turn": 63, "gtick": 772072}
+{"act": "magic 311 0", "who": "Li Xiaoyao", "hps": [[429, 315], [218, 63], [459, 288]], "turn": 64, "try_": "2", "gtick": 772072, "err": null}
+{"act": "magic 300", "who": "Zhao Ling'er", "hps": [[429, 315], [218, 63], [459, 288]], "turn": 65, "try_": "2", "gtick": 772073, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[429, 315], [218, 63], [459, 288]], "turn": 66, "try_": "2", "gtick": 772074, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Five-Qi Harmony", "target": "", "text": "Five-Qi Harmony", "tick": 3891, "value": null, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#0", "text": "+300", "tick": 3933, "value": 300, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#1", "text": "+300", "tick": 3933, "value": 300, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Five-Qi Harmony", "target": "hero#2", "text": "+300", "tick": 3933, "value": 300, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Celestial Battle Qi", "target": "", "text": "Celestial Battle Qi", "tick": 3949, "value": null, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 4008, "value": null, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-237", "tick": 4050, "value": 237, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "cast", "name": "Earthshatter", "target": "", "text": "Earthshatter", "tick": 4078, "value": null, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#0", "text": "-86", "tick": 4078, "value": 86, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#1", "text": "-192", "tick": 4078, "value": 192, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "magic", "actor": "enemy#0:Warden King", "kind": "dmg", "name": "Earthshatter", "target": "hero#2", "text": "-184", "tick": 4078, "value": 184, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-86", "tick": 4102, "value": 86, "try_": "2", "turn": 66, "gtick": 772319}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-85", "tick": 4126, "value": 85, "try_": "2", "turn": 66, "gtick": 772319}
+{"act": "magic 299 1", "who": "Li Xiaoyao", "hps": [[643, 302], [155, 23], [575, 287]], "turn": 67, "try_": "2", "gtick": 772319, "err": null}
+{"act": "magic 297 1", "who": "Zhao Ling'er", "hps": [[643, 302], [155, 23], [575, 287]], "turn": 68, "try_": "2", "gtick": 772320, "err": null}
+{"act": "magic 299 1", "who": "Lin Yueru", "hps": [[643, 302], [155, 23], [575, 287]], "turn": 69, "try_": "2", "gtick": 772321, "err": null}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "cast", "name": "Guanyin Mantra", "target": "", "text": "Guanyin Mantra", "tick": 4144, "value": null, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "magic", "actor": "hero#1:Zhao Ling'er", "kind": "heal", "name": "Guanyin Mantra", "target": "hero#1", "text": "+150", "tick": 4186, "value": 150, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4202, "value": null, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "heal", "name": "Vital Restoration", "target": "hero#1", "text": "+292", "tick": 4244, "value": 292, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Vital Restoration", "target": "", "text": "Vital Restoration", "tick": 4260, "value": null, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "attack", "actor": "enemy#0:明王", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 4329, "value": null, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "info", "name": "", "target": "hero#1", "text": "Block", "tick": 4353, "value": null, "try_": "2", "turn": 69, "gtick": 772565}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#0", "text": "-36", "tick": 4377, "value": 36, "try_": "2", "turn": 69, "gtick": 772565}
+{"act": "magic 390 0", "who": "Li Xiaoyao", "hps": [[607, 262], [597, 13], [575, 247]], "turn": 70, "try_": "2", "gtick": 772565, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[607, 262], [597, 13], [575, 247]], "turn": 71, "try_": "2", "gtick": 772566, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[607, 262], [597, 13], [575, 247]], "turn": 72, "try_": "2", "gtick": 772567, "err": null}
+{"action": "magic", "actor": "hero#0:Li Xiaoyao", "kind": "cast", "name": "Drunken Moonstep", "target": "", "text": "Drunken Moonstep", "tick": 4395, "value": null, "try_": "2", "turn": 72, "gtick": 772755}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-30", "tick": 4462, "value": 30, "try_": "2", "turn": 72, "gtick": 772755}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#0:明王", "text": "-85", "tick": 4462, "value": 85, "try_": "2", "turn": 72, "gtick": 772755}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 4478, "value": null, "try_": "2", "turn": 72, "gtick": 772755}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#0:明王", "text": "-236", "tick": 4520, "value": 236, "try_": "2", "turn": 72, "gtick": 772755}
+{"action": "attack", "actor": "enemy#1:巨斧武士", "kind": "dmg", "name": "", "target": "hero#1", "text": "-84", "tick": 4546, "value": 84, "try_": "2", "turn": 72, "gtick": 772755}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-59", "tick": 4570, "value": 59, "try_": "2", "turn": 72, "gtick": 772755}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[607, 240], [513, 13], [516, 246]], "turn": 73, "try_": "2", "gtick": 772755, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[607, 240], [513, 13], [516, 246]], "turn": 74, "try_": "2", "gtick": 772756, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[607, 240], [513, 13], [516, 246]], "turn": 75, "try_": "2", "gtick": 772757, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-68", "tick": 4596, "value": 68, "try_": "2", "turn": 75, "gtick": 772888}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-217", "tick": 4596, "value": 217, "try_": "2", "turn": 75, "gtick": 772888}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-1529", "tick": 4620, "value": 1529, "try_": "2", "turn": 75, "gtick": 772888}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#1:巨斧武士", "text": "-689", "tick": 4620, "value": 689, "try_": "2", "turn": 75, "gtick": 772888}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "cast", "name": "Coin Dart", "target": "", "text": "Coin Dart", "tick": 4636, "value": null, "try_": "2", "turn": 75, "gtick": 772888}
+{"action": "magic", "actor": "hero#2:Lin Yueru", "kind": "dmg", "name": "Coin Dart", "target": "enemy#2:巨斧武士", "text": "-248", "tick": 4678, "value": 248, "try_": "2", "turn": 75, "gtick": 772888}
+{"action": "attack", "actor": "enemy#2:巨斧武士", "kind": "dmg", "name": "", "target": "hero#2", "text": "-59", "tick": 4704, "value": 59, "try_": "2", "turn": 75, "gtick": 772888}
+{"act": "attack 0", "who": "Li Xiaoyao", "hps": [[607, 240], [513, 13], [457, 245]], "turn": 76, "try_": "2", "gtick": 772888, "err": null}
+{"act": "attack 0", "who": "Zhao Ling'er", "hps": [[607, 240], [513, 13], [457, 245]], "turn": 77, "try_": "2", "gtick": 772889, "err": null}
+{"act": "magic 344 0", "who": "Lin Yueru", "hps": [[607, 240], [513, 13], [457, 245]], "turn": 78, "try_": "2", "gtick": 772890, "err": null}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-71", "tick": 4730, "value": 71, "try_": "2", "turn": 78, "gtick": 772939}
+{"action": "attack", "actor": "hero#1", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-70", "tick": 4730, "value": 70, "try_": "2", "turn": 78, "gtick": 772939}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-731", "tick": 4754, "value": 731, "try_": "2", "turn": 78, "gtick": 772939}
+{"action": "attack", "actor": "hero#0", "kind": "dmg", "name": "", "target": "enemy#2:巨斧武士", "text": "-727", "tick": 4754, "value": 727, "try_": "2", "turn": 78, "gtick": 772939}

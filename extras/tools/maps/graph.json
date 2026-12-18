@@ -1467,6 +1467,12 @@
 "to_name": "Demon Lock Tower Base - Dragon Pillar Pool",
 "x": 448,
 "y": 1152
+},
+"152:@944,1032": {
+"to": 144,
+"to_name": "Demon Lock Tower - Seven-Star Dragon Pillars",
+"x": 1184,
+"y": 272
 }
 },
 "exits": {
@@ -2903,7 +2909,9 @@
 "154": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)",
 "156": "Demon Lock Tower - 7F (Blood Sea Chain Mechanisms)",
 "168": "Demon Lock Tower - 8F",
-"145": "Demon Lock Tower Base - Dragon Pillar Pool"
+"145": "Demon Lock Tower Base - Dragon Pillar Pool",
+"152": "Demon Lock Tower - Demon Pool (Post-Battle)",
+"144": "Demon Lock Tower - Seven-Star Dragon Pillars"
 },
 "notes": {
 "41": [
