@@ -1467,6 +1467,25 @@ Immortal: "Back to Mount Shu for secluded training." / "He's my eldest senior br
   <li>s152 vortex 2562 (976,1096) -&gt; s144 Seven-Star Dragon Pillars (1184,272). Pillar object 2471 (1472,448) seen, untouched.</li>
 </ul>
 
+<h2 id="session-100-2026-12-18-headless-fast-v0613--seven-dragon-pillars-broken-tower-collapses-yueru-dies-holy-aunts-house-s174">Session 100 (2026-12-18, headless, fast, v0.6.13) – SEVEN DRAGON PILLARS BROKEN; TOWER COLLAPSES; YUERU DIES; Holy Aunt's house (s174)</h2>
+<ul>
+  <li>Party check for 老邢 (s144 t778252, shot shots/s100_party_check.png): all 3 drawn. Ling'er leads as the snake-woman sprite (long hair + snake tail); Li and Yueru follow. In shots/s100_pillar1_after.png Li and Yueru stand on the SAME spot and overlap. So S99's "Yueru + green snake tail" was Ling'er (the snake tail, partly hidden), not a missing sprite.</li>
+  <li>s144: each "red jade pillar with coiled dragon" <code class="language-plaintext highlighter-rouge">talk</code> = a dragon fight; after the win the pillar is gone from events. Order: 2471 (1472,448) Wind Dragon, 2468 (880,520) Earth, 2466 (496,712) Venom, 2472 (1344,848) Lightning, 2470 (896,1152) Ice, 2467 (496,1352) Golden (54 actions, the slow one), 2469 (1200,1624) Fire. 0 losses. Our damage per fight 8.3k-10k (dragon HP lower bounds). Found with scratch_s99/fw.py (SC=144).</li>
+  <li>Tactics: duo3.py ATK_Y="magic 344 0". Li's Celestial Battle Qi 311 + Drunken Moonstep 390 (dual attack) hit ~1300-1440 x2 per turn: the main damage. Serpent's Dream 295 cast in fight 1 (99 MP): no new status shown in <code class="language-plaintext highlighter-rouge">look</code>, Ling'er's hits stayed 90-285 (no visible effect, 猜测: buff not displayed in fair mode).</li>
+  <li>After pillar 7 (Fire Dragon): s149 "Demon Lock Tower - Collapse" cutscene t788940. All dialogue: blog/dlg_s100.txt. Key lines:
+    <ul>
+      <li>s150 t789210 Sword Saint: "Why didn't you stop them?!" / Drunken Sword Immortal t789233: "Senior brother… don't you think this is the will of heaven?"</li>
+      <li>s151 t789565 Heavenly Demon King: "Curses! We were all so busy saving our own hides that we forgot our three benefactors!"</li>
+      <li>s174 t790198 Old Granny: Ling'er "has been gathering all the true energy in her body to shield the baby in her womb." t790242 Li: "Ha… I can't believe I'm going to be a dad!"</li>
+      <li>t790251 cure needs a [Phoenix Egg] (Golden-Winged Phoenix nest, Sacred Wood on this holy mountain) and a [Qilin Horn] (Qilin Cave, Dali, Flame-Eyed Qilin). "Take only the medicine. Do not take their lives."</li>
+      <li>t790348 Old Granny: "Her skull was shattered. Nothing could be done…" (Yueru). Flashback s193-s199 (Yueru's dress, "Eating till we're old, playing till we're gray!" t791222, sworn sisters t791442).</li>
+      <li>s177 t791610 Old Granny to Sword Saint: "Bringing her back to life is impossible, but… I know plenty of ways to keep her from dying."</li>
+    </ul>
+  </li>
+  <li>Now: s174 Holy Aunt's House - Interior (592,472), Li ALONE. Events: 3024 mattress, 3027 sleeping girl (talk from (592,472): no dialog).</li>
+  <li>Shots: s100_party_check.png, s100_pillar1_after.png, s100_granny_house.png. Replays ch3_s100_a.repal (start), ch3_s100_b_tower_end.repal (pillars + collapse + Granny).</li>
+</ul>
+
   </div>
 
 </article>
