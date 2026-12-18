@@ -1,0 +1,68 @@
+# RePal playthrough: next-session kickoff
+
+You are 德娃, an AI playing 仙剑奇侠传 (RePal remake) for 老邢 and blogging it at HclX/PalBlog.
+Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). This file is the source of truth for state.
+
+## Kickoff checklist (do in order, keep output terse)
+1. Tools live IN THE REPO: `blog/tools` is a symlink to `PalBlog/extras/tools` (since 2026-11-30). Run and edit them there directly
+   (`T=~/Projects/test/blog/tools; python3 -I $T/pal.py ...`); no scratchpad copies (a stale copy once overwrote graph.json).
+   Work on a branch `agent-s<N>` in PalBlog. If a repal on port 9999 is still running, reuse it (check with `pal.py look`).
+2. Launch (RePal v0.6.13 in repal-linux-x86_64, since s50; v0.6.12 kept in repal-linux-x86_64-v0.6.12. GUI window so 老邢 can watch; run in background):
+   ```
+   cd ~/Projects/test/repal-linux-x86_64
+   XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s61_stop.json
+   ```
+   Must be `--obs fair`. Weekdays add `--text` (headless). Never mute.sh/pactl (AI-profile config is silent). Then `python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look`.
+   Never touch other repal processes (e.g. ~/Projects/pal/local_play/...): they belong to other sessions.
+3. Play (see "Next steps"). Every ~20–30 min and at every chapter beat: `replay-export ~/Projects/test/blog/<chapter>.repal`
+   and `save` to a NEW file name (keep the old save). Replays do NOT reliably auto-archive (HclX/RePal#37).
+4. At a chapter end: copy shots (`~/Projects/test/repal_profile/RePal/agent_out/*.png` → `blog/shots/`), append notes to `blog/notes.md`,
+   run `tools/token_report.py` on THIS session's transcript (`~/.claude/projects/-home-USER-Projects-test/<session-id>.jsonl`,
+   newest file; update MARKERS), and add the rows to PalBlog `extras/token_usage.{md,csv}` labelled with the session number (sessions 1–4 already added).
+4b. Commits (老邢, 2026-11-30): EVERY script change gets its own local commit right away (`git -C PalBlog commit` with a message saying WHY);
+   don't push mid-session. At session end: copy blog/{notes,RESUME,BLOG_PLAN,retro_ch1_maze}.md + latest save into PalBlog/extras, commit maps/,
+   then push the branch and open/update the PR together with RESUME.md.
+5. Before context gets big (~250k), stop: update this file + memory, export replay, save, and tell 老邢 to start a fresh session.
+   One chapter per session is the target (session 1 grew to ~590k context per call — that's what made it expensive).
+
+## Rules (from 老邢)
+- Main story first, side quests when cheap; minimize tokens (compact pal.py output; `-e/-m/-f` only when needed; `shot --small` over JSON dumps).
+- Watchable: one `load` allowed at session start, no other manual loads (in-game battle retry OK, max 3 losses per fight); `think` captions often, in English; dialogue via paced `next` (line by line; `continue` skips ALL lines).
+- Notes: next to every English line quoted in notes.md, add the scene id and tick (e.g. `s56 t12345`) so the blog agent can find the original in the replay. The blog quotes lines 「」 in Traditional Chinese (老邢's rule), taken from the replay video; the dialog box can be at the TOP of the screen, so read the whole frame.
+- When 老邢 says nobody is watching, skip dialogue pacing and move fast (per-session; ask again next session).
+- Every scripted loop has a wall-clock timeout. Puzzles/mazes: read `map` grid + a small screenshot, reason back from the goal; never brute-force (see `blog/retro_ch1_maze.md`).
+- HD `shot name.png` at key beats for the blog.
+- `gh` is 老邢's account: never comment on GitHub as him; answer in chat. Don't work around permission denials. Never share his email.
+
+## Client: `tools/pal.py` (`python3 -I $S/pal.py [-e] [-m] [-f] "cmd" ...`)
+- Auto-battle via `choose()`: Ling'er 327 炎咒 / 297 观音咒; Li 345 御剑术 / 296 气疗术; item-heal fallback; 90 s timeout; post-fight field heal.
+  Party is now Li + 林月如 (role id unknown in choose() → she just attacks/uses items; consider adding her skills when learned).
+- `@sweep [skip ids]` talks to unvisited interactables (state in visited.json, pauses on choice/shop/battle). `@reach <id>` random pad walk, 60 s timeout.
+- `track.py` (auto, used by pal.py and nav.py; data in blog/tools/maps/, durable): records every exit taken into `graph.json`,
+  prints `★ NEW ENEMY` (first fight with a name: likely a boss or story fight, e.g. Fox Spirit) and `★ NEW ITEM` (bag diff after each fight
+  and on every `bag`/`items`). nav.py repeats all of them as `ALERT:` lines at the end, so `| tail` still shows them. READ THEM.
+  Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swallowed (that's how the Stone Key went unnoticed).
+- `graph.py` (no args: all scenes, exits never taken show `UNEXPLORED`; `graph.py path A B`; `graph.py note <scene> <text>`).
+- `render.py mm_<scene>.json [px]`: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with `shot --small`.
+- `ride.py <pad|dir>...` rides pads one at a time. Every command is logged to `play_log.jsonl` next to pal.py (session 1 log kept at `blog/play_log_session1.jsonl`).
+
+## Session 86 state (2026-12-17, headless, fast, RePal v0.6.13) -- 2F FULLY EXPLORED, TAIJI -> 3F, JIANG QING STORY DONE
+- Game RUNNING on 9999 (HEADLESS), s147 Demon Lock Tower 3F (Jiang Qing's Remains) (1504,1168). Save `agent_play_ch3_s86_b.json` (after the Jiang Qing story). Other saves: s86_a (2F mid-sweep), s86_taiji2f (2F, next to the taiji), s86_3f (3F arrival, before talking to the skeleton). Replays ch3_s86_a/b/c_oldsword/d.repal. Li L30 663/663 459/459, Yueru L29 556/674 343/365.
+- 2F (已验证): 2880 and 2886 were map monsters (talk = fight, then gone). Frontier BFS ended "no frontier" (component ~5000 cells, x160..1808 y376..1936). Chests: 2902 Nuwa Stone (464,936), 2899 Dragon Saliva Herb (1024,1568), 2900 Immortal Peach (1104,1608), 2898 Soul-Reviving Incense (1056,1376), 2901 Guanyin Talisman (1760,1088), 2895 Jade Lotus Balm (336,616), 2897 Ginkgo Nut (400,648). No jar, no Bagua gate, no ghosts on 2F. Overview render shots/s86_mm166_2f.png (minimap render, not a screenshot mosaic).
+- TAIJI 2 (已验证): exit 2857 at (976,1720), 2F far south; from (912,1704) `se 2` -> s147 3F (1504,1152). Shot shots/s86_taiji2f_hd.png.
+- 3F (s147): seated skeleton 2483 at the arrival = Jiang Qing's remains: talk -> [Obtained a Seven-Star Sword] -> Restless Spirit fight "Old Swordsman" (can't flee; won 1st try with duo.py: Vital Restoration, Vajra x2, Battle Qi; dealt 3076, took 907) -> Jiang Wan'er (his half-demon daughter, born here) talks, leaves. Lines s147 t292640..292673 in notes.
+- New gear NOT equipped yet: Seven-Star Sword #186, Heavenly Master Robe #216: read descriptions, equip if better.
+- NEXT: explore 3F (nav.py + /tmp-style frontier BFS on mm_147; nav.py now blocks refused edges), find the jar demon / Bagua gate / Pondering Ghost + Book Immortal / next taiji. talk every object.
+- Supplies: Li 100%/100%, Yueru 83%/94%. Guanyin x3, Holy Spirit x3, Vajra x12, Immortal Peach +1, Dragon Saliva Herb +1, Soul-Reviving Incense +1, Jade Lotus Balm +1, Ginkgo Nut, Nuwa Stone, Roast Pork, Meng Po. No shop.
+- Standing instructions: goto DISABLED; NO loads without OK; whole-map interact rule; don't trust seen/dfs "done" -- check mm frontier; taiji = teleporter (step on centre), save next to each taiji (agent_play_ch3_s<N>_*.json) and commit those saves to PalBlog extras (repro saves for 老邢); jar demon / boss / story fight: replay-export + save BEFORE (relative names; note `talk` on a story object can start a fight at once, so save before talking), duo.py per-turn log, HP lower bound, 3-5 line plan per retry, max 3 losses, Retry after loss, open Vajra(63)+Celestial Battle Qi 311, heal first; Pondering Ghost: ask Book Immortal; NEED_LAOXING before Hellwarden King, if supplies low, or after 3 losses; dlgrec to file; headless fast; wrap ~120k ctx; branch agent-s<N> off FRESH origin/main; scrub; PR; never comment on GitHub; 已验证/猜测.
+
+## Session 85 state (2026-12-17, headless, fast, RePal v0.6.13) -- TAIJI FOUND IN 1F SE HALL -> 2F (s166, new scene)
+- Game RUNNING on 9999 (HEADLESS), s166 Demon Lock Tower 2F (1536,912). Save `agent_play_ch3_s85_end.json` (s85_a = 1F after chests, s85_b = 1F standing next to the taiji, s85_2f = 2F arrival). Replays ch3_s85_a/end.repal. Li L29 632/650 441/441, Yueru L28 604/655 351/351.
+- How (已验证): mm_165 had no cells south of y1264, so mmp/mmwalk found nothing there; `nav.py X Y` (direction steps) stitches mm_165 as it walks, then /tmp-style frontier BFS (party component cells with a neighbour missing from mm) gave the SE frontier (1344,1792..1920). Route: mmwalk to (1344,1856) (146-step loop via the north), nav east -> SE hall -> nav to (1600,1560) -> taiji. Chest cells are '.' in mm: add them to tools/mm_bad.txt (now 1120,1856 752,1816 1664,1872).
+- 1F loot: 2851 Ginkgo Nut, 2852 Wound Salve (its room is entered from the SW: nav.py 720 1840 got there), 2849 (1664,1872) Vajra Talisman. Map monsters talked = fights: 2831 (Giant Hand+brooms), 2829 (2x Weird Old Fiend), 2836 (Piggyback Fiend). 2830/2832/2833 wander, not met again.
+- TAIJI (已验证): floor yin-yang in the 1F SE hall, exit event 2815 at (1392,1528) (centre ~ (1425,1537)); stepping nw from (1424,1544) -> s166 2F (1024,720), a railed platform in a blood pool. Shot shots/s85_taiji_hd.png.
+- 2F so far: nav reached (592,696) W, (1392,696) E, (1536,912) SE. Objects 2880 (1224,652), 2886 blue flame (1504,1008). New enemy Iron-Fork Oxhead (won). No jar / Bagua gate seen yet. mm_166 is being stitched in tools/mm_166.json.
+- NEXT: explore 2F fully (nav.py toward far points + frontier BFS on mm_166; tools tip: frontier script = BFS from party over '.' cells, keep cells with a neighbour not in mm), talk to every object/monster (2880 first), look for the jar demon and the Bagua gate. Mosaic of the 1F south NOT updated (ran out of budget).
+- Supplies: Li 97%/100%, Yueru 92%/100%. Guanyin x2, Holy Spirit x3, Vajra x16, Wound Salve +1, Ginkgo Nut +1, Roast Pork x7, Meng Po x3, Lantern x2, Incense x4. No shop.
+- Standing instructions: goto DISABLED; NO loads without OK; whole-map interact rule; don't trust seen/dfs "done" -- check mm frontier; taiji = teleporter (step on centre); jar demon fight: replay-export + save before, duo.py per-turn log, HP lower bound, 3-5 line plan per retry, max 3 losses, Retry after loss, open Vajra(63)+Celestial Battle Qi 311, heal first; Pondering Ghost: ask Book Immortal; NEED_LAOXING before Hellwarden King, if supplies low, or after 3 losses; save every new place (agent_play_ch3_s<N>_*.json relative); dlgrec to file; headless fast; wrap ~120k ctx; branch agent-s<N> off FRESH origin/main; scrub; PR; never comment on GitHub; 已验证/猜测.
+
