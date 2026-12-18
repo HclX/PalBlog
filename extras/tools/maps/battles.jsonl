@@ -7929,3 +7929,19 @@
 {"t": 1797566183, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
 {"t": 1797566183, "en": ["Iron-Fork Oxhead"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1797566183, "en": ["Iron-Fork Oxhead"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566619, "en": ["Haunted Broom", "Giant Hand"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566619, "en": ["Haunted Broom", "Giant Hand"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566619, "en": ["Giant Hand"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797566619, "en": ["Giant Hand"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797566619, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797566619, "en": ["Giant Hand", "Haunted Broom", "Haunted Broom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797566619, "en": ["Haunted Broom"], "who": 0, "act": "attack 3", "log": [], "err": null}
+{"t": 1797566619, "en": ["Haunted Broom"], "who": 1, "act": "attack 3", "log": [], "err": null}
+{"t": 1797566626, "en": ["Piggyback Fiend", "Weird Old Fiend", "Piggyback Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566626, "en": ["Piggyback Fiend", "Weird Old Fiend", "Piggyback Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566626, "en": ["Piggyback Fiend", "Weird Old Fiend", "Piggyback Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566626, "en": ["Piggyback Fiend", "Weird Old Fiend", "Piggyback Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566626, "en": ["Weird Old Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797566626, "en": ["Weird Old Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1797566629, "en": ["Weird Old Fiend", "Weird Old Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797566629, "en": ["Weird Old Fiend", "Weird Old Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}

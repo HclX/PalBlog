@@ -58,10 +58,10 @@ def bfs(s):
         c = q.popleft()
         for dx, dy in NB:
             n = (c[0] + dx, c[1] + dy)
-            if n not in prev and G.get(n) == ".": prev[n] = c; q.append(n)
+            if n not in prev and G.get(n) == "." and (c, n) not in BLK: prev[n] = c; q.append(n)
     return prev
 def snap(p): return min((c for c in G if G[c] == "."), key=lambda c: abs(c[0] - p[0]) + abs(c[1] - p[1]))
-TRIED = set()
+TRIED = set(); BLK = set()  # edges the engine refused (0 steps moved): mm can show '.' across a wall edge (s86)
 t0 = time.time(); hops = 0; stall = 0; last = None; why = "timeout"
 while time.time() - t0 < T:
     if r.get("mode") == "dialog" and not (r.get("battle") or {}).get("active") and not ((r.get("prompt") or {}).get("text") or "").startswith("["):
@@ -105,6 +105,7 @@ while time.time() - t0 < T:
     q = (r["party"][0]["x"], r["party"][0]["y"]) if r.get("party") else p
     if q == p and r.get("mode") == "explore":
         TRIED.add((goal[0] // 16, goal[1] // 8)); stall += 1
+        if len(pts) > 1: BLK.add((pts[0], pts[1]))
         if stall > 6: why = "stuck"; break
     else: stall = 0
 json.dump({f"{k[0]},{k[1]}": v for k, v in G.items()}, open(fn, "w"))
