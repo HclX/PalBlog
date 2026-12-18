@@ -1171,3 +1171,8 @@ Think first (5 lines):
 - New side chain: from (1200,824) a single `se` step (walk= said 0) opens a V chain down to (864,1056)/(1008,1128); 50 cells, dead end. Zombie 2660 + headless 2662 stand on a lower chain beside a stone block there, unreachable (shot s94_lower1).
 - Whole-floor event tour (40 viewpoints, ~20 fights, 0 losses): positions in tools/maps/events_156.json. New: chest 2681 (1408,592) and headless 2670 on a lower east area, not reachable from (1408,432).
 - Pillar groups: 4 carved stones + 2 never-seen ids + 1 plate per group (2617-2621, 2622-2628, 2629-2635). Stones 2622-25 stand in a row from a chain end to the next post (shot s94_pillars).
+
+## Session 95 (2026-12-18, headless, fast) -- 7F s156
+- Pillar rows are already bridges: walkway over the pillar tops at y-32 (walked (1520,472)..(1568,448) over 2629-2632). 已验证.
+- Plate 2635 (1552,296): search + Heavenly Tome #290 on it -> Book Spirit "I'm reading. Don't bother me unless it's important!" (s156); step off/on: no change. Chest 2680: "An empty chest..." (s156).
+- Breakthrough: edgeprobe.py (a real single step for every untested edge of the 1484 known cells) found `se` from dead end (976,1464) -> new chain -> 521 new cells, the lower network incl. the south strip (672,1760). walkable_dist had hidden it for 4 sessions. Lesson: on chain/bridge maps, test every edge with a real step before declaring a dead end.
