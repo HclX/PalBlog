@@ -2,7 +2,7 @@ import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__
 # frontier.py SCENE X Y : BFS over '.' cells of mm_<scene>.json from (X,Y); print cells with a neighbour missing from mm
 import json, sys
 from collections import deque
-T="/home/xuan/Projects/test/blog/tools"; sc,X,Y=sys.argv[1],int(sys.argv[2]),int(sys.argv[3])
+T=_o.path.dirname(_o.path.abspath(__file__)); sc,X,Y=sys.argv[1],int(sys.argv[2]),int(sys.argv[3])
 G={tuple(map(int,k.split(","))):v for k,v in json.load(open(f"{T}/mm_{sc}.json")).items()}
 bad=set()
 for t in open(f"{T}/mm_bad.txt").read().split():
