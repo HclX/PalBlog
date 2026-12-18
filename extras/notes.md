@@ -1078,3 +1078,8 @@
 - s165 brown wooden door (~(448,248), corridor north of (432,328)): nw blocked from 3 cells; `search` there -> Boar-Head Fiend map monster caught us (won, 65 EXP). Door stays shut (shots/s83_d1b.png).
 - Blood pool: walked the railing (1440,288)->(1104,312) with nw + search at every cell: nothing; ends at an open-chest nook (shots/s83_pool.png, s83_pool2.png).
 - Teleporter network: s146 taiji #2 (2479) -> s165 (1440,288) one-way; s146 taiji #1: nothing; s165 1F: none reachable.
+
+## Session 84 (2026-12-17, headless) -- the missing south of 1F
+- 老邢 saw the 1F mosaic was incomplete. Cause: dfs step 2 + walkable hints skipped 1-cell links. mm_165 BFS frontier (cells with unmapped neighbours) at (288..416,1264) led into a new south area y1192..1952 (704 cells, chests 2851/2852, 5 more map monsters). Also walked into chest 2848's room from (752,824) se: Sarira Relic.
+- Party sprite is hidden behind tall walls in many corridors (shots show no party): normal occlusion, not a bug.
+- Shots: shots/s84_south_corridor.png, shots/s84_mosaic165_south.png.
