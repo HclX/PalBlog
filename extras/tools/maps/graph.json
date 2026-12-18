@@ -1425,6 +1425,12 @@
 "to_name": "Demon Lock Tower - 3F (Jiang Qing's Remains)",
 "x": 1504,
 "y": 1152
+},
+"147:2482": {
+"to": 167,
+"to_name": "Demon Lock Tower - 4F",
+"x": 832,
+"y": 704
 }
 },
 "exits": {
@@ -2701,6 +2707,12 @@
 976,
 1720
 ]
+},
+"147": {
+"2482": [
+1104,
+376
+]
 }
 },
 "names": {
@@ -2809,7 +2821,8 @@
 "146": "Demon Lock Tower - Entry Hall Taiji Array",
 "165": "Demon Lock Tower - 1F",
 "166": "Demon Lock Tower - 2F",
-"147": "Demon Lock Tower - 3F (Jiang Qing's Remains)"
+"147": "Demon Lock Tower - 3F (Jiang Qing's Remains)",
+"167": "Demon Lock Tower - 4F"
 },
 "notes": {
 "41": [
