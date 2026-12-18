@@ -1100,3 +1100,11 @@
 - Old Swordsman (剑老头, can't flee): moves Demon-Bane Sword (73/108 both), Exorcist Talisman (95 one), Sword-Qi Finger (~32 both). Won first try: duo.py, Vital Restoration, Vajra x2, Celestial Battle Qi; dealt 3076 (HP lower bound), took 907. Li -> L30.
 - After (s147): Jiang Wan'er: What do you think? (t292640) / Li: Your father... ah, I'm so sorry for offending his spirit... / Wan'er: For eighteen years, even after death, Father's soul couldn't free itself from guilt. I... should be thanking you... (t292646) / Yueru: You've... lived here for eighteen years? / Wan'er: My mother gave birth to me here... (t292652) / Wan'er: I'm half demon by blood... the other demons leave me alone. (t292658) / Wan'er: They all believe that devouring ninety-nine humans, or a thousand demons, will give them the power to escape this place... (t292658) / Li: Come with us... We came to save a friend. (t292667) / Wan'er: Escape? That's impossible. If anyone could get out, they'd have done it long ago. (t292670) / Wan'er: Farewell... (t292673)
 - Lesson: talking to a story object can start a boss fight at once (no save-before possible after): save before talking to anything odd on a new floor.
+
+## Session 87 (2026-12-17, headless, fast) -- 3F swept, taiji 3 -> 4F
+- Equipped Jiang Qing's Seven-Star Sword #186 + Heavenly Master Robe #216 on Li (Li-only sword; robe Li/Ling'er). ATK 294->359, MAG 238->296, DEF 170->195.
+- 3F (s147) is a wall maze around a blood pool with railed walkways. `talk 2503` kept stopping on the wrong side of a railing; nav.py to the chest's west neighbour (1488,856) worked.
+- Loot: Ten-Mile Incense (2503), Mystic Gourd Pill "Spirit Gourd Elixir" in the pickup line (2504), Royal Jelly x3 (2501, 2502, 2499).
+- Wandering skulls, green-faced flame ghosts, blue blobs = ordinary fights (Violet Beastman, Iron-Fork Oxhead, Giant Hand, Haunted Broom, Boar-Head Fiend, Chubby Fiend).
+- Taiji 3: exit 2482 (1104,376) on the north landing; `ne` from (1072,392) -> s167 Demon Lock Tower 4F (832,704). No jar / Bagua gate / ghost+Book Immortal on 3F.
+- New tool tools/frontier.py (the s84-s86 "/tmp frontier BFS", now kept).
