@@ -1443,6 +1443,12 @@
 "to_name": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)",
 "x": 1440,
 "y": 1376
+},
+"154:2577": {
+"to": 148,
+"to_name": "Demon Lock Tower - 5F (Jar Demon)",
+"x": 352,
+"y": 592
 }
 },
 "exits": {
@@ -2742,6 +2748,10 @@
 "2577": [
 1504,
 1408
+],
+"2578": [
+1152,
+1120
 ]
 }
 },

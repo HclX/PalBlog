@@ -27,7 +27,7 @@ xfn = os.path.join(D, f"exits_{sc}.json"); EX = json.load(open(xfn)) if os.path.
 for k in EX:
     ex, ey = map(int, k.split(","))
     if abs(ex - X) + abs(ey - Y) > 24:  # fence known exits (and a small ring: exit triggers are wider than one cell)
-        for c in [c for c in G if abs(c[0] - ex) <= 48 and abs(c[1] - ey) <= 32]: G[c] = "X"
+        FX = int(os.environ.get("NAV_FENCE", "48")); [G.__setitem__(c, "X") for c in G if abs(c[0] - ex) <= FX and abs(c[1] - ey) <= FX * 2 // 3]  # NAV_FENCE: s89 6F exit 2577 caught nav at 64 px
 def absorb(r):
     for e in r.get("events") or []:
         if e.get("kind") == "exit":
