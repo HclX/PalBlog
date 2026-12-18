@@ -1449,6 +1449,12 @@
 "to_name": "Demon Lock Tower - 5F (Jar Demon)",
 "x": 352,
 "y": 592
+},
+"154:2578": {
+"to": 156,
+"to_name": "Demon Lock Tower - 7F (Blood Sea Chain Mechanisms)",
+"x": 320,
+"y": 1712
 }
 },
 "exits": {
@@ -2864,7 +2870,8 @@
 "147": "Demon Lock Tower - 3F (Jiang Qing's Remains)",
 "167": "Demon Lock Tower - 4F",
 "148": "Demon Lock Tower - 5F (Jar Demon)",
-"154": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)"
+"154": "Demon Lock Tower - 6F (Pondering Ghost & Book Immortal)",
+"156": "Demon Lock Tower - 7F (Blood Sea Chain Mechanisms)"
 },
 "notes": {
 "41": [
