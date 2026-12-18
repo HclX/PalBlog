@@ -13,6 +13,7 @@ ALLOW_EXIT = len(sys.argv) > 3 and sys.argv[3] == "exits"
 TGT = int(sys.argv[4]) if len(sys.argv) > 4 else None
 ORDER = (os.environ.get("ORDER") or "nw,ne,sw,se").split(",")
 BOX = [int(v) for v in os.environ["BOX"].split(",")] if os.environ.get("BOX") else None  # s34: x0,y0,x1,y1 keep the sweep in one area
+NOFIGHT = os.environ.get("NOFIGHT", "") not in ("", "0")  # s93: dfs's auto pal.fight lost to Earth Flood Dragon (s92); stop at battles instead
 TRYALL = os.environ.get("TRYALL", "") not in ("", "0")  # s34: walkable_dist reads 0 on stair cells (s32); try every direction for real
 vx0 = {"ne": (16, -8), "nw": (-16, -8), "se": (16, 8), "sw": (-16, 8)}
 REV = {"ne": "sw", "sw": "ne", "nw": "se", "se": "nw"}
@@ -33,7 +34,9 @@ def step(d):
     while r.get("mode") == "cutscene": r = raw("wait 30")
     for _ in range(8):
         m = r.get("mode")
-        if m in ("battle", "battle_victory", "dialog"): r = pal.fight(send, r, auto=True)
+        if m in ("battle", "battle_victory", "dialog"):
+            if NOFIGHT and m == "battle": break  # s93: stop, fight by hand (duo.py)
+            r = pal.fight(send, r, auto=True)
         elif m != "explore": r = raw("wait 30")
         else: break
     for e in r.get("events") or []: evs[e["id"]] = (e.get("hint") or "")[:24], e["x"], e["y"]
