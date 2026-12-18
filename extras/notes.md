@@ -1129,3 +1129,8 @@
   - s154 t447006 Pensive Ghost: "Cut me down? I haven't cut you down, so why would you cut me down?"
   - s154 t447019 Li: "A dumb question like this can't stump us. Besides, we promised to help him first."
 - Shots: shots/s89_ghost_hd.png (ghost + taiji), shots/s89_e.png.
+
+## Session 90 (2026-12-17, headless) -- 6F sweep, no Book Immortal yet
+- Swept the west half and the long corridors of 6F (s154): chests 2607 Immortal Peach, 2608 Phoenix Cry Saber (after a Weird Old Fiend x2 + Piggyback Fiend fight). Seen new monster ids 2585/2586/2603 (blobs), 2588 (headless).
+- Green wall doors did not teleport when walked into (tried one). The north half is a stepping-stone maze over a blood pool (shot s90_n3.png); Book Immortal ids 2580/2581 (猜测) are probably in there.
+- 6 map fights, 0 losses, no consumables used.
