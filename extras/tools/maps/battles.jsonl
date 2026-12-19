@@ -9239,3 +9239,69 @@
 {"t": 1797580423, "en": ["Earth Flood Dragon"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
 {"t": 1797580424, "en": ["Earth Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
 {"t": 1797580424, "en": ["Earth Flood Dragon"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1797649824, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649824, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649824, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649824, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649825, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649825, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649825, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649841, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649841, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649841, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649842, "en": ["Giant Ape"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797649842, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649842, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649847, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649847, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649847, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649851, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649851, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649851, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649851, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649860, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649860, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649860, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649860, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649893, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649893, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649894, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649914, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649914, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649914, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649915, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649915, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649915, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797649916, "en": ["Giant Ape"], "who": 0, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1797649946, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649948, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649948, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649948, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649948, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649959, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649959, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649959, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649960, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649977, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649977, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649977, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649978, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649988, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649988, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649989, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797649989, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650122, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650122, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650122, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650122, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797650122, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797650122, "en": ["Giant Ape"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797650122, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797650139, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650139, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650139, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650139, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797650146, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650156, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650156, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797650156, "en": ["Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}

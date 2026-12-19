@@ -1214,3 +1214,12 @@ Think first (5 lines):
   - s177 t791610 Old Granny to Sword Saint: "Bringing her back to life is impossible, but... I know plenty of ways to keep her from dying."
 - Now: s174 Holy Aunt's House - Interior (592,472), Li ALONE. Events: 3024 mattress, 3027 sleeping girl (talk from (592,472): no dialog).
 - Shots: s100_party_check.png, s100_pillar1_after.png, s100_granny_house.png. Replays ch3_s100_a.repal (start), ch3_s100_b_tower_end.repal (pillars + collapse + Granny).
+
+## Session 101 (2026-12-18, headless, RePal v0.6.15) -- Miao forest, Sacred Wood monkey trail, Dali closed
+- Auto replay check (v0.6.15 headless): replays/v0.6.15/auto_*_sc174.repal.gz appeared (225 KB at 19:31). YES.
+- s174 Holy Aunt's House: Old Granny (3030): "Your wounds have mostly healed. You can go out and get some air now. I'll take good care of the two girls for you." Sleeping girl 3027 "Zhao Ling'er is still unconscious"; mattress 3024 "Lin Yueru's cold body". Exit 3023 -> s176.
+- Map chain (verified by walking): s176 Forest Path (house door 3071; south-west exit 3070 at (320,912)) -> s186 Miao Forest Crossroads. s186 exits: 3298 (624,1128) -> s192 Sacred Wood Monkey Trail; 3299 (1168,1080) -> s178 Misty Miao Forest (blocked: "A thick fog fills the forest. You can't go any farther."; dead end for now); 3296 (1856,1184) -> back to s176; 3297 (1824,1008) -> s179 Miao Mountain Road to Dali -> s202 Dali South Gate.
+- s202 Dali South Gate: battlefield (fallen Black Miao and green-armored soldiers). Gate guards: "The chief has ordered that no strangers may pass into the city." (all 6 guards). Gate exit 3595 at (1568,384). Need a way in (permit/disguise?).
+- s179 stele 3109 "mossy stone stele" at (1536,736) is across a chasm: whole walkable map explored (done=True), unreachable (cliff).
+- s192 Monkey Trail (tree maze): arrival (1472,1504), main trail NW to a dead end at (976,1176) with two hollows in the trunk (search/talk/steps do nothing there). Teleport pairs seen: (976,1416)->(912,1512) and (960,1536)->(1040,1448) (cutscene camera pans up the tree, `wait 150` ends it). Random fights Baboon/Giant Ape/Birdman (~120-190 exp each). Item: Banana #291 x2 ("Who loves eating bananas?"; also picked 2 from tree 3086 s176 (1776,872)); 3488/3491 purple-faced fanged monkeys: talk shows nothing from far; 3482 seated monkey at (720,1272) untried.
+- Tooling lessons: goalwalk.py walks into the nearest exit cell (AVOID only blocks one cell); use seenwalk.py or manual steps. dfs.py `exits` arg lets it leave the scene.
