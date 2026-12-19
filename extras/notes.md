@@ -1228,3 +1228,6 @@ Think first (5 lines):
 - `use 291` (Banana, "Here, here... have a banana!") next to seated monkey 3482 (s192 (720,1272)): Li eats it himself (x2 -> x1), monkey says "Chee-chee... chirp...". Afterwards monkeys 3482/3491 no longer appear in events (猜测: they left, or events only show close up; not confirmed).
 - After that, dfs found NEW tree-top cells beyond the old dead end (976,1176): (992,1136),(1008,1144),(1024,1152),(1040,1160),(1056,1168),(1072,1176). Two hollows are right there at the trunk; nw/search/talk there give nothing. West region (x224..900,y1500..1560) fully explored, no exit. Teleport: stepping (624,1496)->nw (592,1480) starts the cutscene (wait 150) and lands at (640,1296) on the upper trail.
 - Random fights gave Li L37 (875 HP / 604 MP). Bush 3505 at (672,1184): `talk` walks to (784,1240), no dialog (across a gap).
+
+## S103 (headless, fast)
+- s192 canopy: banana cleared old dead end; trigger cell (1312,1312) -> cutscene -> 2 Violet Phoenix fight (s192, won). dfs JUMP logging added. Teleport hops: (1552,696) nw -> (1472,544); (1472,544) sw 7 -> (1360,600); (1760,544) ne -> (1744,696); (1184,288) ne -> cutscene -> (1136,440). 248 cells, no egg, no events except hawks and monkey 3496. Banana "No effect" in battle and when far from monkey.

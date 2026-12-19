@@ -9322,3 +9322,139 @@
 {"t": 1797654765, "en": ["Giant Ape"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
 {"t": 1797654765, "en": ["Giant Ape"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
 {"t": 1797654765, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655217, "en": ["Violet Phoenix", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655217, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655217, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655218, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655218, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655232, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655232, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655232, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655232, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655232, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655232, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655243, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655243, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655243, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655245, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655245, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655245, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655245, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655307, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655307, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655307, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655307, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655307, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655307, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655433, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655433, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655433, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655434, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655439, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655439, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655439, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655439, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655439, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655440, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655440, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655440, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655445, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655445, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655445, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655457, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655457, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655457, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655457, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655457, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655457, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655487, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655490, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655490, "en": ["Baboon", "Baboon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655490, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655491, "en": ["Baboon"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655497, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655497, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655498, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655501, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655502, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655502, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655502, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655502, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655502, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655502, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655584, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655584, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655584, "en": ["Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655610, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655610, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655610, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655610, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655610, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655612, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655612, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655612, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655612, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655613, "en": ["Violet Phoenix", "Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655613, "en": ["Rainbow Spider", "Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655613, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655613, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655613, "en": ["Violet Phoenix"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1797655635, "en": ["Violet Phoenix", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655635, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655635, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655635, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655656, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655656, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655656, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655657, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655657, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655657, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655657, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655657, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655660, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655660, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655660, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655663, "en": ["Violet Phoenix", "Violet Phoenix"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655663, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655663, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655663, "en": ["Violet Phoenix"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655672, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655672, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655672, "en": ["Baboon", "Giant Ape"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655672, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655672, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655672, "en": ["Giant Ape"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman", "Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655685, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1797655686, "en": ["Birdman"], "who": 0, "act": "attack 0", "log": [], "err": null}

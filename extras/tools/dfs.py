@@ -59,6 +59,7 @@ while time.time() - t0 < T:
         step(d)
         if r["scene"]["id"] != scene0 or r.get("mode") != "explore": moved = True; break
         q = pos(r)
+        if q != p and abs(q[0]-p[0]) + abs(q[1]-p[1]) > 80: print(f"JUMP {p} {d} -> {q} mode={r.get('mode')}", flush=True)  # s103: teleports/cutscene hops were invisible
         if q != p and q not in seen:
             seen.add(q); stack.append((d, p)); moved = True; break
         if q != p:  # already seen: go back
