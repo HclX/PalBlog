@@ -1231,3 +1231,6 @@ Think first (5 lines):
 
 ## S103 (headless, fast)
 - s192 canopy: banana cleared old dead end; trigger cell (1312,1312) -> cutscene -> 2 Violet Phoenix fight (s192, won). dfs JUMP logging added. Teleport hops: (1552,696) nw -> (1472,544); (1472,544) sw 7 -> (1360,600); (1760,544) ne -> (1744,696); (1184,288) ne -> cutscene -> (1136,440). 248 cells, no egg, no events except hawks and monkey 3496. Banana "No effect" in battle and when far from monkey.
+
+## s104 (2026-12-22, headless) Monkey Trail single-step probe
+- edgeprobe2.py (new) flood-probes real single steps, fights and waits out hop cutscenes. Nest (1088,272) = plain branch end, no event. New west pocket reached via hops (544,1232) sw 5 / (432,1256) nw / (224,1232) sw: dead ends, no egg. Middle/south/east comps still unprobed at step 1 (see RESUME s104). Forced fights this session: Baboon+Giant Ape (s192 t~417), Birdman x2, Violet Phoenix; two game-overs retried in-game. Shots s104: nest104/nest2/w224 in blog/shots.
