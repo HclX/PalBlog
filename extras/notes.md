@@ -1237,3 +1237,6 @@ Think first (5 lines):
 
 ## s105 (2026-12-22, headless) s192 sweep attempt
 - Walked pocket A with edgeprobe2 + walkto.py: closed system, no untested edges; south comps unreachable on foot/hops from A. Earth Spirit Pearl #267 ("Escapes dungeons") is the candidate way out (use denied by classifier, needs 老邢). Shot: repal_profile agent_out/shot_011_sc192.png (trunk wall at (1152,448)).
+
+## Session 106 (2026-12-22, headless)
+- s192: `use 267` (Earth Spirit Pearl, approved by 老邢) -> dialog "No effect." (s192, tick ~69900). Item not consumed, no teleport. Li remains sealed in pocket A.
