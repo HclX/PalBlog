@@ -1243,3 +1243,7 @@ Think first (5 lines):
 
 ## S107 (hand-walked, 2026-12-22)
 - Left NW canopy pocket A: zigzag ne/nw from (192,1328) hopped to (240,1208) (west comp). Shots: shots/s107_out_of_A_240_1208.png, s107_branch_tip_over_ground.png. Fights on the way: hawk 3500 -> 2 Violet Phoenix (s192), 3499 -> Baboon + Giant Ape, 3490 -> 2 Birdman; all won (auto). See RESUME S107 for the route.
+
+## S108 (2026-12-22, hand-walked canopy, s192)
+- Walked by hand from (672,1200); found hop (752,1160) ne -> (832,1072) and a lattice of lanes + 9 more hops, all inside the same closed comp as the S107 west comp. Fought Rainbow Spider x2 at (544,928) (won, got Trial Fruit). No egg. Full log: blog/s108_walk_log.txt.
+- Lesson: `look` walk counts are runs per direction; many lanes only show up from side cells. Hops sit on the cell beside a trunk; all hop landings inside this comp bounce back in it.
