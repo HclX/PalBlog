@@ -1240,3 +1240,6 @@ Think first (5 lines):
 
 ## Session 106 (2026-12-22, headless)
 - s192: `use 267` (Earth Spirit Pearl, approved by 老邢) -> dialog "No effect." (s192, tick ~69900). Item not consumed, no teleport. Li remains sealed in pocket A.
+
+## S107 (hand-walked, 2026-12-22)
+- Left NW canopy pocket A: zigzag ne/nw from (192,1328) hopped to (240,1208) (west comp). Shots: shots/s107_out_of_A_240_1208.png, s107_branch_tip_over_ground.png. Fights on the way: hawk 3500 -> 2 Violet Phoenix (s192), 3499 -> Baboon + Giant Ape, 3490 -> 2 Birdman; all won (auto). See RESUME S107 for the route.
