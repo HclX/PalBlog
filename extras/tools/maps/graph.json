@@ -1479,6 +1479,78 @@
 "to_name": "Demon Lock Tower - Collapse",
 "x": 832,
 "y": 1040
+},
+"174:3023": {
+"to": 176,
+"to_name": "Outside Holy Aunt's House - Forest Path",
+"x": 1408,
+"y": 704
+},
+"176:3071": {
+"to": 174,
+"to_name": "Holy Aunt's House - Interior",
+"x": 704,
+"y": 624
+},
+"176:3070": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1792,
+"y": 1152
+},
+"186:3298": {
+"to": 192,
+"to_name": "Sacred Wood - Monkey Trail",
+"x": 1472,
+"y": 1504
+},
+"192:3426": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 640,
+"y": 1152
+},
+"186:3299": {
+"to": 178,
+"to_name": "Misty Miao Forest - Entrance",
+"x": 1664,
+"y": 1696
+},
+"178:3101": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1216,
+"y": 1120
+},
+"186:3296": {
+"to": 176,
+"to_name": "Outside Holy Aunt's House - Forest Path",
+"x": 384,
+"y": 944
+},
+"186:3297": {
+"to": 179,
+"to_name": "Miao Mountain Road - To Dali",
+"x": 1664,
+"y": 1440
+},
+"179:3108": {
+"to": 202,
+"to_name": "Dali - South Gate",
+"x": 192,
+"y": 496
+},
+"202:3594": {
+"to": 179,
+"to_name": "Miao Mountain Road - To Dali",
+"x": 1728,
+"y": 1024
+},
+"179:3107": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1824,
+"y": 1024
 }
 },
 "exits": {
@@ -2801,6 +2873,72 @@
 512,
 1184
 ]
+},
+"176": {
+"3071": [
+1472,
+688
+],
+"3070": [
+320,
+912
+]
+},
+"174": {
+"3023": [
+656,
+648
+]
+},
+"186": {
+"3296": [
+1856,
+1184
+],
+"3298": [
+624,
+1128
+],
+"3299": [
+1168,
+1080
+],
+"3297": [
+1824,
+1008
+]
+},
+"192": {
+"3426": [
+1520,
+1496
+]
+},
+"178": {
+"3101": [
+1728,
+1728
+]
+},
+"179": {
+"3107": [
+1696,
+1424
+],
+"3108": [
+1824,
+1072
+]
+},
+"202": {
+"3594": [
+160,
+480
+],
+"3595": [
+1568,
+384
+]
 }
 },
 "names": {
@@ -2918,7 +3056,14 @@
 "145": "Demon Lock Tower Base - Dragon Pillar Pool",
 "152": "Demon Lock Tower - Demon Pool (Post-Battle)",
 "144": "Demon Lock Tower - Seven-Star Dragon Pillars",
-"149": "Demon Lock Tower - Collapse"
+"149": "Demon Lock Tower - Collapse",
+"176": "Outside Holy Aunt's House - Forest Path",
+"174": "Holy Aunt's House - Interior",
+"186": "Miao Forest - Crossroads",
+"192": "Sacred Wood - Monkey Trail",
+"178": "Misty Miao Forest - Entrance",
+"179": "Miao Mountain Road - To Dali",
+"202": "Dali - South Gate"
 },
 "notes": {
 "41": [
