@@ -1,0 +1,38 @@
+cutscene s145 t766862 : 
+dialog s145 t767162 : Brother... Xiao... yao...
+dialog s145 t767227 Li Xiaoyao: Ling'er... is it... really... really you?
+dialog s145 t767227 : I'm just an ugly snake woman who's lost the power to take human form. There's... no point in my living anymore. Why... why risk your life to save me?
+dialog s145 t767267 : No... it can't be!
+dialog s145 t767270 : My Ling'er... my Ling'er is...
+dialog s169 t767295 : Granny... he only came for medicine to cure his sick family. Please, just let him go...
+dialog s170 t767415 : Where are my clothes?
+cutscene s171 t767655 : 
+dialog s171 t767715 : Don't worry... I, Li Xiaoyao, swear to heaven: from now on, I'll never leave you lonely and on your own again!
+dialog s169 t767908 : It's dawn... I have to go now.
+dialog s145 t767927 Zhao Ling'er: On fairy Xianling Isle, immortals hide their trace; a dashing youth comes seeking them in that place. The fairy maiden in the palace doesn't know him at all, and takes a cowherd for her true love's call.
+dialog s145 t767946 Li Xiaoyao: I... I... remember! I remember now!
+dialog s145 t767991 Li Xiaoyao: Ling'er! It's my fault—I've wronged you!
+dialog s145 t767991 Zhao Ling'er: That's all... in the... past...
+dialog s145 t767991 Li Xiaoyao: One night as husband and wife means a lifetime of devotion! If anything happened to you, how could I go on living?!
+dialog s145 t768129 Lin Yueru: Thank goodness...
+dialog s145 t768132 Li Xiaoyao: Ling'er, everything's all right now!
+dialog s145 t768152 Zhao Ling'er: Sister Lin... I...
+dialog s145 t768155 Lin Yueru: Don't worry about it. Back in Suzhou, I'd more or less figured out what you and Brother Li were to each other.
+dialog s145 t768155 Lin Yueru: If anything... you won't hold it against me for stealing your Brother Xiaoyao, will you?
+dialog s145 t768158 Zhao Ling'er: Sister Lin... thank you.
+dialog s145 t768183 Lin Yueru: From now on, we're sisters!
+dialog s145 t768183 Lin Yueru: The three of us will stay together forever and never be apart!
+dialog s145 t768243 Hellwarden King: Insolent fools!! You dare free an imprisoned demon? This cannot be forgiven!
+dialog s145 t768244 Li Xiaoyao: What crime has Ling'er committed?! Why are you persecuting her like this?
+dialog s145 t768247 Hellwarden King: This serpent girl holds a terrifying latent demonic power. If she is not destroyed and it is allowed to awaken, she will surely bring calamity upon the world!
+dialog s145 t768250 Li Xiaoyao: So what if she's a demon? She's never hurt anyone!
+dialog s145 t768253 Hellwarden King: Hmph! A tiger cub may be tame, but who can promise it won't grow into a man-eater?
+dialog s145 t768253 Hellwarden King: I was charged with guarding this tower. Rooting out the seeds of demonkind is my duty and my destiny. I will show no mercy!
+dialog s145 t768256 Li Xiaoyao: That's garbage! So what if you're a god? Six arms, three eyes, and that ugly mug—you look more like a monster than any monster!
+dialog s145 t768256 Li Xiaoyao: Ling'er was born with strong spiritual power—that's her blessing! What are you so jealous of?! And you—your power's limitless too, so why not kill yourself first?
+dialog s145 t768259 Hellwarden King: Ignorant mortal! I am a divine being of the immortal realm, not some lowly mountain sprite or water fiend!
+dialog s145 t768262 Hellwarden King: Turn back while you can, and do not side with demons in defiance of heaven! Otherwise I will cast you all into purgatory, to burn in eternal hellfire!
+dialog s145 t768265 Zhao Ling'er: My mother is a direct descendant of Nuwa! My body may be a demon's, but my heart is not evil. How can you condemn me for that?!
+dialog s145 t768268 Hellwarden King: Nuwa? Among the gods and buddhas of heaven who sit beneath the Tathagata of the West, there is no one by that name.
+dialog s145 t768268 Hellwarden King: Your ancestor is nothing but a spirit worshipped by the witches of the Miao villagers in the southern wilds. The world has now been enlightened by the Buddha's teachings. There is no longer any place for heresy! Accept your fate!!
+battle s145 t768268 : 
