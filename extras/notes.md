@@ -1269,3 +1269,10 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - (848,808) ne hop -> (1040,824): a second "flying dark-feathered giant bird" 3481 at (1104,984); `talk 3481` stops at stub tip (1136,888).
 - Big trunk tunnel: (1200,776) ne -> inside (1232,760) se 9 -> out east (1376,832).
 - ~8 random fights (Violet Phoenix / Rainbow Spider / Birdman), each won with 2x Myriad Swords (346). No egg, no nest seen.
+
+## Session 113 (2026-12-22, headless, s192 Sacred Wood - Monkey Trail)
+- Goal: reach seated monkey 3483 (736,656) and use the Banana next to it (老邢's hint). Not reached.
+- Found: `pal.py -f look` minimap shows branch outlines; the monkey's branch runs ne-sw from trunk A's lower SW hole (784,632, occluded) out of view to the sw. The area west of trunk A is unmapped.
+- New hop: (1024,816) nw -> (944,760). Trunk B (992,880) has a lower hole next to bird 3481's branch, like trunk A's monkey hole.
+- Banana at the MID tip (dist 12): "No effect" (s192). Fights: Violet Phoenix/Rainbow Spider pack and a Birdman, Myriad Swords x2 each.
+- Stop (1024,816), save agent_play_ch3_s113_stop.json, replay ch3_s113_a.repal.gz.
