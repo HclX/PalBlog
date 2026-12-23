@@ -1593,6 +1593,18 @@
 "to_name": "Miao Forest - Crossroads",
 "x": 1216,
 "y": 1120
+},
+"178:@1632,1664": {
+"to": 180,
+"to_name": "Peach Blossom Woods - Misty Trail",
+"x": 1632,
+"y": 1664
+},
+"180:3124": {
+"to": 189,
+"to_name": "Hollow Tree Maze",
+"x": 608,
+"y": 1920
 }
 },
 "exits": {
@@ -3015,6 +3027,22 @@
 1552,
 1000
 ]
+},
+"180": {
+"3113": [
+1728,
+1728
+],
+"3124": [
+1824,
+592
+]
+},
+"189": {
+"3326": [
+560,
+1944
+]
 }
 },
 "names": {
@@ -3143,7 +3171,9 @@
 "185": "Sacred Wood - Phoenix Nest",
 "184": "Hollow Tree Passage - To Sacred Wood",
 "188": "Sacred Wood - Clearing",
-"187": "Hollow Tree Passage - Entrance"
+"187": "Hollow Tree Passage - Entrance",
+"180": "Peach Blossom Woods - Misty Trail",
+"189": "Hollow Tree Maze"
 },
 "notes": {
 "41": [
