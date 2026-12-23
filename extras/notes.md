@@ -1280,3 +1280,9 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 ## Session 114 (2026-12-22, headless, s192 Sacred Wood canopy)
 - Start (1024,816) -> (944,760) hop -> (848,808) -> (832,816) sw hop -> (832,544) (Birdman fight, won with Myriad Swords 346 x2) -> top hole back to (848,808) -> probed the whole (848,808)..(960,752) branch sideways: nothing -> (976,744) hop -> stop (1040,824).
 - Minimap '?' cells inside trunk A trace a hidden line from the west upper stub down to the monkey hole; trunk B has '?' cells above both its holes. Monkey 3483 not reached; banana unused; no egg.
+
+## Session 115 (2026-12-22, headless, hand-walked)
+- s192 Monkey Trail canopy. New hop (1728,848) se -> (1744,984) into the lower green block (from comp (1584,888) ne 7, se 2).
+- Lower block walked: trunk tunnel (1504,960)->(1520,968)->(1552,984); mushrooms 3506 at ~(1344,1088) = "Gathered Ginkgo Nut!" (s192).
+- Trap hole of trunk T confirmed visually at (1200,1048) (Li in its mouth at (1184,1056), shot s115_e). Bird 3481 seen close on a higher branch (~(1110,980)), unreachable from the lower block so far.
+- Stop (1040,1048) west tip. Monkey/banana not reached.
