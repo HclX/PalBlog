@@ -251,6 +251,7 @@ def scan_choose(h, heroes, low, hurt, pois, tgt):
         if pois and h["mp"] >= 7: return f"magic 306 {pois[0]['idx']}"
     if rid == 0 and low and h["mp"] >= 6: return f"magic 296 {low[0]['idx']}"
     return f"attack {tgt}"
+COOP = [os.environ.get('PAL_COOP', '1') != '0']
 def choose(b, party=None):
     heroes = b.get("heroes") or []; idx = b.get("prompting")
     pz = {p.get("idx"): p.get("poisons") or [] for p in party or []}
@@ -276,6 +277,14 @@ def choose(b, party=None):
             if v.get("danger") and sum(k in (e.get("name") or "") for e in ens) >= v["danger"]: return "flee"
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or isboss
     if SCAN[0] and not isboss: return scan_choose(h, heroes, low, hurt, pois, tgt)
+    if h.get("role_id") == 4 and COOP[0] and not low and sum(1 for x in alive) >= 2 and h["hp"] >= h["max_hp"] * 0.35 and (tough or len(ens) >= 2): return "coop"  # s120: Earth pearl on A-Nu + Wind pearl on Li: Mountain God coop = 1150 to ALL enemies, no MP (costs ~66 HP each)
+    if h.get("role_id") == 4:  # s120: A-Nu (role 4): heal 299 (500 HP), cure 308, Wasp Swarm 353 AoE, Inferno 329 / Skybolt 318 single
+        if low and h["mp"] >= 40: return f"magic 299 {low[0]['idx']}"
+        if pois and h["mp"] >= 10: return f"magic 308 {pois[0]['idx']}"
+        if (len(ens) >= 2) and h["mp"] >= 18 + 40: return "magic 353"
+        if (isboss or tough) and h["mp"] >= 33 + 40: return f"magic 329 {tgt}"
+        if h["mp"] >= 28 + 80: return f"magic 318 {tgt}"
+        return f"attack {tgt}"
     if h.get("role_id") == 1:
         # s25: poison ticks were 80% of tomb damage and her heals/fire are the party's real weapons (s24 "heals only" rule was wrong)
         if len(hurt) >= 2 and h["mp"] >= 40: return "magic 300"

@@ -9549,3 +9549,145 @@
 {"t": 1798043984, "en": ["鸟人"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1798043984, "en": ["鸟人"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1798043984, "en": ["鸟人"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045798, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045798, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045798, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045798, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045798, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045798, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045814, "en": ["Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045814, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045814, "en": ["Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045814, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045843, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045843, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045843, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045843, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045843, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 1", "log": [], "err": null}
+{"t": 1798045843, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798045844, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045845, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798045845, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045845, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798045845, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045845, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045845, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045845, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045845, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045845, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045846, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045846, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045846, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 1", "log": [], "err": null}
+{"t": 1798045846, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045848, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045848, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045848, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045848, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045848, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045848, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045861, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045861, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045861, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045861, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045872, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045872, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045872, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045872, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045872, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045872, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045873, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045873, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045873, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 1", "log": [], "err": null}
+{"t": 1798045873, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045889, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045889, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045889, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045889, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045889, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045889, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045891, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045891, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045891, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045891, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045891, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045891, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045896, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045896, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 1", "log": [], "err": null}
+{"t": 1798045896, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045907, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045907, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045907, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045907, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045907, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 1", "log": [], "err": null}
+{"t": 1798045907, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045938, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045938, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045938, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045938, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045939, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045939, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 1", "log": [], "err": null}
+{"t": 1798045939, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798045942, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045942, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045942, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 353", "log": [], "err": null}
+{"t": 1798045942, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798045942, "en": ["Spire Tree Demon"], "who": 0, "act": "magic 329 2", "log": [], "err": null}
+{"t": 1798045942, "en": ["Spire Tree Demon"], "who": 1, "act": "magic 349 2", "log": [], "err": null}
+{"t": 1798045945, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 97 0", "log": [], "err": null}
+{"t": 1798045946, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798046124, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798046124, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798046124, "en": ["Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046125, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046125, "en": ["Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046125, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046125, "en": ["Treant Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046125, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046125, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046155, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046155, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046155, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798046155, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798046155, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 97 0", "log": [], "err": null}
+{"t": 1798046155, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798046156, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 95 0", "log": [], "err": null}
+{"t": 1798046156, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 95 0", "log": [], "err": null}
+{"t": 1798046156, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "item 95 0", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
