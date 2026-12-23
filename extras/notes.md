@@ -1286,3 +1286,9 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Lower block walked: trunk tunnel (1504,960)->(1520,968)->(1552,984); mushrooms 3506 at ~(1344,1088) = "Gathered Ginkgo Nut!" (s192).
 - Trap hole of trunk T confirmed visually at (1200,1048) (Li in its mouth at (1184,1056), shot s115_e). Bird 3481 seen close on a higher branch (~(1110,980)), unreachable from the lower block so far.
 - Stop (1040,1048) west tip. Monkey/banana not reached.
+
+## Session 116 (2026-12-22, headless, s192 Sacred Wood - Monkey Trail)
+- Hand-walked the lower green block's remaining branches: west-trunk foot tip (1056,1120), tips (1168,1160), (1232,1160), (1440,1168), (1504,1104): all dead ends. Hawk 3492 near (1220,1154) -> 2 Violet Phoenix fight (won).
+- Junction (1632,1040) se 6 + se = hop back to (1744,984); (1760,976) ne = hop up to (1712,840). Loop, nothing new.
+- Seen: lower branch from the west trunk's foot (under its two holes) to trunk S (hole on its east face ~(1345,1180)); no access found. Bird 3481 and monkey 3483 not reached, banana unused, no egg.
+- Captions: "Session 116: the bird on the high branch..." (s192, start), "Every lower branch is a dead end; the south lane hops back up..." (s192, stop).
