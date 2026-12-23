@@ -1587,6 +1587,12 @@
 "to_name": "Miao Forest - Crossroads",
 "x": 1216,
 "y": 1120
+},
+"178:@1616,1672": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1216,
+"y": 1120
 }
 },
 "exits": {
