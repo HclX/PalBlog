@@ -1,3 +1,17 @@
+## Session 116 state (2026-12-22, headless, hand-walked, RePal v0.6.16) -- bird 3481 NOT reached; monkey 3483 NOT reached; banana NOT used; no egg; stop (1744,984) = hop-arrival cell of the lower green block (S115 stop was (1040,1048), same component)
+- Game: save `agent_play_ch3_s116_stop.json` (s192 (1744,984)). Li ALONE L37 770/879 HP, 618/645 MP. Replay ch3_s116_a.repal.gz. Log blog/s116_walk_log.txt. Shots blog/shots/s116_a..f.png, s116_stop.png (HD). Helpers /tmp/s116/w.sh, /tmp/s115/{mm.py,bfs.py}.
+- Walked, all dead ends (已验证, one step + look each, sw/se probed along the way):
+  - (1040,1048) se1 sw1 se3 se1 sw3 -> (1056,1120): branch tip right beside the west trunk's RIGHT foot hole (hole ~2 cells west, ~(1022,1125), shot s116_b); nw/sw/se blocked.
+  - (1104,1096) se5 se1 sw2 -> (1168,1160) tip; (1200,1144) se2 -> (1232,1160) tip. Hawk 3492 at ~(1220,1154) = fight (2 Violet Phoenix, won auto). Not a ride.
+  - South branch (1296,1096) se.. -> (1440,1168) tip (sw blocked at every cell). Trunk S below it has a hole on its EAST face ~(1345,1180) (shots s116_d/e), no access seen.
+  - (1408,1056) se 6 -> (1504,1104) tip touching the east trunk (shot s116_f), no hole.
+  - Junction (1632,1040) se 6 -> (1728,1088) se = HOP -> (1744,984) (loop back to the lower block arrival). (1744,984) ne1 (1760,976) ne = HOP UP -> (1712,840); back: se1 (1728,848) se = hop down -> (1744,984).
+- Seen (shots s116_b/c/d): a LOWER branch runs from the west trunk's foot (just under its two holes) SE to trunk S; trunk S's east hole has another branch under it going SE. That lower network + minimap '?' column inside the west trunk ((992,1152)->(960,1104)->(944,1048)) is probably the way up to the bird branch root (1045,1020), but no walkable link to it was found from the lower block (猜测).
+- Next (猜测): (1) find the entry to that lower network (maybe from the east trunk ('?' (1552,1128..1176)) or from somewhere outside the lower block); (2) T-interior '?' cells (1216,1024..1056)/(1232,1032) from the east; (3) as a last resort ask the main agent about the trap hole (1200,1048) -- still FORBIDDEN.
+- Supplies: Li 88% HP / 96% MP solo. Guanyin 4, Holy Spirit 3, Cleansing 1, Clear Mind 1, Immortal Peach 3, Banana 1, Ginkgo Nut 3. No restock.
+- Standing instructions: same as S115 below (hand-walk single moves, `look` after each, log `from -> cmd -> to`, `wait 700` after hops, small shots, NO loads, `quit` then kill -TERM, never -9, branch agent-s<N> off fresh origin/main, PR, wrap ~120k ctx, heal before triggers, Immortal Peach in fights, retry max 3, NEVER `ne` from (1184,1056) / never step on (1200,1048); Banana -> seated monkey 3483 when ADJACENT (`use 291`); bird 3481 carries Li when reached; hawks are fights).
+
+
 ## Session 114 state (2026-12-22, headless, hand-walked, RePal v0.6.16) -- monkey 3483 still NOT reached; banana NOT used; no egg; stop (1040,824) green (1 step se of S113's (1024,816), same comp)
 
 ## Session 115 state (2026-12-22, headless, hand-walked, RePal v0.6.16) -- monkey 3483 NOT reached; banana NOT used; no egg; stop (1040,1048) = west tip of the LOWER green branch (S114 stop was (1040,824): new area, 224 px further south)
