@@ -1250,3 +1250,8 @@ Think first (5 lines):
 
 ## S109 (hand-walk, canopy)
 Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,1208) area, A top cells. All with look after each command, zigzags, shots: no new hop. Log in s109_walk_log.txt. Mushroom event 3508 and hawk 3497 not yet talked.
+
+## S110 (2026-12-22, headless, hand-walked, s192)
+- Hawks are encounter sprites: 3497 -> Birdman x2 at (1008,472); `talk 3498` at (944,360) -> Birdman x1; 3500 + monkey 3499 at (688,376) -> Violet Phoenix x2 then Baboon + Giant Ape. All won with Myriad Swords (346). No carry this time; 3499 vanished.
+- Mushrooms 3508 = Object-Decor at (672,224); `talk` walks to (624,328), nothing.
+- Zigzags at (864,528)/(880,520)/(896,512) and along (928,512)..(976,488), and at top landing (1104,312): nothing. Log blog/s110_walk_log.txt. Stop (976,488), region A.
