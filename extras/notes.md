@@ -1372,3 +1372,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s187 Hollow Tree Passage - Entrance (树洞通道·入口): door 3318 "carved dragon stone wall door" -> "interaction triggered nothing" from every side; items 263/267/264/270 "No effect."; plate 3320 does nothing. Shot shots/s129_dragon_door.png, s129_tree_passage.png. 3317 -> s184 (known).
 - s186 bush 3311 (368,1352): "Picked Serenity Incense!" (bag shows Intoxicating Blossom #126 +1).
 - Lesson: `kill $(pgrep -f <pattern>)` with the pattern in my own command line killed my own shell (exit 144). Use pids you printed.
+
+## Session 130 (2026-12-23, headless) -- re-testing old gates after Peach Blossom: nothing opened
+- Retro checklist from the main agent: the village is gone, so s181/s191/s175 exits can't be reached. s180 tree exit 3114 still -> s182 "桃源村外·入口竹林" (Outside Peach Blossom Village, entrance bamboo grove).
+- s182 well plaza (~(880..1030,1300..1390), shot s130_j.png): four stone wells among the light-pink peach trees (the villagers who became trees). Wells: `search` = nothing; trees: "interaction triggered nothing". Upper-right pockets: just peach trees.
+- s189 crossed twice with BFS routes built from the main agent's scout edges (826/822 single steps, ~25 trash fights total, A-Nu L33).
+- s202 gate again (s202 t560723-560733): Miao girls in red headscarves + a young man, all "The chief has ordered that no strangers may pass into the city."
+- s174 (t566012): A-Nu: "Granny, A-Nu will come see you again another day!" Granny: "Hoho, off you go!" Yueru's cold body, Ling'er still unconscious.
+- Blog angle: a whole session of walking back and forth through a maze to check doors that stayed shut. The AI keeps a log of every closed door.
