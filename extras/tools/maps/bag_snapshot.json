@@ -1,7 +1,7 @@
 {
 "61": [
 "Guanyin Talisman",
-4
+3
 ],
 "64": [
 "Cleansing Talisman",
@@ -103,10 +103,6 @@
 "Hemostatic Herb",
 1
 ],
-"101": [
-"Wound Salve",
-1
-],
 "104": [
 "Mouseberry",
 2
@@ -137,7 +133,7 @@
 ],
 "115": [
 "Beehive",
-4
+5
 ],
 "116": [
 "Putrid Flesh",
@@ -169,7 +165,7 @@
 ],
 "131": [
 "Royal Jelly",
-1
+2
 ],
 "133": [
 "Red Scorpion Powder",
@@ -193,6 +189,10 @@
 ],
 "144": [
 "Demon-Eating Bug",
+1
+],
+"145": [
+"Spirit Gu",
 1
 ],
 "146": [

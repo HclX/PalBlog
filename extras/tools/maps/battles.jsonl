@@ -10255,3 +10255,71 @@
 {"t": 1798056520, "en": ["Fox Spirit", "Honeybee", "Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
 {"t": 1798056520, "en": ["Fox Spirit", "Honeybee", "Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
 {"t": 1798056520, "en": ["Fox Spirit", "Honeybee", "Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798056881, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798056881, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798056881, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798056881, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798056909, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798056909, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798056970, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798056970, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798056970, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798056970, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798056971, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798056971, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798057033, "en": ["Fox Spirit", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057033, "en": ["Fox Spirit", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057033, "en": ["Fox Spirit", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057033, "en": ["Fox Spirit", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057033, "en": ["Fox Spirit", "Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798057033, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798057049, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057049, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057049, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798057049, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798057049, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057049, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057061, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057061, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057091, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057091, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057138, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057138, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057153, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057153, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057153, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798057153, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798057153, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057153, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057154, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798057154, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798057154, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057154, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057154, "en": ["Peony Spirit"], "who": 0, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798057154, "en": ["Peony Spirit"], "who": 1, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798057154, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798057154, "en": ["Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798057154, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057154, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057169, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057169, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057169, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057169, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057169, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057169, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057232, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057232, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057232, "en": ["Pineapple Imp", "Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798057232, "en": ["Pineapple Imp", "Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798057232, "en": ["Peony Spirit", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057232, "en": ["Peony Spirit", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798057232, "en": ["Peony Spirit", "Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798057232, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798057234, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057234, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057234, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057234, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057234, "en": ["Black-Robe Cultist"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057234, "en": ["Black-Robe Cultist"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798057251, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798057251, "en": ["Honeybee", "Chrysalis", "Honeybee"], "who": 1, "act": "coop", "log": [], "err": null}
