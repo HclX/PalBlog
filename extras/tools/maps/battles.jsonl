@@ -9697,3 +9697,230 @@
 {"t": 1798047744, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
 {"t": 1798047747, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
 {"t": 1798047747, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798049353, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049353, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049353, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049353, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798049353, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798049353, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049355, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049355, "en": ["Fox Spirit", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049355, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049355, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049355, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049355, "en": ["Fox Spirit", "Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049355, "en": ["Sapling Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049355, "en": ["Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049355, "en": ["Sapling Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049355, "en": ["Sapling Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049358, "en": ["Rotten Shroom"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049359, "en": ["Rotten Shroom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049359, "en": ["Rotten Shroom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049384, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049384, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049384, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049384, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049447, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049447, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049447, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049447, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit", "Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit", "Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049461, "en": ["Honeybee", "Fox Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049461, "en": ["Fox Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049463, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049463, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049463, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049463, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049463, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049463, "en": ["Peony Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049470, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049470, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049470, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049470, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049470, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049470, "en": ["Peony Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049478, "en": ["Rotten Shroom"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798049491, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Pineapple Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049491, "en": ["Peony Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049492, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049492, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049492, "en": ["Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798049534, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049534, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049534, "en": ["Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798049534, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": null}
+{"t": 1798049534, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": null}
+{"t": 1798049534, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049535, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049564, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049564, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049564, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049564, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049564, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049564, "en": ["Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798049564, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049564, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049584, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Fox Spirit", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Fox Spirit", "Rotten Shroom"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049584, "en": ["Fox Spirit", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049584, "en": ["Rotten Shroom"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049611, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049611, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049611, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "item 95 1", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049612, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798049624, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049624, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049624, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049624, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049624, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049624, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049633, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049633, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit", "Rotten Shroom"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit", "Rotten Shroom"], "who": 0, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit", "Rotten Shroom"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit", "Rotten Shroom"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049686, "en": ["Fox Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049720, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049720, "en": ["Fox Spirit", "Sapling Fiend"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049720, "en": ["Fox Spirit", "Sapling Fiend"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049720, "en": ["Fox Spirit", "Sapling Fiend"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049720, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049721, "en": ["Fox Spirit", "Sapling Fiend"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049730, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049730, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049730, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798049730, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049851, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049851, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049851, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049851, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049851, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049851, "en": ["Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798049851, "en": ["Peony Spirit"], "who": 0, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798049851, "en": ["Peony Spirit"], "who": 1, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798049852, "en": ["Peony Spirit"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798049853, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049853, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049853, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049853, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049853, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049853, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049873, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049873, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049873, "en": ["Peony Spirit"], "who": 0, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798049873, "en": ["Peony Spirit"], "who": 1, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798049873, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049873, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049890, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049890, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049890, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049890, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049890, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049890, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798049971, "en": ["Rainbow Spider", "Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798049971, "en": ["Rainbow Spider", "Peony Spirit"], "who": 1, "act": "coop", "log": [], "err": null}
+{"t": 1798049972, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049972, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798049972, "en": ["Peony Spirit"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798049972, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798050000, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798050000, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798050000, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798050001, "en": ["Pineapple Imp"], "who": 0, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798050001, "en": ["Pineapple Imp"], "who": 1, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798050001, "en": ["Peony Spirit"], "who": 0, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798050002, "en": ["Peony Spirit"], "who": 1, "act": "magic 318 0", "log": [], "err": null}

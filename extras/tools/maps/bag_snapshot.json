@@ -103,10 +103,6 @@
 "Soul-Ransom Lantern",
 2
 ],
-"97": [
-"Meng Po's Soup",
-1
-],
 "99": [
 "Hemostatic Herb",
 1
@@ -121,7 +117,7 @@
 ],
 "106": [
 "Dragon's Saliva Herb",
-2
+3
 ],
 "107": [
 "Mystic Lingzhi",
@@ -193,10 +189,14 @@
 ],
 "141": [
 "Stealth Gu",
-2
+1
 ],
 "144": [
 "Demon-Eating Bug",
+1
+],
+"146": [
+"Explosive Gu",
 1
 ],
 "147": [
