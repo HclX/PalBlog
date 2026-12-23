@@ -1299,3 +1299,8 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Banana: `use 291` at (720,664). Lines (s192): "Li Xiaoyao: You want a banana too, huh?" / "Ha, this monkey's actually shy!" / "Go on! It's fine, it's a gift!" / "Squeak!". Path ne opened.
 - Past the monkey: the canopy repeats a pattern (branch tip by a trunk, lower branch to a trunk hole = hop up). Full route in RESUME S117 block and s117_walk_log.txt. Exit 3479 at (192,288) nw2 -> s185 Sacred Wood - Phoenix Nest (896,1344).
 - Lesson: hand-walking + a minimap read at each new landing found the holes quickly; '.' lanes on the minimap next to a trunk hole are the hop entries (enter the hole from the cell diagonally below it, not the branch tip).
+
+## Session 118 (2026-12-22, headless, hand-walked) -- s185 Sacred Wood - Phoenix Nest canopy
+- Climbed s185 from the arrival (896,1344) to the top rows (640,160)/(448,288) by hand, one step + `look` each (log blog/s118_walk_log.txt, 167 lines). Same canopy pattern as s192: branches end at trunks; a step into a trunk hole hops up (or back down). 7 hops found, 5 dead-end tips, 3 holes that just drop back.
+- ~6 trash fights (Violet Phoenix x2, Baboon x2, Birdman x2 twice, Rainbow Spider x2), all won with 1-2x Myriad Swords (346). No boss, no nest seen yet; Golden-winged Phoenix still ahead. Stop (448,288), leads: se there, (944,360) se 9, (1104,424) se 3.
+- Lesson: `walk={...}` counts lie next to hops (said nw 0 where a step hopped; said se 0 where a step moved). Only a real single step tells.
