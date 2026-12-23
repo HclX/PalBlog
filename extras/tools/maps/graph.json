@@ -1695,6 +1695,18 @@
 "to_name": "Miao Forest - Crossroads",
 "x": 224,
 "y": 1408
+},
+"189:3326": {
+"to": 180,
+"to_name": "Peach Blossom Woods - Misty Trail",
+"x": 1760,
+"y": 624
+},
+"180:3113": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1216,
+"y": 1120
 }
 },
 "exits": {
