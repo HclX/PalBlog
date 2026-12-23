@@ -1551,6 +1551,12 @@
 "to_name": "Miao Forest - Crossroads",
 "x": 1824,
 "y": 1024
+},
+"192:3479": {
+"to": 185,
+"to_name": "Sacred Wood - Phoenix Nest",
+"x": 896,
+"y": 1344
 }
 },
 "exits": {
@@ -2912,6 +2918,10 @@
 "3426": [
 1520,
 1496
+],
+"3479": [
+160,
+272
 ]
 },
 "178": {
@@ -2938,6 +2948,12 @@
 "3595": [
 1568,
 384
+]
+},
+"185": {
+"3202": [
+960,
+1376
 ]
 }
 },
@@ -3063,7 +3079,8 @@
 "192": "Sacred Wood - Monkey Trail",
 "178": "Misty Miao Forest - Entrance",
 "179": "Miao Mountain Road - To Dali",
-"202": "Dali - South Gate"
+"202": "Dali - South Gate",
+"185": "Sacred Wood - Phoenix Nest"
 },
 "notes": {
 "41": [

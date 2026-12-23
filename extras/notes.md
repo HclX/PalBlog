@@ -1292,3 +1292,10 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Junction (1632,1040) se 6 + se = hop back to (1744,984); (1760,976) ne = hop up to (1712,840). Loop, nothing new.
 - Seen: lower branch from the west trunk's foot (under its two holes) to trunk S (hole on its east face ~(1345,1180)); no access found. Bird 3481 and monkey 3483 not reached, banana unused, no egg.
 - Captions: "Session 116: the bird on the high branch..." (s192, start), "Every lower branch is a dead end; the south lane hops back up..." (s192, stop).
+
+## Session 117 (2026-12-22, headless, RePal v0.6.16)
+- Walkthrough lookup allowed by 老邢 this time (the hint came from him/the main agent): the "trap hole" at (1200,1048) is the black phoenix ride. From (1040,1048) `talk 3481` -> cutscene -> landed s192 (1104,312) into a Birdman x2 fight.
+- Followed the main agent's scouted route file (s192_route_to_monkey.txt) step by step; fights on the way: Baboon+Giant Ape, Birdman x2, Rainbow Spider x2 (all won). Reached (720,664).
+- Banana: `use 291` at (720,664). Lines (s192): "Li Xiaoyao: You want a banana too, huh?" / "Ha, this monkey's actually shy!" / "Go on! It's fine, it's a gift!" / "Squeak!". Path ne opened.
+- Past the monkey: the canopy repeats a pattern (branch tip by a trunk, lower branch to a trunk hole = hop up). Full route in RESUME S117 block and s117_walk_log.txt. Exit 3479 at (192,288) nw2 -> s185 Sacred Wood - Phoenix Nest (896,1344).
+- Lesson: hand-walking + a minimap read at each new landing found the holes quickly; '.' lanes on the minimap next to a trunk hole are the hop entries (enter the hole from the cell diagonally below it, not the branch tip).
