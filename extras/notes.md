@@ -1276,3 +1276,7 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - New hop: (1024,816) nw -> (944,760). Trunk B (992,880) has a lower hole next to bird 3481's branch, like trunk A's monkey hole.
 - Banana at the MID tip (dist 12): "No effect" (s192). Fights: Violet Phoenix/Rainbow Spider pack and a Birdman, Myriad Swords x2 each.
 - Stop (1024,816), save agent_play_ch3_s113_stop.json, replay ch3_s113_a.repal.gz.
+
+## Session 114 (2026-12-22, headless, s192 Sacred Wood canopy)
+- Start (1024,816) -> (944,760) hop -> (848,808) -> (832,816) sw hop -> (832,544) (Birdman fight, won with Myriad Swords 346 x2) -> top hole back to (848,808) -> probed the whole (848,808)..(960,752) branch sideways: nothing -> (976,744) hop -> stop (1040,824).
+- Minimap '?' cells inside trunk A trace a hidden line from the west upper stub down to the monkey hole; trunk B has '?' cells above both its holes. Monkey 3483 not reached; banana unused; no egg.
