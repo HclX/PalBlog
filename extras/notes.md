@@ -1304,3 +1304,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Climbed s185 from the arrival (896,1344) to the top rows (640,160)/(448,288) by hand, one step + `look` each (log blog/s118_walk_log.txt, 167 lines). Same canopy pattern as s192: branches end at trunks; a step into a trunk hole hops up (or back down). 7 hops found, 5 dead-end tips, 3 holes that just drop back.
 - ~6 trash fights (Violet Phoenix x2, Baboon x2, Birdman x2 twice, Rainbow Spider x2), all won with 1-2x Myriad Swords (346). No boss, no nest seen yet; Golden-winged Phoenix still ahead. Stop (448,288), leads: se there, (944,360) se 9, (1104,424) se 3.
 - Lesson: `walk={...}` counts lie next to hops (said nw 0 where a step hopped; said se 0 where a step moved). Only a real single step tells.
+
+## Session 119 (2026-12-23, headless) -- Phoenix Nest boss
+- Followed the scouted route s185 (448,288) -> (320,272) beside the nest; 6 trash fights (Birdman, Violet Phoenix, Rainbow Spider).
+- Healed to full, saved _prenest, `talk 3271` (egg) -> boss 凤凰 (Golden-winged Phoenix, enemy 67, cannot flee). Li alone, won first try.
+  Per turn (logged part): Li 万剑诀 -320 / -331; Phoenix 狂风术 -130, claw -77, several 格挡. Healing: 3 Immortal Peach + 2 Holy Spirit (+300 each).
+- After victory: scene jumped to s188 神木林·林间空地 (544,1440); A-Nu (L28) joined; ★ Wind Spirit Pearl 风灵珠 #263 (combo spell 风卷残云).
+  The A-Nu/egg dialogue was skipped by a `continue` (my mistake): pull lines + ticks from replay ch3_s119_b / ch3_s119_c.
+- Stop: s188 (720,1352), shot shots/s119_stop.png.
