@@ -1,0 +1,35 @@
+--talk 3597
+[talk 3597] !None: cannot walk in mode 'dialog'
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3599
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3604
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3598
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3601
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3603
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3607
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29
+--talk 3604
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29:429/495,419/419 walk={'ne': 9, 'nw': 0, 'se': 3, 'sw': 10}
+--talk 3598
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29:429/495,419/419 walk={'ne': 9, 'nw': 0, 'se': 3, 'sw': 10}
+--talk 3601
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29:429/495,419/419 walk={'ne': 9, 'nw': 0, 'se': 3, 'sw': 10}
+--talk 3603
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29:429/495,419/419 walk={'ne': 9, 'nw': 0, 'se': 3, 'sw': 10}
+--talk 3607
+== explore s202:Dali - South Gate (1408,432) $110391 Li XiaoyaoL38:780/948,715/716 A-NuL29:429/495,419/419 walk={'ne': 9, 'nw': 0, 'se': 3, 'sw': 10}
+S122 s202 (tick ~): all guards 3597/3599/3604/3598/3601/3603/3600 = proximity trigger zone at x>=1424..1472 line; every step beyond triggers Soldier: "The chief has ordered that no strangers may pass into the city." (STORY, repeats, push-back). Stealth Gu (#141) used at gate: no effect. 3607 fallen soldier (336,568): talk/search nothing. 3608 arrow-struck soldier (256,624): unreachable ledge, talk walks 1 step then nothing. Party-order change: no menu option (menu = Status/Magic/Items/System/Remake), no party reorder.
+174 212455 None : None None
+174 212458 None : None None
+end explore 768 592
+174 212459 A-Nu : Granny, A-Nu will come see you again another day! []
+174 212462 Old Granny : Hoho, off you go! []
+end explore 768 592
+end explore 768 592
+174 212544  : [Zhao Ling'er is still unconscious] []
+end explore 592 472
