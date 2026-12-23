@@ -1605,6 +1605,60 @@
 "to_name": "Hollow Tree Maze",
 "x": 608,
 "y": 1920
+},
+"189:3327": {
+"to": 180,
+"to_name": "Peach Blossom Woods - Misty Trail",
+"x": 224,
+"y": 1280
+},
+"180:3114": {
+"to": 175,
+"to_name": "Peach Blossom Village",
+"x": 1408,
+"y": 1648
+},
+"190:3372": {
+"to": 175,
+"to_name": "Peach Blossom Village",
+"x": 256,
+"y": 1600
+},
+"175:3048": {
+"to": 190,
+"to_name": "Peach Blossom Village - Song Hewen's Home",
+"x": 928,
+"y": 1872
+},
+"175:3042": {
+"to": 191,
+"to_name": "Peach Blossom Village - Homes",
+"x": 1376,
+"y": 1328
+},
+"191:3399": {
+"to": 175,
+"to_name": "Peach Blossom Village",
+"x": 512,
+"y": 1488
+},
+"175:3044": {
+"to": 191,
+"to_name": "Peach Blossom Village - Homes",
+"x": 1472,
+"y": 496
+},
+"191:@1440,480": {
+"to": 175,
+"to_name": "Peach Blossom Village",
+"x": 1088,
+"y": 1568
+},
+"175:3047": {
+"to": 180,
+"to_name": "Peach Blossom Woods - Misty Trail",
+"x": 928,
+"y": 512
 }
 },
 "exits": {
@@ -3036,12 +3090,62 @@
 "3124": [
 1824,
 592
+],
+"3125": [
+176,
+1304
+],
+"3114": [
+912,
+488
 ]
 },
 "189": {
 "3326": [
 560,
 1944
+],
+"3327": [
+1824,
+688
+]
+},
+"175": {
+"3047": [
+1472,
+1696
+],
+"3042": [
+576,
+1472
+],
+"3046": [
+1344,
+1392
+],
+"3044": [
+1056,
+1536
+],
+"3048": [
+208,
+1576
+]
+},
+"190": {
+"3372": [
+1008,
+1912
+]
+},
+"191": {
+"3399": [
+1328,
+1352
+],
+"3401": [
+1536,
+528
 ]
 }
 },
@@ -3173,7 +3277,10 @@
 "188": "Sacred Wood - Clearing",
 "187": "Hollow Tree Passage - Entrance",
 "180": "Peach Blossom Woods - Misty Trail",
-"189": "Hollow Tree Maze"
+"189": "Hollow Tree Maze",
+"175": "Peach Blossom Village",
+"190": "Peach Blossom Village - Song Hewen's Home",
+"191": "Peach Blossom Village - Homes"
 },
 "notes": {
 "41": [
