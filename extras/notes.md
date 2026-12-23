@@ -1255,3 +1255,10 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Hawks are encounter sprites: 3497 -> Birdman x2 at (1008,472); `talk 3498` at (944,360) -> Birdman x1; 3500 + monkey 3499 at (688,376) -> Violet Phoenix x2 then Baboon + Giant Ape. All won with Myriad Swords (346). No carry this time; 3499 vanished.
 - Mushrooms 3508 = Object-Decor at (672,224); `talk` walks to (624,328), nothing.
 - Zigzags at (864,528)/(880,520)/(896,512) and along (928,512)..(976,488), and at top landing (1104,312): nothing. Log blog/s110_walk_log.txt. Stop (976,488), region A.
+
+## Session 111 (2026-12-22, headless, RePal v0.6.16)
+- Approved load: agent_play_ch3_s102_stop.json (trunk top (976,1144) s192, banana already eaten). Trapped-A replay exported first (ch3_s111_trappedA).
+- Banana branch again -> trigger at (1248,1296) se: cutscene + 2 Violet Phoenix (Myriad Swords x2). (1488,1272): trunk hole ne -> hop to (1584,1144).
+- NEW: giant dark-feathered bird 3480 (animal) on the branch at (1632,1136); `talk 3480` -> cutscene, the bird carries Li up to (1632,576) in the green canopy. Then one Violet Phoenix.
+- Monkey 3496 at its hollow next to (1472,544): Baboon x2 fight each time Li touches it. Banana: "No effect" outside (not adjacent) and inside battle; fleeing = instant re-engage. Won 3rd fight, monkey gone, hollow empty.
+- Stop (1360,584), green west canopy, next to 2 trunk holes. No egg/nest yet. Walk log blog/s111_walk_log.txt.
