@@ -95,10 +95,6 @@
 "Salted Pork",
 1
 ],
-"95": [
-"Soul-Reviving Incense",
-2
-],
 "96": [
 "Soul-Ransom Lantern",
 2
@@ -110,6 +106,10 @@
 "101": [
 "Wound Salve",
 1
+],
+"104": [
+"Mouseberry",
+2
 ],
 "105": [
 "Spirit-Restoring Pill",
@@ -205,7 +205,7 @@
 ],
 "152": [
 "Puppet Bug",
-11
+13
 ],
 "153": [
 "Plum Blossom Dart",
