@@ -12,6 +12,15 @@
 - Standing instructions: same as S115 below (hand-walk single moves, `look` after each, log `from -> cmd -> to`, `wait 700` after hops, small shots, NO loads, `quit` then kill -TERM, never -9, branch agent-s<N> off fresh origin/main, PR, wrap ~120k ctx, heal before triggers, Immortal Peach in fights, retry max 3, NEVER `ne` from (1184,1056) / never step on (1200,1048); Banana -> seated monkey 3483 when ADJACENT (`use 291`); bird 3481 carries Li when reached; hawks are fights).
 
 
+## Session 122 state (2026-12-23, headless, RePal v0.6.16) -- full stuck-checklist done, NOTHING unlocked; still blocked at Dali gate s202 / fog s178
+- Game RUNNING: save `agent_play_ch3_s122_stop.json`, replay ch3_s122_a.repal.gz, shots/s122_stop.png. Stop: s178 (1632,1664), Li + A-Nu (L38/L29). Walk log s122_walk_log.txt.
+- Verified: s202 guards (3597/3599/3604/3598/3600/3601/3603) are a position trigger line (x>=~1424-1472 any row), every step = "The chief has ordered that no strangers may pass into the city." + push back. Talk to them = same. Stealth Gu (#141), Thunder Spirit Pearl (#264), Violet Gold Gourd (#270) at gate/fog: no effect. 3607 fallen soldier: no talk/search; 3608 on unreachable lower ledge. No party reorder in menu (Status/Magic/Items/System/Remake).
+- s179 stele 3109 (1536,736)/3111 (1584,744): across chasm, talk from (1696,848) nothing. s176 fish objects 3087/3088/3098 silent. s186 mushrooms 3315 silent. s174: Granny (A-Nu "Granny, A-Nu will come see you again another day!" / "Hoho, off you go!"), 3027 Ling'er "still unconscious", 3024 mattress silent. s178: nw fog msg "A thick fog fills the forest. You can't go any farther."; entrance area tiny, sw/ne edges dead.
+- Untried: s186 exit 3298 -> s192 Monkey Trail and s185 (canopy, explored S116-118), s202 gate exit 3595 beyond soldiers; maybe a flag is set elsewhere (earlier scenes, e.g. Ling'er/Yueru need waking, Water Pearl).
+- Supplies: Li 780/948 HP, 715/716 MP; A-Nu 429/495, 419/419; Guanyin Talisman x4, Wound Salve 1, Royal Jelly 1, Mystic Gourd Pill 1; cash 110391; no restock needed (nearest: Holy Aunt house, none shop).
+- Standing: nobody watching, play fast; no loads; goto disabled; stuck rule = whole map + everyone; end with quit + kill -TERM only when told, else leave running.
+
+
 ## Session 114 state (2026-12-22, headless, hand-walked, RePal v0.6.16) -- monkey 3483 still NOT reached; banana NOT used; no egg; stop (1040,824) green (1 step se of S113's (1024,816), same comp)
 
 ## Session 115 state (2026-12-22, headless, hand-walked, RePal v0.6.16) -- monkey 3483 NOT reached; banana NOT used; no egg; stop (1040,1048) = west tip of the LOWER green branch (S114 stop was (1040,824): new area, 224 px further south)
