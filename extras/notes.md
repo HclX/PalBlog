@@ -1312,3 +1312,10 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - After victory: scene jumped to s188 神木林·林间空地 (544,1440); A-Nu (L28) joined; ★ Wind Spirit Pearl 风灵珠 #263 (combo spell 风卷残云).
   The A-Nu/egg dialogue was skipped by a `continue` (my mistake): pull lines + ticks from replay ch3_s119_b / ch3_s119_c.
 - Stop: s188 (720,1352), shot shots/s119_stop.png.
+
+## Session 120 (2026-12-23, headless, v0.6.16) -- A-Nu's skills, Mountain God combo, s184 Hollow Tree Passage
+- A-Nu (role 4) magic: 353 Wasp Swarm (18, AoE), 329 Inferno Seal 33, 318 Skybolt 28, 299 Vital Restoration 40 (heal only +253 in practice), 308 Spirit Blood Cure 10, 305 Phantom Hex, 304 Soul Reap 83 (FAILED vs Black-Robe Cultist), 302 revive. choose() now handles her.
+- s188 Sacred Wood Clearing: exit 3321 (1248,1104) -> s184 (arrival (320,608), dialog: Li "Wh-what is this place? The thing you want is in here?" ... "Tch... I've boarded a pirate ship..." A-Nu: "Anyone who can beat the sacred Golden-Winged Phoenix shouldn't have any trouble with a few little demons."). Chests in s188: 3324 Dragon Saliva Herb, 3323 Mystic Lingzhi.
+- Black-Robe Cultist (3 at once, floating skull events) hit hard: Whirlwind AoE 60-130 each, ~450/round on party. HP about 1500 each. Lost 4 tries (auto, dfs auto, 2 by hand with Myriad Swords 340/each/cast). WON with the combo: equip Earth Spirit Pearl #267 on A-Nu (idx0), Wind Spirit Pearl #263 on Li (idx1): `coop` = Mountain God, ~1150-1180 to ALL enemies, no MP, costs ~66 HP from A-Nu; two coops kill 3 cultists. Loss analysis: Myriad Swords x2 only 680/enemy, party dies in 4 rounds.
+- Items from s184 chests: Scented Sachet, Bamboo Flute (key item), Shadowless Needle, Immortal-Binding Rope, Blood Exquisite. Li L38.
+- Stop: s184 (464,1896), west end ledge of the bridge path, dead end (chest 3193 opened). Unexplored: stumps 3168 area is done; dark hole in cave wall near (704,1728)? A lower platform is visible south in screenshots (shots/s120_stop.png): likely a tree-hole hop (hand-walk).

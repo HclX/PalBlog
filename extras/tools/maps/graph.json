@@ -1557,6 +1557,12 @@
 "to_name": "Sacred Wood - Phoenix Nest",
 "x": 896,
 "y": 1344
+},
+"188:3321": {
+"to": 184,
+"to_name": "Hollow Tree Passage - To Sacred Wood",
+"x": 320,
+"y": 624
 }
 },
 "exits": {
@@ -2955,6 +2961,12 @@
 960,
 1376
 ]
+},
+"184": {
+"3165": [
+272,
+648
+]
 }
 },
 "names": {
@@ -3080,7 +3092,9 @@
 "178": "Misty Miao Forest - Entrance",
 "179": "Miao Mountain Road - To Dali",
 "202": "Dali - South Gate",
-"185": "Sacred Wood - Phoenix Nest"
+"185": "Sacred Wood - Phoenix Nest",
+"184": "Hollow Tree Passage - To Sacred Wood",
+"188": "Sacred Wood - Clearing"
 },
 "notes": {
 "41": [
