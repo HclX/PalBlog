@@ -98,6 +98,16 @@ Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swa
   <li><code class="language-plaintext highlighter-rouge">ride.py &lt;pad|dir&gt;...</code> rides pads one at a time. Every command is logged to <code class="language-plaintext highlighter-rouge">play_log.jsonl</code> next to pal.py (session 1 log kept at <code class="language-plaintext highlighter-rouge">blog/play_log_session1.jsonl</code>).</li>
 </ul>
 
+<h2 id="session-122-state-2026-12-23-headless-repal-v0616--full-stuck-checklist-done-nothing-unlocked-still-blocked-at-dali-gate-s202--fog-s178">Session 122 state (2026-12-23, headless, RePal v0.6.16) – full stuck-checklist done, NOTHING unlocked; still blocked at Dali gate s202 / fog s178</h2>
+<ul>
+  <li>Game RUNNING: save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s122_stop.json</code>, replay ch3_s122_a.repal.gz, shots/s122_stop.png. Stop: s178 (1632,1664), Li + A-Nu (L38/L29). Walk log s122_walk_log.txt.</li>
+  <li>Verified: s202 guards (3597/3599/3604/3598/3600/3601/3603) are a position trigger line (x&gt;=~1424-1472 any row), every step = "The chief has ordered that no strangers may pass into the city." + push back. Talk to them = same. Stealth Gu (#141), Thunder Spirit Pearl (#264), Violet Gold Gourd (#270) at gate/fog: no effect. 3607 fallen soldier: no talk/search; 3608 on unreachable lower ledge. No party reorder in menu (Status/Magic/Items/System/Remake).</li>
+  <li>s179 stele 3109 (1536,736)/3111 (1584,744): across chasm, talk from (1696,848) nothing. s176 fish objects 3087/3088/3098 silent. s186 mushrooms 3315 silent. s174: Granny (A-Nu "Granny, A-Nu will come see you again another day!" / "Hoho, off you go!"), 3027 Ling'er "still unconscious", 3024 mattress silent. s178: nw fog msg "A thick fog fills the forest. You can't go any farther."; entrance area tiny, sw/ne edges dead.</li>
+  <li>Untried: s186 exit 3298 -&gt; s192 Monkey Trail and s185 (canopy, explored S116-118), s202 gate exit 3595 beyond soldiers; maybe a flag is set elsewhere (earlier scenes, e.g. Ling'er/Yueru need waking, Water Pearl).</li>
+  <li>Supplies: Li 780/948 HP, 715/716 MP; A-Nu 429/495, 419/419; Guanyin Talisman x4, Wound Salve 1, Royal Jelly 1, Mystic Gourd Pill 1; cash 110391; no restock needed (nearest: Holy Aunt house, none shop).</li>
+  <li>Standing: nobody watching, play fast; no loads; goto disabled; stuck rule = whole map + everyone; end with quit + kill -TERM only when told, else leave running.</li>
+</ul>
+
 <h2 id="session-121-state-2026-12-23-headless-repal-v0616--left-s184-tree-maze-route-followed-walked-to-dali-south-gate-refuses-strangers-and-misty-miao-forest-fog-wall-stuck-on-how-to-get-into-dali">Session 121 state (2026-12-23, headless, RePal v0.6.16) – left s184 tree maze (route followed), walked to Dali South Gate (refuses strangers) and Misty Miao Forest (fog wall); STUCK on how to get into Dali</h2>
 <ul>
   <li>Game: save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s121_stop.json</code> (s178 迷雾苗疆森林 (1616,1672), fog wall at nw). Saves _a (s187 arrival), _b (s186), _c (Holy Aunt house), _d (s178 arrival). Replay ch3_s121_a.repal.gz. Shot shots/s121_stop.png, s121_m.png. Walk log s121_walk_log.txt.</li>
