@@ -1327,3 +1327,7 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 
 ## S122 (2026-12-23) stuck checklist, nothing unlocked
 - s202 t~213k: guards loop "The chief has ordered that no strangers may pass into the city." on any step past x~1424-1472; fallen soldiers silent. s174 t212459 A-Nu: "Granny, A-Nu will come see you again another day!" t212462 Old Granny: "Hoho, off you go!". s174 t212544 sleeping girl 3027: "Zhao Ling'er is still unconscious". s178 fog unchanged. See blog/s122_walk_log.txt and RESUME S122 block.
+
+## Session 123 (2026-12-23, headless)
+- s178 t~: `use 263` at fog: "A-Nu raises the Wind Spirit Pearl, and a gust of wind blows the fog away." -> s180 Peach Blossom Woods - Misty Trail. NE exit 3124 -> s189 Hollow Tree Maze (arrive (608,1920)).
+- s189: big woven diagonal lattice with jumps; 422 cells swept, no exit found yet. Random fights (Rainbow Spider+Peony Spirit hits hard: lost twice via dfs auto-fight at ~60% HP; heal first with Li 296 and fight via PAL_FIGHT=1). Chest: Explosive Gu. Walk log s123_walk_log.txt.
