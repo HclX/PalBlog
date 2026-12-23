@@ -1331,3 +1331,8 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 ## Session 123 (2026-12-23, headless)
 - s178 t~: `use 263` at fog: "A-Nu raises the Wind Spirit Pearl, and a gust of wind blows the fog away." -> s180 Peach Blossom Woods - Misty Trail. NE exit 3124 -> s189 Hollow Tree Maze (arrive (608,1920)).
 - s189: big woven diagonal lattice with jumps; 422 cells swept, no exit found yet. Random fights (Rainbow Spider+Peony Spirit hits hard: lost twice via dfs auto-fight at ~60% HP; heal first with Li 296 and fight via PAL_FIGHT=1). Chest: Explosive Gu. Walk log s123_walk_log.txt.
+
+## Session 124 (2026-12-23, headless, v0.6.16) -- out of s189, Taoyuan village s175
+- s189 exit via scouted route (routefollow), fights en route (Treant Fiend, Fox Spirit x2, Spire Tree Demon, Pineapple Imp, Green Fire Toad). s180 west part: Nuwa Stone chest 3130, tree 3114 -> s175 Taoyuan Village.
+- s175 villagers (talk): "Who are you? Don't come in!" (Villager at 3051); 3066 "Sigh... We just stood there and watched the village elder get dragged off, and none of us could do a thing."; 3065 Woman B "When I first saw Song Hewen, he didn't look like a bad sort..."; 3067 "I knew we couldn't trust outsiders. It's a rule handed down by our ancestors!"; 3063 A-Tao "Please bring my father back! And... please don't be hard on Young Master Song."; 3064 Woman A "are you two really strong enough to beat that gang of demon Taoists?"; 3068 "You can know a man's face, but never his heart." (ticks not recorded)
+- Houses s190 (Song Hewen's) and s191 (two empty homes) dead ends. Tree hole not found.
