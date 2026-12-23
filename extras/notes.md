@@ -1356,3 +1356,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Ending (s181 t44041-44681, s183 t44760-45106, s182 t45210-45249): Song Hewen eats the peach and joins the village; elder: "Heroine, take a look inside the well to your left"; Li: "So you're all peach tree spirits! Then... Brother Song..."; ": Thank you all... Goodbye..." Village vanishes -> s182 "Outside Peach Blossom Village - Bamboo Grove". A-Nu: Water Spirit Pearl is "a sea-blue gem about the size of your thumb"; next she takes Li to get the [Flame Qilin Horn], "But first, my mom has to agree to it." -> go to Dali (Miao chief).
 - s182 map: field + pockets, dfs 1301 cells x400..1632 y1016..1816 done=False. Only exit found: 3137 (~(1472,1696), walk se from (1440,1712)) -> s180 (928,512). s180's 3114 now leads to s182 (1408,1648) (old s175 is gone). s180 west exit 3125 (176,1304) -> s189 (1760,704) (dfs walked in).
 - Full log: blog/s127_walk_log.txt.
+
+## Session 128 (2026-12-23, headless, v0.6.16) -- Guide Bee out of the maze; Dali still closed
+- s182 re-swept: closed field, the only exit is 3137 back to s180. Peach trees 3139-3146 near (880-1088,1240-1320) silent.
+- s189 via the reversed route (blog/s189_route_reverse.txt), trash fights (Treant Fiend, Fox Spirit x2, Rotten Shroom x3, Rainbow Spider+Peony Spirit...). West clearing chest 3364: "Obtained Guide Bee!" (s189 ~t262k). Item text: "Follow its flight to return straight to the entrance of a maze." Used in s189 -> s186 Miao Forest Crossroads.
+- s202 Dali South Gate: "[The body of a Black Miao soldier]" (3607); gate Soldier: "The chief has ordered that no strangers may pass into the city." (s202 t262684, repeats at t262689-262704). Shot shots/s128_dali_bridge.png (plank bridge at the s179 side).
+- s186 3300 -> s187 Hollow Tree Passage Entrance; s187 shows a "carved dragon stone wall door" 3318.
+- s186 3299 now lands in s180 east (1664,1696) directly. s180 dfs: one big map incl. a stone-rimmed pond near (900,1250), honeybee fights (Beehive drop), empty chest 3127.
+- s189 SW mouth (608,1920): `talk 3341` (stump) carried us through hidden hops to (656,1592); `talk 3328` to (896,1872) -> chest 3363 "Obtained Ice Silkworm Gu!". New drop Gu #148 x9. A-Nu L32, Li L41.

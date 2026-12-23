@@ -1511,8 +1511,8 @@
 "y": 1152
 },
 "186:3299": {
-"to": 178,
-"to_name": "Misty Miao Forest - Entrance",
+"to": 180,
+"to_name": "Peach Blossom Woods - Misty Trail",
 "x": 1664,
 "y": 1696
 },
@@ -1671,6 +1671,30 @@
 "to_name": "Peach Blossom Woods - Misty Trail",
 "x": 928,
 "y": 512
+},
+"180:3125": {
+"to": 189,
+"to_name": "Hollow Tree Maze",
+"x": 1760,
+"y": 704
+},
+"189:@352,1424": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1216,
+"y": 1120
+},
+"186:3300": {
+"to": 187,
+"to_name": "Hollow Tree Passage - Entrance",
+"x": 1504,
+"y": 976
+},
+"187:3316": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 224,
+"y": 1408
 }
 },
 "exits": {
