@@ -1563,6 +1563,30 @@
 "to_name": "Hollow Tree Passage - To Sacred Wood",
 "x": 320,
 "y": 624
+},
+"184:3164": {
+"to": 187,
+"to_name": "Hollow Tree Passage - Entrance",
+"x": 384,
+"y": 1248
+},
+"187:3317": {
+"to": 184,
+"to_name": "Hollow Tree Passage - To Sacred Wood",
+"x": 288,
+"y": 1408
+},
+"187:@1424,920": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 224,
+"y": 1408
+},
+"178:@1600,1680": {
+"to": 186,
+"to_name": "Miao Forest - Crossroads",
+"x": 1216,
+"y": 1120
 }
 },
 "exits": {
@@ -2918,6 +2942,10 @@
 "3297": [
 1824,
 1008
+],
+"3300": [
+224,
+1376
 ]
 },
 "192": {
@@ -2966,6 +2994,20 @@
 "3165": [
 272,
 648
+],
+"3164": [
+336,
+1400
+]
+},
+"187": {
+"3317": [
+352,
+1264
+],
+"3316": [
+1552,
+1000
 ]
 }
 },
@@ -3094,7 +3136,8 @@
 "202": "Dali - South Gate",
 "185": "Sacred Wood - Phoenix Nest",
 "184": "Hollow Tree Passage - To Sacred Wood",
-"188": "Sacred Wood - Clearing"
+"188": "Sacred Wood - Clearing",
+"187": "Hollow Tree Passage - Entrance"
 },
 "notes": {
 "41": [
