@@ -10,11 +10,11 @@ for _ in range(30):
     h = low[0]
     if h["hp"] == 0:
         c = [x for x in p if x["hp"] > 0]
-        if c and c[0]["idx"] == 1 and c[0]["mp"] >= 30: raw(f"magic 302 {h['idx']} 1"); continue
+        if c and c[0].get("role_id") == 4 and c[0]["mp"] >= 30: raw(f"magic 302 {h['idx']} {c[0]['idx']}"); continue  # A-Nu's revive
         print("KO", h["idx"]); break
-    li = p[0]; c = 0
+    li = next((x for x in p if x.get("role_id") == 0), p[0]); c = li["idx"]  # s127: party order flipped (A-Nu idx0), find Li by role
     if h["max_hp"] - h["hp"] > 300 and li["mp"] >= 40: sp = "299"
     elif li["mp"] >= 6: sp = "296"
     else: break
-    raw(f"magic {sp} {h['idx']} 0")
+    raw(f"magic {sp} {h['idx']} {c}")
 print(" ".join(f"{x['name'].split()[0]} {x['hp']}/{x['max_hp']} mp{x['mp']}/{x['max_mp']}" for x in raw("look")["party"]))

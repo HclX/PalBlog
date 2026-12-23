@@ -3,6 +3,10 @@
 "Guanyin Talisman",
 3
 ],
+"62": [
+"Holy Spirit Talisman",
+1
+],
 "64": [
 "Cleansing Talisman",
 1
@@ -61,7 +65,7 @@
 ],
 "86": [
 "Rice Wine",
-3
+1
 ],
 "87": [
 "Realgar",
@@ -97,7 +101,7 @@
 ],
 "96": [
 "Soul-Ransom Lantern",
-2
+1
 ],
 "99": [
 "Hemostatic Herb",
@@ -105,7 +109,7 @@
 ],
 "104": [
 "Mouseberry",
-2
+3
 ],
 "105": [
 "Spirit-Restoring Pill",
@@ -121,10 +125,6 @@
 ],
 "109": [
 "Heavenly Jade Dew",
-1
-],
-"111": [
-"Mystic Gourd Pill",
 1
 ],
 "113": [
@@ -363,8 +363,16 @@
 "Bagua Mirror",
 1
 ],
+"261": [
+"Vajra Pearl",
+1
+],
 "264": [
 "Thunder Spirit Pearl",
+1
+],
+"269": [
+"Longevity Gourd",
 1
 ],
 "270": [

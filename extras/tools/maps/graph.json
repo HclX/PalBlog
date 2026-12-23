@@ -1613,8 +1613,8 @@
 "y": 1280
 },
 "180:3114": {
-"to": 175,
-"to_name": "Peach Blossom Village",
+"to": 182,
+"to_name": "Outside Peach Blossom Village - Bamboo Grove",
 "x": 1408,
 "y": 1648
 },
@@ -1665,6 +1665,12 @@
 "to_name": "Peach Blossom Village - Tree Demon Trail",
 "x": 1536,
 "y": 1872
+},
+"182:3137": {
+"to": 180,
+"to_name": "Peach Blossom Woods - Misty Trail",
+"x": 928,
+"y": 512
 }
 },
 "exits": {
@@ -3163,6 +3169,12 @@
 1600,
 1904
 ]
+},
+"182": {
+"3137": [
+1472,
+1696
+]
 }
 },
 "names": {
@@ -3297,7 +3309,8 @@
 "175": "Peach Blossom Village",
 "190": "Peach Blossom Village - Song Hewen's Home",
 "191": "Peach Blossom Village - Homes",
-"181": "Peach Blossom Village - Tree Demon Trail"
+"181": "Peach Blossom Village - Tree Demon Trail",
+"182": "Outside Peach Blossom Village - Bamboo Grove"
 },
 "notes": {
 "41": [
