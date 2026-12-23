@@ -1262,3 +1262,10 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - NEW: giant dark-feathered bird 3480 (animal) on the branch at (1632,1136); `talk 3480` -> cutscene, the bird carries Li up to (1632,576) in the green canopy. Then one Violet Phoenix.
 - Monkey 3496 at its hollow next to (1472,544): Baboon x2 fight each time Li touches it. Banana: "No effect" outside (not adjacent) and inside battle; fleeing = instant re-engage. Won 3rd fight, monkey gone, hollow empty.
 - Stop (1360,584), green west canopy, next to 2 trunk holes. No egg/nest yet. Walk log blog/s111_walk_log.txt.
+
+## Session 112 (2026-12-22, headless, s192 Sacred Wood - Monkey Trail canopy)
+- The two trunk holes behind (1344,592): (1328,568) nw walks INTO the trunk (Li hidden, shot s112_a), then sw 10 comes out on the west branch (1248,592). A trunk can be a tunnel, not only a hop.
+- West branch sw end (1040,696) sw = hop to (944,568); MID strip tip (848,616) is a dead end. From there a "seated small brown monkey" 3483 is visible at (736,656) beside a lower trunk hole: unreachable so far (talk does nothing). Banana `use 291` near the purple monkey 3496: "No effect".
+- (848,808) ne hop -> (1040,824): a second "flying dark-feathered giant bird" 3481 at (1104,984); `talk 3481` stops at stub tip (1136,888).
+- Big trunk tunnel: (1200,776) ne -> inside (1232,760) se 9 -> out east (1376,832).
+- ~8 random fights (Violet Phoenix / Rainbow Spider / Birdman), each won with 2x Myriad Swords (346). No egg, no nest seen.
