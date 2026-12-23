@@ -1,0 +1,110 @@
+> talk 3065 err=None
+end explore s175 (528,1640)
+> talk 3066 err=None
+s175 t438482 Woman B: When I first saw Song Hewen, he didn't look like a bad sort... 
+s175 t438482 Woman B: When I first saw Song Hewen, he didn't look like a bad sort... 
+end explore s175 (528,1640)
+> talk 3067 err=None
+end explore s175 (528,1640)
+> talk 3065 err=None log=[]
+s175 t438492 Villager: It's karma, I tell you, karma! 
+s175 t438492 Villager: It's karma, I tell you, karma! 
+end explore s175 (560,1656)
+> talk 3067 err=None log=[]
+s175 t438533 Villager: It's karma, I tell you, karma! 
+s175 t438543 Villager: It's karma, I tell you, karma! 
+end explore s175 (560,1656)
+> talk 3064 err=None log=[]
+s175 t438628 Woman A: They know black magic! Don't go throwing your lives away! 
+s175 t438638 Woman A: They know black magic! Don't go throwing your lives away! 
+end explore s175 (464,1704)
+> talk 3068 err=None log=[]
+s175 t438723 Villager: Sigh... You can know a man's face, but never his heart. 
+s175 t438733 Villager: Sigh... You can know a man's face, but never his heart. 
+end explore s175 (592,1704)
+> talk 3063 err=None log=[]
+end explore s175 (592,1704)
+> talk 3063 err=None log=[]
+end explore s175 (592,1704)
+> talk 3068 err=None log=[]
+s175 t438895 Villager: Sigh... You can know a man's face, but never his heart. 
+s175 t438905 Villager: Sigh... You can know a man's face, but never his heart. 
+end explore s175 (592,1704)
+> talk 3064 err=None log=[]
+s175 t438990 Woman A: They know black magic! Don't go throwing your lives away! 
+s175 t439000 Woman A: They know black magic! Don't go throwing your lives away! 
+end explore s175 (464,1704)
+> talk 3067 err=None log=[]
+s175 t439056 Villager: It's karma, I tell you, karma! 
+s175 t439066 Villager: It's karma, I tell you, karma! 
+end explore s175 (528,1672)
+> talk 3066 err=None log=[]
+s175 t439112 Villager: Sigh... We just stood there and watched the village elder get dragged off, and none of us could do a thing. 
+s175 t439122 Villager: Sigh... We just stood there and watched the village elder get dragged off, and none of us could do a thing. 
+end explore s175 (496,1656)
+> talk 3065 err=None log=[]
+s175 t439163 Woman B: When I first saw Song Hewen, he didn't look like a bad sort... 
+s175 t439173 Woman B: When I first saw Song Hewen, he didn't look like a bad sort... 
+end explore s175 (496,1656)
+> talk 3063 err=None log=[]
+s175 t439254 A-Tao: Young Master Song... he isn't a bad person at heart. He must have been forced into this. 
+s175 t439264 A-Tao: Young Master Song... he isn't a bad person at heart. He must have been forced into this. 
+end explore s175 (400,1720)
+> talk 3063 err=None log=[]
+s175 t439305 A-Tao: Young Master Song... he isn't a bad person at heart. He must have been forced into this. 
+s175 t439315 A-Tao: Young Master Song... he isn't a bad person at heart. He must have been forced into this. 
+end explore s175 (400,1720)
+> talk 3063 err=None log=[]
+s175 t439356 A-Tao: Young Master Song... he isn't a bad person at heart. He must have been forced into this. 
+s175 t439366 A-Tao: Young Master Song... he isn't a bad person at heart. He must have been forced into this. 
+end explore s175 (400,1720)
+> talk 3374 err=None log=[]
+end battle s190 (816,1720)
+> talk 3374 err=None log=[]
+end explore s190 (816,1720)
+> search err=None log=[]
+end explore s190 (816,1720)
+> look err=None log=[]
+s190 t444400 : Victory and defeat are all part of a warrior's life. Please try again, great hero! 
+s190 t444400 : Victory and defeat are all part of a warrior's life. Please try again, great hero! 
+s190 t444400 : Retry from just before this battle? ['Yes', 'No']
+end choice s190 (1168,1464)
+> yes err=None log=[]
+end battle s190 (1168,1464)
+> talk 3392 err=None log=[]
+s190 t445925 : Obtained Puppet Bug! 
+s190 t445935 : Obtained Puppet Bug! 
+end explore s190 (720,1304)
+> talk 3396 err=None log=[]
+s190 t501642 : Obtained Puppet Bug! 
+s190 t501652 : Obtained Puppet Bug! 
+end explore s190 (560,1064)
+> talk 3393 err=None log=[]
+end explore s190 (560,1064)
+> talk 3395 err=None log=[]
+end battle s190 (320,640)
+> talk 3397 err=None log=[]
+end battle s190 (320,640)
+> talk 3398 err=None log=[]
+end battle s190 (320,640)
+> talk 3397 err=None log=[]
+s190 t521405 : Victory and defeat are all part of a warrior's life. Please try again, great hero! 
+s190 t521405 : Victory and defeat are all part of a warrior's life. Please try again, great hero! 
+s190 t521405 : Retry from just before this battle? ['Yes', 'No']
+end choice s190 (320,640)
+> talk 3395 err=None log=[]
+end battle s190 (320,640)
+> talk 3398 err=None log=[]
+end battle s190 (320,640)
+> next err=None log=[]
+s190 t522941 : Victory and defeat are all part of a warrior's life. Please try again, great hero! 
+s190 t522941 : Retry from just before this battle? ['Yes', 'No']
+end choice s190 (320,640)
+> yes err=None log=[]
+end battle s190 (320,640)
+> talk 3397 err=None log=[]
+end explore s190 (320,640)
+> talk 3395 err=None log=[]
+end battle_anim s190 (320,640)
+> talk 3398 err=None log=[]
+end battle s190 (320,640)
