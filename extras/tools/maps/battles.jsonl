@@ -10671,3 +10671,57 @@
 {"t": 1798061375, "en": ["Stone Skull"], "who": 1, "act": "attack 2", "log": [], "err": null}
 {"t": 1798061394, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798061395, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798061616, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061616, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798061616, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798061616, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061651, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061651, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061722, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061722, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061736, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061736, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit", "Fox Spirit"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit", "Fox Spirit"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit"], "who": 0, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798061758, "en": ["Fox Spirit"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798061872, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061872, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061873, "en": ["Fox Spirit"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798061873, "en": ["Fox Spirit"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798061879, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061879, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798061898, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798061898, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798061898, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798061898, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798061946, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062003, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062003, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062003, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062006, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062006, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062007, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798062121, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062121, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062751, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062751, "en": ["Honeybee", "Honeybee", "Honeybee"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062762, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062762, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062762, "en": ["Rotten Shroom", "Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798062763, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798062763, "en": ["Rotten Shroom", "Rotten Shroom"], "who": 0, "act": "coop", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1798062772, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062772, "en": ["Fox Spirit", "Sapling Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062772, "en": ["Fox Spirit"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798062772, "en": ["Fox Spirit"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798062772, "en": ["Fox Spirit", "Honeybee"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062783, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062783, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798062811, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798062811, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798062811, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}

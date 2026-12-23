@@ -1364,3 +1364,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s186 3300 -> s187 Hollow Tree Passage Entrance; s187 shows a "carved dragon stone wall door" 3318.
 - s186 3299 now lands in s180 east (1664,1696) directly. s180 dfs: one big map incl. a stone-rimmed pond near (900,1250), honeybee fights (Beehive drop), empty chest 3127.
 - s189 SW mouth (608,1920): `talk 3341` (stump) carried us through hidden hops to (656,1592); `talk 3328` to (896,1872) -> chest 3363 "Obtained Ice Silkworm Gu!". New drop Gu #148 x9. A-Nu L32, Li L41.
+
+## Session 129 (2026-12-23, headless) -- main-agent checklist: dragon door + stumps
+- s189: walked back out of the SE pocket (sw 8 ...). The "gnarled dead tree stumps" are wandering monsters: `talk 3331` walked 41 steps to it and started a fight (Green Fire Toad + Spire Tree Demon); 3330, 3341, 3342 the same (Sapling Fiend / Treant Fiend / Spire Tree Demon packs); "floating blue flame" 3334 = 2 Fox Spirits. After the fight the stump is gone; s180 stumps 3115/3116/3117 came back at nearby spots. New drop Frost Silkworm Gu #142.
+- s189 3326 (from (592,1928) `sw 1`) -> s180 (1760,624).
+- s180: the arrival pocket by exit 3113 is reached from the east band (1392,1432) going ne/se then south; the SE lane field next to it is sealed from it (dfs). 3113 -> s186 (1216,1120).
+- s187 Hollow Tree Passage - Entrance (树洞通道·入口): door 3318 "carved dragon stone wall door" -> "interaction triggered nothing" from every side; items 263/267/264/270 "No effect."; plate 3320 does nothing. Shot shots/s129_dragon_door.png, s129_tree_passage.png. 3317 -> s184 (known).
+- s186 bush 3311 (368,1352): "Picked Serenity Incense!" (bag shows Intoxicating Blossom #126 +1).
+- Lesson: `kill $(pgrep -f <pattern>)` with the pattern in my own command line killed my own shell (exit 144). Use pids you printed.
