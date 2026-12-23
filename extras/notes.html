@@ -1661,6 +1661,15 @@ The A-Nu/egg dialogue was skipped by a <code class="language-plaintext highlight
   <li>A-Nu reached L31.</li>
 </ul>
 
+<h2 id="session-126-2026-12-23-headless-v0616--song-hewen-found-on-to-the-tree-demon-trail-s181">Session 126 (2026-12-23, headless, v0.6.16) – SONG HEWEN FOUND; on to the Tree Demon Trail (s181)</h2>
+<ul>
+  <li>Healed first with Li's field Qi Heal (75 HP / 6 MP) and Vital Restoration (500 HP / 40 MP); new tools/heal.py does it after every fight. No losses this session.</li>
+  <li>The stump gang (Fox Spirit + Crimson Venom + Peony Spirit) won at full HP; it had beaten us twice in S125 only because A-Nu went in hurt.</li>
+  <li>s190 east: chest 3394 Spirit Gu. Far east corridor ends at Song Hewen (3373). Lines (s190): "Huh?! Who are you…" (t42073); Li "Do for me? I'd like to punch somebody, that's what!" (t42084); Li "Did you repay the villagers of Peach Blossom Village with treachery, and bring a gang of demon Taoists here to steal their treasure?" (t42093); Song "It wasn't for the Longevity Gourd! It was for… for Miss A-Tao." (t42102); A-Tao saved him from the miasma and secretly swapped the immortal (forgetting) water "because… she didn't want me to forget her." (t42108); he came back to take A-Tao away, met the Wood Taoist outside the grove, led his gang in, "Who knew they were just using me… I'm too weak to even truss a chicken" (t42114); Li "Fine. Step aside, and let me have a word with this Wood Taoist!" (t42117); re-talk: "Please be very careful of the golden bell in his hand! The Wood Taoist can cast powerful spells with it." (t42132).</li>
+  <li>Exit 3371 -&gt; s181 Peach Blossom Village - Tree Demon Trail (arrive (1456,1832)). Boss (Wood Taoist, golden bell) presumably ahead.</li>
+  <li>Lesson: dfs.py never walks through cells already in seen_N.json, so with an old seen file a fresh run reports done=True at once; move the seen file aside (then merge) to sweep a new area. STEP 1 found the far east corridor that STEP 2 missed.</li>
+</ul>
+
   </div>
 
 </article>
