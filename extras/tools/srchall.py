@@ -28,7 +28,7 @@ def clear(r):
     while r['mode']=='dialog': r=q('next')
     return r
 while time.time()-t0<1200:
-    here=pos(r); todo=[c for c in C if c not in done and c not in EXITS]
+    here=pos(r); C.add(here); todo=[c for c in C if c not in done and c not in EXITS]
     if not todo: break
     tgt=min(todo,key=lambda c:abs(c[0]-here[0])+2*abs(c[1]-here[1]))
     p=bfs(here,tgt)
