@@ -174,3 +174,6 @@ s44 finds (s76 Guiyin Altar Main Hall chests, hand-noted, kb.py not re-run): #17
 | 259 | Leopard-Fang Bangle | 2 | equip accessory | none | DEF+9. s207 4400 | ? | s137 bought |
 | 266 | Fire Spirit Pearl | 1 | equip accessory | all | Fire Res+50%, combo Purgatory Flame. Qilin drop | ? | s137 |
 | 276 | Flame Qilin Horn | 1 | key | - | rare medicinal ingredient, for Ling'er | ? | s137 from Elder Qilin |
+| 232 | Phoenix Cloak | 1 | equip s1 | none | DEF+52. s209 Pawnshop & Armory 15000 | ? | s138 bought, on A-Nu (replaced Tiger-Stripe Cloak DEF+40) |
+| 245 | Dragonscale Boots | 1 | equip s4 by [0] | none | DEF+25 AGI+12. s209 10000. A-Nu can't wear boots (any) | ? | s138 on Li (Tigerskin DEF21 AGI16 back in bag) |
+| - | s209 shop list | - | - | - | Sky-Piercing Helm 19800, Spiked Bronze Armor 14800, Lotus Boots 6000, Dragonscale Boots 10000, Phoenix Cloak 15000, Qiankun Mirror 4900, Thunderfire Orb 1500, Immortal-Binding Rope 900 | ? | s138 |
