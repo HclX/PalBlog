@@ -99,9 +99,13 @@
 "Hemostatic Herb",
 1
 ],
+"102": [
+"Immortal Peach",
+2
+],
 "104": [
 "Mouseberry",
-10
+14
 ],
 "105": [
 "Spirit-Restoring Pill",
@@ -123,6 +127,10 @@
 "Mystic Gourd Pill",
 1
 ],
+"112": [
+"Trial Fruit",
+3
+],
 "113": [
 "Nuwa Stone",
 2
@@ -137,11 +145,15 @@
 ],
 "120": [
 "Spider Egg",
-7
+5
 ],
 "125": [
 "Heartbreak Grass",
 3
+],
+"126": [
+"Intoxicating Blossom",
+1
 ],
 "127": [
 "Soul-Forgetting Flower",
@@ -167,14 +179,6 @@
 "Sleeping Incense",
 2
 ],
-"136": [
-"Nine-Yin Powder",
-1
-],
-"137": [
-"Shadowless Venom",
-1
-],
 "142": [
 "Frost Silkworm Gu",
 1
@@ -193,11 +197,11 @@
 ],
 "148": [
 "Gu",
-10
+21
 ],
 "150": [
 "Golden Silkworm King",
-3
+2
 ],
 "151": [
 "Guide Bee",
