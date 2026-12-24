@@ -3653,6 +3653,12 @@
 672,
 1680
 ]
+},
+"240": {
+"4469": [
+256,
+848
+]
 }
 },
 "names": {
@@ -3805,7 +3811,8 @@
 "237": "10 Years Ago - Palace Throne Room",
 "228": "10 Years Ago - Palace Inner Hall",
 "239": "10 Years Ago - Palace East Room 1",
-"238": "10 Years Ago - Palace West Wing"
+"238": "10 Years Ago - Palace West Wing",
+"240": "10 Years Ago - Palace East Room 2"
 },
 "notes": {
 "41": [
