@@ -1,0 +1,163 @@
+explore s189:Hollow Tree Maze (1024,1808) -> sw 8 -> explore s189:Hollow Tree Maze (896,1872)
+== explore s189:Hollow Tree Maze (896,1872) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 9, 'nw': 0, 'se': 1, 'sw': 1}
+ev: 3363o:closed wooden chest@ne20
+explore s189:Hollow Tree Maze (896,1872) -> nw 1 -> explore s189:Hollow Tree Maze (896,1872)
+[nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+== explore s189:Hollow Tree Maze (896,1872) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 9, 'nw': 0, 'se': 1, 'sw': 1}
+ev: 3363o:closed wooden chest@ne20
+explore s189:Hollow Tree Maze (896,1872) -> sw 1 -> explore s189:Hollow Tree Maze (880,1880)
+== explore s189:Hollow Tree Maze (880,1880) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 9, 'nw': 6, 'se': 1, 'sw': 0}
+ev: 3363o:closed wooden chest@ne22
+explore s189:Hollow Tree Maze (880,1880) -> nw 2 -> explore s189:Hollow Tree Maze (848,1864)
+== explore s189:Hollow Tree Maze (848,1864) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 4, 'se': 3, 'sw': 0}
+explore s189:Hollow Tree Maze (848,1864) -> w 1 -> explore s189:Hollow Tree Maze (848,1864)
+[w 1] !parse_error: unknown command 'w' (type 'help')
+== explore s189:Hollow Tree Maze (848,1864) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 4, 'se': 3, 'sw': 0}
+explore s189:Hollow Tree Maze (848,1864) -> n 1 -> explore s189:Hollow Tree Maze (848,1864)
+== explore s189:Hollow Tree Maze (848,1864) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 4, 'se': 3, 'sw': 0}
+explore s189:Hollow Tree Maze (848,1864) -> nw 4 -> explore s189:Hollow Tree Maze (784,1832)
+== explore s189:Hollow Tree Maze (784,1832) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 7, 'nw': 0, 'se': 7, 'sw': 0}
+explore s189:Hollow Tree Maze (784,1832) -> nw 4 -> explore s189:Hollow Tree Maze (784,1832)
+[nw 4] !blocked: movement blocked (0 steps moved) | [walk] nw 0/4 步
+== explore s189:Hollow Tree Maze (784,1832) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 7, 'nw': 0, 'se': 7, 'sw': 0}
+explore s189:Hollow Tree Maze (784,1832) -> ne 4 -> explore s189:Hollow Tree Maze (848,1800)
+== explore s189:Hollow Tree Maze (848,1800) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 3, 'nw': 0, 'se': 3, 'sw': 4}
+explore s189:Hollow Tree Maze (848,1800) -> ne 3 -> explore s189:Hollow Tree Maze (896,1776)
+== explore s189:Hollow Tree Maze (896,1776) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 10, 'se': 3, 'sw': 7}
+ev: 3363o:closed wooden chest@se12
+explore s189:Hollow Tree Maze (896,1776) -> nw 4 -> explore s189:Hollow Tree Maze (832,1744)
+== explore s189:Hollow Tree Maze (832,1744) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 10, 'se': 7, 'sw': 1}
+explore s189:Hollow Tree Maze (832,1744) -> ne 4 -> explore s189:Hollow Tree Maze (832,1744)
+[ne 4] !blocked: movement blocked (0 steps moved) | [walk] ne 0/4 步
+== explore s189:Hollow Tree Maze (832,1744) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 10, 'se': 7, 'sw': 1}
+explore s189:Hollow Tree Maze (832,1744) -> nw 4 -> explore s189:Hollow Tree Maze (768,1712)
+== explore s189:Hollow Tree Maze (768,1712) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 8, 'se': 9, 'sw': 2}
+ev: 3330o:gnarled dead tree stum@nw14; 3331o:gnarled dead tree stum@ne20
+explore s189:Hollow Tree Maze (768,1712) -> talk 3331 -> battle s189:Hollow Tree Maze (688,1672)
+  [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+  [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+[talk 3331] *battle started | BATTLE enemies=['Sapling FiendNone', 'Treant FiendNone', 'Spire Tree DemonNone']
+== battle s189:Hollow Tree Maze (688,1672) $160917 A-NuL32:540/540,450/456 Li XiaoyaoL41:999/999,758/804 walk={'ne': 0, 'nw': 3, 'se': 9, 'sw': 2}
+battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 109, "hp": null, "max_hp": null, "name": "Sapling Fiend", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 108, "hp": null, "max_hp": null, "name": "Treant Fiend", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 110, "hp": null, "max_hp": null, "name": "Spire Tree Demon", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 540, "idx": 0, "ko": false, "max_hp": 540, "max_mp": 456, "mp": 450, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 999, "idx": 1, "ko": false, "max_hp": 999, "max_mp": 804, "mp": 758, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+ev: 3330o:gnarled dead tree stum@nw2
+explore s189:Hollow Tree Maze (688,1672) -> talk 3331 -> explore s189:Hollow Tree Maze (688,1672)
+== explore s189:Hollow Tree Maze (688,1672) $161067 A-NuL32:454/540,453/456 Li XiaoyaoL41:901/999,763/804 walk={'ne': 0, 'nw': 3, 'se': 9, 'sw': 2}
+(896,1616) talk 3331 -> battle (stump = tree demon encounter)
+sw 5 -> explore (816, 1656) None  ['[walk] sw 5/5 步']
+  ev: []
+sw 5 -> explore (816, 1656) blocked movement blocked (0 steps moved) ['[walk] sw 0/5 步']
+  ev: []
+se 3 -> explore (864, 1680) None  ['[walk] se 3/3 步']
+  ev: []
+sw 5 -> explore (864, 1680) blocked movement blocked (0 steps moved) ['[walk] sw 0/5 步']
+  ev: []
+se 3 -> explore (912, 1704) None  ['[walk] se 3/3 步']
+  ev: [(3363, 'closed wooden chest', 1056, 1792, 20)]
+sw 5 -> explore (912, 1704) blocked movement blocked (0 steps moved) ['[walk] sw 0/5 步']
+  ev: [(3363, 'closed wooden chest', 1056, 1792, 20)]
+se 2 -> explore (944, 1720) None  ['[walk] se 2/2 步']
+  ev: [(3363, 'closed wooden chest', 1056, 1792, 16)]
+sw 4 -> explore (944, 1720) blocked movement blocked (0 steps moved) ['[walk] sw 0/4 步']
+  ev: [(3363, 'closed wooden chest', 1056, 1792, 16)]
+sw 4 -> explore (944, 1720) blocked movement blocked (0 steps moved) ['[walk] sw 0/4 步']
+  ev: [(3363, 'closed wooden chest', 1056, 1792, 16)]
+nw 4 -> explore (880, 1688) None  ['[walk] nw 4/4 步']
+  ev: [(3363, 'closed wooden chest', 1056, 1792, 24)]
+nw 4 -> explore (816, 1656) None  ['[walk] nw 4/4 步']
+nw 5 -> explore (816, 1656) blocked movement blocked (0 steps moved) ['[walk] nw 0/5 步']
+goalwalk -> (480,1728) battle at stump 3341 (448,1728)
+goalwalk -> (368,1608) battle at stump 3342 (384,1600)
+goalwalk -> (528,1608) battle at blue flame 3334 (552,1612) Fox Spirit x2
+explore s189:Hollow Tree Maze (592,1896) -> sw 2 -> explore s189:Hollow Tree Maze (560,1912)
+== explore s189:Hollow Tree Maze (560,1912) $162085 A-NuL32:483/541,435/456 Li XiaoyaoL41:799/1000,798/804 walk={'ne': 2, 'nw': 9, 'se': 3, 'sw': 0}
+ev: 3326e:@se4
+explore s189:Hollow Tree Maze (560,1912) -> sw 2 -> explore s189:Hollow Tree Maze (560,1912)
+[sw 2] !blocked: movement blocked (0 steps moved) | [walk] sw 0/2 步
+== explore s189:Hollow Tree Maze (560,1912) $162085 A-NuL32:483/541,435/456 Li XiaoyaoL41:799/1000,798/804 walk={'ne': 2, 'nw': 9, 'se': 3, 'sw': 0}
+ev: 3326e:@se4
+explore s189:Hollow Tree Maze (560,1912) -> se 2 -> explore s189:Hollow Tree Maze (592,1928)
+== explore s189:Hollow Tree Maze (592,1928) $162085 A-NuL32:483/541,435/456 Li XiaoyaoL41:799/1000,798/804 walk={'ne': 2, 'nw': 10, 'se': 1, 'sw': 10}
+ev: 3326e:@sw4
+explore s189:Hollow Tree Maze (592,1928) -> sw 1 -> explore s180:Peach Blossom Woods - Misty Trail (1760,624)
+  [graph] Hollow Tree Maze 189:3326 -> s180 Peach Blossom Woods - Misty Trail (1760,624)
+[sw 1] *#180 桃源林·迷雾小径
+== explore s180:Peach Blossom Woods - Misty Trail (1760,624) $162085 A-NuL32:483/541,435/456 Li XiaoyaoL41:799/1000,798/804 walk={'ne': 5, 'nw': 2, 'se': 1, 'sw': 8}
+ev: 3124e:@ne8
+goalwalk s180 ->   [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+[look] BATTLE enemies=['Fox SpiritNone', 'Sapling FiendNone']
+== battle s180:Peach Blossom Woods - Misty Trail (944,1224) $162085 A-NuL32:483/541,435/456 Li XiaoyaoL41:799/1000,798/804 walk={'ne': 0, 'nw': 10, 'se': 9, 'sw': 0}
+battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 72, "hp": null, "max_hp": null, "name": "Fox Spirit", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 109, "hp": null, "max_hp": null, "name": "Sapling Fiend", "poisons": [], "slot": 1, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 483, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 435, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 799, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 798, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+goalwalk s180 ->   [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+[look] BATTLE enemies=['Sapling FiendNone', 'Treant FiendNone', 'Spire Tree DemonNone']
+== battle s180:Peach Blossom Woods - Misty Trail (1424,1448) $162473 A-NuL32:445/541,445/456 Li XiaoyaoL41:809/1000,801/804 walk={'ne': 2, 'nw': 4, 'se': 9, 'sw': 8}
+battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 109, "hp": null, "max_hp": null, "name": "Sapling Fiend", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 108, "hp": null, "max_hp": null, "name": "Treant Fiend", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 110, "hp": null, "max_hp": null, "name": "Spire Tree Demon", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 445, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 445, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 809, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 801, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+goalwalk s180 ->   [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+[look] BATTLE enemies=['Treant FiendNone']
+== battle s180:Peach Blossom Woods - Misty Trail (992,1456) $162623 A-NuL32:395/541,450/456 Li XiaoyaoL41:810/1000,802/804 walk={'ne': 9, 'nw': 2, 'se': 0, 'sw': 0}
+battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 108, "hp": null, "max_hp": null, "name": "Treant Fiend", "poisons": [], "slot": 0, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 395, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 450, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 810, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 802, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+goalwalk s180 -> battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 468, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 425, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 876, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 803, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+goalwalk s180 -> battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 468, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 425, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 876, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 803, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+goalwalk s180 -> battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 468, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 425, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 876, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 803, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+goalwalk s180 -> battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 6, "hp": null, "max_hp": null, "name": "Honeybee", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 468, "idx": 0, "ko": false, "max_hp": 541, "max_mp": 456, "mp": 425, "name": "A-Nu", "party_idx": 0, "poisons": [], "role_id": 4, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 876, "idx": 1, "ko": false, "max_hp": 1000, "max_mp": 804, "mp": 803, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+seenwalk s180 -> (1824,944) dead end SE of NE region
+s180 (1408,1088) -> se along cliff -> (1616,1144) new ground east
+goalwalk(box east) -> == explore s180:Peach Blossom Woods - Misty Trail (1088,1472) $163017 A-NuL32:415/541,454/456 Li XiaoyaoL41:884/1000,803/804 walk={'ne': 0, 'nw': 2, 'se': 6, 'sw': 10}
+goalwalk(box east) -> == explore s180:Peach Blossom Woods - Misty Trail (1088,1472) $163017 A-NuL32:415/541,454/456 Li XiaoyaoL41:884/1000,803/804 walk={'ne': 0, 'nw': 2, 'se': 6, 'sw': 10}
+goalwalk(box) reached s180 east (1392,1784); se 6 -> (1472,1824)
+goalwalk from (896,1232) -> (1392,1432) arrival band (stump 3115 fight)
+(1360,1432) zig ne,se -> (1504,1456); sw/se zig -> (1520,1592) band going south
+goalwalk box -> (1648,1672) arrival pocket
+explore s180:Peach Blossom Woods - Misty Trail (1648,1672) -> se 1 -> explore s180:Peach Blossom Woods - Misty Trail (1664,1680)
+== explore s180:Peach Blossom Woods - Misty Trail (1664,1680) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 10, 'se': 0, 'sw': 3}
+ev: 3113e:@se10
+explore s180:Peach Blossom Woods - Misty Trail (1664,1680) -> se 2 -> explore s180:Peach Blossom Woods - Misty Trail (1664,1680)
+[se 2] !blocked: movement blocked (0 steps moved) | [walk] se 0/2 步
+== explore s180:Peach Blossom Woods - Misty Trail (1664,1680) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 10, 'se': 0, 'sw': 3}
+ev: 3113e:@se10
+explore s180:Peach Blossom Woods - Misty Trail (1664,1680) -> sw 1 -> explore s180:Peach Blossom Woods - Misty Trail (1648,1688)
+== explore s180:Peach Blossom Woods - Misty Trail (1648,1688) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 10, 'se': 4, 'sw': 2}
+ev: 3113e:@se10
+explore s180:Peach Blossom Woods - Misty Trail (1648,1688) -> se 2 -> explore s180:Peach Blossom Woods - Misty Trail (1680,1704)
+== explore s180:Peach Blossom Woods - Misty Trail (1680,1704) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 10, 'se': 2, 'sw': 4}
+ev: 3113e:@se6
+explore s180:Peach Blossom Woods - Misty Trail (1680,1704) -> se 2 -> explore s186:Miao Forest - Crossroads (1216,1120)
+  [graph] Peach Blossom Woods - Misty Trail 180:3113 -> s186 Miao Forest - Crossroads (1216,1120)
+[se 2] *#186 苗疆森林·岔路口
+== explore s186:Miao Forest - Crossroads (1216,1120) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 5, 'se': 9, 'sw': 1}
+ev: 3299e:@nw8
+explore s186:Miao Forest - Crossroads (1216,1120) -> se 1 -> explore s186:Miao Forest - Crossroads (1232,1128)
+== explore s186:Miao Forest - Crossroads (1232,1128) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 6, 'se': 9, 'sw': 4}
+ev: 3299e:@nw10
+explore s186:Miao Forest - Crossroads (1232,1128) -> ne 1 -> explore s186:Miao Forest - Crossroads (1248,1120)
+== explore s186:Miao Forest - Crossroads (1248,1120) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 8, 'se': 2, 'sw': 5}
+ev: 3299e:@nw10
+explore s186:Miao Forest - Crossroads (1248,1120) -> se 1 -> explore s186:Miao Forest - Crossroads (1264,1128)
+== explore s186:Miao Forest - Crossroads (1264,1128) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 9, 'se': 1, 'sw': 5}
+ev: 3299e:@nw12
+explore s186:Miao Forest - Crossroads (240,1400) -> nw 1 -> explore s187:Hollow Tree Passage - Entrance (1504,976)
+[nw 1] *#187 树洞通道·入口
+== explore s187:Hollow Tree Passage - Entrance (1504,976) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 8, 'se': 4, 'sw': 0}
+ev: 3316e:@se6; 3318o:carved dragon stone wa@nw12
+explore s187:Hollow Tree Passage - Entrance (1504,976) -> nw 1 -> explore s187:Hollow Tree Passage - Entrance (1488,968)
+== explore s187:Hollow Tree Passage - Entrance (1488,968) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 7, 'se': 5, 'sw': 0}
+ev: 3316e:@se8; 3318o:carved dragon stone wa@nw10
+s187 3318 dragon door: talk = 'interaction triggered nothing'; search nothing; use 263/267/264/270 'No effect.'; 274/151 cannot use. Plate 3320 (1312,992): standing/talk nothing.
+explore s187:Hollow Tree Passage - Entrance (400,1224) -> sw 4 -> explore s184:Hollow Tree Passage - To Sacred Wood (288,1408)
+[sw 4] *#184 树洞通道·通往神木林
+== explore s184:Hollow Tree Passage - To Sacred Wood (288,1408) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 8, 'se': 3, 'sw': 1}
+ev: 3164e:@ne4
+explore s184:Hollow Tree Passage - To Sacred Wood (288,1408) -> sw 4 -> explore s184:Hollow Tree Passage - To Sacred Wood (272,1416)
+== explore s184:Hollow Tree Passage - To Sacred Wood (272,1416) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 1, 'nw': 7, 'se': 3, 'sw': 0}
+ev: 3164e:@ne6
+explore s184:Hollow Tree Passage - To Sacred Wood (272,1416) -> ne 4 -> explore s184:Hollow Tree Passage - To Sacred Wood (288,1408)
+== explore s184:Hollow Tree Passage - To Sacred Wood (288,1408) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 8, 'se': 3, 'sw': 1}
+ev: 3164e:@ne4
+explore s184:Hollow Tree Passage - To Sacred Wood (288,1408) -> ne 4 -> explore s184:Hollow Tree Passage - To Sacred Wood (288,1408)
+[ne 4] !blocked: movement blocked (0 steps moved) | [walk] ne 0/4 步
+== explore s184:Hollow Tree Passage - To Sacred Wood (288,1408) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 8, 'se': 3, 'sw': 1}
+ev: 3164e:@ne4
+s187 door: talk/search from all 4 sides nothing; not pushable; HD shot shots s129_dragon_door.png (it looks like a plank on the floor)
+explore s187:Hollow Tree Passage - Entrance (1344,976) -> se 3 -> explore s187:Hollow Tree Passage - Entrance (1344,976)
+[se 3] !blocked: movement blocked (0 steps moved) | [walk] se 0/3 步
+== explore s187:Hollow Tree Passage - Entrance (1344,976) $163803 A-NuL32:541/541,436/456 Li XiaoyaoL41:1000/1000,782/804 walk={'ne': 0, 'nw': 2, 'se': 0, 'sw': 10}
+ev: 3318o:carved dragon stone wa@ne4; 3320o:diamond stone floor pl@sw4
