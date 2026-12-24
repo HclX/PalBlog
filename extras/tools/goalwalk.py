@@ -12,8 +12,9 @@ t0=time.time(); seen=set(); stack=[]
 BOX=[int(v) for v in _o.environ["BOX"].split(",")] if _o.environ.get("BOX") else None  # x0,y0,x1,y1
 CAP=float(_o.environ.get("CAP","105"))
 AV=[tuple(int(v) for v in c.split(",")) for c in _o.environ.get("AVOID","").split(";") if c]  # s42: exit spots to keep away from
+AVR=int(_o.environ.get("AVR","1"))  # s137: avoid radius in cells; Dali door triggers are wider than 1 cell (walked into s207 houses 4 times)
 def inbox(n):
-    if any(abs(n[0]-a[0])<=16 and abs(n[1]-a[1])<=8 for a in AV): return False
+    if any(abs(n[0]-a[0])<=16*AVR and abs(n[1]-a[1])<=8*AVR for a in AV): return False
     return not BOX or (BOX[0]<=n[0]<=BOX[2] and BOX[1]<=n[1]<=BOX[3])
 def pos():
     r=q("look"); return r,(r["party"][0]["x"],r["party"][0]["y"])
