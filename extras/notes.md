@@ -1380,3 +1380,13 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s202 gate again (s202 t560723-560733): Miao girls in red headscarves + a young man, all "The chief has ordered that no strangers may pass into the city."
 - s174 (t566012): A-Nu: "Granny, A-Nu will come see you again another day!" Granny: "Hoho, off you go!" Yueru's cold body, Ling'er still unconscious.
 - Blog angle: a whole session of walking back and forth through a maze to check doors that stayed shut. The AI keeps a log of every closed door.
+
+## Session 131 (2026-12-23, headless) -- talk-to-everything pass; new exit under the Dali gate
+- s174 t566144 Ling'er "[Zhao Ling'er is still unconscious]"; 3024 "[Lin Yueru's cold body]"; Granny t566267 A-Nu "Granny, A-Nu will come see you again another day!" / "Hoho, off you go!". House east bedroom: no events, search nothing.
+- s176 pickups: "Gathered Mystic Lingzhi!" x3 (t568602, t568607, t568644), "[Picked a Purple Poppy]" t568692, "[Picked a Ghost Wither Vine]" t569968. Fish unreachable, banana tree 3086 no_target.
+- s186 t571776 "Obtained Nine-Node Sweetflag!", t572865 "Gathered Mystic Lingzhi!"; south pocket across the log bridge: t587285 "Picked Soul-Forget Flower!".
+- s187 door 3318 / plate 3320: no_target, items "No effect.". s179 stele 3109 "reading Lingshan": unreachable.
+- s202: plank stairs at ~(560,700) lead down (from (576,704) `se`) to a lower ledge with more dead Black Miao soldiers ("[The body of a Black Miao soldier]") and exit 3596 (1376,864) -> NEW scene s214 "Outside Dali - Mountain Path" (shot shots/s131_s214_arrival.png).
+- s214 t652844 White Miao Soldier: "Please stop right there, friend! We're rounding up the Five Venom Beasts. For your own safety, don't come any closer." Li t652847: "Oh... sorry. I'll take another path." Soldier t652850: "This valley is closed for now. No unauthorized persons allowed until our mission is complete." Then all soldiers/scorpions t652910: "Please don't linger here and get in the way of our mission." (shot shots/s131_214_blocked.png)
+- Gate soldiers t659808..t659828 still "The chief has ordered that no strangers may pass into the city."
+- Lesson: sweeping with viewport-covering waypoints + talk to every event found 8 never-picked items and a never-seen exit in a scene "already explored" (the stair top looked blocked; only one cell steps down).
