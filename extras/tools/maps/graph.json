@@ -3102,6 +3102,10 @@
 "3595": [
 1568,
 384
+],
+"3596": [
+1376,
+864
 ]
 },
 "185": {
@@ -3210,6 +3214,12 @@
 "3137": [
 1472,
 1696
+]
+},
+"214": {
+"3876": [
+704,
+160
 ]
 }
 },
@@ -3346,7 +3356,8 @@
 "190": "Peach Blossom Village - Song Hewen's Home",
 "191": "Peach Blossom Village - Homes",
 "181": "Peach Blossom Village - Tree Demon Trail",
-"182": "Outside Peach Blossom Village - Bamboo Grove"
+"182": "Outside Peach Blossom Village - Bamboo Grove",
+"214": "Outside Dali - Mountain Path"
 },
 "notes": {
 "41": [
