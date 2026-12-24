@@ -51,16 +51,8 @@
 "Sweet Rice Cake",
 1
 ],
-"77": [
-"Sea Salt",
-1
-],
 "80": [
 "Candied Skewer",
-1
-],
-"84": [
-"Garlic",
 1
 ],
 "86": [
@@ -69,11 +61,11 @@
 ],
 "87": [
 "Realgar",
-11
+10
 ],
 "88": [
 "Realgar Wine",
-3
+2
 ],
 "89": [
 "Nine-Node Calamus",
@@ -85,7 +77,7 @@
 ],
 "91": [
 "Ten-Mile Incense",
-2
+1
 ],
 "92": [
 "Fresh Fruit",
@@ -121,10 +113,14 @@
 ],
 "107": [
 "Mystic Lingzhi",
-5
+6
 ],
 "109": [
 "Heavenly Jade Dew",
+1
+],
+"111": [
+"Mystic Gourd Pill",
 1
 ],
 "113": [
@@ -137,31 +133,23 @@
 ],
 "116": [
 "Putrid Flesh",
-20
+19
 ],
 "120": [
 "Spider Egg",
-9
-],
-"126": [
-"Intoxicating Blossom",
-1
+7
 ],
 "127": [
 "Soul-Forgetting Flower",
-3
+2
 ],
 "128": [
 "Purple Poppy",
-2
+1
 ],
 "129": [
 "Ghost Wither Vine",
-3
-],
-"130": [
-"Pit Viper Venom",
-1
+2
 ],
 "131": [
 "Royal Jelly",
@@ -174,18 +162,6 @@
 "135": [
 "Sleeping Incense",
 2
-],
-"136": [
-"Nine-Yin Powder",
-1
-],
-"140": [
-"Illusion Gu",
-1
-],
-"141": [
-"Stealth Gu",
-1
 ],
 "142": [
 "Frost Silkworm Gu",
@@ -205,10 +181,14 @@
 ],
 "148": [
 "Gu",
-9
+10
 ],
 "150": [
 "Golden Silkworm King",
+1
+],
+"151": [
+"Guide Bee",
 1
 ],
 "152": [
@@ -222,10 +202,6 @@
 "154": [
 "Sleeve Dagger",
 3
-],
-"159": [
-"Soul-Binding Silk",
-1
 ],
 "160": [
 "Immortal-Binding Rope",
@@ -373,7 +349,7 @@
 ],
 "255": [
 "Silver Needle",
-5
+4
 ],
 "256": [
 "Bronze Mirror",
@@ -393,6 +369,10 @@
 ],
 "264": [
 "Thunder Spirit Pearl",
+1
+],
+"268": [
+"Gu-Brewing Vessel",
 1
 ],
 "269": [
