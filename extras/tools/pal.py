@@ -278,6 +278,12 @@ def choose(b, party=None):
     tough = any((e.get("max_hp") or 0) >= 250 for e in ens) or len(ens) >= 4 or isboss
     if SCAN[0] and not isboss: return scan_choose(h, heroes, low, hurt, pois, tgt)
     if h.get("role_id") == 4 and COOP[0] and not low and sum(1 for x in alive) >= 2 and h["hp"] >= h["max_hp"] * 0.35 and (tough or len(ens) >= 2): return "coop"  # s120: Earth pearl on A-Nu + Wind pearl on Li: Mountain God coop = 1150 to ALL enemies, no MP (costs ~66 HP each)
+    if h.get("role_id") == 3:  # s141: Empress Wu (role 3): heal 299 (500 HP), revive 302, cure 308, AoE gods 320/315/325/389/336 (~65 MP), Dream Snake 295 (99 MP, party buff)
+        if low and h["mp"] >= 40: return f"magic 299 {low[0]['idx']}"
+        if pois and h["mp"] >= 10: return f"magic 308 {pois[0]['idx']}"
+        if (isboss or tough or len(ens) >= 2) and h["mp"] >= 68 + 80: return "magic 320"
+        if h["mp"] >= 68 + 200: return "magic 320"
+        return f"attack {tgt}"
     if h.get("role_id") == 4:  # s120: A-Nu (role 4): heal 299 (500 HP), cure 308, Wasp Swarm 353 AoE, Inferno 329 / Skybolt 318 single
         if low and h["mp"] >= 40: return f"magic 299 {low[0]['idx']}"
         if pois and h["mp"] >= 10: return f"magic 308 {pois[0]['idx']}"
