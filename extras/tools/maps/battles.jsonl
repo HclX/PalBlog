@@ -11094,3 +11094,198 @@
 {"t": 1798080631, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798080631, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798080631, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080814, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080814, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080815, "en": ["Black-Robe Cultist", "Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798080817, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080817, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080817, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080819, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080819, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080820, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080825, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080825, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080825, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080826, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080826, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080828, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080828, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080829, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080832, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080832, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080832, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080833, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080833, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080833, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080834, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080835, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080836, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080836, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080874, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080875, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080875, "en": ["Black-Robe Cultist", "Black-Robe Cultist"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080880, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080880, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080880, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798080881, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798080881, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": "active hero has not learned magic #349"}
+{"t": 1798080885, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080885, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080885, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080887, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080887, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080888, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798080889, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080890, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080890, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798080890, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798080891, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081190, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081190, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081190, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081192, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081193, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081193, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081193, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081194, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081197, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081197, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081198, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081240, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081240, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081240, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081281, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081281, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081281, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081282, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081282, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081282, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081283, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081285, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081285, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081285, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081285, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081286, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081309, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081310, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081310, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081316, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081316, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081316, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081319, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081319, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081319, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081320, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081320, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081323, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081323, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081324, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081435, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081435, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081436, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081482, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081482, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081483, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081486, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081486, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081487, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081513, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081513, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081513, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081524, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081525, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081525, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081546, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081546, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081546, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081616, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081617, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081617, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081641, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081641, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081641, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081662, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081662, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081662, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081741, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081741, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081742, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081748, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081748, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081748, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081755, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081756, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081756, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081759, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081759, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081760, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081760, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081760, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081761, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081761, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081762, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081762, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081764, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081764, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081764, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081765, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081765, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081766, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081766, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081766, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081767, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081769, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081769, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081769, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081770, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081770, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081771, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081771, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081771, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081791, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081791, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081791, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081866, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081866, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081866, "en": ["Spire Tree Demon", "Sapling Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081897, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081898, "en": ["Treant Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081898, "en": ["Treant Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798081899, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081899, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081899, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081900, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798081901, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081901, "en": ["Sapling Fiend"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798081901, "en": ["Sapling Fiend"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798082741, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082741, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082741, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798082742, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082742, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798082743, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082743, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082743, "en": ["Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082745, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082745, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082746, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798082746, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082746, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798082747, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082747, "en": ["Spire Tree Demon", "Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082748, "en": ["Spire Tree Demon", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082748, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082749, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082749, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082751, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082751, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082751, "en": ["Sapling Fiend", "Treant Fiend", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082752, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082752, "en": ["Black-Robe Cultist"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798082753, "en": ["Black-Robe Cultist"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798082754, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082755, "en": ["Green Fire Toad", "Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082755, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082756, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082757, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798082757, "en": ["Spire Tree Demon"], "who": 0, "act": "coop", "log": [], "err": null}
