@@ -73,7 +73,7 @@
 ],
 "90": [
 "Repel Incense",
-6
+5
 ],
 "91": [
 "Ten-Mile Incense",
@@ -257,14 +257,22 @@
 ],
 "179": [
 "Miao Saber",
-1
+2
 ],
 "180": [
 "Phoenix Cry Saber",
 1
 ],
+"185": [
+"Ghost-Fang Saber",
+1
+],
 "186": [
 "Seven-Star Sword",
+1
+],
+"193": [
+"Skull Staff",
 1
 ],
 "197": [
@@ -287,6 +295,10 @@
 "Taoist Hat",
 1
 ],
+"205": [
+"Sky-Silk Ribbon",
+1
+],
 "209": [
 "Rattan Armor",
 1
@@ -305,6 +317,10 @@
 ],
 "215": [
 "Iron Scale Armor",
+1
+],
+"220": [
+"Sky-Silk Armor",
 1
 ],
 "225": [
@@ -337,6 +353,10 @@
 ],
 "239": [
 "Iron-Soled Boots",
+2
+],
+"244": [
+"Tigerskin Boots",
 2
 ],
 "248": [
@@ -379,12 +399,20 @@
 "Qiankun Mirror",
 1
 ],
+"259": [
+"Leopard-Fang Bangle",
+2
+],
 "261": [
 "Vajra Pearl",
 1
 ],
 "264": [
 "Thunder Spirit Pearl",
+1
+],
+"266": [
+"Fire Spirit Pearl",
 1
 ],
 "268": [
@@ -401,6 +429,10 @@
 ],
 "274": [
 "Jade Buddha Pearl",
+1
+],
+"276": [
+"Flame Qilin Horn",
 1
 ]
 }

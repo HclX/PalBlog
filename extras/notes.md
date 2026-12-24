@@ -1432,3 +1432,17 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s207 Gu shop (Shopkeeper 3719): Golden Silkworm King 9000 = +1 level. Bought 12 (+2 owned): A-Nu L36->44, Li L43->49. Buy mistakes from not reading the socket greeting line: 12 Demon-Eating Bugs, 5 Repel Incense.
 - Side NPCs: s206 Xiaoyu "*Sniff*... I don't want Mimi to die..." / mother "There's no food left at home, so this kitten... we have to..." (t89891-89906, black cat 3700); hide-and-seek kids 3687/3688; s207 "let Daddy help you put your pants on" (t93220); kid 3699 "The chief called my daddy away... some kind of important meeting." (t69871).
 - s212 Fire Qilin Cave - Outer Cavern: lava/sand cave; enemies Root Fiend, Fire-Eating Toad, Horned Imp, Thunder Dragon, Fire Flood Dragon. LOSS: dfs.py fought on without healing, lost to Fire Flood Dragon (A-Nu 175, Li 254 at the end; t~147428 "Victory and defeat are all part of a warrior's life. Please try again, great hero!"). Boss/duel note: it's a random encounter; the 3 earlier Fire Flood Dragon fights were wins from ~full HP. Fix: heal after every fight (s136/gw.sh).
+
+## Session 137 (2026-12-24, headless) -- Fire Qilin Cave Depths, the Qilin, the horn
+- s212 dark hollow 3797 drops into s200 "Fire Qilin Cave - Depths". Huge lava-brick maze; sand is NOT walkable here, only the dark brick lanes. Random fights almost every few steps (Fire Flood Dragon, bats, slimes) -- healed after every fight, no losses. Levels A-Nu 44->48, Li 49->53.
+- Qilin 3543 sleeps on a lava floor in the SE (1584,1448), reached from the south lane.
+- s200 t505425 Li Xiaoyao: "So this is the Fire Qilin? It doesn't look all that scary..." / t505428 A-Nu: "Hehe... I'm gonna pluck one of its whiskers." / t505431 Qilin: "ROAR! What a racket!"
+- Boss: won first try (A-Nu Mountain God coop x4, Li Sword God x2, heals). Qilin ~260 dmg/hero/turn.
+- s200 t506254 [Obtained Fire Spirit Pearl]. t506313 Elder Qilin: "No wonder my throat's been bothering me these past ten years—I had some strange pearl stuck in there."
+- t506331 Elder Qilin: "You want my horn for a pregnancy remedy?! ... she might end up laying an egg instead of having a baby!"  t506334 Li: "An egg...? Um..."
+- t506352 Li: "Her name is Zhao Ling'er. She's sixteen." t506355 Elder Qilin: "Ling? Mm... no doubt about it, then!" t506408 [Obtained Flame Qilin Horn]
+- t506414 Elder Qilin: "It'll grow back in a few years... The last time was thirty-seven years ago, when your wife's grandmother gave birth to your mother-in-law."
+- t506423 A-Nu: "Then... how do people have babies, anyway?" t506426 Elder Qilin: "Well... go home and ask your mother!"
+- t506471 Elder Qilin: "Before you leave Dali, be sure to visit the Nuwa Temple." (next goal)
+- Dali: bought new gear at the s207 weapon shop (Innkeeper 3715 in the house behind the farmyard). s208 flavor: A-Man and the Han Youth swear by a river that "already dried up" (s208 t606999) -- the drought again.
+- Lesson: in Dali the east plaza pocket is closed; goalwalk walked into the same house doors 4x (added AVR radius). dfs counts old seen cells as walls -- a "done" after reuse means nothing.

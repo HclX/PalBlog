@@ -166,3 +166,11 @@ s44 finds (s76 Guiyin Altar Main Hall chests, hand-noted, kb.py not re-run): #17
 | 68 | Thunder Talisman | 1 | throw | all enemies | thunder spell | Maoshan Taoist (1200) | |
 | 69 | Water Spirit Talisman | 1 | throw | all enemies | ice spell | Maoshan Taoist (1400) | |
 | 70 | Fire Spirit Talisman | 1 | throw | all enemies | fire spell | Maoshan Taoist (1600) | flower spirit boss? |
+| 185 | Ghost-Fang Saber | 1 | equip (Miao saber) | enemy | ATK+90 AGI+26 LUK-9. s207 weapon shop 13000 | ? | s137 bought, unequipped |
+| 193 | Skull Staff | 1 | equip s3 by [4] | enemy | ATK+70 MAG+88 DEF+11. s207 14000 | ? | s137 on A-Nu (replaced Jade Serpent Staff) |
+| 205 | Sky-Silk Ribbon | 1 | equip s0 | none | DEF+25 AGI+8. s207 11000 | ? | s137 on A-Nu |
+| 220 | Sky-Silk Armor | 1 | equip s2 | none | DEF+66. s207 18000 | ? | s137 on A-Nu |
+| 244 | Tigerskin Boots | 2 | equip s4 by [0] (not A-Nu) | none | DEF+21 AGI+16. s207 9000 | ? | s137 on Li |
+| 259 | Leopard-Fang Bangle | 2 | equip accessory | none | DEF+9. s207 4400 | ? | s137 bought |
+| 266 | Fire Spirit Pearl | 1 | equip accessory | all | Fire Res+50%, combo Purgatory Flame. Qilin drop | ? | s137 |
+| 276 | Flame Qilin Horn | 1 | key | - | rare medicinal ingredient, for Ling'er | ? | s137 from Elder Qilin |

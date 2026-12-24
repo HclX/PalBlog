@@ -11601,3 +11601,1117 @@
 {"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
 {"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
 {"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798103238, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103238, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103239, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103239, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103239, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103240, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103240, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103279, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103279, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103279, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103280, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103280, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103284, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103284, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103284, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103285, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103286, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103286, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103286, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103287, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103287, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103287, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103289, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103289, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103289, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103290, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103290, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103291, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103291, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103291, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103294, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103294, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103296, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103296, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103300, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103300, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103300, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103301, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103301, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103301, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103302, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103302, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103302, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103303, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103304, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103304, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103304, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103305, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103305, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103305, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103322, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103323, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103323, "en": ["Horned Imp", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103323, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798103327, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103328, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103328, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103328, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103329, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103329, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103329, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103355, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103356, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103356, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103356, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103357, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103362, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103363, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103363, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103363, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103363, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103364, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103364, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103376, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103377, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103377, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103377, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103384, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103385, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103385, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103385, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103385, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103386, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103386, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103387, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103388, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103388, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103388, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103388, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103389, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103389, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103389, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103390, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103397, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103398, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103398, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103398, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103399, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103399, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103399, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103408, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103408, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103408, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103430, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103430, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103430, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103436, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103436, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103436, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103437, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103437, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103437, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103438, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103438, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103438, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103446, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103446, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103447, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103447, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103447, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103448, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103448, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103494, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103494, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103494, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103495, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103495, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103497, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103497, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103497, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103570, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103570, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103570, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103571, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103571, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103571, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103572, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103575, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103575, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103576, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103576, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103576, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103577, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103577, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103581, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103581, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103581, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103582, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103582, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103583, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103583, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103584, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103600, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103600, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103600, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103601, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103601, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103604, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103605, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103605, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103605, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103606, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103606, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103606, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103609, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103609, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103610, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103610, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103610, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103611, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103611, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103611, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103612, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103615, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103615, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103615, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103647, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103647, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103647, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103648, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103648, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103648, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103649, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103649, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798103649, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798103650, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1798103650, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103655, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103655, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103656, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103656, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103656, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103670, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103671, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103671, "en": ["Horned Imp", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103671, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798103672, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103672, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103674, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103674, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103674, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103675, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103675, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103675, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103676, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103677, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103677, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103699, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103699, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103699, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103700, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103700, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103700, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103701, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103701, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798103701, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798103702, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 1", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798103702, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798103714, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103714, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103715, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103715, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103715, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103716, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103716, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103727, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103728, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103728, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103729, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103729, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103742, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103743, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103743, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103743, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103744, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103744, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103744, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103776, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103777, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103777, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103777, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103778, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103792, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103793, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103793, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103793, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103794, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103794, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103794, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103799, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103799, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103799, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103800, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798103800, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103804, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103804, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103804, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103805, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103805, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103805, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103805, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103809, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103809, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103810, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103810, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103810, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103811, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103811, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103811, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798103812, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798103812, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798103812, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103813, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103814, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103814, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103819, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103819, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103819, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103821, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103821, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103822, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103822, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103822, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103823, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103823, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103823, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103824, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103825, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103825, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103826, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103826, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103826, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103851, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103851, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103851, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103852, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103852, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103852, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103853, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103854, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103854, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103854, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103855, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103855, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103855, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103856, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103860, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103860, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103861, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103862, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103862, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103862, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103863, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103864, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103864, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103864, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103865, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103866, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103866, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103868, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103868, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103868, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103869, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103869, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103885, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103885, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103885, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103886, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103886, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103886, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103887, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103889, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103890, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103890, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103890, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103897, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103897, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103897, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103897, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103898, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103903, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103904, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103904, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103912, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103912, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103913, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103914, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103914, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103914, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103915, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103915, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103916, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103916, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103917, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103917, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798103917, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798103918, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103918, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103925, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103926, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103926, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103926, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103927, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103927, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103927, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103928, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103929, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103929, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103939, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103939, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103939, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103940, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103940, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103940, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103941, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103942, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103942, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103943, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103950, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103951, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103951, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103951, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103952, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103959, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103959, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103960, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103960, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103960, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103961, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103961, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103962, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103962, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103963, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103963, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103963, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103964, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103964, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103968, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103968, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103969, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103969, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103969, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103972, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103972, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103972, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103984, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103984, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103984, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103987, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103987, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103987, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103988, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103988, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103988, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798103989, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103989, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798103989, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798103990, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103991, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103991, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103996, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103997, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798103997, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103997, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798103998, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798103998, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798103998, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798103999, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104000, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104000, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104000, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104001, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104001, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104001, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104009, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104010, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104010, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104010, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104011, "en": ["Horned Imp"], "who": 0, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798104115, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104115, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104122, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104122, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104122, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104123, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104123, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104143, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104143, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104143, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104144, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104144, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104144, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104145, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104145, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798104145, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798104179, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104179, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104180, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104180, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798104180, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798104180, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104182, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104183, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104183, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104183, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104184, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104184, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104184, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104185, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798104185, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798104186, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104186, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104187, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104187, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104187, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104188, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104188, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104189, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104189, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104190, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104190, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104191, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104192, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104192, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104193, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104193, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104194, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104199, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104199, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104200, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104200, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104200, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104214, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104215, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104215, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104215, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104216, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798104225, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104226, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104226, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104226, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104227, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104227, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104227, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104229, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104229, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104230, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104230, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104230, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104231, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104231, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104240, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104241, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104241, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104243, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104243, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104244, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104244, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104244, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104246, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104246, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104246, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104248, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104248, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104248, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104274, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104275, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104275, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104278, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104279, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104279, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104279, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104279, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104280, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104280, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104285, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104286, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104286, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104286, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798104287, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798104287, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798104287, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104290, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104291, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104291, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104291, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104292, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104292, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104292, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104295, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104295, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104295, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104296, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104303, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104304, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104304, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104304, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104305, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104305, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798104308, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104309, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104309, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104309, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104310, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104315, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104315, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104315, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104315, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104316, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104324, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104325, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104325, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104344, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104344, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104344, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104345, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104345, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104345, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104346, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104346, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104346, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104350, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104350, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104350, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104354, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104355, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104355, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104355, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104356, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798104356, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798104356, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798104357, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104358, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104358, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104358, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104359, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104359, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104362, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104362, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104362, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104363, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104363, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104363, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104363, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104365, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104365, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104365, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104366, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104367, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104367, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104418, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104418, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104418, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104419, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104419, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104419, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104420, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104501, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104502, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104502, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104502, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104502, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104509, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104509, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104509, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104510, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798104510, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798104510, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798104511, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104520, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104521, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104521, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104546, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104546, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104547, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104547, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104547, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104548, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104548, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104548, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104549, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104558, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104558, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104559, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104562, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104562, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104563, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104565, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104565, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104565, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104566, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104566, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104566, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104566, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104569, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104569, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104569, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104623, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104624, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104624, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104624, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104625, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104625, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798104625, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798104626, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 1", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798104626, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798104626, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798104627, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104650, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104650, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104650, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104654, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104655, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104655, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104655, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104656, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104710, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104711, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104804, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104805, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104805, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104805, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104806, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104833, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104833, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104833, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104834, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104834, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104834, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798104835, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798104835, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798104835, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798104868, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104869, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798104922, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104922, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104922, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798104923, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798104923, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105016, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105017, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105017, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105017, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105018, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105018, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105018, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105019, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105019, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105070, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105070, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105071, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105071, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105071, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105072, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105072, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105109, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105109, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105110, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105110, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105110, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105111, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105111, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105234, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105235, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105235, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105260, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105260, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105260, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105261, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105261, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105261, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105262, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105323, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105323, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105323, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105376, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105376, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105376, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105377, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105377, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105377, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105378, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105378, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105378, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105411, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105411, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105465, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105466, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105466, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105466, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105467, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105467, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105467, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105471, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105471, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105483, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105483, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105484, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105484, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105484, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798105487, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105487, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105488, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105488, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105488, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105489, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105489, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105490, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105491, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105491, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105491, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105493, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105493, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105494, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105495, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105495, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105496, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105497, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105498, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105498, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105498, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105499, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105499, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105499, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105507, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105508, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105508, "en": ["Horned Imp", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798105508, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798105519, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105519, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105520, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105520, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105520, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105521, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105521, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105522, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105523, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105568, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105568, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105568, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105569, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105569, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105609, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105609, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105610, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105610, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105610, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105636, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105636, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105636, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105637, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105637, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105637, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798105638, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798105638, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798105638, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798105648, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105649, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105649, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105652, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105652, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105653, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105654, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105654, "en": ["Blue Fire Toad", "Blue Fire Toad"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105673, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105673, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105703, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105704, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105704, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105733, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105733, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105733, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105734, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105734, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105765, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105766, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105766, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105766, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105767, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105788, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105789, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105789, "en": ["Horned Imp", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798105789, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798105792, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105792, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105792, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105793, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105793, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105794, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105794, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105794, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105795, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105795, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105796, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105796, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105796, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105797, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105797, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105798, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105798, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105799, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105799, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105799, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105893, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105893, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105893, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105894, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105894, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105894, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105895, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105911, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105911, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105912, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105973, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105973, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105974, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105974, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105974, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105978, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105979, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105979, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798105980, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105981, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105981, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105981, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105981, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105982, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105982, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798105982, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798105983, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106015, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106015, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106015, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106016, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106016, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106016, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106017, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106065, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106065, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106066, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106066, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106066, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106067, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798106067, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798106067, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798106068, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798106075, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106076, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106076, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106076, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106077, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106077, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106077, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106078, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106078, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106085, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106085, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106085, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106143, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106143, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106143, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106144, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106144, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106169, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106169, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106169, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106240, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106240, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106240, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106261, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106261, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106262, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106271, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106272, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106272, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106272, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106273, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106274, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106274, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106274, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106275, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106275, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106275, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106276, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106276, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106276, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106277, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106278, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106278, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106278, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106279, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106279, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106279, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106303, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106303, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106304, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106306, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106307, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106307, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106307, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106307, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106308, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106308, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106313, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106313, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106314, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106344, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106344, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106344, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106388, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106388, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106388, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106397, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106397, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106398, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106398, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106398, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106399, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106400, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106400, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106401, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106402, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106402, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106411, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106411, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106411, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106412, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106412, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106412, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106413, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106428, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106429, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106429, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106593, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106594, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106594, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106606, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106606, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106606, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106607, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106607, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106607, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106608, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106608, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106608, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106622, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106622, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106622, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106623, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106627, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106628, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106628, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106629, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106629, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106630, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106630, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106630, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106631, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106631, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106844, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106844, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106845, "en": ["Root Fiend", "Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106847, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106847, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106847, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106848, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106848, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106848, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106849, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106849, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106849, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106850, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106851, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106851, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106851, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106853, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106854, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106854, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106854, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106854, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106855, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106856, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106856, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106856, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106857, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106857, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106857, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106858, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106859, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106859, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106859, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106860, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106860, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106860, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106862, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106862, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106862, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106864, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106864, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106864, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106865, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106868, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106868, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106868, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106869, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106869, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106869, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106869, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106871, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106871, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106871, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106872, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106872, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106872, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106873, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106874, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106874, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106874, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106874, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798106875, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798106876, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106876, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106876, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106877, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106877, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106880, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106880, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106880, "en": ["Horned Imp", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798106880, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798106881, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106881, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106884, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106884, "en": ["Red Slime", "Red Slime", "Red Slime"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106894, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106895, "en": ["Thunder Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106895, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106896, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106896, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106897, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798106897, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798106897, "en": ["Horned Imp"], "who": 0, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798106897, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106899, "en": ["Horned Imp"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106899, "en": ["Horned Imp"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106899, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798106909, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106909, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106909, "en": ["Horned Imp", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106911, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106911, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106911, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798106913, "en": ["Horned Imp"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106914, "en": ["Horned Imp"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798106914, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}

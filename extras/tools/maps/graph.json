@@ -1785,6 +1785,42 @@
 "to_name": "Dali - Central Plaza",
 "x": 1632,
 "y": 1504
+},
+"212:3797": {
+"to": 200,
+"to_name": "Fire Qilin Cave - Depths",
+"x": 1728,
+"y": 1296
+},
+"200:3542": {
+"to": 212,
+"to_name": "Fire Qilin Cave - Outer Cavern",
+"x": 640,
+"y": 448
+},
+"212:3798": {
+"to": 206,
+"to_name": "Dali - Central Plaza",
+"x": 1664,
+"y": 864
+},
+"207:3711": {
+"to": 206,
+"to_name": "Dali - Central Plaza",
+"x": 1600,
+"y": 1216
+},
+"206:3678": {
+"to": 207,
+"to_name": "Dali - Market & Weapons",
+"x": 608,
+"y": 864
+},
+"206:3675": {
+"to": 207,
+"to_name": "Dali - Market & Weapons",
+"x": 1408,
+"y": 1792
 }
 },
 "exits": {
@@ -3346,6 +3382,10 @@
 "3682": [
 1712,
 824
+],
+"3678": [
+1584,
+1192
 ]
 },
 "207": {
@@ -3368,6 +3408,10 @@
 "3708": [
 1376,
 1824
+],
+"3711": [
+656,
+888
 ]
 },
 "211": {
@@ -3436,6 +3480,22 @@
 "3798": [
 208,
 1640
+],
+"3797": [
+608,
+432
+]
+},
+"200": {
+"3542": [
+1776,
+1320
+]
+},
+"208": {
+"3758": [
+496,
+456
 ]
 }
 },
@@ -3579,7 +3639,9 @@
 "211": "Dali - Nuwa Temple Forecourt",
 "203": "Dali - Nuwa Temple Hall",
 "205": "Dali - White Miao Chief's Hall",
-"212": "Fire Qilin Cave - Outer Cavern"
+"212": "Fire Qilin Cave - Outer Cavern",
+"200": "Fire Qilin Cave - Depths",
+"208": "Dali - Residential Quarter"
 },
 "notes": {
 "41": [
