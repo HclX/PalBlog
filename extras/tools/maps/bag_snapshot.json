@@ -77,7 +77,7 @@
 ],
 "89": [
 "Nine-Node Calamus",
-1
+2
 ],
 "90": [
 "Repel Incense",
@@ -121,7 +121,7 @@
 ],
 "107": [
 "Mystic Lingzhi",
-1
+5
 ],
 "109": [
 "Heavenly Jade Dew",
@@ -145,19 +145,19 @@
 ],
 "126": [
 "Intoxicating Blossom",
-2
+1
 ],
 "127": [
 "Soul-Forgetting Flower",
-2
+3
 ],
 "128": [
 "Purple Poppy",
-1
+2
 ],
 "129": [
 "Ghost Wither Vine",
-2
+3
 ],
 "130": [
 "Pit Viper Venom",
@@ -195,10 +195,6 @@
 "Demon-Eating Bug",
 1
 ],
-"145": [
-"Spirit Gu",
-1
-],
 "146": [
 "Explosive Gu",
 1
@@ -210,6 +206,10 @@
 "148": [
 "Gu",
 9
+],
+"150": [
+"Golden Silkworm King",
+1
 ],
 "152": [
 "Puppet Bug",
@@ -263,8 +263,16 @@
 "Monk's Precept Blade",
 1
 ],
+"179": [
+"Miao Saber",
+1
+],
 "180": [
 "Phoenix Cry Saber",
+1
+],
+"186": [
+"Seven-Star Sword",
 1
 ],
 "197": [
@@ -277,6 +285,10 @@
 ],
 "200": [
 "Jade-Gold Hairpin",
+1
+],
+"201": [
+"Leather Cap",
 1
 ],
 "203": [
@@ -369,6 +381,10 @@
 ],
 "257": [
 "Bagua Mirror",
+1
+],
+"258": [
+"Qiankun Mirror",
 1
 ],
 "261": [
