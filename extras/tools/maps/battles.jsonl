@@ -11341,3 +11341,263 @@
 {"t": 1798084969, "en": ["Baboon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798084970, "en": ["Baboon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798084970, "en": ["Baboon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798093472, "en": ["Nunchaku Miao"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798093472, "en": ["Nunchaku Miao"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798093473, "en": ["Nunchaku Miao"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798093473, "en": ["Nunchaku Miao"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798093473, "en": ["Nunchaku Miao"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798093474, "en": ["Nunchaku Miao"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798093474, "en": ["Nunchaku Miao"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798102631, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102632, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102632, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102650, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102650, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102650, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102651, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102651, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102651, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102652, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102652, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102652, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102673, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102673, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102674, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102686, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102687, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102687, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102708, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102708, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102709, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102709, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102709, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102710, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102710, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102710, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102711, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102717, "en": ["Nine-Headed Hydra", "Nine-Headed Hydra"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102717, "en": ["Nine-Headed Hydra", "Nine-Headed Hydra"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102717, "en": ["Nine-Headed Hydra", "Nine-Headed Hydra"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102721, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102721, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102722, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102722, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102722, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102723, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102723, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102723, "en": ["Fire Flood Dragon"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798102724, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798102782, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102782, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102782, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "coop", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102798, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102799, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102799, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102799, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102799, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102799, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102799, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102809, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102809, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102809, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102809, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102809, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102809, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102810, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102810, "en": ["Root Fiend", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102810, "en": ["Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102810, "en": ["Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102820, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102820, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102820, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102820, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102820, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102820, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102837, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102837, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102837, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102837, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102837, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102837, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102837, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102837, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102838, "en": ["Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102841, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102841, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102842, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102842, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102842, "en": ["Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102842, "en": ["Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102842, "en": ["Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102842, "en": ["Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102844, "en": ["Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102844, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102844, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102845, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102846, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102846, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102846, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102846, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102846, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102846, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102871, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102889, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102890, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102890, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102890, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102890, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102890, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102896, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102896, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102896, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102897, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102897, "en": ["Horned Imp"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102897, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102897, "en": ["Horned Imp"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102897, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102898, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102899, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102899, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102899, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102899, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102902, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102902, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102902, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102902, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102903, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102903, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102903, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102903, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102917, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102917, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102917, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102917, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102917, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102917, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp", "Horned Imp", "Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp", "Horned Imp"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp", "Horned Imp"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102920, "en": ["Horned Imp"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102921, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102921, "en": ["Fire-Eating Toad", "Fire-Eating Toad"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102921, "en": ["Fire-Eating Toad"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102921, "en": ["Fire-Eating Toad"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102923, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102923, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102923, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102923, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102927, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102927, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102927, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102927, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102927, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102927, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102938, "en": ["Horned Imp"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102938, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102938, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102939, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102939, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102939, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102939, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102939, "en": ["Thunder Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102939, "en": ["Thunder Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102940, "en": ["Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102941, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102941, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102941, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102941, "en": ["Horned Imp", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102941, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102942, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102942, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102942, "en": ["Root Fiend", "Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102942, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102942, "en": ["Fire-Eating Toad", "Root Fiend"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798102942, "en": ["Root Fiend"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102942, "en": ["Root Fiend"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102946, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102947, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102947, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102947, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102947, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102969, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102969, "en": ["Fire Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102969, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102969, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102969, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798102970, "en": ["Fire Flood Dragon"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}

@@ -73,7 +73,7 @@
 ],
 "90": [
 "Repel Incense",
-1
+6
 ],
 "91": [
 "Ten-Mile Incense",
@@ -169,7 +169,7 @@
 ],
 "131": [
 "Royal Jelly",
-2
+7
 ],
 "133": [
 "Red Scorpion Powder",
@@ -185,7 +185,7 @@
 ],
 "144": [
 "Demon-Eating Bug",
-1
+13
 ],
 "146": [
 "Explosive Gu",
@@ -197,11 +197,7 @@
 ],
 "148": [
 "Gu",
-21
-],
-"150": [
-"Golden Silkworm King",
-2
+22
 ],
 "151": [
 "Guide Bee",
