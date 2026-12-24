@@ -1479,3 +1479,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s235 t1329610 Miao Maiden: "Thank goodness the Cult Leader's powers are so great. He warned everyone to take shelter in advance, so nobody drowned." / t1330091 Kid: "The grown-ups all say Empress Wu is a wicked witch, but... she's always been so nice to us!" / t1330025 Miao Villager: the Han merchants cut the sacred forests -> the mountain god sends landslides and floods.
 - s228 t1310499 Empress Wu (again): "Brave warrior... please be careful..." (no new hint).
 - Stop: agent_play_ch3_s139_stop.json (s236 (640,1600)). Replay ch3_s139_b.repal.
+
+## Session 140 (2026-12-24, headless) -- East Room 2, still no way down
+- s236 Palace Square, SE corner: exit 4401 (1328,1704) -> NEW s240 "10 Years Ago - Palace East Room 2" (十年前·王宫东厢二). A closed ring corridor around a solid block, carved Miao-script tablets on every wall, nothing to pick up, `search` at a tablet: nothing. Shots shots/s140_east_room2_tablet.png, s140_east_room2_corner.png.
+- Chinese names checked with `lang hans`: s228 王宫内殿, s229 南诏王宫前院, s236 王宫广场, s237 王宫正殿, s238 王宫西偏殿.
+- s238 West Wing stairs go down below the floor (shots/s140_west_wing_stairs.png); stepping onto them still fades and returns Li to the landing (shots/s140_stairs_fade.png). No text.
+- s236 t1516071 Han Captive: "*Sob*... I don't want to die..." / t1516252 Executioner: "So many to kill in one day... even my hands are starting to shake." / t1516441 Soldier: "Revolution demands blood!..."
+- s228 Inner Hall: the SE is a sunken stone pit with water below the walkway (shots/s140_inner_hall_pit.png), not walkable.
+- Blog angle: Li walks every corridor of a palace that is busy executing people, reading walls he can't read, looking for a door that won't let him in.
