@@ -12715,3 +12715,14 @@
 {"t": 1798106913, "en": ["Horned Imp"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798106914, "en": ["Horned Imp"], "who": 0, "act": "magic 318 0", "log": [], "err": null}
 {"t": 1798106914, "en": ["Horned Imp"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #318"}
+{"t": 1798109999, "en": ["Burly Miao", "Burly Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798109999, "en": ["Burly Miao", "Burly Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798110000, "en": ["Burly Miao", "Burly Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798110000, "en": ["Burly Miao"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798110016, "en": ["Miao Spearman", "Miao Spearman", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798110016, "en": ["Miao Spearman", "Miao Spearman", "Miao Spearman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798110016, "en": ["Miao Spearman", "Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798110016, "en": ["Miao Spearman", "Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798110017, "en": ["Miao Spearman", "Miao Spearman"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798110017, "en": ["Miao Spearman"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798110017, "en": ["Miao Spearman"], "who": 0, "act": "attack 2", "log": [], "err": null}

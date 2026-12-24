@@ -1821,6 +1821,66 @@
 "to_name": "Dali - Market & Weapons",
 "x": 1408,
 "y": 1792
+},
+"208:3759": {
+"to": 209,
+"to_name": "Dali - Pawnshop & Armory",
+"x": 704,
+"y": 1392
+},
+"209:3776": {
+"to": 208,
+"to_name": "Dali - Residential Quarter",
+"x": 1152,
+"y": 800
+},
+"208:3760": {
+"to": 209,
+"to_name": "Dali - Pawnshop & Armory",
+"x": 896,
+"y": 944
+},
+"209:3777": {
+"to": 208,
+"to_name": "Dali - Residential Quarter",
+"x": 960,
+"y": 576
+},
+"208:3758": {
+"to": 206,
+"to_name": "Dali - Central Plaza",
+"x": 1504,
+"y": 1696
+},
+"206:3671": {
+"to": 208,
+"to_name": "Dali - Residential Quarter",
+"x": 512,
+"y": 464
+},
+"211:3793": {
+"to": 203,
+"to_name": "Dali - Nuwa Temple Hall",
+"x": 288,
+"y": 1392
+},
+"235:4382": {
+"to": 229,
+"to_name": "10 Years Ago - Palace Forecourt",
+"x": 1216,
+"y": 1504
+},
+"236:4403": {
+"to": 237,
+"to_name": "10 Years Ago - Palace Throne Room",
+"x": 288,
+"y": 1456
+},
+"237:4447": {
+"to": 228,
+"to_name": "10 Years Ago - Palace Inner Hall",
+"x": 544,
+"y": 816
 }
 },
 "exits": {
@@ -3386,6 +3446,10 @@
 "3678": [
 1584,
 1192
+],
+"3671": [
+1568,
+1728
 ]
 },
 "207": {
@@ -3496,6 +3560,70 @@
 "3758": [
 496,
 456
+],
+"3759": [
+1184,
+768
+],
+"3763": [
+928,
+784
+],
+"3760": [
+928,
+544
+]
+},
+"209": {
+"3776": [
+656,
+1416
+],
+"3780": [
+1488,
+472
+],
+"3777": [
+944,
+968
+]
+},
+"235": {
+"4382": [
+192,
+928
+]
+},
+"229": {
+"4274": [
+1280,
+1536
+]
+},
+"236": {
+"4399": [
+592,
+1624
+],
+"4400": [
+464,
+1224
+]
+},
+"237": {
+"4446": [
+240,
+1480
+],
+"4447": [
+1824,
+1456
+]
+},
+"228": {
+"4268": [
+400,
+744
 ]
 }
 },
@@ -3641,7 +3769,13 @@
 "205": "Dali - White Miao Chief's Hall",
 "212": "Fire Qilin Cave - Outer Cavern",
 "200": "Fire Qilin Cave - Depths",
-"208": "Dali - Residential Quarter"
+"208": "Dali - Residential Quarter",
+"209": "Dali - Pawnshop & Armory",
+"235": "10 Years Ago - Flooded Nanzhao Street",
+"229": "10 Years Ago - Palace Forecourt",
+"236": "10 Years Ago - Palace Square",
+"237": "10 Years Ago - Palace Throne Room",
+"228": "10 Years Ago - Palace Inner Hall"
 },
 "notes": {
 "41": [
