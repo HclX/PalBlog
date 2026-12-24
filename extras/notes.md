@@ -1487,3 +1487,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s236 t1516071 Han Captive: "*Sob*... I don't want to die..." / t1516252 Executioner: "So many to kill in one day... even my hands are starting to shake." / t1516441 Soldier: "Revolution demands blood!..."
 - s228 Inner Hall: the SE is a sunken stone pit with water below the walkway (shots/s140_inner_hall_pit.png), not walkable.
 - Blog angle: Li walks every corridor of a palace that is busy executing people, reading walls he can't read, looking for a door that won't let him in.
+
+## Session 141 (2026-12-24, headless, v0.6.18) -- underground palace, Sky Serpent Staff, escape with Empress Wu
+- s243 地牢三 t139295-139385: Elder Shi (石长老, 独眼红背心白发老者 4484) in the dungeon: 李「您是石长老吗？」石「正是老夫，你找我什么事？」李「是青儿找我来摘一朵莲花的」石「哦．．．．你进来这里可有被人看见？」李「我这一路都很小心 应该是没有被别人发现」石「娘娘的蛇杖就放在此地下宫殿的尽头。你小心点∼千万别被教主的手下发现」 (password given automatically, no choice)
+- s246 王宫地牢(天蛇杖) (door 4503 in s244 at (752,632), approached from (736,672) ne/nw): 取得天蛇杖 from 青蛇缠绕的木杖 4564 @1504,640, no guardian fight.
+- s228 t563879 李「娘娘∼我拿到天蛇杖了」 (talk to the cell gate 4269) -> s234 十年前·王宫内殿(逃亡): t563942 李「娘娘．．有件事 我不知道该不该问」巫后「你有什么要求就说吧」李「不∼我并不想要求报酬 而是想问您．．您还爱巫王吗？」巫后「．．．．．．」李「您不便回答那就算了」巫后「我仍然像当初一样爱著他．．不管他今天对我们母子做了什么，毕竟∼他给了我这八年来幸福快乐的日子．．」李「我想你丈夫不至于那么绝情才是。那什么教主的不是好东西，我猜都是他在搞鬼」「找机会我一定想办法揭穿他的阴谋，还您的清白。让妳们一家人团聚」巫后「唉．．你的好意我心领 我自己不敢抱这种希望了」 (t563963)
+- s234 t564159 escape blocked: 巫王「他们都说∼妳不是人、而是妖 妳说，我该不该相信妳呢？」巫后「臣妾．．臣妾对大王的忠心天地可表，神人共鉴 臣妾绝无害大王之心啊！」拜月教主「大王！不必听她狡辩 事实证明一切」「属下就让她在您面前现出原形，让她伏首认罪！」巫王「．．．．」「你动手吧！」(t564270) 巫后「大王．．！！」教主「妖女！现出原形吧！」李「哇呀∼！！」「你们想动她，先过我这一关！」教主「小子，你算哪根葱？」巫后「你敌不过他们的，快跟我走！」(t564481) -> s233 十年前·地下水道(水魔兽). 巫后 L48 810/790 joined the party.
+- s233 t567525 教主「哈哈哈∼想水遁？你们就等著变成我的水魔兽的饵食吧！」巫后「你．．！你竟然真的在培养邪魔兽？你可知道这会召来多么严重的灾祸吗！？」教主「只不过引来小小的洪水罢了…全族的人都相信妳就是那兴风作浪的妖孽 为了平息天神的愤怒 妳只有一死！」巫后「果然∼这一切都是你算计好的！？」教主「呵呵∼这就要怪妳不是人类 没有人会相信一只蛇妖的话」 -> BOSS 八头蛇 (Eight-headed Snake): T0 Wu 梦蛇295 + Li 酒神370 (uses ALL MP), then Wu 雷神320 x2 + attack: won in 4 turns, exp 3050. After: 李「这丑家伙还在动！？」巫后「水魔兽遇水则生 只在水中牠就是不死之身 不管把牠砍成几截也没用」李「哇．．那只有逃啦！」(t567814)
+- Lessons: the dungeon's dark areas are LOWER floors (walkable), brown are raised; the way down is a lift plate (step off and on). dfs RESUME after a fight drags you back along its old stack. The sewer boss respawns and chases; four losses all came from fights where we started hurt.
