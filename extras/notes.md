@@ -1529,3 +1529,9 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Boss-ish fight at s215 (1168,360): 盖罗娇 + 五毒巨蝎 (咒蛇 ~200, 瘴气 poison). Won solo with heal 299 / 御剑术 345 alternation (Li alone then; 阿奴 joined after: 「盖姐！妳这是做什么？」). Lesson: `next` during a battle ATTACKS; use bt.py/boss.py.
 - Cave facts (已验证): s218 pit plateau reached by exit 3920 from s217 has no exit; 土灵珠 `use 267` (equipped on 阿奴) teleports to cave start s215 (832,736). Monsters do not respawn within a visit cycle; frogs/toads/spiders/snakes drop 傀儡虫.
 - After delivery: 灵儿 rejoins; Dali s202 became 战后南门 s259 with a Black Miao attack aftermath.
+
+## Session 147 (2026-12-24) -- Nuwa temple (siege): Ling'er's mother's spirit; the altar is still missing
+- s259 gate -> s260 plaza -> s263 forecourt -> s265 temple. Soldiers: 「Hold the temple to the last man!」 (s263); Gai Luojiao 4835 (s263): "Young Mistress! Hurry inside the temple for shelter". Tang Yu 4859 (s265): "Miss A-Nu! Thank goodness you're safe!".
+- s264 Queen's Spirit cutscene (trigger: `se 2` from (1200,744) in s265): Empress Wu: "Ling'er... my child. You've been through so much." / "...carry on my last wish: to dissolve the hatred between our two peoples with love." / Zhao Ling'er: "Mother...!" / "Let's go to the altar! I'll do as Mother did and cast the spell to pray to heaven for rain. Once the drought ends, no one will have to fight over water anymore!"
+- After: White Miao Chief 4855: "You are the very image of Empress Wu reborn!" Ling'er: "Leave everything to me. I will put an end to this war."
+- Dead ends checked: see RESUME s147. Lesson: exit events can be in-scene stair jumps (positions jump 48+ px per step); `search` works on the statue.

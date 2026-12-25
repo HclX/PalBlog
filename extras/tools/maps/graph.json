@@ -2327,8 +2327,8 @@
 "y": 184
 },
 "214:3876": {
-"to": 202,
-"to_name": "大理城·南门外",
+"to": 259,
+"to_name": "Dali - South Gate (Siege)",
 "x": 1248,
 "y": 800
 },
@@ -2367,6 +2367,180 @@
 "to_name": "圣姑家·室内",
 "x": 752,
 "y": 600
+},
+"259:@1456,456": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 336,
+"y": 1736
+},
+"260:4706": {
+"to": 263,
+"to_name": "Dali - Nuwa Forecourt (Siege)",
+"x": 560,
+"y": 1272
+},
+"263:4813": {
+"to": 265,
+"to_name": "Dali - Nuwa Temple (Siege)",
+"x": 288,
+"y": 1392
+},
+"265:@1200,744": {
+"to": 264,
+"to_name": "Dali - Nuwa Temple (Queen's Spirit)",
+"x": 1200,
+"y": 744
+},
+"264:@1200,744": {
+"to": 265,
+"to_name": "Dali - Nuwa Temple (Siege)",
+"x": 1136,
+"y": 776
+},
+"265:4841": {
+"to": 263,
+"to_name": "Dali - Nuwa Forecourt (Siege)",
+"x": 1312,
+"y": 736
+},
+"263:4812": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 448,
+"y": 944
+},
+"260:4705": {
+"to": 267,
+"to_name": "Dali - Chief's Hall (Siege)",
+"x": 1488,
+"y": 1592
+},
+"267:4868": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 496,
+"y": 296
+},
+"267:4869": {
+"to": 271,
+"to_name": "Dali - Chief's Chamber (Siege)",
+"x": 880,
+"y": 408
+},
+"271:4921": {
+"to": 267,
+"to_name": "Dali - Chief's Hall (Siege)",
+"x": 1168,
+"y": 1224
+},
+"260:4714": {
+"to": 268,
+"to_name": "Dali - Market (Siege)",
+"x": 560,
+"y": 392
+},
+"268:4892": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 752,
+"y": 1304
+},
+"260:4709": {
+"to": 268,
+"to_name": "Dali - Market (Siege)",
+"x": 736,
+"y": 1760
+},
+"268:4887": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 992,
+"y": 1584
+},
+"260:4707": {
+"to": 268,
+"to_name": "Dali - Market (Siege)",
+"x": 1136,
+"y": 1368
+},
+"268:4885": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 544,
+"y": 1808
+},
+"260:4704": {
+"to": 269,
+"to_name": "Dali - Residential (Siege)",
+"x": 528,
+"y": 472
+},
+"269:4895": {
+"to": 270,
+"to_name": "Dali - Pawnshop (Siege)",
+"x": 896,
+"y": 944
+},
+"270:4917": {
+"to": 269,
+"to_name": "Dali - Residential (Siege)",
+"x": 960,
+"y": 576
+},
+"269:4897": {
+"to": 270,
+"to_name": "Dali - Pawnshop (Siege)",
+"x": 784,
+"y": 456
+},
+"270:4919": {
+"to": 269,
+"to_name": "Dali - Residential (Siege)",
+"x": 672,
+"y": 720
+},
+"269:4893": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 1520,
+"y": 1704
+},
+"265:@368,1352": {
+"to": 263,
+"to_name": "Dali - Nuwa Forecourt (Siege)",
+"x": 1312,
+"y": 736
+},
+"260:4710": {
+"to": 268,
+"to_name": "Dali - Market (Siege)",
+"x": 656,
+"y": 1304
+},
+"268:4888": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 272,
+"y": 1688
+},
+"260:4703": {
+"to": 259,
+"to_name": "Dali - South Gate (Siege)",
+"x": 1504,
+"y": 416
+},
+"259:4660": {
+"to": 214,
+"to_name": "Outside Dali - Mountain Path",
+"x": 752,
+"y": 184
+},
+"259:4659": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 336,
+"y": 1736
 }
 },
 "exits": {
@@ -4463,6 +4637,172 @@
 1568,
 1216
 ]
+},
+"259": {
+"4659": [
+1568,
+384
+],
+"4660": [
+1376,
+864
+]
+},
+"260": {
+"4703": [
+272,
+1768
+],
+"4710": [
+256,
+1664
+],
+"4714": [
+736,
+1280
+],
+"4713": [
+528,
+1400
+],
+"4712": [
+400,
+1304
+],
+"4706": [
+512,
+912
+],
+"4705": [
+464,
+280
+],
+"4709": [
+976,
+1560
+],
+"4707": [
+560,
+1784
+],
+"4704": [
+1568,
+1728
+]
+},
+"263": {
+"4812": [
+432,
+1336
+],
+"4813": [
+1376,
+704
+]
+},
+"265": {
+"4841": [
+208,
+1448
+],
+"4849": [
+608,
+1152
+],
+"4850": [
+720,
+1176
+],
+"4853": [
+720,
+1128
+],
+"4852": [
+672,
+1072
+],
+"4847": [
+864,
+1040
+],
+"4854": [
+848,
+1160
+],
+"4848": [
+848,
+1016
+],
+"4845": [
+960,
+928
+],
+"4846": [
+960,
+912
+],
+"4851": [
+784,
+1240
+]
+},
+"267": {
+"4868": [
+1520,
+1608
+],
+"4869": [
+1136,
+1192
+]
+},
+"271": {
+"4921": [
+928,
+432
+]
+},
+"268": {
+"4892": [
+608,
+416
+],
+"4887": [
+784,
+1784
+],
+"4885": [
+1088,
+1392
+],
+"4888": [
+704,
+1328
+]
+},
+"269": {
+"4893": [
+496,
+456
+],
+"4895": [
+928,
+544
+],
+"4897": [
+640,
+688
+]
+},
+"270": {
+"4917": [
+944,
+968
+],
+"4919": [
+832,
+480
+]
 }
 },
 "names": {
@@ -4599,7 +4939,7 @@
 "191": "Peach Blossom Village - Homes",
 "181": "Peach Blossom Village - Tree Demon Trail",
 "182": "Outside Peach Blossom Village - Bamboo Grove",
-"214": "大理城外·郊野山路",
+"214": "Outside Dali - Mountain Path",
 "206": "大理城·中心广场",
 "207": "Dali - Market & Weapons",
 "211": "大理城·女娲神殿前庭",
@@ -4641,7 +4981,16 @@
 "216": "试炼窟·一层",
 "218": "试炼窟·三层",
 "217": "试炼窟·二层",
-"259": "大理城·战后南门"
+"259": "Dali - South Gate (Siege)",
+"260": "Dali - Central Plaza (Siege)",
+"263": "Dali - Nuwa Forecourt (Siege)",
+"265": "Dali - Nuwa Temple (Siege)",
+"264": "Dali - Nuwa Temple (Queen's Spirit)",
+"267": "Dali - Chief's Hall (Siege)",
+"271": "Dali - Chief's Chamber (Siege)",
+"268": "Dali - Market (Siege)",
+"269": "Dali - Residential (Siege)",
+"270": "Dali - Pawnshop (Siege)"
 },
 "notes": {
 "41": [
