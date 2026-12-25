@@ -32,5 +32,7 @@ while time.time()-t0<600:
     c=t; first=None
     while prev[c]: first=prev[c][1]; c=prev[c][0]
     o=pal(f"{first[0]} {first[1]}" if s==s2 else f"{first[0]} 1","look")
-    if "BATTLE" in o: print("BATTLE"); break
+    if "battle" in o.lower() and "== battle" in o:  # fight trash with fw.py, then continue (s143: bees on s250 every few steps)
+        D0=__file__.rsplit('/',2)[0]
+        subprocess.run(["python3","-I",D0+"/fw.py"],capture_output=True,timeout=150); pal("next"); subprocess.run(["python3","-I",D0+"/heal.py"],capture_output=True,timeout=90); o=pal("look"); print("fought")
 print("END",pos(o))
