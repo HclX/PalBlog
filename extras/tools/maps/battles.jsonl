@@ -13083,3 +13083,240 @@
 {"t": 1798154587, "en": ["八头蛇"], "who": 0, "act": "item 95 1", "log": [], "err": null}
 {"t": 1798154587, "en": ["八头蛇"], "who": 0, "act": "item 95 1", "log": [], "err": "no 还魂香 (#95) in bag"}
 {"t": 1798154587, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798155705, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155705, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155705, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798155706, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155706, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155706, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798155707, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155707, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798155707, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155708, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798155708, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798155708, "en": ["八头蛇"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798155709, "en": ["八头蛇"], "who": 0, "act": "magic 299 1", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798155709, "en": ["八头蛇"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798155709, "en": ["八头蛇"], "who": 0, "act": "magic 299 1", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1798155710, "en": ["八头蛇"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798155710, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1798155710, "en": ["八头蛇"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798155710, "en": ["八头蛇"], "who": 0, "act": "magic 308 1", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1798155711, "en": ["八头蛇"], "who": 1, "act": "item 64 1", "log": [], "err": null}
+{"t": 1798155711, "en": ["八头蛇"], "who": 0, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798155711, "en": ["八头蛇"], "who": 0, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798155712, "en": ["八头蛇"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798155712, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": "active hero has not learned magic #298"}
+{"t": 1798155712, "en": ["八头蛇"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798155713, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": "active hero has not learned magic #296"}
+{"t": 1798155713, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798155713, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155714, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155714, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798155776, "en": ["八头蛇"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155777, "en": ["八头蛇"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155777, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798155777, "en": ["八头蛇"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155778, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798155778, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155778, "en": ["八头蛇"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #308"}
+{"t": 1798155779, "en": ["八头蛇"], "who": 0, "act": "item 97 1", "log": [], "err": null}
+{"t": 1798155779, "en": ["八头蛇"], "who": 0, "act": "item 97 1", "log": [], "err": "no 孟婆汤 (#97) in bag"}
+{"t": 1798155779, "en": ["八头蛇"], "who": 0, "act": "item 95 1", "log": [], "err": null}
+{"t": 1798155780, "en": ["八头蛇"], "who": 0, "act": "item 95 1", "log": [], "err": "no 还魂香 (#95) in bag"}
+{"t": 1798155780, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155780, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798155781, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798155781, "en": ["八头蛇"], "who": 0, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798155781, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155782, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155782, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155782, "en": ["八头蛇"], "who": 0, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798155988, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155988, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155989, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798155999, "en": ["小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155999, "en": ["小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798155999, "en": ["小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156002, "en": ["小鱼", "蚌壳", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156002, "en": ["小鱼", "蚌壳", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156002, "en": ["小鱼", "蚌壳", "小鱼", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156003, "en": ["蚌壳"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156003, "en": ["蚌壳"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156003, "en": ["蚌壳"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156004, "en": ["蚌壳"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156365, "en": ["大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156365, "en": ["大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156366, "en": ["大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156378, "en": ["小鱼", "大蝌蚪", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156378, "en": ["小鱼", "大蝌蚪", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156378, "en": ["小鱼", "大蝌蚪", "小鱼", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156386, "en": ["短腿章鱼", "短腿章鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156387, "en": ["短腿章鱼", "短腿章鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156387, "en": ["短腿章鱼", "短腿章鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156387, "en": ["短腿章鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156388, "en": ["短腿章鱼"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156433, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156433, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156434, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156434, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156434, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156435, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156435, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156435, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156436, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156436, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156436, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156532, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156532, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156532, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156533, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156533, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156533, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156534, "en": ["傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156534, "en": ["蛟龙"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156534, "en": ["蛟龙"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156580, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156580, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156580, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156581, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156581, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156581, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156582, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156582, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156582, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156583, "en": ["蛟龙"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156583, "en": ["蛟龙"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156603, "en": ["小鱼", "小鱼", "小鱼", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156604, "en": ["小鱼", "小鱼", "小鱼", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156604, "en": ["小鱼", "小鱼", "小鱼", "小鱼", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156669, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156670, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156670, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156670, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156671, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156671, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156671, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156672, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156672, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156672, "en": ["蛟龙"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156673, "en": ["蛟龙"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156744, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156744, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156745, "en": ["小鱼", "傻仔龟", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156745, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156745, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156746, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156746, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156746, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156746, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156747, "en": ["蛟龙"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156747, "en": ["蛟龙"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156778, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156779, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156779, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156779, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156780, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156780, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156780, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156807, "en": ["小鱼", "蚌壳", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156807, "en": ["小鱼", "蚌壳", "小鱼", "小鱼"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156807, "en": ["小鱼", "蚌壳", "小鱼", "小鱼"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156808, "en": ["蚌壳"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156808, "en": ["蚌壳"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156808, "en": ["蚌壳"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156824, "en": ["傻仔龟", "傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156824, "en": ["傻仔龟", "傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156824, "en": ["傻仔龟", "傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156825, "en": ["傻仔龟", "傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156825, "en": ["傻仔龟", "傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156825, "en": ["傻仔龟", "傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156826, "en": ["傻仔龟", "傻仔龟"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156826, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156826, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156827, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156827, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156827, "en": ["傻仔龟"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156828, "en": ["傻仔龟"], "who": 1, "act": "attack 1", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156897, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156897, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156897, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156898, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156898, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156898, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156899, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156899, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156899, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156907, "en": ["海螺女", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156908, "en": ["海螺女", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156908, "en": ["海螺女", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156935, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156935, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156936, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798156998, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156999, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798156999, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157271, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157271, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157271, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157276, "en": ["海螺女", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157276, "en": ["海螺女", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157276, "en": ["海螺女", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157277, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157277, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157277, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157278, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157278, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157278, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157279, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157280, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157280, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157280, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157281, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157281, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157281, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157427, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157428, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157428, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157428, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157429, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157437, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157437, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157438, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157485, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157485, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157485, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157486, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157486, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157486, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157486, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157494, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157494, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157495, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157554, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157555, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157555, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157556, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157556, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157557, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157557, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157557, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157713, "en": ["海螺女", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157713, "en": ["海螺女", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157714, "en": ["海螺女", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157714, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157714, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157715, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157715, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157736, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157736, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157736, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157737, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157737, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157737, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157738, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157738, "en": ["海螺女"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157738, "en": ["海螺女"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
+{"t": 1798157739, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157740, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 0, "act": "magic 320", "log": [], "err": null}
+{"t": 1798157740, "en": ["大蝌蚪", "大蝌蚪", "大蝌蚪"], "who": 1, "act": "attack 0", "log": [], "err": "active hero has not learned magic #320"}
