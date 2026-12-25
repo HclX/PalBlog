@@ -2211,6 +2211,30 @@
 "to_name": "十年前·盛渔村",
 "x": 1648,
 "y": 1160
+},
+"254:4636": {
+"to": 257,
+"to_name": "十年前·盛渔村木匠铺",
+"x": 672,
+"y": 880
+},
+"257:@736,848": {
+"to": 254,
+"to_name": "十年前·盛渔村码头",
+"x": 384,
+"y": 1344
+},
+"254:@304,1608": {
+"to": 248,
+"to_name": "十年前·盛渔村",
+"x": 1648,
+"y": 1160
+},
+"247:@1072,1624": {
+"to": 203,
+"to_name": "大理城·女娲神殿大堂",
+"x": 1168,
+"y": 760
 }
 },
 "exits": {
@@ -4385,7 +4409,7 @@
 "206": "Dali - Central Plaza",
 "207": "Dali - Market & Weapons",
 "211": "Dali - Nuwa Temple Forecourt",
-"203": "Dali - Nuwa Temple Hall",
+"203": "大理城·女娲神殿大堂",
 "205": "Dali - White Miao Chief's Hall",
 "212": "Fire Qilin Cave - Outer Cavern",
 "200": "Fire Qilin Cave - Depths",
