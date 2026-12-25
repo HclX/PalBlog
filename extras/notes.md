@@ -1523,3 +1523,9 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s247: young Li 4578 「木剑呢？不是说好要给我一把木剑吗？」 李逍遥「瞧∼这不是拿来了？」 小孩「好∼交换！」 -> 得到水灵珠 (女娲降伏雪妖后，禁制雪妖于内的宝珠; 合体法术 风雪冰天). So the dreamer's wish: the marble his father gave him (猜测: tied to Li's lost parents).
 - Cutscene -> s203 大理城·女娲神殿大堂 (present): 阿奴「娘娘啊．．阿奴诚心向您乞求」 李逍遥「咦∼我回来了吗？」 阿奴「啊∼　逍遥哥哥！」「呜．．．太好了．．」 李逍遥「乖∼别哭了」 阿奴「你到底跑到哪去」 李逍遥「这就说来话长了」 阿奴「对了∼你看！」「小凤凰孵出来了」 -> 得到金凤凰蛋壳 李逍遥「这么快？」 阿奴「哪有∼你一失踪就是一个月」 李逍遥「我这一去竟然这么久？」 (all around replay tick ~2043000; ch3_s145_a.repal). Shot s145_back.png. 阿奴 L48 rejoins.
 - CHAPTER_END: the 10-years-ago arc (Wu's sewer sacrifice, the handkerchief, 灵月宫主, the marble).
+
+## Session 146 (2026-12-24) player notes
+- s203 -> Dali -> s174 (t~2.30M): Granny 「两种圣药都拿到了吗？」; 阿奴「水灵珠！？逍遥哥，你是从哪里找到的？」; 李逍遥心里想「总不能告诉她们是当年我爹娘偷走的吧」. 数月后: baby girl 李忆如 (灵儿: 「这个孩子，等于是月如姐姐牺牲性命换来的」). Granny's errand: 36 傀儡虫 from 试炼窟 (「如果不小心被困在洞窟中，记得用土灵珠脱身」).
+- Boss-ish fight at s215 (1168,360): 盖罗娇 + 五毒巨蝎 (咒蛇 ~200, 瘴气 poison). Won solo with heal 299 / 御剑术 345 alternation (Li alone then; 阿奴 joined after: 「盖姐！妳这是做什么？」). Lesson: `next` during a battle ATTACKS; use bt.py/boss.py.
+- Cave facts (已验证): s218 pit plateau reached by exit 3920 from s217 has no exit; 土灵珠 `use 267` (equipped on 阿奴) teleports to cave start s215 (832,736). Monsters do not respawn within a visit cycle; frogs/toads/spiders/snakes drop 傀儡虫.
+- After delivery: 灵儿 rejoins; Dali s202 became 战后南门 s259 with a Black Miao attack aftermath.
