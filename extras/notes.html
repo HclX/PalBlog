@@ -1865,6 +1865,16 @@ The A-Nu/egg dialogue was skipped by a <code class="language-plaintext highlight
   <li>s248 十年前·盛渔村 (Li's home village, 10 years ago): washerwomen 旺财嫂 4586 / 来福婶 4587 gossip about the Li family and their rascal boy 小李子 (「那小鬼活像是个小流氓似的」「其实那孩子本性并不坏」「唉．．其实小李子也蛮可怜的」). Exit 4581 (1264,600) -&gt; s251 十年前·盛渔村客栈: little girl 4622 = young 丁香兰: 「客人∼对不起，老板娘有事…」「不是，因为李家哥哥不见了」; 李逍遥「原来香兰姐小时候就这么乖巧」. So the boy at the mountain temple (4592) is young Li Xiaoyao himself (猜测, strongly hinted), and the inn is waiting for him.</li>
 </ul>
 
+<h2 id="session-144-2026-12-24-headless--the-harbour-灵月宫主-young-lis-marbles">Session 144 (2026-12-24, headless) – the harbour, 灵月宫主, young Li's marbles</h2>
+<ul>
+  <li>Temple s249 revisited: the boy 4592 「那小妹妹好凶喔」, the girl 4591 「你要是害姥姥，我就打你！」, 姥姥 4589 「拜托你了．．．」 (repeats only). Light pillar 4593: nothing.</li>
+  <li>s248 exits: 4583 (960,1136) / 4584 (1520,1368) / (1264,968) all go into s253 王小虎家: 来福伯 4634 「哦∼李公子，你回来啦？」「啊．．对不起，我认错人了」; 老王 4632 「哈哈！我老王祖上有德，让我终于生个胖儿子啦」 (s253 t1912902); 王婶 4633 「这孩子哭的时候嘴张大大的，活像头猛虎似的，咱们就给他取个小名叫小虎子好了」 (t1912915). The village edges are fences/forest; the harbour is reached by a hidden 1-cell path at the EAST edge (1632,1136) ne -&gt; exit 4579 -&gt; s254 十年前·盛渔村码头 (edgeprobe found it, after ~1000 probes).</li>
+  <li>s254: 船商 4640 「公子∼我的船运行缺人手，您愿意来我这工作吗？」. <code class="language-plaintext highlighter-rouge">use 292</code> next to him (s254 t1992506): 「你怎么会有这条手绢？」 李逍遥「是一位苗族打扮的老妇人交给我的，她说：她带小青的女儿来找灵月宫主」 灵月宫主「贫道正是灵月，请问公子公主在什么地方？」 -&gt; temple scene s249 t1992576-641: she heals 姥姥; 小女孩「阿姨，是不是我学会这法术坏人就不敢欺侮我阿娘了」 灵月「水月宫的法术是用来救人，而非与人争斗的，妳可要记住这句话」; 姥姥「殿下，以后这位阿姨就当妳的师父好不好？」 -&gt; dock s254 t1993046-079: 李逍遥「您相信时光倒流吗？」 灵月「相信．．有一种法术叫回魂仙梦，可以使人在梦中看到过去」 李逍遥「如果这是场梦，那么∼该如何结束这场梦呢？」 灵月「如果这是场梦，当做梦的人在梦中满足他心底的愿望时，自然而然就会回到现实中了」; 小女孩「姥姥∼阿娘呢？」 灵月「…灵儿在仙灵岛等她…」 赵灵儿「喔．．．．」. Then 李大娘 (t1993379): 「请问你有没有看到我家的小李子啊？」「这孩子不知又死到哪去了」. Shot s144_aunt.png.</li>
+  <li>s257 木匠铺 (door 4636, NW part of s254): 木匠 4650 「最近生意越来越差，都被对面打铁的给抢走了」, shop: 木剑 50, 籐甲 400, 木鞋 80, 草鞋 30, 皮帽 390, 发饰 60.</li>
+  <li>s247 (back hill): 秀兰 4577 「大哥哥∼你有没有看到李家哥哥呀？」「大娘叫我来找李家哥哥，他再不回家，会被打屁股喔」 (t1996175). Chest 4576 at about (1152,1632): 「箱中有若干童玩」 李逍遥「啊∼这颗珠子不就是．．」 小孩 4578 「喂！不许动我的东西」「那是我爹给我的！」 … 「我不要钱，你把你的宝剑给我，我就把这颗珠子送给你」「我要练成绝世武功，出去找我爹娘！」 李逍遥「那．．这样吧，我给你一把木剑」「可以∼只要是剑就行了」 (s247 t2003735-4034). 老邢's hint was right: young Li is on the back hill by the temple.</li>
+  <li>Lesson: again the exit was a 1-cell map-edge path that dfs, the scout BFS and screenshots all missed; edgeprobe found it. Run edgeprobe early on every "closed" map.</li>
+</ul>
+
   </div>
 
 </article>
