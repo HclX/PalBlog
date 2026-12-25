@@ -1517,3 +1517,9 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s257 木匠铺 (door 4636, NW part of s254): 木匠 4650 「最近生意越来越差，都被对面打铁的给抢走了」, shop: 木剑 50, 籐甲 400, 木鞋 80, 草鞋 30, 皮帽 390, 发饰 60.
 - s247 (back hill): 秀兰 4577 「大哥哥∼你有没有看到李家哥哥呀？」「大娘叫我来找李家哥哥，他再不回家，会被打屁股喔」 (t1996175). Chest 4576 at about (1152,1632): 「箱中有若干童玩」 李逍遥「啊∼这颗珠子不就是．．」 小孩 4578 「喂！不许动我的东西」「那是我爹给我的！」 … 「我不要钱，你把你的宝剑给我，我就把这颗珠子送给你」「我要练成绝世武功，出去找我爹娘！」 李逍遥「那．．这样吧，我给你一把木剑」「可以∼只要是剑就行了」 (s247 t2003735-4034). 老邢's hint was right: young Li is on the back hill by the temple.
 - Lesson: again the exit was a 1-cell map-edge path that dfs, the scout BFS and screenshots all missed; edgeprobe found it. Run edgeprobe early on every "closed" map.
+
+## Session 145 (2026-12-24, headless) -- the wooden sword, back to the present
+- s257 木匠铺: 木匠 4650 「公子∼你要买东西吗？我这家店的价格最公道了」; bought 木剑 (50 文). Door into s257 from s254: (416,1344) ne.
+- s247: young Li 4578 「木剑呢？不是说好要给我一把木剑吗？」 李逍遥「瞧∼这不是拿来了？」 小孩「好∼交换！」 -> 得到水灵珠 (女娲降伏雪妖后，禁制雪妖于内的宝珠; 合体法术 风雪冰天). So the dreamer's wish: the marble his father gave him (猜测: tied to Li's lost parents).
+- Cutscene -> s203 大理城·女娲神殿大堂 (present): 阿奴「娘娘啊．．阿奴诚心向您乞求」 李逍遥「咦∼我回来了吗？」 阿奴「啊∼　逍遥哥哥！」「呜．．．太好了．．」 李逍遥「乖∼别哭了」 阿奴「你到底跑到哪去」 李逍遥「这就说来话长了」 阿奴「对了∼你看！」「小凤凰孵出来了」 -> 得到金凤凰蛋壳 李逍遥「这么快？」 阿奴「哪有∼你一失踪就是一个月」 李逍遥「我这一去竟然这么久？」 (all around replay tick ~2043000; ch3_s145_a.repal). Shot s145_back.png. 阿奴 L48 rejoins.
+- CHAPTER_END: the 10-years-ago arc (Wu's sewer sacrifice, the handkerchief, 灵月宫主, the marble).
