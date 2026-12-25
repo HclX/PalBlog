@@ -1535,3 +1535,9 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s264 Queen's Spirit cutscene (trigger: `se 2` from (1200,744) in s265): Empress Wu: "Ling'er... my child. You've been through so much." / "...carry on my last wish: to dissolve the hatred between our two peoples with love." / Zhao Ling'er: "Mother...!" / "Let's go to the altar! I'll do as Mother did and cast the spell to pray to heaven for rain. Once the drought ends, no one will have to fight over water anymore!"
 - After: White Miao Chief 4855: "You are the very image of Empress Wu reborn!" Ling'er: "Leave everything to me. I will put an end to this war."
 - Dead ends checked: see RESUME s147. Lesson: exit events can be in-scene stair jumps (positions jump 48+ px per step); `search` works on the statue.
+
+## Session 148 (2026-12-24, headless) -- the Nuwa Altar found, silent so far
+- s265 temple exit 4842 @(1824,1136) at the far east end -> s272 "Dali - Nuwa Altar (Siege)" (arrive (480,1488)). nav.py from the temple entrance walks there in one go. A long causeway with vine pillars, stair jumps 4930-4935, terraces, and a square stone altar top with a raised centre (shots s148_altar.png, s148d.png).
+- Swept every altar cell (TRYALL step-1 dfs), searched the centre: no event, no cutscene yet. Chief 4855 after: "But... how can you possibly do that?"; Tang Yu 4859: "Miss A-Nu! Thank goodness you're safe!"
+- Side finds: plaza exit 4715 (1712,824) -> s273 Fire Qilin Cave Outer (Siege) -> s266 Fire Qilin Cave Depths (Siege) (S147's unknown s266 was the cave, not the altar). Plaza fights: Miao Brawler / Miao Spearman / Burly Miao / Whip Miao Maiden / Miao Maiden, all easy; Li L70, Ling'er L36, A-Nu L51.
+- Lesson: S147's "dead-end corridor, dfs closed" in s265 was wrong: the altar exit sat at the corridor's far end. Exit triggers are wider than the event cell (dfs at (1744,1176) dropped straight into s272).
