@@ -1,0 +1,10 @@
+T1 A-Nu:506/612 Li:936/897 [('Qilin', True, [])] -> coop | 
+T2 A-Nu:231/612 Li:675/897 [('Qilin', True, [])] -> magic 299 0 | 
+T3 A-Nu:231/612 Li:675/897 [('Qilin', True, [])] -> magic 299 0 | 
+T1 A-Nu:600/572 Li:675/857 [('Qilin', True, [])] -> coop | 
+T2 A-Nu:534/572 Li:437/857 [('Qilin', True, [])] -> magic 299 1 | 
+T3 A-Nu:534/572 Li:437/857 [('Qilin', True, [])] -> magic 363 0 | 
+T4 A-Nu:321/532 Li:839/793 [('Qilin', True, [])] -> magic 299 0 | 
+T5 A-Nu:321/532 Li:839/793 [('Qilin', True, [])] -> magic 363 0 | 
+T6 A-Nu:577/492 Li:839/729 [('Qilin', True, [])] -> coop | 
+T7 A-Nu:511/492 Li:686/729 [('Qilin', True, [])] -> coop | 
