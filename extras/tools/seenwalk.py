@@ -1,6 +1,7 @@
 import os as _o, sys as _s; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import nogoto  # goto disabled, see nogoto.py
 # seenwalk.py X Y seen.json [...]: walk to (X,Y) with single steps over cells a dfs.py run has stood on.
 # Plans BFS over seen cells (jumps of 1-2 cells, since dfs walks "dir 2"); when a step doesn't move, that
+# FIGHTER=<script> replaces fw.py (s142: fw.py loses the Eight-headed Snake chase fights).
 # edge is dropped and it replans from where it stands. Fights go to fw.py (PAL_FRUGAL honoured). 160 s cap.
 # Why (s32): replaying s31's dfs region with wpath+route.py took ~6 calls; k<=2 jumps sometimes cross walls,
 # k=1 alone leaves the seen set fragmented. Replanning on each block fixes both.
@@ -37,7 +38,7 @@ while time.time() - t0 < 160:
     for start, d in path:
         b4 = pos(r); req(f, d); r = req(f, "look")
         if r.get("mode") != "explore":
-            s.close(); out = subprocess.run([sys.executable, "-I", os.path.join(HERE, "fw.py")], capture_output=True, text=True, timeout=110).stdout
+            s.close(); out = subprocess.run([sys.executable, "-I", os.environ.get("FIGHTER") or os.path.join(HERE, "fw.py")], capture_output=True, text=True, timeout=230).stdout
             print("  fight:", out.strip().splitlines()[-1][:110] if out.strip() else "?")
             s = socket.create_connection(("127.0.0.1", 9999), timeout=20); f = s.makefile("rw")
             for _ in range(4):
