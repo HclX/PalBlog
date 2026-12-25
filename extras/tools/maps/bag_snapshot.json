@@ -1,434 +1,446 @@
 {
 "61": [
-"观音符",
+"Guanyin Talisman",
 3
 ],
 "62": [
-"圣灵符",
+"Holy Spirit Talisman",
 1
 ],
 "65": [
-"灵心符",
+"Clear Mind Talisman",
 1
 ],
 "66": [
-"天师符",
+"Celestial Talisman",
 5
 ],
 "67": [
-"风灵符",
+"Wind Spirit Talisman",
 3
 ],
 "68": [
-"雷灵符",
+"Thunder Talisman",
 2
 ],
 "69": [
-"水灵符",
+"Water Spirit Talisman",
 1
 ],
 "70": [
-"火灵符",
+"Fire Spirit Talisman",
 2
 ],
 "71": [
-"土灵符",
+"Earth Spirit Talisman",
 2
 ],
 "72": [
-"舍利子",
+"Sarira Relic",
 2
 ],
 "74": [
-"银杏子",
+"Ginkgo Nut",
 4
 ],
 "76": [
-"糯米糕",
+"Sweet Rice Cake",
 1
 ],
 "80": [
-"糖葫芦",
+"Candied Skewer",
 1
 ],
 "87": [
-"雄黄",
+"Realgar",
 13
 ],
 "88": [
-"雄黄酒",
+"Realgar Wine",
 2
 ],
 "89": [
-"九节菖蒲",
+"Nine-Node Calamus",
 1
 ],
 "90": [
-"驱魔香",
+"Repel Incense",
 3
 ],
 "91": [
-"十里香",
+"Ten-Mile Incense",
 1
 ],
 "92": [
-"水果",
+"Fresh Fruit",
 1
 ],
 "93": [
-"烧肉",
+"Roast Pork",
 2
 ],
 "94": [
-"腌肉",
+"Salted Pork",
 1
 ],
 "99": [
-"止血草",
+"Hemostatic Herb",
 12
 ],
 "102": [
-"蟠果",
+"Immortal Peach",
 2
 ],
 "104": [
-"鼠儿果",
+"Mouseberry",
 14
 ],
 "105": [
-"还神丹",
+"Spirit-Restoring Pill",
 3
 ],
 "106": [
-"龙涎草",
+"Dragon's Saliva Herb",
 3
 ],
 "107": [
-"灵山仙芝",
+"Mystic Lingzhi",
 1
 ],
 "109": [
-"天仙玉露",
+"Heavenly Jade Dew",
 1
 ],
 "111": [
-"灵葫仙丹",
+"Mystic Gourd Pill",
 1
 ],
 "112": [
-"试炼果",
+"Trial Fruit",
 3
 ],
 "113": [
-"女娲石",
+"Nuwa Stone",
 3
 ],
 "114": [
-"八仙石",
+"Eight Immortals Stone",
 2
 ],
 "115": [
-"蜂巢",
+"Beehive",
 27
 ],
 "116": [
-"尸腐肉",
+"Putrid Flesh",
 19
 ],
 "120": [
-"蜘蛛卵",
+"Spider Egg",
 5
 ],
 "125": [
-"断肠草",
+"Heartbreak Grass",
 3
 ],
 "126": [
-"醍醐香",
+"Intoxicating Blossom",
 1
 ],
 "127": [
-"忘魂花",
+"Soul-Forgetting Flower",
 2
 ],
 "128": [
-"紫罂粟",
+"Purple Poppy",
 1
 ],
 "129": [
-"鬼枯籐",
+"Ghost Wither Vine",
 2
 ],
 "131": [
-"蜂王蜜",
+"Royal Jelly",
 21
 ],
 "132": [
-"雪蛤蟆",
+"Snow Toad",
 1
 ],
 "133": [
-"赤蝎粉",
+"Red Scorpion Powder",
 2
 ],
 "135": [
-"迷魂香",
+"Sleeping Incense",
 2
 ],
 "142": [
-"冰蚕蛊",
+"Frost Silkworm Gu",
 1
 ],
 "144": [
-"食妖虫",
+"Demon-Eating Bug",
 13
 ],
 "146": [
-"爆烈蛊",
+"Explosive Gu",
 1
 ],
 "147": [
-"碧血蚕",
+"Jade Blood Silkworm",
 8
 ],
 "148": [
-"蛊",
+"Gu",
 22
 ],
 "150": [
-"金蚕王",
+"Golden Silkworm King",
 1
 ],
 "153": [
-"梅花镖",
+"Plum Blossom Dart",
 3
 ],
 "154": [
-"袖里剑",
+"Sleeve Dagger",
 3
 ],
 "157": [
-"毒龙砂",
+"Venom Dragon Sand",
 3
 ],
 "160": [
-"捆仙绳",
+"Immortal-Binding Rope",
 1
 ],
 "161": [
-"无影神针",
+"Shadowless Needle",
 1
 ],
 "162": [
-"血玲珑",
+"Blood Razor Orb",
 1
 ],
 "163": [
-"长鞭",
+"Long Whip",
 1
 ],
 "164": [
-"九截鞭",
+"Nine-Section Whip",
 1
 ],
 "170": [
-"仙女剑",
+"Maiden's Twin Swords",
 1
 ],
 "172": [
-"红缨刀",
+"Red-Tassel Saber",
 1
 ],
 "173": [
-"越女剑",
+"Yue Maiden Sword",
 1
 ],
 "174": [
-"戒刀",
+"Monk's Precept Blade",
 1
 ],
 "179": [
-"苗刀",
+"Miao Saber",
 2
 ],
 "180": [
-"凤鸣刀",
+"Phoenix Cry Saber",
 1
 ],
 "185": [
-"鬼牙刀",
+"Ghost-Fang Saber",
 1
 ],
 "186": [
-"七星剑",
+"Seven-Star Sword",
 1
 ],
 "192": [
-"青蛇杖",
+"Jade Serpent Staff",
+1
+],
+"195": [
+"Sky Serpent Staff",
 1
 ],
 "197": [
-"青丝巾",
+"Azure Silk Ribbon",
 1
 ],
 "199": [
-"银钗",
+"Silver Hairpin",
 2
 ],
 "200": [
-"翠玉金钗",
+"Jade-Gold Hairpin",
 1
 ],
 "201": [
-"皮帽",
+"Leather Cap",
 1
 ],
 "202": [
-"珍珠冠",
+"Pearl Coronet",
 1
 ],
 "203": [
-"天师帽",
+"Taoist Hat",
 1
 ],
 "209": [
-"籐甲",
+"Rattan Armor",
 2
 ],
 "210": [
-"丝衣",
+"Silk Garment",
 2
 ],
 "211": [
-"铁锁衣",
+"Chainmail",
 2
 ],
 "214": [
-"罗汉袍",
+"Arhat Robe",
 1
 ],
 "215": [
-"铁鳞甲",
+"Iron Scale Armor",
 1
 ],
 "225": [
-"披风",
+"Cloak",
 2
 ],
 "226": [
-"护肩",
+"Pauldrons",
 1
 ],
 "227": [
-"武士披风",
+"Warrior Cloak",
 1
 ],
 "229": [
-"霓虹羽衣",
+"Rainbow Feather Cloak",
 1
 ],
 "230": [
-"菩提袈裟",
+"Bodhi Kasaya",
 1
 ],
 "231": [
-"虎纹披风",
+"Tiger-Stripe Cloak",
+1
+],
+"234": [
+"Sacred Spirit Cloak",
 1
 ],
 "237": [
-"布靴",
+"Cloth Boots",
 1
 ],
 "238": [
-"绣花鞋",
+"Embroidered Shoes",
 2
 ],
 "239": [
-"铁履",
+"Iron-Soled Boots",
 2
 ],
 "242": [
-"疾风靴",
+"Gale Boots",
 1
 ],
 "244": [
-"虎皮靴",
+"Tigerskin Boots",
 2
 ],
 "248": [
-"香袋",
+"Scented Sachet",
 2
 ],
 "249": [
-"护腕",
+"Cloth Bracers",
 1
 ],
 "250": [
-"铁护腕",
+"Iron Bracers",
 1
 ],
 "251": [
-"竹笛",
+"Bamboo Flute",
 1
 ],
 "252": [
-"珍珠",
+"Pearl",
 1
 ],
 "253": [
-"玉镯",
+"Jade Bangle",
 3
 ],
 "255": [
-"银针",
+"Silver Needle",
 4
 ],
 "256": [
-"铜镜",
+"Bronze Mirror",
 2
 ],
 "257": [
-"八卦镜",
+"Bagua Mirror",
 1
 ],
 "258": [
-"乾坤镜",
+"Qiankun Mirror",
 1
 ],
 "259": [
-"豹牙手环",
+"Leopard-Fang Bangle",
 2
 ],
+"260": [
+"Sacred Spirit Pearl",
+1
+],
 "261": [
-"金罡珠",
+"Vajra Pearl",
 1
 ],
 "263": [
-"风灵珠",
+"Wind Spirit Pearl",
 1
 ],
 "264": [
-"雷灵珠",
+"Thunder Spirit Pearl",
 1
 ],
 "266": [
-"火灵珠",
+"Fire Spirit Pearl",
 1
 ],
 "268": [
-"炼蛊皿",
+"Gu-Brewing Vessel",
 3
 ],
 "269": [
-"寿葫芦",
+"Longevity Gourd",
 1
 ],
 "270": [
-"紫金葫芦",
+"Violet Gold Gourd",
 1
 ],
 "274": [
-"玉佛珠",
+"Jade Buddha Pearl",
 1
 ]
 }
