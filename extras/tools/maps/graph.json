@@ -2607,6 +2607,48 @@
 "to_name": "Dali - Central Plaza (Siege)",
 "x": 1600,
 "y": 1216
+},
+"260:@368,1704": {
+"to": 259,
+"to_name": "Dali - South Gate (Siege)",
+"x": 1504,
+"y": 416
+},
+"260:4712": {
+"to": 268,
+"to_name": "Dali - Market (Siege)",
+"x": 1440,
+"y": 944
+},
+"268:4890": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 416,
+"y": 1328
+},
+"265:@336,1416": {
+"to": 263,
+"to_name": "Dali - Nuwa Forecourt (Siege)",
+"x": 1312,
+"y": 736
+},
+"260:4713": {
+"to": 268,
+"to_name": "Dali - Market (Siege)",
+"x": 1408,
+"y": 512
+},
+"268:4891": {
+"to": 260,
+"to_name": "Dali - Central Plaza (Siege)",
+"x": 544,
+"y": 1424
+},
+"265:@1728,1184": {
+"to": 272,
+"to_name": "Dali - Nuwa Altar (Siege)",
+"x": 480,
+"y": 1488
 }
 },
 "exits": {
@@ -4868,6 +4910,14 @@
 "4889": [
 656,
 888
+],
+"4890": [
+1488,
+968
+],
+"4891": [
+1456,
+536
 ]
 },
 "269": {
