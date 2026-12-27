@@ -1,0 +1,70 @@
+dialog s145 t772940 : [Obtained a Bodhi Kasaya]
+dialog s153 t773140 Lin Yueru: What... what do you want?!
+dialog s153 t773300 Li Xiaoyao: What's the big idea? Trying to win by numbers and pick off the leftovers?
+dialog s153 t773303 Heavenly Demon King: We wouldn't dare! Even if we had all the nerve in the world, we'd never raise arms against those who defeated the Hellwarden King...
+dialog s153 t773343 Heavenly Demon King: Please help us get out of this place! If you could beat the Warden King, you must have the power.
+dialog s153 t773433 Zhao Ling'er: Me? I don't know how to get out of here either...
+dialog s153 t773436 Heavenly Demon King: Ah... so... our hopes are dashed once again...
+dialog s153 t773574 Zhao Ling'er: Please... everyone, listen to me!
+dialog s153 t773602 Heavenly Demon King: Are we really going to have to find ninety-nine humans or a thousand demons to eat before we can get out?
+dialog s153 t773602 Ghost Emperor: In five hundred years I've tried everything, and I've only eaten five humans and eighty demons. How many more five hundred years do I have to wait to get out?!
+dialog s153 t773605 Zhao Ling'er: Even if that were true, you still wouldn't know how to get out when the time came!
+dialog s153 t773605 Zhao Ling'er: I'm afraid the rumor about eating ninety-nine humans or a thousand demons is a vicious ploy—meant to make the demons locked in the tower devour each other until none are left.
+dialog s153 t773605 Heavenly Demon King: Hmm... that makes sense...
+dialog s153 t773608 Zhao Ling'er: Everyone! Humans have a saying: nothing in the world is impossible for those who set their minds to it.
+dialog s153 t773608 Zhao Ling'er: They say the Demon Lock Tower has imprisoned countless demons for five hundred years without a single escape. But... this tower was built by humans after all... So I think there must be a way. If we all calm down and think hard, pooling our wisdom, we'll surely come up with a plan.
+dialog s153 t773611 Heavenly Demon King: Hmm... Right, let's do it!
+dialog s153 t773666 Heavenly Demon King: Brothers! As your boss, I hereby declare: from now on, there will be no more killing and eating each other among our kind. Anyone who breaks this rule will get no mercy from me, the Heavenly Demon King! Understood?!
+dialog s153 t773669 Demons in Unison: Yes, boss!
+dialog s153 t773672 Heavenly Demon King: Also... whoever among you can come up with a way to get us all out, I'll hand over my position as boss to them!
+dialog s153 t773770 Heavenly Demon King: What? Nobody's willing to give it a shot?
+dialog s153 t773813 Book Immortal: A question this profound? You could rack your demon brains till they burst and still not squeeze out a thing!
+dialog s153 t773833 Book Immortal: If you want to fathom the laws of heaven and earth and solve the riddles of the ages, ask me, the Book Immortal—that's the way!
+dialog s153 t773839 Heavenly Demon King: Old bookworm! What are you meddling in now?
+dialog s153 t773839 Book Immortal: Hey! Demon thug, watch your mouth! I'm an Im-mor-tal now!
+dialog s153 t773842 Heavenly Demon King: A lowly little demon like you, daring to call yourself an immortal! Didn't you learn your lesson last time?
+dialog s153 t773845 Book Immortal: Haha! My title of Book Immortal was bestowed by the Holy Maiden's own husband. You've no choice but to accept it!
+dialog s153 t773848 Li Xiaoyao: Husband...? I bestowed it?
+dialog s153 t773851 Heavenly Demon King: Hmph! Got yourself a backer, so now you're a big shot!
+dialog s153 t773854 Book Immortal: Hey! Are you going to listen to me or not? There's only one way to escape the Demon Lock Tower, and... only I know it!
+dialog s153 t773857 Li Xiaoyao: Really? Please tell us, sir!
+dialog s153 t773877 Heavenly Demon King: Don't believe that old bookworm's nonsense. Every time, he comes up with some idea that'll make you laugh and cry at once.
+dialog s153 t773877 Book Immortal: Heh heh... You have to admit, they're always the most direct way to solve a problem.
+dialog s153 t773880 Heavenly Demon King: Hmph! Like eight years ago, when one of my brothers got sucked into a demon-sucking jar by mistake. Your way of getting him out was to have me ram it with my head!
+dialog s153 t773880 Ghost Emperor: And I ended up sucked into the jar and trapped for eight whole years!
+dialog s153 t773880 Book Immortal: Well, didn't your little brother get saved that way?
+dialog s153 t773883 Heavenly Demon King: You were clearly trying to do me in!
+dialog s153 t773886 Zhao Ling'er: Please stop arguing, you two. Since the Book Immortal knows a way out of the tower, why don't we all hear what he has to say first?
+dialog s153 t773889 Book Immortal: Haha! Since the Holy Maiden does me the honor, I'll show off my treasure! Hear me out...
+dialog s153 t773889 Book Spirit: This tower was built five hundred eighty-four years ago by Emperor Wu of Liang, who gathered vajra white jade from all over the land and summoned thousands of master craftsmen, who spent twenty years building it... He also had countless eminent monks and mages lay innumerable sealing curses inside and out. Over hundreds of years, the tower passed into the keeping of the Immortal Sword Sect of Mount Shu. In theory, this tower has an entrance but no exit. Its walls can't be harmed by divine weapons, lightning, or fire, and immortal spells and demonic curses are useless against them. Only by attacking a weakness in its structure can everyone get out.
+dialog s153 t773892 Zhao Ling'er: Meaning... destroy the tower from the inside?
+dialog s153 t773895 Book Immortal: Exactly! Do you all see these eleven giant sword pillars around us?
+dialog s153 t773895 Book Spirit: From my years of observation... this is the lowest level of the Demon Lock Tower, and these giant swords of cast iron are the pillars holding the tower up. Apart from the one we're standing at, seven are arranged in the Coiled Dragon Formation of the Big Dipper, and the other three in the Swinging Dragon Tail position—meaning they lock down the dragon's tail.
+dialog s153 t773895 Book Spirit: And this biggest sword beside us pins the dragon's head, so the flying dragon is trapped on land—cut off from heaven above and earth below.
+dialog s153 t773898 Heavenly Demon King: Oh! That's easy, then. We just smash all these sword pillars!
+dialog s153 t773901 Book Immortal: Let me finish, demon thug! Use your brain, will you? The pillars are supported from below—what good does cutting the tops do?
+dialog s153 t773901 Heavenly Demon King: Why, you...!
+dialog s153 t773904 Book Immortal: Beneath the demon-dissolving pool here, there must be the support points for these sword pillars.
+dialog s153 t773904 Book Spirit: If someone dives down, finds those points, and destroys them, this tower will come down for sure.
+dialog s153 t773907 Heavenly Demon King: Are you kidding? Who's going? We can't stand even a single drop of that demon-dissolving water. Dive all the way in, and we'd be dissolved down to nothing!
+dialog s153 t773910 Book Immortal: Right! Whoever designed this tower filled its base with demon-dissolving water to keep demons from escaping through the earth, and also to protect the sword pillars from corrosion. Heh heh... But... they never imagined that a human would make it all the way down to the lowest level.
+dialog s153 t773910 Li Xiaoyao: You mean... I should go?
+dialog s153 t773913 Book Immortal: Demon-dissolving water is deadly to demons... but harmless to humans.
+dialog s153 t773922 Lin Yueru: All right! Brother Li, let's go!
+dialog s153 t773925 Book Immortal: A very thick, sticky layer of grease floats on the surface of the demon-dissolving pool. At your weights, I'm afraid you'll have a hard time diving through.
+dialog s153 t773925 Book Spirit: But the water here flows slowly. Near the outflow, where the current is stronger, the grease is thinner—you should be able to dive in there.
+dialog s153 t773928 Lin Yueru: Where is it? Around here?
+dialog s153 t773931 Book Immortal: The outflow keeps moving. I don't know where it is either—go find it yourselves!
+dialog s153 t773931 Book Spirit: Phew... I'm done talking. The rest is up to you. I'm going back into my book to rest!
+dialog s153 t773967 Li Xiaoyao: Let's do it!
+dialog s153 t773973 Li Xiaoyao: Brother Heavenly Demon, leave this to me. Please tell everyone in the tower to meet here once it's done. If we get out, we all get out together!
+dialog s153 t773973 Heavenly Demon King: Right! Let's split up.
+dialog s153 t773976 Heavenly Demon King: Listen up, everyone! Go back and gather your wives and kids, and pack up whatever belongings you want to bring. When I give the call, come back here and assemble.
+dialog s153 t774169 Heavenly Demon King: Good luck to you! See you later!
+dialog s153 t774219 Li Xiaoyao: Let's get going too!
+dialog s153 t774222 Zhao Ling'er: ...I'm coming too.
+dialog s153 t774225 Lin Yueru: You...
+dialog s153 t774228 Zhao Ling'er: I'm... half human, after all...
+dialog s153 t774228 Zhao Ling'er: Besides, my power is different from theirs. I can bear the demon-dissolving water. That's why the Warden King was afraid I'd escape and chained me to the sword pillar...
+dialog s153 t774231 Li Xiaoyao: That's great! The three of us can stick together again!
+explore s152 t774231 : 
