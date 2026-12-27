@@ -55,6 +55,7 @@ while time.time() - t0 < T:
             clip[(p, d)] = w; continue
         vx, vy = {"ne": (16, -8), "nw": (-16, -8), "se": (16, 8), "sw": (-16, 8)}[d]
         exits = [(e["x"], e["y"]) for e in r.get("events") or [] if e.get("kind") in ("exit", "portal") and not ALLOW_EXIT]
+        exits += [tuple(int(v) for v in c.split(",")) for c in os.environ.get("AVOID", "").split(";") if c]  # s141: lift plates/stair triggers are not visible exit events
         if any(abs(p[0] + vx * k - ex) + abs(p[1] + vy * k - ey) <= 40 for k in range(1, ST + 1) for ex, ey in exits) or any(abs(p[0] - ex) + abs(p[1] - ey) <= 44 and abs(p[0] + vx - ex) + abs(p[1] + vy - ey) < abs(p[0] - ex) + abs(p[1] - ey) for ex, ey in exits): continue
         step(d)
         if r["scene"]["id"] != scene0 or r.get("mode") != "explore": moved = True; break
