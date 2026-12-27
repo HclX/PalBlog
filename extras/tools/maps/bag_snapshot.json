@@ -83,6 +83,18 @@
 "Salted Pork",
 1
 ],
+"95": [
+"Soul-Reviving Incense",
+1
+],
+"96": [
+"Soul-Ransom Lantern",
+1
+],
+"98": [
+"Celestial Life Dew",
+2
+],
 "99": [
 "Hemostatic Herb",
 12
@@ -101,7 +113,7 @@
 ],
 "106": [
 "Dragon's Saliva Herb",
-3
+4
 ],
 "107": [
 "Mystic Lingzhi",
@@ -109,15 +121,15 @@
 ],
 "108": [
 "Snow Lotus Seed",
-1
+2
 ],
 "109": [
 "Heavenly Jade Dew",
-1
+2
 ],
 "111": [
 "Mystic Gourd Pill",
-2
+3
 ],
 "112": [
 "Trial Fruit",
@@ -143,9 +155,21 @@
 "Spider Egg",
 5
 ],
+"122": [
+"Crane's Crown",
+1
+],
+"123": [
+"Peacock Gall",
+1
+],
+"124": [
+"Blood Begonia",
+1
+],
 "125": [
 "Heartbreak Grass",
-3
+4
 ],
 "126": [
 "Intoxicating Blossom",
@@ -179,6 +203,26 @@
 "Sleeping Incense",
 2
 ],
+"136": [
+"Nine-Yin Powder",
+1
+],
+"137": [
+"Shadowless Venom",
+1
+],
+"138": [
+"Three-Corpse Gu",
+1
+],
+"139": [
+"Golden Silkworm Gu",
+1
+],
+"141": [
+"Stealth Gu",
+1
+],
 "142": [
 "Frost Silkworm Gu",
 1
@@ -193,15 +237,15 @@
 ],
 "146": [
 "Explosive Gu",
-1
+2
 ],
 "147": [
 "Jade Blood Silkworm",
-8
+9
 ],
 "148": [
 "Gu",
-22
+31
 ],
 "150": [
 "Golden Silkworm King",
@@ -209,7 +253,7 @@
 ],
 "152": [
 "Puppet Bug",
-73
+86
 ],
 "153": [
 "Plum Blossom Dart",
@@ -267,6 +311,10 @@
 "Phoenix Cry Saber",
 1
 ],
+"181": [
+"Twin Dragon Swords",
+1
+],
 "185": [
 "Ghost-Fang Saber",
 1
@@ -279,17 +327,17 @@
 "Moon-Witch Saber",
 1
 ],
+"189": [
+"Coiling Dragon Sword",
+1
+],
 "192": [
 "Jade Serpent Staff",
 1
 ],
 "193": [
 "Skull Staff",
-1
-],
-"195": [
-"Sky Serpent Staff",
-1
+2
 ],
 "197": [
 "Azure Silk Ribbon",
@@ -297,27 +345,27 @@
 ],
 "199": [
 "Silver Hairpin",
-2
-],
-"200": [
-"Jade-Gold Hairpin",
-1
+3
 ],
 "201": [
 "Leather Cap",
-1
-],
-"202": [
-"Pearl Coronet",
 1
 ],
 "203": [
 "Taoist Hat",
 1
 ],
+"204": [
+"Violet Gold Crown",
+1
+],
+"205": [
+"Sky-Silk Ribbon",
+1
+],
 "209": [
 "Rattan Armor",
-2
+3
 ],
 "210": [
 "Silk Garment",
@@ -335,8 +383,8 @@
 "Iron Scale Armor",
 1
 ],
-"224": [
-"Vermilion Bird Garb",
+"220": [
+"Sky-Silk Armor",
 1
 ],
 "225": [
@@ -351,13 +399,17 @@
 "Warrior Cloak",
 1
 ],
+"228": [
+"Heartguard Mirror",
+1
+],
 "229": [
 "Rainbow Feather Cloak",
 1
 ],
 "230": [
 "Bodhi Kasaya",
-1
+2
 ],
 "231": [
 "Tiger-Stripe Cloak",
@@ -367,21 +419,13 @@
 "Phoenix Cloak",
 1
 ],
-"233": [
-"Dragon Cloak",
-1
-],
-"234": [
-"Sacred Spirit Cloak",
-1
-],
 "237": [
 "Cloth Boots",
 1
 ],
 "238": [
 "Embroidered Shoes",
-2
+3
 ],
 "239": [
 "Iron-Soled Boots",
@@ -393,7 +437,7 @@
 ],
 "244": [
 "Tigerskin Boots",
-2
+1
 ],
 "248": [
 "Scented Sachet",
@@ -477,6 +521,6 @@
 ],
 "278": [
 "Venom Dragon Gall",
-1
+2
 ]
 }
