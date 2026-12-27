@@ -1585,3 +1585,4 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s288: chest 5168 is the empty one ("An empty chest..."). Chest 5169 sits on a causeway block cut off by water (s155_n). s288 and the hub are causeways over dark water and the minimap prints water as walkable, so the mm tools lie there.
 - Levels: Ling'er 60, Li 91, A-Nu 72 (roaming fights). Stop: s290 (1648,648).
 - Lesson: HD shots are expensive in tokens; scout with `shot --small`, keep HD for blog beats.
+- s279 hub: the "swirl" by the s293 passage is a huge carved serpent circle on a wall right above the opening (shots s155_swirl, s155_swirl2). Facing it from (1456,632): search nothing; all 6 pearls "No effect." Looks like a sealed gate.
