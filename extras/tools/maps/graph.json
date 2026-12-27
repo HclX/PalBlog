@@ -2985,6 +2985,96 @@
 "to_name": "Nanzhao Palace - East Room 2 (Finale)",
 "x": 304,
 "y": 872
+},
+"283:5061": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 1280,
+"y": 1680
+},
+"281:5051": {
+"to": 278,
+"to_name": "Nanzhao Palace - Throne Room (Finale)",
+"x": 704,
+"y": 1696
+},
+"278:4993": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 1664,
+"y": 1456
+},
+"281:5052": {
+"to": 278,
+"to_name": "Nanzhao Palace - Throne Room (Finale)",
+"x": 288,
+"y": 1456
+},
+"278:4995": {
+"to": 284,
+"to_name": "Nanzhao Palace - Inner Hall (Finale)",
+"x": 528,
+"y": 808
+},
+"281:5048": {
+"to": 280,
+"to_name": "Nanzhao Palace - Secret Room",
+"x": 1280,
+"y": 784
+},
+"281:5049": {
+"to": 282,
+"to_name": "Nanzhao Palace - East Room 1 (Finale)",
+"x": 1168,
+"y": 1704
+},
+"282:5060": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 512,
+"y": 1248
+},
+"281:5053": {
+"to": 277,
+"to_name": "Nanzhao Palace - West Wing (Finale)",
+"x": 720,
+"y": 1656
+},
+"277:@848,1528": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 336,
+"y": 696
+},
+"277:@848,1544": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 336,
+"y": 696
+},
+"277:@784,1640": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 1296,
+"y": 1272
+},
+"278:4994": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 912,
+"y": 1080
+},
+"284:5062": {
+"to": 278,
+"to_name": "Nanzhao Palace - Throne Room (Finale)",
+"x": 1776,
+"y": 1432
+},
+"280:5047": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 640,
+"y": 1600
 }
 },
 "exits": {
@@ -5468,12 +5558,56 @@
 "5050": [
 1328,
 1704
+],
+"5052": [
+960,
+1056
+],
+"5048": [
+592,
+1624
+],
+"5049": [
+464,
+1224
 ]
 },
 "283": {
 "5061": [
 256,
 848
+]
+},
+"278": {
+"4993": [
+656,
+1720
+],
+"4994": [
+240,
+1480
+],
+"4995": [
+1824,
+1456
+]
+},
+"284": {
+"5062": [
+400,
+744
+]
+},
+"280": {
+"5047": [
+1328,
+744
+]
+},
+"282": {
+"5060": [
+1216,
+1728
 ]
 }
 },
@@ -5684,7 +5818,11 @@
 "286": "Nanzhao Palace - Dungeon 2",
 "277": "Nanzhao Palace - West Wing (Finale)",
 "281": "Nanzhao Palace - Final Battle",
-"283": "Nanzhao Palace - East Room 2 (Finale)"
+"283": "Nanzhao Palace - East Room 2 (Finale)",
+"278": "Nanzhao Palace - Throne Room (Finale)",
+"284": "Nanzhao Palace - Inner Hall (Finale)",
+"280": "Nanzhao Palace - Secret Room",
+"282": "Nanzhao Palace - East Room 1 (Finale)"
 },
 "notes": {
 "41": [
