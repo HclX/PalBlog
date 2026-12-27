@@ -2649,6 +2649,60 @@
 "to_name": "Dali - Nuwa Altar (Siege)",
 "x": 480,
 "y": 1488
+},
+"272:@1152,1040": {
+"to": 258,
+"to_name": "Dali - Nuwa Altar (Rain Ritual)",
+"x": 1152,
+"y": 1040
+},
+"258:@1152,1040": {
+"to": 261,
+"to_name": "Dali - South Gate (Rain)",
+"x": 1536,
+"y": 352
+},
+"261:@1536,352": {
+"to": 274,
+"to_name": "Dali - Central Plaza (Rain)",
+"x": 1408,
+"y": 1728
+},
+"274:@1408,1728": {
+"to": 275,
+"to_name": "Dali - Streets (Rain)",
+"x": 672,
+"y": 1296
+},
+"275:@672,1296": {
+"to": 276,
+"to_name": "Dali - Nuwa Temple (Miracle Rain)",
+"x": 1248,
+"y": 736
+},
+"276:@832,976": {
+"to": 258,
+"to_name": "Dali - Nuwa Altar (Rain Ritual)",
+"x": 1152,
+"y": 1040
+},
+"262:@864,1264": {
+"to": 291,
+"to_name": "Nanzhao Palace - Undersea Passage 1",
+"x": 240,
+"y": 1672
+},
+"291:5222": {
+"to": 292,
+"to_name": "Nanzhao Palace - Undersea Passage 2",
+"x": 208,
+"y": 1800
+},
+"292:5251": {
+"to": 291,
+"to_name": "Nanzhao Palace - Undersea Passage 1",
+"x": 1824,
+"y": 544
 }
 },
 "exits": {
@@ -4989,6 +5043,22 @@
 1040,
 1128
 ]
+},
+"291": {
+"5222": [
+1856,
+528
+]
+},
+"292": {
+"5251": [
+176,
+1816
+],
+"5252": [
+1840,
+552
+]
 }
 },
 "names": {
@@ -5179,7 +5249,15 @@
 "270": "Dali - Pawnshop (Siege)",
 "273": "Fire Qilin Cave - Outer (Siege)",
 "266": "Fire Qilin Cave - Depths (Siege)",
-"272": "Dali - Nuwa Altar (Siege)"
+"272": "Dali - Nuwa Altar (Siege)",
+"258": "Dali - Nuwa Altar (Rain Ritual)",
+"261": "Dali - South Gate (Rain)",
+"274": "Dali - Central Plaza (Rain)",
+"275": "Dali - Streets (Rain)",
+"276": "Dali - Nuwa Temple (Miracle Rain)",
+"262": "Dali - Nuwa Altar (After Rain)",
+"291": "Nanzhao Palace - Undersea Passage 1",
+"292": "Nanzhao Palace - Undersea Passage 2"
 },
 "notes": {
 "41": [
