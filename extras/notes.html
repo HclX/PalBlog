@@ -1917,6 +1917,22 @@ The A-Nu/egg dialogue was skipped by a <code class="language-plaintext highlight
   <li>Plaza exit 4713 -&gt; an empty s268 room (table, benches). Altar platform: search at every blocked edge, nothing. Ling'er L37, Li L71, A-Nu L52 from plaza fights.</li>
 </ul>
 
+<h2 id="session-150-2026-12-25-headless-v0618--the-altar-puzzle-solved-rain-ritual-ox-demon-into-the-nanzhao-palace-undersea-passage">Session 150 (2026-12-25, headless, v0.6.18) – THE ALTAR PUZZLE SOLVED: rain ritual, Ox Demon, into the Nanzhao Palace undersea passage</h2>
+<ul>
+  <li>s272 tablet 4924 at (896,1136): stand (912,1144) face nw, <code class="language-plaintext highlighter-rouge">search</code>: "There's a small round hole in the center of the stone tablet, and words are carved on its face…" then
+Stone Inscription: "Maiden of the serpent mark, body of the holy spirit: in the west she slew the Wind Fiend, in the Eastern Sea she slew the Thunder God, in the southern hills she bound the Earth Demon, in the northern wastes she subdued the Fire Fiend. At last she quelled the great flood, and the earth was reborn." (s272)</li>
+  <li><code class="language-plaintext highlighter-rouge">use 260</code> (Sacred Spirit Pearl) facing the tablet: pearl consumed, five hexagonal pedestals 4925-4929 appear ("At the top of the stone pillar is a hemispherical hollow.").</li>
+  <li>Solution (screen up = north): west 4925 (1008,1048) Wind 263 (stand 1024,1056 face nw); east 4927 (1264,1048) Thunder 264 (stand 1248,1056 face ne); south 4928 (1136,1112) Earth 267 (stand 1152,1104 face sw); north 4926 (1136,984) Fire 266 (stand 1152,992 face nw); centre 4929 (1136,1048) Water 265 last (stand 1152,1040 face sw). Unequipped Water (Li) / Earth (A-Nu) first by equipping another accessory (Vajra Pearl 261 on Li, Longevity Gourd 269 on A-Nu).</li>
+  <li>On the water pearl: s258 "Nuwa Altar (Rain Ritual)": "Ling'er recites the rain-calling incantation." Ling'er: "O gods of heaven and earth, in the name of Nuwa's holy spirit, I beseech you: grant new life to this land!" -&gt; rain cutscene s261 South Gate (Rain), s274 plaza, s275 streets, s276 temple (Miracle Rain): Soldier "Whoa! Run for it! Goddess Nuwa has appeared!", Moon Cult Leader "No retreat! Not one of you leaves!", Ling'er "Thank goodness…". MISSED: ~25 lines after that were skipped by a broken grep loop (my bug); they are in replay ch3_s150_b (between the rain and the Ox Demon fight, s276 -&gt; s258 -&gt; s262).</li>
+  <li>Boss Ox Demon (s262 Nuwa Altar (After Rain)): 2 rounds of Ling'er War God 351 + Li Sword God 363 + A-Nu Blast Gu 374. Easy.</li>
+  <li>After: A-Nu "Someone must be controlling that beast from behind the scenes. Let's go find whoever's pulling the strings!" Ling'er "……" Li "Ling'er… is something wrong?" Ling'er "It's nothing…" "What I have to face… I'll have to face sooner or later." "Let's go." -&gt; s291 Nanzhao Palace - Undersea Passage 1.</li>
+  <li>All 6 pearls came back to the bag after the ritual (260, 263-267); re-equipped Water on Li, Earth on A-Nu.</li>
+  <li>s291 -&gt; exit 5222 (1856,528) -&gt; s292 Undersea Passage 2 (arrive 208,1800). Chest 5249 in s291: Ghost Head Staff. 'o' events (5240,5243-5248…) give nothing on talk.</li>
+  <li>s292: big cave, many fights (Ox Demon, Flood Dragon, Xingtian, Beast Warrior, Snake Charmer…). Exit 5252 at (1840,552) next to chest 5301 (1808,504) on a ledge that the mm BFS says is reached by the long <code class="language-plaintext highlighter-rouge">ne 42</code> ledge from (1136,840).</li>
+  <li>s292 lost once to a roaming Ox Demon under pal.py auto-fight (MP drained to 9/27, HP ~200 each); in-game retry, then boss.py (War God + Sword God + Blast Gu) won in 3 rounds. Lesson: auto choose() is not enough for Ox Demons; nv.sh now routes them to boss.py and tops MP up with Royal Jelly.</li>
+  <li>s292 maze (not solved): the forward exit 5252 (1840,552) is on a lower ledge; all reachable ledge ends checked by hand are dead ends (1584,984), (1664,736), (864,1776), chest ledge (1792,512). Map picture blog/s150/mm292.png (green = reachable, yellow = seen but unreachable). Levels gained: Ling'er 37-&gt;42, Li 71-&gt;74, A-Nu 52-&gt;55.</li>
+</ul>
+
   </div>
 
 </article>
