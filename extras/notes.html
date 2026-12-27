@@ -1939,6 +1939,18 @@ Stone Inscription: "Maiden of the serpent mark, body of the holy spirit: in the 
   <li>Tooling lesson: nav.py/edgeprobe2 are unreliable here (bogus mm links; probe hung in a battle). s150/mw.py (BFS + blocked-edge learning) works.</li>
 </ul>
 
+<h2 id="session-154-2026-12-26-headless-v0618--the-missing-corner-exit-5252-reached-into-the-nanzhao-palace-dungeons">Session 154 (2026-12-26, headless, v0.6.18) – the missing corner: exit 5252 reached, into the Nanzhao Palace dungeons</h2>
+<ul>
+  <li>s292: the "unseen blocks" list from mm_292 mostly meant the map's black void border (the minimap prints void as blank, ab/nav skip blanks). The real gap was 3 cells at the far east edge, (1760,976)/(1776,984)/(1760,992), between the band tip (1744,1000) and ledge B's south tip (1744,968). Nobody had ever stood near (1744,1000), so they never showed up. Standing there, the minimap showed the band turning north-east; <code class="language-plaintext highlighter-rouge">ne 3</code> -&gt; (1792,976) and up the ledge to (1808,584); <code class="language-plaintext highlighter-rouge">ne 2</code> + <code class="language-plaintext highlighter-rouge">ne 1</code> -&gt; 5252 -&gt; s293 Undersea Passage 3 (240,1736). Think caption: "The far east edge of this ledge was never on screen…" (shot s154_found.png, s154_ledge.png).</li>
+  <li>Lesson: "not connected" from mm BFS only covers cells someone has seen on screen. Before calling ledges unreachable, stand at EVERY band tip, edge tips too, and re-absorb the minimap.</li>
+  <li>s293 -&gt; exit (304,280) -&gt; s279 Nanzhao Palace - Undersea Hub: dark open floor, stone causeways, torches, a big swirl emblem on the wall by the arrival. Exits to s288 Dungeon 4, s290 Dungeon 6 (x2), s293.</li>
+  <li>s290 Dungeon 6 chests: Azure Dragon Armor (DEF+90), Taiji Sword ("Personal sword of Taoist Patriarch Zhang Ling", ATK+158 MAG+90), Nether Serpent Staff. Torches are 'blazing fire flame' objects (not chests).</li>
+  <li>s288 Dungeon 4: a poison/Gu storeroom, 10 chests (Golden Silkworm Gu, Three-Corpse Gu, Peacock Gall, Crane-Crown Poison, Shadowless Poison, Blood Begonia, Heartbreak Grass, Jade-Blood Silkworm, Stealth Gu, 9 Gu Worms) + one empty ("An empty chest…"). Bag text: Seven Deadly Gu chain: Crane's Crown &lt;-&gt; Blood Begonia cure, Peacock Gall cure Golden Silkworm Gu, etc.</li>
+  <li>Fights: roaming Ox Demon (boss.py won after auto-fight drained MP); "bearded soldier" groups = Dark Shaman + King Wu's Guard: auto-fight LOST once ("Victory and defeat are all part of a warrior's life. Please try again, great hero!" -&gt; retry), boss.py (War God 351 / Sword God 363 / Blast Gu 374) won in 2 rounds. Loss log: auto choose() spammed coop + attack, used 2 items, HP 249 each at the end; enemy HP unknown. Fix: every fight through boss.py.</li>
+  <li>s287 Dungeon 3 (2x Life-Extending Dew), s289 Dungeon 5 (Soul-Redeeming Lamp, Soul-Reviving Incense, Snow Lotus Seed, Sky-Piercing Helm, Dragon Saliva Herb, Celestial Dew; scorpion/bat 'objects' wander), s285 Dungeon 1 (lion platform lift 5065, 5 doors north to s286), s286 Dungeon 2 (Spirit Gourd Elixir, Royal Jelly, Puppet Bug; chest 5102 unreachable on a lone cell next to a never-seen central hole).</li>
+  <li>Stop: s286 (1264,552). No story scene yet in the palace; way forward unknown.</li>
+</ul>
+
   </div>
 
 </article>
