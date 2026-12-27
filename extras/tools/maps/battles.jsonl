@@ -24991,3 +24991,1578 @@
 {"t": 1798348967, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
 {"t": 1798348967, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
 {"t": 1798348967, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349730, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349731, "en": ["Plague God"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798349731, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798349731, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349731, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349731, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 0, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 2, "act": "magic 308 1", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349735, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349744, "en": ["Venom Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349744, "en": ["Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349744, "en": ["Venom Centipede"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349744, "en": ["Venom Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349744, "en": ["Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349744, "en": ["Venom Centipede"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349762, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349763, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798349765, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 1, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 0, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349766, "en": ["Plague God"], "who": 2, "act": "magic 308 1", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798349826, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 1, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349827, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349831, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349836, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349836, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349836, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349836, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349836, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349837, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349840, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349840, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349841, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349842, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349843, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349843, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349844, "en": ["Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349847, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349847, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349847, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349847, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349847, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349847, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349849, "en": ["Earth Spider"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349849, "en": ["Earth Spider"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349849, "en": ["Earth Spider"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349849, "en": ["Earth Spider"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349849, "en": ["Earth Spider"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349849, "en": ["Earth Spider"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349873, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349873, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349873, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349873, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349873, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349873, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349874, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349875, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349875, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349875, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349875, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349876, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349878, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798349879, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349879, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798349879, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798349879, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349881, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349881, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349881, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349881, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798349881, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349882, "en": ["Man-Eating Beast", "Man-Eating Beast", "Man-Eating Beast"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349884, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349885, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349886, "en": ["Beast Warrior"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349887, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349887, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349887, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349888, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349888, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349888, "en": ["Xingtian", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349890, "en": ["Xingtian", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349890, "en": ["Xingtian", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349890, "en": ["Xingtian", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798349948, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349948, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349948, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349948, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349948, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349948, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349987, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349987, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349987, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349987, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349987, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349987, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349990, "en": ["Plague God"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349993, "en": ["Plague God"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349994, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349996, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349998, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798349999, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350001, "en": ["Snake Charmer"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350002, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350002, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350002, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350002, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350002, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350002, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350011, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350011, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350011, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350011, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350011, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350011, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350012, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350013, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350013, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350013, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350013, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350013, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350016, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350016, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350016, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350016, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350016, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350016, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350017, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350017, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350017, "en": ["Man-Eating Beast", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350018, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350021, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350023, "en": ["Beast Warrior"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350024, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350041, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350041, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350042, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350050, "en": ["Beast Warrior", "Xingtian"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior", "Xingtian"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior", "Xingtian"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350051, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350087, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350088, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350089, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350089, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350089, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350089, "en": ["Flood Dragon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350089, "en": ["Flood Dragon"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350089, "en": ["Flood Dragon"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350091, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350092, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350093, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350093, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350094, "en": ["Venom Scorpion"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350122, "en": ["Venom Centipede", "Venom Centipede", "Black Miao Priest"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350123, "en": ["Venom Centipede", "Venom Centipede"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350144, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350144, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350144, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350144, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350144, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350145, "en": ["Snake Charmer"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350150, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350152, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350157, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350158, "en": ["Beaked Demon Guard", "Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350158, "en": ["Iron-Rod Demon"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350158, "en": ["Iron-Rod Demon"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350158, "en": ["Iron-Rod Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350160, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350161, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350162, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350163, "en": ["Whip Miao Maiden", "Young Shaman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350163, "en": ["Whip Miao Maiden", "Young Shaman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350163, "en": ["Whip Miao Maiden", "Young Shaman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350163, "en": ["Whip Miao Maiden", "Young Shaman"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798350163, "en": ["Whip Miao Maiden", "Young Shaman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350163, "en": ["Whip Miao Maiden", "Young Shaman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350163, "en": ["Young Shaman"], "who": 0, "act": "magic 306 2", "log": [], "err": null}
+{"t": 1798350163, "en": ["Young Shaman"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798350163, "en": ["Young Shaman"], "who": 2, "act": "magic 308 2", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350165, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "item 97 1", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798350166, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "item 95 1", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350166, "en": ["King Wu's Guard"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798350167, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350167, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350167, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350167, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798350167, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350174, "en": ["Miao Spearman", "Nunchaku Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350174, "en": ["Miao Spearman", "Nunchaku Miao"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350174, "en": ["Miao Spearman", "Nunchaku Miao"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350175, "en": ["Miao Spearman", "Nunchaku Miao"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350175, "en": ["Miao Spearman", "Nunchaku Miao"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350175, "en": ["Miao Spearman", "Nunchaku Miao"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350175, "en": ["Nunchaku Miao"], "who": 0, "act": "attack 1", "log": [], "err": null}
+{"t": 1798350175, "en": ["Nunchaku Miao"], "who": 1, "act": "attack 1", "log": [], "err": null}
+{"t": 1798350175, "en": ["Nunchaku Miao"], "who": 2, "act": "magic 318 1", "log": [], "err": null}
+{"t": 1798350177, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350177, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350178, "en": ["Young Shaman", "Young Shaman", "Young Shaman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350282, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350282, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350282, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350283, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798350285, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350286, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798350286, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350286, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798350286, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "item 95 0", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798350286, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350286, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350286, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350287, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350287, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350287, "en": ["King Wu's Guard"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350287, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350287, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798350287, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 0, "act": "magic 306 1", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 2, "act": "magic 308 1", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350289, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350350, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350351, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350352, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350353, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350354, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350355, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350356, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350357, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350358, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350359, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350360, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350361, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350363, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350363, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350363, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350363, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350363, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350363, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350364, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350365, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350366, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350367, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350368, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798350369, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 1, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350370, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798350371, "en": ["Ox Demon"], "who": 2, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350372, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 0, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 1, "act": "attack 2", "log": [], "err": null}
+{"t": 1798350373, "en": ["Black Miao Priest"], "who": 2, "act": "magic 318 2", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350696, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798350697, "en": ["Plague God"], "who": 0, "act": "magic 306 0", "log": [], "err": null}
+{"t": 1798350697, "en": ["Plague God"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798350697, "en": ["Plague God"], "who": 2, "act": "magic 308 0", "log": [], "err": null}
+{"t": 1798351009, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351009, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351009, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351009, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351009, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351010, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351011, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351014, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351014, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351014, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798351014, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351014, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351014, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798351015, "en": ["Beast Warrior"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351015, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351015, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798351015, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351015, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351015, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351016, "en": ["King Wu's Guard"], "who": 1, "act": "magic 296 2", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351017, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351018, "en": ["Azure Beastman", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351018, "en": ["Azure Beastman", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351018, "en": ["Azure Beastman", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351018, "en": ["Azure Beastman", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351018, "en": ["Azure Beastman", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351018, "en": ["Azure Beastman", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351019, "en": ["Azure Beastman", "Azure Beastman"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351019, "en": ["Azure Beastman", "Azure Beastman"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798351019, "en": ["Azure Beastman", "Azure Beastman"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351021, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351021, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351021, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351021, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351022, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351022, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 0, "act": "magic 316 1", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 1, "act": "magic 349 1", "log": [], "err": null}
+{"t": 1798351023, "en": ["King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798351026, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351027, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798351028, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351029, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351030, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 1, "act": "magic 298 1", "log": [], "err": null}
+{"t": 1798351031, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798351032, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 297 1", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351033, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 1, "act": "magic 296 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351034, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 297 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 298 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "magic 299 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351035, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 0, "act": "magic 300", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798351036, "en": ["Ox Demon"], "who": 2, "act": "magic 299 1", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 0, "act": "magic 297 2", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 1, "act": "magic 298 2", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 2, "act": "magic 299 2", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351037, "en": ["Ox Demon"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 349 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 0, "act": "magic 316 0", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "coop", "log": [], "err": null}
+{"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
+{"t": 1798351078, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "item 95 0", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
+{"t": 1798351078, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 296 1", "log": [], "err": null}

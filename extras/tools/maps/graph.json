@@ -2703,6 +2703,180 @@
 "to_name": "Nanzhao Palace - Undersea Passage 1",
 "x": 1824,
 "y": 544
+},
+"291:@1664,624": {
+"to": 292,
+"to_name": "Nanzhao Palace - Undersea Passage 2",
+"x": 208,
+"y": 1800
+},
+"292:5252": {
+"to": 293,
+"to_name": "Nanzhao Palace - Undersea Passage 3",
+"x": 240,
+"y": 1736
+},
+"293:@688,1496": {
+"to": 292,
+"to_name": "Nanzhao Palace - Undersea Passage 2",
+"x": 1808,
+"y": 568
+},
+"293:5305": {
+"to": 292,
+"to_name": "Nanzhao Palace - Undersea Passage 2",
+"x": 1808,
+"y": 568
+},
+"293:@592,152": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 1408,
+"y": 704
+},
+"279:@832,848": {
+"to": 290,
+"to_name": "Nanzhao Palace - Dungeon 6",
+"x": 1120,
+"y": 1104
+},
+"290:@848,744": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 720,
+"y": 648
+},
+"279:5006": {
+"to": 288,
+"to_name": "Nanzhao Palace - Dungeon 4",
+"x": 336,
+"y": 392
+},
+"288:@1504,1552": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 912,
+"y": 952
+},
+"287:5106": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1008,
+"y": 712
+},
+"285:@1040,696": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 496,
+"y": 1464
+},
+"287:5108": {
+"to": 289,
+"to_name": "Nanzhao Palace - Dungeon 5",
+"x": 976,
+"y": 1880
+},
+"289:@1184,1776": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 1136,
+"y": 952
+},
+"287:@1024,1008": {
+"to": 288,
+"to_name": "Nanzhao Palace - Dungeon 4",
+"x": 1744,
+"y": 1672
+},
+"288:@480,464": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 1696,
+"y": 1568
+},
+"279:@800,848": {
+"to": 290,
+"to_name": "Nanzhao Palace - Dungeon 6",
+"x": 1120,
+"y": 1104
+},
+"290:5212": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 960,
+"y": 768
+},
+"279:5008": {
+"to": 290,
+"to_name": "Nanzhao Palace - Dungeon 6",
+"x": 1120,
+"y": 1104
+},
+"279:@1488,1464": {
+"to": 288,
+"to_name": "Nanzhao Palace - Dungeon 4",
+"x": 336,
+"y": 392
+},
+"288:@1424,1512": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 912,
+"y": 952
+},
+"287:@560,1432": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1008,
+"y": 712
+},
+"285:5067": {
+"to": 286,
+"to_name": "Nanzhao Palace - Dungeon 2",
+"x": 1312,
+"y": 1728
+},
+"286:5082": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 864,
+"y": 512
+},
+"285:5068": {
+"to": 286,
+"to_name": "Nanzhao Palace - Dungeon 2",
+"x": 688,
+"y": 696
+},
+"286:@1712,776": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1616,
+"y": 728
+},
+"285:5069": {
+"to": 286,
+"to_name": "Nanzhao Palace - Dungeon 2",
+"x": 1168,
+"y": 1048
+},
+"286:5085": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1616,
+"y": 728
+},
+"285:5070": {
+"to": 286,
+"to_name": "Nanzhao Palace - Dungeon 2",
+"x": 1168,
+"y": 1048
+},
+"285:5066": {
+"to": 286,
+"to_name": "Nanzhao Palace - Dungeon 2",
+"x": 1600,
+"y": 1584
 }
 },
 "exits": {
@@ -5059,6 +5233,114 @@
 1840,
 552
 ]
+},
+"293": {
+"5305": [
+208,
+1752
+],
+"5306": [
+304,
+280
+]
+},
+"279": {
+"5009": [
+1472,
+656
+],
+"5008": [
+992,
+752
+],
+"5006": [
+1760,
+1600
+],
+"5007": [
+752,
+632
+]
+},
+"290": {
+"5212": [
+1056,
+1136
+],
+"5211": [
+560,
+888
+]
+},
+"288": {
+"5127": [
+304,
+376
+],
+"5126": [
+1808,
+1704
+]
+},
+"287": {
+"5107": [
+864,
+928
+],
+"5106": [
+464,
+1480
+],
+"5108": [
+1184,
+928
+]
+},
+"289": {
+"5173": [
+912,
+1912
+]
+},
+"285": {
+"5070": [
+1664,
+704
+],
+"5069": [
+1440,
+592
+],
+"5068": [
+1216,
+480
+],
+"5066": [
+816,
+488
+],
+"5067": [
+624,
+584
+]
+},
+"286": {
+"5083": [
+1360,
+1752
+],
+"5082": [
+1648,
+1608
+],
+"5084": [
+624,
+728
+],
+"5085": [
+1104,
+1080
+]
 }
 },
 "names": {
@@ -5257,7 +5539,15 @@
 "276": "Dali - Nuwa Temple (Miracle Rain)",
 "262": "Dali - Nuwa Altar (After Rain)",
 "291": "Nanzhao Palace - Undersea Passage 1",
-"292": "Nanzhao Palace - Undersea Passage 2"
+"292": "Nanzhao Palace - Undersea Passage 2",
+"293": "Nanzhao Palace - Undersea Passage 3",
+"279": "Nanzhao Palace - Undersea Hub",
+"290": "Nanzhao Palace - Dungeon 6",
+"288": "Nanzhao Palace - Dungeon 4",
+"287": "Nanzhao Palace - Dungeon 3",
+"285": "Nanzhao Palace - Dungeon 1",
+"289": "Nanzhao Palace - Dungeon 5",
+"286": "Nanzhao Palace - Dungeon 2"
 },
 "notes": {
 "41": [
