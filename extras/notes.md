@@ -1617,3 +1617,13 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Then swept (flood, every cell): s281, s278, s283, s284, s277, s282, s280: nothing new. s280 forecourt: stairs sw down to a grass terrace ending at a wall-top tip (1216,1536); the past s229 had exit 4274 at (1280,1536) right there, no event now. Missing ids 5055/5056/5059/5063/5064.
 - Tool lesson: a single-step flood that STOPS on any dialog (blog/s158/flood.py) is safe for story maps and found the King Wu path my hand walks missed; dfs.py auto-clicks dialog and fights, so not for story maps.
 - Stop: agent_play_ch3_s158_stop.json, s277 (784,1560).
+
+## Session 159 (2026-12-27, headless) -- after "Oh no! Run!": sweeps, the credits card, the dead lift
+- Credits card check: S158's HD shot shots/s158_cult_won.png (taken in explore mode at s281 right after the win, play_log 07:39:37Z, after save + replay-export) shows the staff card 程式 姚壯憲 / 企畫 謝崇輝. Not reproduced: a fresh save + replay-export + HD shot now shows the normal map. Replay renders (--replay-export-video of ch3_s158_b/c and the auto replay) seem to desync (they show dungeon walking where the log says s281); no gold credit frame found in ticks 780000-951611. 猜测: the post-win script drew a picture (the engine showed the credits picture), then left us in explore mode; the game is NOT over (explore, full control).
+- s280 forecourt tip (1216,1536): stood there again (shots s159_tip.png): a raised wall-top dead end over the ground, trees below; se/sw blocked, search nothing.
+- s281 (1120,1344): leftover sprites 5057 (A-Nu look-alike), 5058 (Ling'er look-alike), 5054 (the Cult Leader's body): talk = nothing.
+- s285 Dungeon 1: the lion platform lift 5065 (1040,712) does NOT ride any more (S157 rode it with a `se 1` step -> cutscene -> s287). Stepped onto it from all 4 sides + talk + search: nothing. 猜测: the dungeons are closed after the boss. Many respawning soldier fights (Miao Spearman / Whip Miao Maiden / Burly Miao), all won with s158/boss.py.
+- s284 Inner Hall (jail): flood 380 cells + srchall (search at every blocked edge, 372 cells): 0 hits.
+- srchall (search at every blocked edge) 0 hits: s281 1438 cells, s282 663 (5060 = its exit, 5059 hidden), s277 107, s280 1996 (flood 2004 cells, no new event). s278/s283 not srchall'd yet.
+- Stop: agent_play_ch3_s159_stop.json, s280 (1056,1216). Replays ch3_s159_a/b/c.repal.
+- Tools: blog/s159/flood.py (S158 flood + exact-cell AVOID, BOX fence, merges WALKED cells into /tmp/s159/seen_<sc>.json), walk.py (BFS over walked cells, direction steps only), sweep.sh (flood + auto-fight + victory clicks).

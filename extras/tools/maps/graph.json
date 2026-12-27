@@ -3075,6 +3075,12 @@
 "to_name": "Nanzhao Palace - Final Battle",
 "x": 640,
 "y": 1600
+},
+"285:@384,704": {
+"to": 277,
+"to_name": "Nanzhao Palace - West Wing (Finale)",
+"x": 848,
+"y": 1528
 }
 },
 "exits": {
