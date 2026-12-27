@@ -1577,3 +1577,11 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - Fights: roaming Ox Demon (boss.py won after auto-fight drained MP); "bearded soldier" groups = Dark Shaman + King Wu's Guard: auto-fight LOST once ("Victory and defeat are all part of a warrior's life. Please try again, great hero!" -> retry), boss.py (War God 351 / Sword God 363 / Blast Gu 374) won in 2 rounds. Loss log: auto choose() spammed coop + attack, used 2 items, HP 249 each at the end; enemy HP unknown. Fix: every fight through boss.py.
 - s287 Dungeon 3 (2x Life-Extending Dew), s289 Dungeon 5 (Soul-Redeeming Lamp, Soul-Reviving Incense, Snow Lotus Seed, Sky-Piercing Helm, Dragon Saliva Herb, Celestial Dew; scorpion/bat 'objects' wander), s285 Dungeon 1 (lion platform lift 5065, 5 doors north to s286), s286 Dungeon 2 (Spirit Gourd Elixir, Royal Jelly, Puppet Bug; chest 5102 unreachable on a lone cell next to a never-seen central hole).
 - Stop: s286 (1264,552). No story scene yet in the palace; way forward unknown.
+
+## Session 155 (2026-12-26, headless, v0.6.18) -- around the walled hole in Dungeon 2
+- s286: the "hole" in the middle of the north area is a walled block. Its SE face is the long corridor down to exit 5085, a stone wall with small barred windows (shots s155_hole_se, s155_c, s155_d). Searching facing the wall at every corridor cell: nothing. From the NE band the inside renders as pure black (s155_l2/l3); from the west band a floor strip shows past a double wall (s155_g/h). Chest 5102 + two soldiers + a ghost are placed inside. No way in found.
+- s285: exits 5069 and 5070 both drop you at the same s286 corridor cell (1168,1048) (walked both).
+- s279 hub: sprite-less npc 5019 (1088,1744) does nothing (stood on it, talked, searched). Green ghosts are monsters (Beast Warrior). s290: the two sprite-less objects on the north room's walls (5215, 5216) answer nothing to talk/search.
+- s288: chest 5168 is the empty one ("An empty chest..."). Chest 5169 sits on a causeway block cut off by water (s155_n). s288 and the hub are causeways over dark water and the minimap prints water as walkable, so the mm tools lie there.
+- Levels: Ling'er 60, Li 91, A-Nu 72 (roaming fights). Stop: s290 (1648,648).
+- Lesson: HD shots are expensive in tokens; scout with `shot --small`, keep HD for blog beats.
