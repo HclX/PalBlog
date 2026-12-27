@@ -2943,6 +2943,48 @@
 "to_name": "Nanzhao Palace - Dungeon 4",
 "x": 1744,
 "y": 1672
+},
+"286:@1808,728": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1616,
+"y": 728
+},
+"279:5007": {
+"to": 290,
+"to_name": "Nanzhao Palace - Dungeon 6",
+"x": 624,
+"y": 856
+},
+"290:5211": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 720,
+"y": 648
+},
+"286:5083": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 672,
+"y": 608
+},
+"285:@320,688": {
+"to": 277,
+"to_name": "Nanzhao Palace - West Wing (Finale)",
+"x": 848,
+"y": 1528
+},
+"277:4991": {
+"to": 281,
+"to_name": "Nanzhao Palace - Final Battle",
+"x": 1296,
+"y": 1272
+},
+"281:5050": {
+"to": 283,
+"to_name": "Nanzhao Palace - East Room 2 (Finale)",
+"x": 304,
+"y": 872
 }
 },
 "exits": {
@@ -5407,6 +5449,32 @@
 1104,
 1080
 ]
+},
+"277": {
+"4991": [
+672,
+1680
+]
+},
+"281": {
+"5053": [
+1344,
+1248
+],
+"5051": [
+1696,
+1440
+],
+"5050": [
+1328,
+1704
+]
+},
+"283": {
+"5061": [
+256,
+848
+]
 }
 },
 "names": {
@@ -5613,7 +5681,10 @@
 "287": "Nanzhao Palace - Dungeon 3",
 "285": "Nanzhao Palace - Dungeon 1",
 "289": "Nanzhao Palace - Dungeon 5",
-"286": "Nanzhao Palace - Dungeon 2"
+"286": "Nanzhao Palace - Dungeon 2",
+"277": "Nanzhao Palace - West Wing (Finale)",
+"281": "Nanzhao Palace - Final Battle",
+"283": "Nanzhao Palace - East Room 2 (Finale)"
 },
 "notes": {
 "41": [
