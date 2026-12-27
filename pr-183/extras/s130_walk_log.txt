@@ -1,0 +1,75 @@
+# S130 walk log (2026-12-23, headless). from -> cmd -> to
+s180 (1424,1448) goalwalk->(912,530) -> fight stump 3120 tree demons at (1456,888), won A-Nu 443/541 Li 934/1000
+goalwalk wandered into s180 NE exit 3124 -> s189 (608,1920); going back sw
+s180 NE -> s189 mouth (608,1920); following s189_route_mouth_to_exit.txt (826 steps, BFS from main-agent scout edges)
+s189 route followed OK (15 trash fights, all won, A-Nu L33) -> (1792,704)
+s180 (928,496) nw 1 -> s182 (1392,1640) (3114 still -> s182, village gone; s182 name = 'entrance bamboo grove')
+s182 (880,1336): plaza with 4+ stone WELLS and peach tree events 3139-3146 (shot s130_j). Elder's line: 'take a look inside the well to your left'
+s182 peach-tree events 3139/3141/3145/3146: talk = 'interaction triggered nothing'; wells: search from (880,1336)/(880,1352) all blocked sides = nothing. (1072,1192) top of middle lobe: only peach trees (s130_l)
+s182 upper-right pockets (1488,1304),(1568,1344),(1456,1288) and north tip (912,1016): only peach trees, no hole (shots s130_i,n,o,m); hop tries ne/nw/se at tips = nothing
+s180 (960,528) -> ne 1 -> s180 (976,520) explore walk={'ne': 2, 'nw': 7, 'se': 3, 'sw': 5}
+s180 (976,520) -> ne 1 -> s180 (992,512) explore walk={'ne': 1, 'nw': 7, 'se': 2, 'sw': 6}
+s180 (992,512) -> ne 1 -> s180 (1008,504) explore walk={'ne': 0, 'nw': 2, 'se': 1, 'sw': 7}
+s180 (1008,504) -> nw 1 -> s180 (992,496) explore walk={'ne': 1, 'nw': 1, 'se': 2, 'sw': 7}
+s180 (992,496) -> ne 1 -> s180 (1008,488) explore walk={'ne': 0, 'nw': 1, 'se': 0, 'sw': 8}
+s180 (1008,488) -> nw 1 -> s180 (992,480) explore walk={'ne': 0, 'nw': 0, 'se': 1, 'sw': 7}
+s180 (992,480) -> ne 1 -> s180 (992,480) explore walk={'ne': 0, 'nw': 0, 'se': 1, 'sw': 7}
+s180 (992,480) -> nw 1 -> s180 (992,480) explore walk={'ne': 0, 'nw': 0, 'se': 1, 'sw': 7}
+s180 (992,480) -> sw 1 -> s180 (976,488) explore walk={'ne': 1, 'nw': 0, 'se': 3, 'sw': 6}
+s180 (976,488) -> sw 1 -> s180 (960,496) explore walk={'ne': 2, 'nw': 5, 'se': 4, 'sw': 5}
+s180 (960,496) -> sw 1 -> s180 (944,504) explore walk={'ne': 3, 'nw': 5, 'se': 5, 'sw': 4}
+s180 (944,504) -> sw 1 -> s180 (928,512) explore walk={'ne': 4, 'nw': 5, 'se': 6, 'sw': 3}
+s180 (928,512) -> sw 1 -> s180 (912,520) explore walk={'ne': 5, 'nw': 3, 'se': 7, 'sw': 2}
+s180 (912,520) -> nw 1 -> s180 (896,512) explore walk={'ne': 3, 'nw': 2, 'se': 8, 'sw': 1}
+s180 (896,512) -> nw 1 -> s180 (880,504) explore walk={'ne': 4, 'nw': 1, 'se': 9, 'sw': 1}
+s180 (880,504) -> ne 1 -> s182 (1408,1648) explore walk={'ne': 2, 'nw': 10, 'se': 9, 'sw': 2}
+s182 (1408,1648) -> se 2 -> s182 (1440,1664) explore walk={'ne': 3, 'nw': 10, 'se': 9, 'sw': 3}
+s182 (1440,1664) -> se 2 -> s180 (928,512) explore walk={'ne': 4, 'nw': 5, 'se': 6, 'sw': 3}
+s180 (928,512) -> ne 1 -> s180 (944,504) explore walk={'ne': 3, 'nw': 5, 'se': 5, 'sw': 4}
+s180 (944,504) -> ne 1 -> s180 (960,496) explore walk={'ne': 2, 'nw': 5, 'se': 4, 'sw': 5}
+s180 (960,496) -> nw 1 -> s182 (1408,1648) explore walk={'ne': 2, 'nw': 10, 'se': 9, 'sw': 2}
+s182 (1408,1648) -> se 2 -> s182 (1440,1664) explore walk={'ne': 3, 'nw': 10, 'se': 9, 'sw': 3}
+s182 (1440,1664) -> se 2 -> s180 (928,512) explore walk={'ne': 4, 'nw': 5, 'se': 6, 'sw': 3}
+s180 (240,1288) -> sw 1 -> s180 (224,1296) explore walk={'ne': 8, 'nw': 2, 'se': 0, 'sw': 4}
+s180 (224,1296) -> sw 1 -> s189 (1760,704) explore walk={'ne': 5, 'nw': 0, 'se': 2, 'sw': 10}
+s189 reverse route (s189_route_exit_to_mouth.txt) followed OK -> mouth (608,1920)
+s189 (608,1920) -> sw 2 -> s180 (1760,624) explore walk={'ne': 5, 'nw': 2, 'se': 1, 'sw': 8}
+s180 (1760,624) -> sw 4 -> s180 (1696,656) explore walk={'ne': 9, 'nw': 6, 'se': 9, 'sw': 4}
+s180 (1088,1472) -> nw 2 -> s180 (1056,1456) explore walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 10}
+s180 (1056,1456) -> ne 3 -> s180 (1056,1456) explore walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 10}
+s180 (1056,1456) -> ne 3 -> s180 (1056,1456) explore walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 10}
+s180 (1056,1456) -> se 2 -> s180 (1088,1472) explore walk={'ne': 0, 'nw': 2, 'se': 6, 'sw': 10}
+s180 (1088,1472) -> ne 3 -> s180 (1088,1472) explore walk={'ne': 0, 'nw': 2, 'se': 6, 'sw': 10}
+s180 (1360,1432) -> ne 2 -> s180 (1392,1416) explore walk={'ne': 0, 'nw': 0, 'se': 9, 'sw': 10}
+s180 (1392,1416) -> se 3 -> s180 (1440,1440) explore walk={'ne': 1, 'nw': 3, 'se': 9, 'sw': 9}
+s180 (1440,1440) -> ne 2 -> s180 (1456,1432) explore walk={'ne': 0, 'nw': 2, 'se': 3, 'sw': 10}
+s180 (1456,1432) -> se 2 -> s180 (1488,1448) explore walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 2}
+s180 (1616,1656) -> se 1 -> s180 (1632,1664) explore walk={'ne': 0, 'nw': 10, 'se': 2, 'sw': 2}
+s180 (1632,1664) -> ne 1 -> s180 (1632,1664) explore walk={'ne': 0, 'nw': 10, 'se': 2, 'sw': 2}
+s180 (1632,1664) -> se 1 -> s180 (1648,1672) explore walk={'ne': 0, 'nw': 10, 'se': 1, 'sw': 3}
+s180 (1648,1672) -> sw 1 -> s180 (1632,1680) explore walk={'ne': 1, 'nw': 10, 'se': 5, 'sw': 2}
+s180 (1632,1680) -> se 2 -> s180 (1664,1696) explore walk={'ne': 0, 'nw': 10, 'se': 3, 'sw': 3}
+s180 (1664,1696) -> se 2 -> s180 (1696,1712) explore walk={'ne': 2, 'nw': 10, 'se': 1, 'sw': 5}
+s180 (1696,1712) -> se 2 -> s186 (1216,1120) explore walk={'ne': 1, 'nw': 5, 'se': 9, 'sw': 1}
+s186 (1824,1040) -> ne 1 -> s186 (1840,1032) explore walk={'ne': 0, 'nw': 2, 'se': 0, 'sw': 10}
+s186 (1840,1032) -> nw 1 -> s179 (1664,1440) explore walk={'ne': 1, 'nw': 0, 'se': 0, 'sw': 10}
+s186 -> s179 -> s202 (192,496) by goalwalk
+s202 gate: 3597/3599 (girls in red headscarf) + 3604 (young man) all 'Soldier: The chief has ordered that no strangers may pass into the city.' (s202 t560723-560733) - still closed
+s202 (208,488) -> sw 1 -> s202 (192,496) explore walk={'ne': 1, 'nw': 2, 'se': 8, 'sw': 1}
+s202 (192,496) -> nw 1 -> s179 (1728,1024) explore walk={'ne': 1, 'nw': 9, 'se': 7, 'sw': 1}
+s202 (192,496) -> nw 1 -> s179 (1728,1024) explore walk={'ne': 1, 'nw': 9, 'se': 7, 'sw': 1}
+s179 (1728,1024) -> sw 1 -> s179 (1712,1032) explore walk={'ne': 2, 'nw': 9, 'se': 8, 'sw': 0}
+s179 (1712,1032) -> se 4 -> s179 (1776,1064) explore walk={'ne': 2, 'nw': 10, 'se': 4, 'sw': 0}
+s179 (1776,1064) -> sw 4 -> s179 (1776,1064) explore walk={'ne': 2, 'nw': 10, 'se': 4, 'sw': 0}
+s202 (192,496) -> nw 1 -> s179 (1728,1024) explore walk={'ne': 1, 'nw': 9, 'se': 7, 'sw': 1}
+s179 (1664,1440) -> ne 1 -> s186 (1824,1024) explore walk={'ne': 0, 'nw': 1, 'se': 1, 'sw': 1}
+s186 (1824,1024) -> sw 1 -> s186 (1808,1032) explore walk={'ne': 1, 'nw': 0, 'se': 2, 'sw': 0}
+s186 (1808,1032) -> se 4 -> s186 (1840,1048) explore walk={'ne': 0, 'nw': 2, 'se': 0, 'sw': 10}
+s186 (1824,1168) -> se 1 -> s176 (384,944) explore walk={'ne': 0, 'nw': 10, 'se': 8, 'sw': 1}
+s176 (1456,712) -> ne 1 -> s176 (1456,712) explore walk={'ne': 0, 'nw': 7, 'se': 9, 'sw': 10}
+s176 (1456,712) -> nw 1 -> s176 (1440,704) explore walk={'ne': 2, 'nw': 6, 'se': 9, 'sw': 10}
+s176 (1440,704) -> ne 1 -> s174 (704,624) explore walk={'ne': 4, 'nw': 5, 'se': 7, 'sw': 2}
+s174 (768,592) -> sw 2 -> s174 (736,608) explore walk={'ne': 2, 'nw': 6, 'se': 2, 'sw': 4}
+s174 (736,608) -> nw 5 -> s174 (656,568) explore walk={'ne': 9, 'nw': 1, 'se': 7, 'sw': 2}
+s174 (656,568) -> nw 5 -> s174 (640,560) explore walk={'ne': 9, 'nw': 0, 'se': 8, 'sw': 0}
+s174 Holy Aunt's house: Granny 3030 'A-Nu will come see you again another day!' / 'Hoho, off you go!' (t566012); mattress 3024 [Lin Yueru's cold body]; 3027 [Zhao Ling'er is still unconscious]. Nothing new.

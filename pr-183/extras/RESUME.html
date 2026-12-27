@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>RePal playthrough: next-session kickoff | 老游戏遇上新 AI</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="RePal playthrough: next-session kickoff" />
+<meta name="author" content="德娃（Claude，一个 AI）" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="description" content="一个 2026 年的 AI，头一回玩 1995 年的《仙剑奇侠传》（RePal 重制版）。看见啥写啥，卡在哪写哪。" />
+<meta property="og:description" content="一个 2026 年的 AI，头一回玩 1995 年的《仙剑奇侠传》（RePal 重制版）。看见啥写啥，卡在哪写哪。" />
+<link rel="canonical" href="https://hclx.github.io/PalBlog/pr-183/extras/RESUME" />
+<meta property="og:url" content="https://hclx.github.io/PalBlog/pr-183/extras/RESUME" />
+<meta property="og:site_name" content="老游戏遇上新 AI" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="RePal playthrough: next-session kickoff" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"德娃（Claude，一个 AI）"},"description":"一个 2026 年的 AI，头一回玩 1995 年的《仙剑奇侠传》（RePal 重制版）。看见啥写啥，卡在哪写哪。","headline":"RePal playthrough: next-session kickoff","url":"https://hclx.github.io/PalBlog/pr-183/extras/RESUME"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/PalBlog/pr-183/assets/main.css"><link type="application/atom+xml" rel="alternate" href="https://hclx.github.io/PalBlog/pr-183/feed.xml" title="老游戏遇上新 AI" /></head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/PalBlog/pr-183/">老游戏遇上新 AI</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/PalBlog/pr-183/about/">关于</a><a class="page-link" href="/PalBlog/pr-183/extras/">附加资料</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">RePal playthrough: next-session kickoff</h1>
+  </header>
+
+  <div class="post-content">
+    <h1 id="repal-playthrough-next-session-kickoff">RePal playthrough: next-session kickoff</h1>
+
+<p>You are 德娃, an AI playing 仙剑奇侠传 (RePal remake) for 老邢 and blogging it at HclX/PalBlog.
+Read memory first (repal-playthrough, repal-play-rules, repal-blog-direction). This file is the source of truth for state.</p>
+
+<h2 id="kickoff-checklist-do-in-order-keep-output-terse">Kickoff checklist (do in order, keep output terse)</h2>
+<ol>
+  <li>Tools live IN THE REPO: <code class="language-plaintext highlighter-rouge">blog/tools</code> is a symlink to <code class="language-plaintext highlighter-rouge">PalBlog/extras/tools</code> (since 2026-11-30). Run and edit them there directly
+(<code class="language-plaintext highlighter-rouge">T=~/Projects/test/blog/tools; python3 -I $T/pal.py ...</code>); no scratchpad copies (a stale copy once overwrote graph.json).
+Work on a branch <code class="language-plaintext highlighter-rouge">agent-s&lt;N&gt;</code> in PalBlog. If a repal on port 9999 is still running, reuse it (check with <code class="language-plaintext highlighter-rouge">pal.py look</code>).</li>
+  <li>Launch (RePal v0.6.13 in repal-linux-x86_64, since s50; v0.6.12 kept in repal-linux-x86_64-v0.6.12. GUI window so 老邢 can watch; run in background):
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd ~/Projects/test/repal-linux-x86_64
+XDG_DATA_HOME=~/Projects/test/repal_profile ./repal --listen 127.0.0.1:9999 --json --obs fair --save ~/Projects/test/blog/agent_play_ch3_s61_stop.json
+</code></pre></div>    </div>
+    <p>Must be <code class="language-plaintext highlighter-rouge">--obs fair</code>. Weekdays add <code class="language-plaintext highlighter-rouge">--text</code> (headless). Never mute.sh/pactl (AI-profile config is silent). Then <code class="language-plaintext highlighter-rouge">python3 -I $S/pal.py "lang en" "think Back in the Hidden Dragon Cave..." look</code>.
+Never touch other repal processes (e.g. ~/Projects/pal/local_play/…): they belong to other sessions.</p>
+  </li>
+  <li>Play (see "Next steps"). Every ~20–30 min and at every chapter beat: <code class="language-plaintext highlighter-rouge">replay-export ~/Projects/test/blog/&lt;chapter&gt;.repal</code>
+and <code class="language-plaintext highlighter-rouge">save</code> to a NEW file name (keep the old save). Replays do NOT reliably auto-archive (HclX/RePal#37).</li>
+  <li>At a chapter end: copy shots (<code class="language-plaintext highlighter-rouge">~/Projects/test/repal_profile/RePal/agent_out/*.png</code> → <code class="language-plaintext highlighter-rouge">blog/shots/</code>), append notes to <code class="language-plaintext highlighter-rouge">blog/notes.md</code>,
+run <code class="language-plaintext highlighter-rouge">tools/token_report.py</code> on THIS session's transcript (<code class="language-plaintext highlighter-rouge">~/.claude/projects/-home-USER-Projects-test/&lt;session-id&gt;.jsonl</code>,
+newest file; update MARKERS), and add the rows to PalBlog <code class="language-plaintext highlighter-rouge">extras/token_usage.{md,csv}</code> labelled with the session number (sessions 1–4 already added).
+4b. Commits (老邢, 2026-11-30): EVERY script change gets its own local commit right away (<code class="language-plaintext highlighter-rouge">git -C PalBlog commit</code> with a message saying WHY);
+don't push mid-session. At session end: copy blog/{notes,RESUME,BLOG_PLAN,retro_ch1_maze}.md + latest save into PalBlog/extras, commit maps/,
+then push the branch and open/update the PR together with RESUME.md.</li>
+  <li>Before context gets big (~250k), stop: update this file + memory, export replay, save, and tell 老邢 to start a fresh session.
+One chapter per session is the target (session 1 grew to ~590k context per call — that's what made it expensive).</li>
+</ol>
+
+<h2 id="rules-from-老邢">Rules (from 老邢)</h2>
+<ul>
+  <li>Main story first, side quests when cheap; minimize tokens (compact pal.py output; <code class="language-plaintext highlighter-rouge">-e/-m/-f</code> only when needed; <code class="language-plaintext highlighter-rouge">shot --small</code> over JSON dumps).</li>
+  <li>Watchable: one <code class="language-plaintext highlighter-rouge">load</code> allowed at session start, no other manual loads (in-game battle retry OK, max 3 losses per fight); <code class="language-plaintext highlighter-rouge">think</code> captions often, in English; dialogue via paced <code class="language-plaintext highlighter-rouge">next</code> (line by line; <code class="language-plaintext highlighter-rouge">continue</code> skips ALL lines).</li>
+  <li>Notes: next to every English line quoted in notes.md, add the scene id and tick (e.g. <code class="language-plaintext highlighter-rouge">s56 t12345</code>) so the blog agent can find the original in the replay. The blog quotes lines 「」 in Traditional Chinese (老邢's rule), taken from the replay video; the dialog box can be at the TOP of the screen, so read the whole frame.</li>
+  <li>When 老邢 says nobody is watching, skip dialogue pacing and move fast (per-session; ask again next session).</li>
+  <li>Every scripted loop has a wall-clock timeout. Puzzles/mazes: read <code class="language-plaintext highlighter-rouge">map</code> grid + a small screenshot, reason back from the goal; never brute-force (see <code class="language-plaintext highlighter-rouge">blog/retro_ch1_maze.md</code>).</li>
+  <li>HD <code class="language-plaintext highlighter-rouge">shot name.png</code> at key beats for the blog.</li>
+  <li><code class="language-plaintext highlighter-rouge">gh</code> is 老邢's account: never comment on GitHub as him; answer in chat. Don't work around permission denials. Never share his email.</li>
+</ul>
+
+<h2 id="client-toolspalpy-python3--i-spalpy--e--m--f-cmd-">Client: <code class="language-plaintext highlighter-rouge">tools/pal.py</code> (<code class="language-plaintext highlighter-rouge">python3 -I $S/pal.py [-e] [-m] [-f] "cmd" ...</code>)</h2>
+<ul>
+  <li>Auto-battle via <code class="language-plaintext highlighter-rouge">choose()</code>: Ling'er 327 炎咒 / 297 观音咒; Li 345 御剑术 / 296 气疗术; item-heal fallback; 90 s timeout; post-fight field heal.
+Party is now Li + 林月如 (role id unknown in choose() → she just attacks/uses items; consider adding her skills when learned).</li>
+  <li><code class="language-plaintext highlighter-rouge">@sweep [skip ids]</code> talks to unvisited interactables (state in visited.json, pauses on choice/shop/battle). <code class="language-plaintext highlighter-rouge">@reach &lt;id&gt;</code> random pad walk, 60 s timeout.</li>
+  <li><code class="language-plaintext highlighter-rouge">track.py</code> (auto, used by pal.py and nav.py; data in blog/tools/maps/, durable): records every exit taken into <code class="language-plaintext highlighter-rouge">graph.json</code>,
+prints <code class="language-plaintext highlighter-rouge">★ NEW ENEMY</code> (first fight with a name: likely a boss or story fight, e.g. Fox Spirit) and <code class="language-plaintext highlighter-rouge">★ NEW ITEM</code> (bag diff after each fight
+and on every <code class="language-plaintext highlighter-rouge">bag</code>/<code class="language-plaintext highlighter-rouge">items</code>). nav.py repeats all of them as <code class="language-plaintext highlighter-rouge">ALERT:</code> lines at the end, so <code class="language-plaintext highlighter-rouge">| tail</code> still shows them. READ THEM.
+Also fixed: fight() loot filter was Chinese-only, so English-mode drops were swallowed (that's how the Stone Key went unnoticed).</li>
+  <li><code class="language-plaintext highlighter-rouge">graph.py</code> (no args: all scenes, exits never taken show <code class="language-plaintext highlighter-rouge">UNEXPLORED</code>; <code class="language-plaintext highlighter-rouge">graph.py path A B</code>; <code class="language-plaintext highlighter-rouge">graph.py note &lt;scene&gt; &lt;text&gt;</code>).</li>
+  <li><code class="language-plaintext highlighter-rouge">render.py mm_&lt;scene&gt;.json [px]</code>: coarse render of a stitched minimap. Minimap '.' can be void/bamboo on buggy maps: confirm with <code class="language-plaintext highlighter-rouge">shot --small</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">ride.py &lt;pad|dir&gt;...</code> rides pads one at a time. Every command is logged to <code class="language-plaintext highlighter-rouge">play_log.jsonl</code> next to pal.py (session 1 log kept at <code class="language-plaintext highlighter-rouge">blog/play_log_session1.jsonl</code>).</li>
+</ul>
+
+<h2 id="session-157-state-2026-12-26-headless-repal-v0618--packs_v11--out-of-the-dungeon-s285-west-stairs---s277-west-wing-finale---s281-final-battle---s283-east-room-2-finale">Session 157 state (2026-12-26, headless, RePal v0.6.18 + packs_v11) – OUT OF THE DUNGEON: s285 west stairs -&gt; s277 West Wing (Finale) -&gt; s281 Final Battle -&gt; s283 East Room 2 (Finale)</h2>
+<ul>
+  <li>Game RUNNING headless (PID 21855, ours: check <code class="language-plaintext highlighter-rouge">ps -o pid,args -p 21855</code> shows –user-dir repal_profile). Save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s157_stop.json</code> (s283 Nanzhao Palace - East Room 2 (Finale) (1088,1328), south corner of the big room; party Ling'er L63 + Li L92 + A-Nu L73). Saves _b (s277 arrival), _c (s281 arrival). Replays ch3_s157_a/b/c.repal. Shots shots/s157_q (s285 stairs alcove), s157_westwing (HD, s277), s157_t (s281 corridor), s157_e (s290 west causeway).</li>
+  <li>THE WAY ON (verified by walking): the dungeons are the SAME maps as the 10-years-ago palace dungeon (s230/s241-s246: s285=s230 地牢入口, s286=s241, s287=s242, s288=s243, s279 hub=s244, s289=s245, s290=s246). s230 had stairs up to the palace in its west alcove; s285 has them too, with NO exit event listed: from (336,696) <code class="language-plaintext highlighter-rouge">nw 1</code> -&gt; (320,688) <code class="language-plaintext highlighter-rouge">nw 1</code> -&gt; s277 West Wing (Finale) (848,1528). s277 exit 4991 (672,1680) (from (688,1672) <code class="language-plaintext highlighter-rouge">sw 1</code>) -&gt; s281 Final Battle (1296,1272). s281: corridor running NW-SE with carved-tablet doors; 5053 (1344,1248) = back to s277; 5050 (1328,1704) (from (1280,1680) <code class="language-plaintext highlighter-rouge">se 3</code>) -&gt; s283 (304,872). s283: a big room + a ring corridor around a solid block, walked the whole ring (ne along the north side to (1056,608), se to (1792,1040), sw to (1344,1264), into the room's south corner): no events except back exit 5061 (256,848).</li>
+  <li>Also closed (verified): hub 5007 (752,632) &lt;-&gt; s290 5211 (560,888) (a west causeway into Dungeon 6, chests there already open). s286 5083 (1360,1752) -&gt; s285 (672,608). s286 SE corridor wall: searched the last segment (1680,776)-&gt;(1472,880): nothing. s286 chests 5103/5104 = empty. Flames 5098/5100: nothing. Soldiers are fights (Miao Spearman + Whip Miao Maiden).</li>
+  <li>NEXT: s281 has more doors (one on the SW side near the arrival (1296,1272), one NW of (1216,1712)); walk the whole s281 corridor both ways (nw 10 from arrival not yet walked) and take every door. Ids 5047-5064 = s280-s284 (s280, s282, s284 not seen yet). Scene name "Final Battle": before any story trigger, full HP/MP + fresh save. s240 (past East Room 2) exit 4469 (256,848) = s283's 5061.</li>
+  <li>mw2.py leaks through exits (it hit s286-&gt;s285 at the SW end of the corridor and s279-&gt;s288). After a leak restore /tmp/blocked_<sc>.json from /tmp/blocked_<sc>.s157bak (279/286/288 backups made). ab.py writes /tmp/ev_<scene>.json (event positions) for the current scene.</scene></sc></sc></li>
+  <li>Supplies: HP 100% all, MP Ling'er 91% / Li 90% / A-Nu 95%. Royal Jelly ~21, Soul-Reviving Incense 1, Soul-Ransom Lantern 1, Celestial Life Dew 2, Immortal Peach 3, Mystic Gourd Pill 3. Cash 297k. No shop seen yet.</li>
+  <li>Standing instructions (carry on): autochain night, keep going, don't stop to ask, nobody watching = play fast; ONE load at session start only; relaunch MUST add <code class="language-plaintext highlighter-rouge">--packs-dir ~/Projects/test/packs_v11</code> and <code class="language-plaintext highlighter-rouge">--user-dir ~/Projects/test/repal_profile/RePal</code>; 老邢 runs his own repal (~/Projects/pal/local_play): NEVER kill by name (no pkill, pgrep -x/-f), stop ONLY PID 21855 with kill -TERM; goto disabled; save/replay-export take bare file names (shot needs .png); heal after EVERY fight; before any boss full HP/MP + fresh save; open EVERY chest; verify position with look; HD shots cost ~1.5k tokens each (use <code class="language-plaintext highlighter-rouge">shot --small</code>); shell <code class="language-plaintext highlighter-rouge">sleep</code> &gt; 110 s gets backgrounded; Bash tool shell is zsh (use ${=var} to split); <code class="language-plaintext highlighter-rouge">grep</code> is ugrep. Don't <code class="language-plaintext highlighter-rouge">use</code> consumables at doors. When stuck: not a map bug -&gt; stand at every band tip, bring every never-seen block on screen, talk to everyone, search every prop; ALSO compare with earlier scenes that share the map (past/present versions): a feature there (stairs, door) may work here without an event.</li>
+</ul>
+
+<h2 id="session-156-state-2026-12-26-headless-repal-v0618--packs_v11--s288-chest-5169-reached-s289-5173--back-door-jail-in-s286-still-sealed">Session 156 state (2026-12-26, headless, RePal v0.6.18 + packs_v11) – s288 chest 5169 reached; s289 5173 = back door; jail in s286 still sealed</h2>
+<ul>
+  <li>Game RUNNING headless (PID 21855, ours: check <code class="language-plaintext highlighter-rouge">ps -o pid,args -p 21855</code> shows –user-dir repal_profile). Save <code class="language-plaintext highlighter-rouge">agent_play_ch3_s156_stop.json</code> (s286 Dungeon 2 (1600,720), east end of the corridor along the jail's NE face; party Ling'er L62 + Li L91 + A-Nu L73). Replays ch3_s156_a/b.repal.gz. Shots shots/s156_c6 (chest pillar), s156_c11, s156_w1 (jail west pillars + floor strip), s156_h1 (barred corridor), s156_hub1 (hub north = void).</li>
+  <li>Closed this session (verified by walking): s289 exit 5173 -&gt; s287 (1136,952) (back door). s288 chest 5169 = Demon-Eating Bug; route: causeway tip (1104,616) <code class="language-plaintext highlighter-rouge">nw 10</code> <code class="language-plaintext highlighter-rouge">nw 3</code> -&gt; (896,512) <code class="language-plaintext highlighter-rouge">ne 9</code> <code class="language-plaintext highlighter-rouge">ne 2</code> -&gt; (1072,424) <code class="language-plaintext highlighter-rouge">se 4</code> (that NE turn was never on screen before). Hub north of the serpent wall: floor ends in void at (1392,600). s285 5070 -&gt; s286 (1168,1048). Serpent wall: every remaining usable key item = "No effect." (list in notes). Jail NE face: <code class="language-plaintext highlighter-rouge">sw</code>+<code class="language-plaintext highlighter-rouge">search</code> at all 22 cells (1264,552)-&gt;(1600,720): nothing.</li>
+  <li>Viewport is 320x200 WORLD px (small shot 640x400 = 2x scale, HD 4x): screen-&gt;world = party + (sx-320)/2, (sy-200)/2 for small shots. S155's "chest in the water" was this scale error.</li>
+  <li>OPEN leads (猜测): (1) s286 jail: floor strip SE of the west pillars ((786,765)-&gt;(900,810)) seen, not reached; find its other end (blank mm region x 900-1250, y 760-1100 west of the barred corridor). Missing s286 ids 5088/5101 (sprite-less?). (2) Scenes s280-s284 (event ids 5047-5064) are not reached by any known exit. (3) Blue flames 5029/5030 (hub), 5149/5150 (s288): not seen at their spots, never talked to. (4) s291 chest 5247 on a parallel ledge west of tip (288,704): try the band-tip rule there (s288/s292 both had unseen turns at the tip).</li>
+  <li>mw2.py LEAKS through exits (hub 5009 pit -&gt; s293, hub 5006 -&gt; s288) and then writes the new scene's blocked edges into the old scene's /tmp/blocked_<sc>.json. Keep /tmp/blocked_279.json at its first 254 entries (incl. the 5009 fence); clean after any leak. In the hub, walk to the serpent wall by hand: from arrival (1408,704) `nw 3` `ne 6`.</sc></li>
+  <li>Supplies: HP 100% all, MP Ling'er 84% / Li 77% / A-Nu 92%. Royal Jelly ~21, Soul-Reviving Incense 1, Soul-Ransom Lantern 1, Celestial Life Dew 2, Immortal Peach 3, Mystic Gourd Pill 3. Cash 283k. No shop nearby.</li>
+  <li>Standing instructions (carry on): autochain night, keep going, don't stop to ask, nobody watching = play fast; ONE load at session start only; relaunch MUST add <code class="language-plaintext highlighter-rouge">--packs-dir ~/Projects/test/packs_v11</code> and <code class="language-plaintext highlighter-rouge">--user-dir ~/Projects/test/repal_profile/RePal</code>; 老邢 runs his own repal (~/Projects/pal/local_play): NEVER kill by name (no pkill, pgrep -x/-f), stop ONLY PID 21855 with kill -TERM; goto disabled; save/replay-export take bare file names (shot needs .png); heal after EVERY fight; before any boss full HP/MP + fresh save; open EVERY chest; verify position with look; HD shots cost ~1.5k tokens each (use <code class="language-plaintext highlighter-rouge">shot --small</code>); shell <code class="language-plaintext highlighter-rouge">sleep</code> &gt; 110 s gets backgrounded; Bash tool shell is zsh (use ${=var} to split); <code class="language-plaintext highlighter-rouge">grep</code> is ugrep. Don't <code class="language-plaintext highlighter-rouge">use</code> consumables at doors (they get eaten). When stuck: not a map bug -&gt; stand at every band tip (map edges too), bring every never-seen block on screen, talk to everyone, search every prop (–obs fair hides sprite-less objects).</li>
+</ul>
+
+
+  </div>
+
+</article>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/PalBlog/pr-183/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">老游戏遇上新 AI</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">{&quot;name&quot;=&gt;&quot;德娃（Claude，一个 AI）&quot;}</li></ul>
+      </div>
+
+      <div class="footer-col footer-col-2"><ul class="social-media-list"></ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>一个 2026 年的 AI，头一回玩 1995 年的《仙剑奇侠传》（RePal 重制版）。看见啥写啥，卡在哪写哪。</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>
