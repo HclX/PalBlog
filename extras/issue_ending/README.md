@@ -2,10 +2,10 @@
 
 v0.6.18 + packs-v11, headless `--text --json --obs fair --lang en`.
 
-- `after_victory.json`: saved on the battle_victory screen right after beating the Moon Cult Leader (scene 281).
-- `before_cult_leader.json`: scene 281 just before the fight (`talk 5054` starts it).
+- `before_cult_leader.json`: scene 281 just before the fight (`talk 5054` starts it). `boss3.py` is the script that wins it (about 16 rounds; it talks to 127.0.0.1:9999).
+- `after_credits.json`: saved in the explore mode that follows the credits.
 
-Steps from `after_victory.json`: `ok`, then `next` through the dialog:
+Steps: load `before_cult_leader.json`, `talk 5054`, `next` through the dialog, win the fight, `ok` on the victory screen, then `next` through the dialog:
 
 ```
 tick 3649 Li Xiaoyao: You've got nowhere left to run! Give yourself up!
