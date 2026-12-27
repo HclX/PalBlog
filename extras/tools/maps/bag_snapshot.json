@@ -5,7 +5,7 @@
 ],
 "62": [
 "Holy Spirit Talisman",
-1
+2
 ],
 "65": [
 "Clear Mind Talisman",
@@ -89,7 +89,7 @@
 ],
 "102": [
 "Immortal Peach",
-2
+3
 ],
 "104": [
 "Mouseberry",
@@ -105,7 +105,7 @@
 ],
 "107": [
 "Mystic Lingzhi",
-1
+2
 ],
 "108": [
 "Snow Lotus Seed",
@@ -117,7 +117,7 @@
 ],
 "111": [
 "Mystic Gourd Pill",
-1
+2
 ],
 "112": [
 "Trial Fruit",
@@ -187,6 +187,10 @@
 "Demon-Eating Bug",
 13
 ],
+"145": [
+"Spirit Gu",
+1
+],
 "146": [
 "Explosive Gu",
 1
@@ -205,7 +209,7 @@
 ],
 "152": [
 "Puppet Bug",
-14
+73
 ],
 "153": [
 "Plum Blossom Dart",
@@ -271,6 +275,10 @@
 "Seven-Star Sword",
 1
 ],
+"188": [
+"Moon-Witch Saber",
+1
+],
 "192": [
 "Jade Serpent Staff",
 1
@@ -327,6 +335,10 @@
 "Iron Scale Armor",
 1
 ],
+"224": [
+"Vermilion Bird Garb",
+1
+],
 "225": [
 "Cloak",
 2
@@ -349,6 +361,14 @@
 ],
 "231": [
 "Tiger-Stripe Cloak",
+1
+],
+"232": [
+"Phoenix Cloak",
+1
+],
+"233": [
+"Dragon Cloak",
 1
 ],
 "234": [
@@ -453,6 +473,10 @@
 ],
 "274": [
 "Jade Buddha Pearl",
+1
+],
+"278": [
+"Venom Dragon Gall",
 1
 ]
 }
