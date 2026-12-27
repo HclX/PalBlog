@@ -1,7 +1,0 @@
-[talk 2471] *battle started | BATTLE enemies=['Wind DragonNone']
-== battle s144:Demon Lock Tower - Seven-Star Dragon Pillars (1456,440) $125662 Zhao Ling'erL30:559/605,303/593 Li XiaoyaoL35:714/822,402/564 Lin YueruL35:832/832,448/448 walk={'ne': 7, 'nw': 5, 'se': 0, 'sw': 6}
-battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 146, "hp": null, "max_hp": null, "name": "Wind Dragon", "poisons": [], "slot": 0, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 559, "idx": 0, "ko": false, "max_hp": 605, "max_mp": 593, "mp": 303, "name": "Zhao Ling'er", "party_idx": 0, "poisons": [], "role_id": 1, "statuses": [{"id": 8, "name": "dual_attack", "turns": 32760}]}, {"atb_pct": 4, "defending": false, "hp": 714, "idx": 1, "ko": false, "max_hp": 822, "max_mp": 564, "mp": 402, "name": "Li Xiaoyao", "party_idx": 1, "poisons": [], "role_id": 0, "statuses": []}, {"atb_pct": 4, "defending": false, "hp": 832, "idx": 2, "ko": false, "max_hp": 832, "max_mp": 448, "mp": 448, "name": "Lin Yueru", "party_idx": 2, "poisons": [], "role_id": 2, "statuses": []}], "prompting": 0, "spell_banner": null}
-battle s144 t778353 : 
-[next] *battle ended
-== explore s144:Demon Lock Tower - Seven-Star Dragon Pillars (1456,440) $123662 Zhao Ling'erL30:544/607,398/593 Li XiaoyaoL35:769/824,466/565 Lin YueruL35:791/832,447/451 walk={'ne': 7, 'nw': 5, 'se': 6, 'sw': 6}
-explore s144 t779009 : 
