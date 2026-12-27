@@ -1563,3 +1563,7 @@ Tried the 3 remaining stubs (704,1184) junction/(656,1208) tip, (544,1072)/(240,
 - s292: big cave, many fights (Ox Demon, Flood Dragon, Xingtian, Beast Warrior, Snake Charmer...). Exit 5252 at (1840,552) next to chest 5301 (1808,504) on a ledge that the mm BFS says is reached by the long `ne 42` ledge from (1136,840).
 - s292 lost once to a roaming Ox Demon under pal.py auto-fight (MP drained to 9/27, HP ~200 each); in-game retry, then boss.py (War God + Sword God + Blast Gu) won in 3 rounds. Lesson: auto choose() is not enough for Ox Demons; nv.sh now routes them to boss.py and tops MP up with Royal Jelly.
 - s292 maze (not solved): the forward exit 5252 (1840,552) is on a lower ledge; all reachable ledge ends checked by hand are dead ends (1584,984), (1664,736), (864,1776), chest ledge (1792,512). Map picture blog/s150/mm292.png (green = reachable, yellow = seen but unreachable). Levels gained: Ling'er 37->42, Li 71->74, A-Nu 52->55.
+
+## S153 (2026-12-26)
+- s291 three sprite-less npc objects: 5248 (1248,768) hidden chest = Phoenix Cloak (STORY "Obtained Phoenix Cloak!"), 5250 (320,352) = Venom Dragon Gall; 5247 (176,760) chest on an unreachable parallel ledge (6 sw-steps past the dead-end tip (288,704)). Same geometry as s292's exit 5252 ledge. edgeprobe2 in the west box: no hops. Roaming monsters leveled the party to L55/L85/L66.
+- Tooling lesson: nav.py/edgeprobe2 are unreliable here (bogus mm links; probe hung in a battle). s150/mw.py (BFS + blocked-edge learning) works.
