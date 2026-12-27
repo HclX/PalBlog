@@ -2877,6 +2877,54 @@
 "to_name": "Nanzhao Palace - Dungeon 2",
 "x": 1600,
 "y": 1584
+},
+"286:5084": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1168,
+"y": 504
+},
+"287:@1040,1016": {
+"to": 288,
+"to_name": "Nanzhao Palace - Dungeon 4",
+"x": 1744,
+"y": 1672
+},
+"288:5127": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 1696,
+"y": 1568
+},
+"288:@1584,1592": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 912,
+"y": 952
+},
+"287:@832,1296": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1008,
+"y": 712
+},
+"286:@1232,440": {
+"to": 285,
+"to_name": "Nanzhao Palace - Dungeon 1",
+"x": 1168,
+"y": 504
+},
+"279:5009": {
+"to": 293,
+"to_name": "Nanzhao Palace - Undersea Passage 3",
+"x": 352,
+"y": 256
+},
+"293:5306": {
+"to": 279,
+"to_name": "Nanzhao Palace - Undersea Hub",
+"x": 1408,
+"y": 704
 }
 },
 "exits": {

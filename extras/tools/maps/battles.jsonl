@@ -26566,3 +26566,12 @@
 {"t": 1798351077, "en": ["Dark Shaman", "King Wu's Guard"], "who": 2, "act": "item 97 0", "log": [], "err": "no Meng Po's Soup (#97) in bag"}
 {"t": 1798351078, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "item 95 0", "log": [], "err": "no Soul-Reviving Incense (#95) in bag"}
 {"t": 1798351078, "en": ["Dark Shaman", "King Wu's Guard"], "who": 1, "act": "magic 296 1", "log": [], "err": null}
+{"t": 1798353396, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798353396, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798353396, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798353396, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798353396, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798353396, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
+{"t": 1798353397, "en": ["Beast Warrior"], "who": 0, "act": "attack 0", "log": [], "err": null}
+{"t": 1798353397, "en": ["Beast Warrior"], "who": 1, "act": "attack 0", "log": [], "err": null}
+{"t": 1798353397, "en": ["Beast Warrior"], "who": 2, "act": "magic 318 0", "log": [], "err": null}
