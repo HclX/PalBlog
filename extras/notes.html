@@ -1962,6 +1962,18 @@ Stone Inscription: "Maiden of the serpent mark, body of the holy spirit: in the 
   <li>s279 hub: the "swirl" by the s293 passage is a huge carved serpent circle on a wall right above the opening (shots s155_swirl, s155_swirl2). Facing it from (1456,632): search nothing; all 6 pearls "No effect." Looks like a sealed gate.</li>
 </ul>
 
+<h2 id="session-156-2026-12-26-night-headless">Session 156 (2026-12-26 night, headless)</h2>
+<ul>
+  <li>s289 exit 5173 (912,1912) (verified by walking): goes straight back to s287 Dungeon 3 (1136,952), next to 5108. Lead closed.</li>
+  <li>Hub (1392,600) north of the serpent wall: the floor ends at a dark void edge (shot s156_hub1). Hub exit 5009 (1472,656) is the pit under the serpent wall -&gt; s293 (mw2 walked into it by mistake; fenced in /tmp/blocked_279.json).</li>
+  <li>mw2.py does not check the scene: when a walk leaks through an exit, it writes the new scene's blocked edges into the OLD scene's file. Clean /tmp/blocked_<sc>.json after any leak.</sc></li>
+  <li>s288 chest 5169 REACHED (verified): route from the causeway tip (1104,616) [mw2 path via (912,712) ne 12] -&gt; <code class="language-plaintext highlighter-rouge">nw 10</code> -&gt; (944,536) -&gt; <code class="language-plaintext highlighter-rouge">nw 3</code> -&gt; (896,512): here <code class="language-plaintext highlighter-rouge">ne 9</code> opens (never seen before) -&gt; (1040,440) -&gt; <code class="language-plaintext highlighter-rouge">ne 2</code> -&gt; (1072,424) -&gt; <code class="language-plaintext highlighter-rouge">se 4</code> -&gt; (1136,456) facing the chest: Demon-Eating Bug (x14 now). The chest stands on the pillar west of the (1264,584) causeway. Viewport is 320x200 world px (small shot = 2x): earlier "chest in the water" reading was a scale error.</li>
+  <li>Serpent wall (hub (1456,632) facing ne), more items tried (verified "No effect." / refused): Violet Gold Gourd 270, Gu-Brewing Vessel 268 (just brews a Gu), Jade Blood Silkworm, Demon-Eating Bug, Explosive Gu, Puppet Bug; Vajra Pearl 261 / Jade Buddha Pearl 274 "cannot use". Mistake: <code class="language-plaintext highlighter-rouge">use 145</code> Spirit Gu, <code class="language-plaintext highlighter-rouge">use 150</code> Golden Silkworm King (Ling'er L61-&gt;62) and <code class="language-plaintext highlighter-rouge">use 141</code> Stealth Gu were consumed (they're self-use items, no door effect).</li>
+  <li>s285 exit 5070 (verified by walking now): -&gt; s286 (1168,1048), same as 5069. s285 blue flame 5075: not in view at (1504,912), next to its spot (look events empty).</li>
+  <li>s286 jail block (the "hole"): the SE corridor wall has barred windows (shot s156_h1) = it looks like a prison building. West face (from (736,720), shot s156_w1): two stacked pillar blocks; a floor strip runs SE behind them ((786,765)-&gt;(900,810)), our floor ends in void below; s/e/n/w/se/sw steps at (736,720) all 0. Walked the west band (736,720)-&gt;(1280,448) by single steps: se stays 0 until (1168,504). NE face: walked (1264,552)-&gt;(1600,720) one cell at a time, <code class="language-plaintext highlighter-rouge">sw</code> (blocked) + <code class="language-plaintext highlighter-rouge">search</code> at every cell: nothing.</li>
+  <li>Event-id gaps (猜测 leads): s286 is missing ids 5088 and 5101 (never listed: sprite-less or inside the jail). Ids 5047-5064 belong to scenes s280-s284, which no known exit reaches (all hub/dungeon exits are accounted for: hub 5006-5009 only). So the way on is probably into the jail (5089-5091 guards + chest 5102 inside) or a story trigger that opens s280-s284.</li>
+</ul>
+
   </div>
 
 </article>
