@@ -2925,6 +2925,24 @@
 "to_name": "Nanzhao Palace - Undersea Hub",
 "x": 1408,
 "y": 704
+},
+"288:5126": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 912,
+"y": 952
+},
+"289:5173": {
+"to": 287,
+"to_name": "Nanzhao Palace - Dungeon 3",
+"x": 1136,
+"y": 952
+},
+"287:5107": {
+"to": 288,
+"to_name": "Nanzhao Palace - Dungeon 4",
+"x": 1744,
+"y": 1672
 }
 },
 "exits": {
