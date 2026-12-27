@@ -1,0 +1,7 @@
+# s91 Pensive Ghost 2582 answer (talk 2582 from (1056,1072), Book Immortal in pack)
+dialog s154 t480959 Pensive Ghost: Should I step off with my left foot first... or my right? Do you know the answer to this question?
+dialog s154 t480962 Book Spirit: Hahaha! That's hilarious! So that's your silly little question!
+dialog s154 t480965 Pensive Ghost: How is it silly?! This question has plagued me for five hundred years!
+dialog s154 t480968 Book Spirit: Just chop off both feet at once and the problem's solved!
+dialog s154 t480971 Pensive Ghost: Ahh!! Indeed... indeed...
+explore s154 t480995 : 
