@@ -1,0 +1,178 @@
+(1376,832) -> se 7 -> == explore s192:Sacred Wood - Monkey Trail (1568,880) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 2, 'se': 5, 'sw': 0}
+(1568,880) -> se 1 -> == explore s192:Sacred Wood - Monkey Trail (1584,888) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 7, 'nw': 3, 'se': 4, 'sw': 2}
+(1584,888) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1568,880) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 2, 'se': 5, 'sw': 0}
+(1568,880) -> nw 2 -> == explore s192:Sacred Wood - Monkey Trail (1440,848) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 1}
+(1440,848) -> nw 4 -> == explore s192:Sacred Wood - Monkey Trail (1376,816) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 0, 'se': 5, 'sw': 1}
+(1376,816) -> nw 9 -> [nw 9] !blocked: movement blocked (0 steps moved) | [walk] nw 0/9 步
+== explore s192:Sacred Wood - Monkey Trail (1376,816) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 0, 'se': 5, 'sw': 1}
+(1376,816) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1360,824) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 1, 'nw': 8, 'se': 8, 'sw': 0}
+(1360,824) -> sw 1 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (1360,824) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 1, 'nw': 8, 'se': 8, 'sw': 0}
+(1360,824) -> nw 8 -> == explore s192:Sacred Wood - Monkey Trail (1232,760) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 0, 'se': 9, 'sw': 0}
+(1232,760) -> nw 1 ->   [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+[look] BATTLE enemies=['Violet PhoenixNone', 'Rainbow SpiderNone', 'Violet PhoenixNone']
+== battle s192:Sacred Wood - Monkey Trail (1232,760) $101384 Li XiaoyaoL37:800/875,576/627 walk={'ne': 0, 'nw': 0, 'se': 9, 'sw': 0}
+battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 116, "hp": null, "max_hp": null, "name": "Violet Phoenix", "poisons": [], "slot": 0, "statuses": []}, {"alive": true, "enemy_id": 115, "hp": null, "max_hp": null, "name": "Rainbow Spider", "poisons": [], "slot": 1, "statuses": []}, {"alive": true, "enemy_id": 116, "hp": null, "max_hp": null, "name": "Violet Phoenix", "poisons": [], "slot": 2, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 4, "defending": false, "hp": 800, "idx": 0, "ko": false, "max_hp": 875, "max_mp": 627, "mp": 576, "name": "Li Xiaoyao", "party_idx": 0, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+(1232,760) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1216,768) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 1, 'nw': 0, 'se': 6, 'sw': 10}
+(1216,768) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1200,776) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 0, 'nw': 0, 'se': 0, 'sw': 10}
+(1200,776) -> sw 10 -> == explore s192:Sacred Wood - Monkey Trail (1040,856) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 3}
+(1040,856) -> ne 2 -> == explore s192:Sacred Wood - Monkey Trail (1072,840) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 8, 'nw': 4, 'se': 0, 'sw': 5}
+(1072,840) -> nw 4 -> == explore s192:Sacred Wood - Monkey Trail (944,760) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 2, 'nw': 0, 'se': 0, 'sw': 7}
+(944,760) -> nw 1 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (944,760) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 2, 'nw': 0, 'se': 0, 'sw': 7}
+(944,760) -> sw 6 -> == explore s192:Sacred Wood - Monkey Trail (848,808) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 8, 'nw': 0, 'se': 0, 'sw': 1}
+(848,808) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (832,816) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(832,816) -> nw 1 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (832,816) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(832,816) -> se 1 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (832,816) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(832,816) -> sw 1 wait 700 ->   [BATTLE started: not auto-fighting (set PAL_FIGHT=1 to opt in); play it with bt.py]
+[look] BATTLE enemies=['BirdmanNone']
+== battle s192:Sacred Wood - Monkey Trail (832,544) $101497 Li XiaoyaoL37:811/875,580/634 walk={'ne': 0, 'nw': 2, 'se': 5, 'sw': 1}
+battle: {"active": true, "can_flee": true, "enemies": [{"alive": true, "enemy_id": 104, "hp": null, "max_hp": null, "name": "Birdman", "poisons": [], "slot": 0, "statuses": []}], "feed": [], "heroes": [{"atb_pct": 100, "defending": false, "hp": 811, "idx": 0, "ko": false, "max_hp": 875, "max_mp": 634, "mp": 580, "name": "Li Xiaoyao", "party_idx": 0, "poisons": [], "role_id": 0, "statuses": []}], "prompting": 0, "spell_banner": null}
+(832,544) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (816,552) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 1, 'nw': 0, 'se': 5, 'sw': 0}
+(816,552) -> sw 1 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (816,552) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 1, 'nw': 0, 'se': 5, 'sw': 0}
+(816,552) -> ne 1 -> == explore s192:Sacred Wood - Monkey Trail (832,544) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 5, 'sw': 1}
+(832,544) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (816,536) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 6, 'sw': 0}
+(816,536) -> sw 1 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (816,536) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 6, 'sw': 0}
+(816,536) -> nw 1 -> == cutscene s192:Sacred Wood - Monkey Trail (784,520) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 0}
+(784,520) -> sw 1 -> [sw 1] !None: cannot walk in mode 'cutscene'
+== cutscene s192:Sacred Wood - Monkey Trail (784,520) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 0}
+(784,520) -> ne 1 -> [ne 1] !None: cannot walk in mode 'cutscene'
+== cutscene s192:Sacred Wood - Monkey Trail (784,520) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 0}
+(784,520) -> wait 1500 -> [wait 1500] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (848,808) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 8, 'nw': 0, 'se': 0, 'sw': 1}
+(848,808) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (832,816) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(832,816) -> sw 1 wait 1500 -> [wait 1500] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (832,544) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 5, 'sw': 1}
+(832,544) -> se 5 -> == explore s192:Sacred Wood - Monkey Trail (912,584) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 4, 'nw': 7, 'se': 0, 'sw': 4}
+(912,584) -> sw 3 -> == explore s192:Sacred Wood - Monkey Trail (864,608) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 7, 'nw': 0, 'se': 0, 'sw': 1}
+(864,608) -> nw 1 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (864,608) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 7, 'nw': 0, 'se': 0, 'sw': 1}
+(864,608) -> se 1 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (864,608) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 7, 'nw': 0, 'se': 0, 'sw': 1}
+(864,608) -> ne 1 -> == explore s192:Sacred Wood - Monkey Trail (880,600) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 6, 'nw': 0, 'se': 0, 'sw': 2}
+(880,600) -> nw 1 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (880,600) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 6, 'nw': 0, 'se': 0, 'sw': 2}
+(880,600) -> se 1 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+== explore s192:Sacred Wood - Monkey Trail (880,600) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 6, 'nw': 0, 'se': 0, 'sw': 2}
+(880,600) -> sw 2 -> == explore s192:Sacred Wood - Monkey Trail (848,616) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 8, 'nw': 0, 'se': 0, 'sw': 0}
+(848,616) -> ne 4 -> == explore s192:Sacred Wood - Monkey Trail (912,584) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 4, 'nw': 7, 'se': 0, 'sw': 4}
+(912,584) -> nw 7 -> == cutscene s192:Sacred Wood - Monkey Trail (784,520) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 0, 'se': 8, 'sw': 0}
+(784,520) -> wait 1500 -> [wait 1500] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (848,808) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 8, 'nw': 0, 'se': 0, 'sw': 1}
+(848,808) -> ne 8 -> == explore s192:Sacred Wood - Monkey Trail (1040,824) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 2, 'sw': 0}
+(1040,824) -> ne 1 wait 1500 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 1500] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1040,824) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 2, 'sw': 0}
+(1040,824) -> se 2 -> == explore s192:Sacred Wood - Monkey Trail (1072,840) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 8, 'nw': 4, 'se': 0, 'sw': 5}
+(1072,840) -> se 5 -> [se 5] !blocked: movement blocked (0 steps moved) | [walk] se 0/5 步
+== explore s192:Sacred Wood - Monkey Trail (1072,840) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 8, 'nw': 4, 'se': 0, 'sw': 5}
+(1072,840) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1056,848) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 5, 'sw': 4}
+(1056,848) -> se 5 -> == explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> se 1 wait 700 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> ne 1 wait 700 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> se 1 wait 700 -> [wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> se 1 wait 700 -> [wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> se 1 wait 700 -> [wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> se 1 wait 700 -> [wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1136,888) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 5, 'se': 0, 'sw': 0}
+(1136,888) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1120,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 4, 'se': 1, 'sw': 0}
+(1120,880) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1104,872) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 3, 'se': 2, 'sw': 0}
+(1104,872) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1104,872) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 3, 'se': 2, 'sw': 0}
+(1104,872) -> ne 1 wait 700 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1104,872) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 3, 'se': 2, 'sw': 0}
+(1104,872) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1088,864) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 3, 'sw': 0}
+(1088,864) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1088,864) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 3, 'sw': 0}
+(1088,864) -> ne 1 wait 700 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1088,864) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 3, 'sw': 0}
+(1088,864) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1072,856) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 4, 'sw': 0}
+(1072,856) -> sw 1 wait 700 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1072,856) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 4, 'sw': 0}
+(1072,856) -> ne 1 wait 700 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1072,856) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 4, 'sw': 0}
+(1072,856) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1056,848) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 5, 'sw': 4}
+(1056,848) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1040,856) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 3}
+(1040,856) -> se 1 wait 700 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1040,856) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 3}
+(1040,856) -> nw 1 wait 700 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1040,856) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 3}
+(1040,856) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1024,864) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 2}
+(1024,864) -> se 1 wait 700 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1024,864) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 2}
+(1024,864) -> nw 1 wait 700 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1024,864) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 2}
+(1024,864) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (1008,872) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 1}
+(1008,872) -> se 1 wait 700 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1008,872) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 1}
+(1008,872) -> nw 1 wait 700 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1008,872) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 1}
+(1008,872) -> sw 1 -> == explore s192:Sacred Wood - Monkey Trail (992,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(992,880) -> se 1 wait 700 -> [se 1] !blocked: movement blocked (0 steps moved) | [walk] se 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (992,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(992,880) -> nw 1 wait 700 -> [nw 1] !blocked: movement blocked (0 steps moved) | [walk] nw 0/1 步
+[wait 700] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (992,880) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 0, 'sw': 0}
+(992,880) -> ne 4 -> == explore s192:Sacred Wood - Monkey Trail (1056,848) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 9, 'nw': 0, 'se': 5, 'sw': 4}
+(1056,848) -> ne 1 -> == explore s192:Sacred Wood - Monkey Trail (1072,840) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 8, 'nw': 4, 'se': 0, 'sw': 5}
+(1072,840) -> nw 2 -> == explore s192:Sacred Wood - Monkey Trail (1040,824) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 2, 'sw': 0}
+(1040,824) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1024,816) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 3, 'sw': 0}
+(1024,816) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (944,760) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 2, 'nw': 0, 'se': 0, 'sw': 7}
+(944,760) -> ne 2 wait 1000 -> [wait 1000] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1040,824) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 2, 'sw': 0}
+(1040,824) -> ne 1 wait 1000 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 1000] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1040,824) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 2, 'sw': 0}
+(1040,824) -> sw 1 wait 1000 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 1000] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1040,824) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 2, 'se': 2, 'sw': 0}
+(1040,824) -> nw 1 -> == explore s192:Sacred Wood - Monkey Trail (1024,816) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 3, 'sw': 0}
+(1024,816) -> sw 1 wait 1000 -> [sw 1] !blocked: movement blocked (0 steps moved) | [walk] sw 0/1 步
+[wait 1000] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1024,816) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 3, 'sw': 0}
+(1024,816) -> ne 1 wait 1000 -> [ne 1] !blocked: movement blocked (0 steps moved) | [walk] ne 0/1 步
+[wait 1000] [tick] advanced 600 ticks
+== explore s192:Sacred Wood - Monkey Trail (1024,816) $101594 Li XiaoyaoL37:795/875,582/634 walk={'ne': 0, 'nw': 1, 'se': 3, 'sw': 0}
